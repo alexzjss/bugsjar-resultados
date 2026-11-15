@@ -1,0 +1,247 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46049 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/maven
+Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.18.44-fc-v470", arch: "amd64", family: "unix"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.apache.jackrabbit:oak-lucene:bundle:1.4-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: ch.qos.logback:logback-classic:jar -> duplicate declaration of version (?) @ line 279, column 17
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Oak Parent POM                                                     [pom]
+[INFO] Oak Commons                                                     [bundle]
+[INFO] Oak Blob Store                                                  [bundle]
+[INFO] Oak Cloud Blob Store                                            [bundle]
+[INFO] Oak Core                                                        [bundle]
+[INFO] Oak JCR Binding                                                 [bundle]
+[INFO] Oak Lucene                                                      [bundle]
+[INFO] 
+[INFO] ------------------< org.apache.jackrabbit:oak-parent >------------------
+[INFO] Building Oak Parent POM 1.4-SNAPSHOT                               [1/7]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-parent ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-parent ---
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-parent ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] -----------------< org.apache.jackrabbit:oak-commons >------------------
+[INFO] Building Oak Commons 1.4-SNAPSHOT                                  [2/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-commons/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-commons ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-commons ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-commons ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-commons/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-commons ---
+[INFO] Compiling 31 source files to /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-commons/target/classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-commons ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-commons ---
+[INFO] Compiling 17 source files to /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-commons/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-commons ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-commons/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46049 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.commons.json.JsopTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 sec
+Running org.apache.jackrabbit.oak.commons.json.JsopStreamTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.commons.concurrent.NotifyingFutureTaskTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.jackrabbit.oak.commons.cache.ConcurrentCacheTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.027 sec
+Running org.apache.jackrabbit.oak.commons.sort.ExternalSortTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.11 sec
+Running org.apache.jackrabbit.oak.commons.sort.StringSortTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.872 sec
+Running org.apache.jackrabbit.oak.commons.PropertiesUtilTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.jackrabbit.oak.commons.StringUtilsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.jackrabbit.oak.commons.IOUtilsTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.131 sec
+Running org.apache.jackrabbit.oak.commons.PathUtilsTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.jackrabbit.oak.commons.jmx.AnnotatedStandardMBeanTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.125 sec
+Running org.apache.jackrabbit.oak.commons.io.LazyInputStreamTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+
+Results :
+
+Tests run: 57, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-commons ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-blob >-------------------
+[INFO] Building Oak Blob Store 1.4-SNAPSHOT                               [3/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-blob ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-blob ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-blob ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-blob ---
+[INFO] Compiling 8 source files to /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob/target/classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-blob ---
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob/target/classes/OSGI-INF/org.apache.jackrabbit.oak.spi.blob.osgi.FileBlobStoreService.xml
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-blob ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-blob ---
+[INFO] Compiling 4 source files to /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-blob ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46049 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.spi.blob.FileBlobStoreTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.115 sec
+Running org.apache.jackrabbit.oak.spi.blob.ConcurrentBlobTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.spi.blob.MemoryBlobStoreTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.109 sec
+
+Results :
+
+Tests run: 31, Failures: 0, Errors: 0, Skipped: 1
+
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-blob ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] ----------------< org.apache.jackrabbit:oak-blob-cloud >----------------
+[INFO] Building Oak Cloud Blob Store 1.4-SNAPSHOT                         [4/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob-cloud/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.10.1/jackrabbit-jcr-commons-2.10.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.10.1/jackrabbit-jcr-commons-2.10.1.pom (4.6 kB at 14 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-parent/2.10.1/jackrabbit-parent-2.10.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-parent/2.10.1/jackrabbit-parent-2.10.1.pom (30 kB at 732 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.10.1/jackrabbit-data-2.10.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.10.1/jackrabbit-data-2.10.1.pom (4.0 kB at 98 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.10.1/jackrabbit-api-2.10.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.10.1/jackrabbit-api-2.10.1.pom (3.4 kB at 82 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.10.1/jackrabbit-jcr-commons-2.10.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.10.1/jackrabbit-jcr-commons-2.10.1.jar (398 kB at 4.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.10.1/jackrabbit-data-2.10.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.10.1/jackrabbit-api-2.10.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.10.1/jackrabbit-data-2.10.1-tests.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.10.1/jackrabbit-data-2.10.1-tests.jar (38 kB at 707 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.10.1/jackrabbit-api-2.10.1.jar (41 kB at 245 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.10.1/jackrabbit-data-2.10.1.jar (166 kB at 920 kB/s)
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-blob-cloud ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-blob-cloud ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-blob-cloud ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob-cloud/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-blob-cloud ---
+[INFO] Compiling 6 source files to /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob-cloud/target/classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-blob-cloud ---
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-blob-cloud ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-blob-cloud ---
+[INFO] Compiling 7 source files to /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob-cloud/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-blob-cloud ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-blob-cloud/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46049 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.blob.cloud.aws.s3.TestAll
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.259 sec
+
+Results :
+
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-blob-cloud ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-core >-------------------
+[INFO] Building Oak Core 1.4-SNAPSHOT                                     [5/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-core/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-aws-ext/2.10.1/jackrabbit-aws-ext-2.10.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-aws-ext/2.10.1/jackrabbit-aws-ext-2.10.1.pom (4.6 kB at 141 kB/s)
+[WARNING] Could not transfer metadata joda-time:joda-time/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-aws-ext/2.10.1/jackrabbit-aws-ext-2.10.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-aws-ext/2.10.1/jackrabbit-aws-ext-2.10.1.jar (32 kB at 1.1 MB/s)
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-core ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-core ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-core ---
+[INFO] Compiling 888 source files to /tmp/w/bugs-dot-jar_OAK-3020_147515ae/oak-core/target/classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-core ---
