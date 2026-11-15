@@ -17,7 +17,10 @@ nuvem = {}
 for p in glob.glob(J('resultados', 'nuvem', '*', '*', '*', 'result.json')):
     r = json.load(open(p, encoding='utf-8'))
     r['lote'] = p.split(os.sep)[-4]
-    nuvem[r['bug']] = r
+    # vale a execução mais recente: repetição (lote1_rNN) > frente (lote1_fNN) > sessão principal > demais
+    pr = lambda l: 3 if l.startswith('lote1_r') else 2 if l.startswith('lote1_f') else 1 if l == 'lote1' else 0
+    if r['bug'] not in nuvem or pr(r['lote']) > pr(nuvem[r['bug']]['lote']):
+        nuvem[r['bug']] = r
 
 def tool(r, k):
     t = (r or {}).get(k) or {}
