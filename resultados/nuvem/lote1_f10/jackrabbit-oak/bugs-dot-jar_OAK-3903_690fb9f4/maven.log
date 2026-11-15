@@ -615,3 +615,114 @@ Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
 Running org.apache.jackrabbit.oak.plugins.document.ValueMapTest
 Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.119 sec
 Running org.apache.jackrabbit.oak.plugins.document.DocumentNodeStoreTest
+Tests run: 53, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.154 sec
+Running org.apache.jackrabbit.oak.plugins.document.InitializerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.plugins.document.LocalDiffCacheTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec
+Running org.apache.jackrabbit.oak.plugins.document.JournalEntryTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 sec
+Running org.apache.jackrabbit.oak.plugins.document.DocumentStorePerformanceTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 14, Time elapsed: 10.052 sec
+Running org.apache.jackrabbit.oak.plugins.document.MongoDocumentStoreLimitsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.plugins.document.ConcurrentUpdatesTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.plugins.document.RandomizedClusterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.236 sec
+Running org.apache.jackrabbit.oak.plugins.document.DocumentMKCommitAddTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.101 sec
+Running org.apache.jackrabbit.oak.plugins.document.DocumentMKCommitCopyTest
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 14, Time elapsed: 0.052 sec
+Running org.apache.jackrabbit.oak.plugins.document.ClusterInfoTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.024 sec
+Running org.apache.jackrabbit.oak.plugins.document.BulkCreateOrUpdateTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.285 sec
+Running org.apache.jackrabbit.oak.plugins.document.BlobCollectorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec
+Running org.apache.jackrabbit.oak.plugins.document.CheckpointsTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.192 sec
+Running org.apache.jackrabbit.oak.plugins.document.BlobReferenceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec
+Running org.apache.jackrabbit.oak.plugins.document.DocumentMKCommitRemoveTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.013 sec
+Running org.apache.jackrabbit.oak.plugins.document.ClusterConflictTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.274 sec
+Running org.apache.jackrabbit.oak.plugins.document.CommitQueueTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.497 sec
+Running org.apache.jackrabbit.oak.plugins.document.BranchTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.plugins.document.CollisionWithSplitTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.plugins.document.BlobReferenceIteratorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.013 sec
+Running org.apache.jackrabbit.oak.plugins.document.BasicDocumentStoreTest
+Tests run: 50, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.229 sec
+Running org.apache.jackrabbit.oak.plugins.document.MongoBlobGCTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.plugins.document.ClusterViewDocumentTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec
+Running org.apache.jackrabbit.oak.plugins.document.impl.DocumentMKLimitsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.plugins.document.impl.DocumentMKConcurrentAddTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.plugins.document.impl.command.ConcurrentWriteMultipleMkMongoTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.plugins.document.CollisionTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 sec
+Running org.apache.jackrabbit.oak.plugins.document.CacheConsistencyRDBTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.118 sec
+Running org.apache.jackrabbit.oak.plugins.document.CommitRootUpdateTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.014 sec <<< FAILURE!
+exceptionOnUpdate(org.apache.jackrabbit.oak.plugins.document.CommitRootUpdateTest)  Time elapsed: 0.013 sec  <<< ERROR!
+org.apache.jackrabbit.oak.plugins.document.DocumentStoreException: Update of commit root document failed
+	at org.apache.jackrabbit.oak.plugins.document.DocumentStoreException.convert(DocumentStoreException.java:48)
+	at org.apache.jackrabbit.oak.plugins.document.DocumentNodeStore.batchUpdateCommitRoot(DocumentNodeStore.java:1199)
+	at org.apache.jackrabbit.oak.plugins.document.DocumentNodeStore.updateCommitRoot(DocumentNodeStore.java:1185)
+	at org.apache.jackrabbit.oak.plugins.document.Commit.applyToDocumentStore(Commit.java:391)
+	at org.apache.jackrabbit.oak.plugins.document.Commit.applyToDocumentStore(Commit.java:261)
+	at org.apache.jackrabbit.oak.plugins.document.Commit.applyInternal(Commit.java:230)
+	at org.apache.jackrabbit.oak.plugins.document.Commit.apply(Commit.java:219)
+	at org.apache.jackrabbit.oak.plugins.document.CommitRootUpdateTest.exceptionOnUpdate(CommitRootUpdateTest.java:87)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:50)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:47)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:48)
+	at org.junit.rules.RunRules.evaluate(RunRules.java:20)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:325)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:78)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:57)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:363)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+Caused by: java.lang.RuntimeException: communication failure
+	at org.apache.jackrabbit.oak.plugins.document.CommitRootUpdateTest$1.findAndUpdate(CommitRootUpdateTest.java:54)
+	at org.apache.jackrabbit.oak.plugins.document.util.LeaseCheckDocumentStoreWrapper.findAndUpdate(LeaseCheckDocumentStoreWrapper.java:140)
+	at org.apache.jackrabbit.oak.plugins.document.BatchCommit$2.call(BatchCommit.java:99)
+	at org.apache.jackrabbit.oak.plugins.document.BatchCommit$2.call(BatchCommit.java:95)
+	at org.apache.jackrabbit.oak.plugins.document.DocumentNodeStore.batchUpdateCommitRoot(DocumentNodeStore.java:1194)
+	... 37 more
+
+Running org.apache.jackrabbit.oak.plugins.document.LastRevRecoveryAgentTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.224 sec
+Running org.apache.jackrabbit.oak.plugins.document.DocumentDiscoveryLiteServiceTest
