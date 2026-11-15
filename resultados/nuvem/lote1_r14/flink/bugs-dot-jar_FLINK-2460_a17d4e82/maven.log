@@ -2333,3 +2333,16 @@ Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in o
 Running org.apache.flink.runtime.memory.MemoryManagerLazyAllocationTest
 Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.404 sec - in org.apache.flink.runtime.memory.MemoryManagerLazyAllocationTest
 Running org.apache.flink.runtime.memory.MemorySegmentTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.736 sec - in org.apache.flink.runtime.memory.MemorySegmentTest
+Running org.apache.flink.runtime.memory.MemoryManagerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.219 sec - in org.apache.flink.runtime.taskmanager.TaskCancelTest
+Running org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.192 sec - in org.apache.flink.runtime.memory.MemoryManagerTest
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 1.261 sec <<< FAILURE! - in org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest
+testRegisterAndDownload(org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest)  Time elapsed: 0.148 sec  <<< FAILURE!
+java.lang.AssertionError: This should fail with an IOException
+	at org.junit.Assert.fail(Assert.java:88)
+	at org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest.testRegisterAndDownload(BlobLibraryCacheManagerTest.java:205)
+
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.205 sec - in org.apache.flink.runtime.taskmanager.TaskManagerTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 31.775 sec - in org.apache.flink.runtime.io.disk.ChannelViewsTest
