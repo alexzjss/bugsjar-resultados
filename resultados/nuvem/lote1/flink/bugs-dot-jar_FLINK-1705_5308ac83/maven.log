@@ -313,3 +313,364 @@ Running org.apache.flink.core.io.DefaultSplitAssignerTest
 Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.404 sec - in org.apache.flink.types.StringValueSerializationTest
 Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.099 sec - in org.apache.flink.core.io.DefaultSplitAssignerTest
 Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.082 sec - in org.apache.flink.types.StringSerializationTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.594 sec - in org.apache.flink.api.common.typeutils.base.array.BytePrimitiveArraySerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.872 sec - in org.apache.flink.api.common.typeutils.base.array.StringArraySerializerTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 15.773 sec - in org.apache.flink.core.io.LocatableSplitAssignerTest
+
+Results :
+
+Tests run: 819, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --------------------< org.apache.flink:flink-java >---------------------
+[INFO] Building flink-java 0.9-SNAPSHOT                                   [5/6]
+[INFO]   from flink-java/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- checkstyle:2.12.1:check (validate) @ flink-java ---
+[INFO] 
+[INFO] --- enforcer:1.3.1:enforce (enforce-maven) @ flink-java ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ flink-java ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ flink-java ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.1:compile (default-compile) @ flink-java ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 240 source files to /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/target/classes
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/record/operators/CrossWithSmallOperator.java:[26,50] org.apache.flink.api.java.record.functions.CrossFunction in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/record/io/CsvOutputFormat.java:[28,50] org.apache.flink.api.java.record.operators.FileDataSink in org.apache.flink.api.java.record.operators has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/record/functions/MapFunction.java:[22,45] org.apache.flink.api.common.functions.GenericCollectorMap in org.apache.flink.api.common.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/record/operators/MapOperator.java:[30,50] org.apache.flink.api.common.operators.base.CollectorMapOperatorBase in org.apache.flink.api.common.operators.base has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/record/operators/MapOperator.java:[35,50] org.apache.flink.api.java.record.functions.MapFunction in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/record/io/DelimitedOutputFormat.java:[25,50] org.apache.flink.api.java.record.operators.FileDataSink in org.apache.flink.api.java.record.operators has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/record/operators/CoGroupOperator.java:[36,50] org.apache.flink.api.java.record.functions.CoGroupFunction in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/record/operators/CoGroupOperator.java:[37,50] org.apache.flink.api.java.record.functions.FunctionAnnotation in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/DataSet.java:[415,58] unchecked cast
+  required: java.util.List<T>
+  found:    java.lang.Object
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/typeutils/runtime/kryo/Serializers.java:[112,89] unchecked cast
+  required: java.lang.Class<? extends org.apache.avro.specific.SpecificRecordBase>
+  found:    java.lang.Class<capture#1 of ?>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/Utils.java:[137,113] unchecked method invocation: method getSerializerTree in class org.apache.flink.api.java.Utils is applied to given types
+  required: org.apache.flink.api.common.typeinfo.TypeInformation<T>,int
+  found: org.apache.flink.api.common.typeinfo.TypeInformation,int
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/Utils.java:[137,114] unchecked conversion
+  required: org.apache.flink.api.common.typeinfo.TypeInformation<T>
+  found:    org.apache.flink.api.common.typeinfo.TypeInformation
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/typeutils/AvroTypeInfo.java:[64,51] unchecked call to GenericTypeInfo(java.lang.Class<T>) as a member of the raw type org.apache.flink.api.java.typeutils.GenericTypeInfo
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/main/java/org/apache/flink/api/java/typeutils/runtime/AvroSerializer.java:[122,50] unchecked cast
+  required: T
+  found:    capture#2 of ? extends java.lang.Object
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ flink-java ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.1:testCompile (default-testCompile) @ flink-java ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 100 source files to /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/target/test-classes
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/record/CoGroupWrappingFunctionTest.java:[36,50] org.apache.flink.api.java.record.functions.CoGroupFunction in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/record/CoGroupWrappingFunctionTest.java:[37,50] org.apache.flink.api.java.record.functions.FunctionAnnotation in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/record/CoGroupWrappingFunctionTest.java:[37,50] org.apache.flink.api.java.record.functions.FunctionAnnotation in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/record/CoGroupWrappingFunctionTest.java:[38,50] org.apache.flink.api.java.record.functions.FunctionAnnotation in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/record/CoGroupWrappingFunctionTest.java:[38,50] org.apache.flink.api.java.record.functions.FunctionAnnotation in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/record/CoGroupWrappingFunctionTest.java:[39,50] org.apache.flink.api.java.record.operators.CoGroupOperator in org.apache.flink.api.java.record.operators has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/record/ReduceWrappingFunctionTest.java:[35,50] org.apache.flink.api.java.record.functions.FunctionAnnotation in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/record/ReduceWrappingFunctionTest.java:[35,50] org.apache.flink.api.java.record.functions.FunctionAnnotation in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/record/ReduceWrappingFunctionTest.java:[36,50] org.apache.flink.api.java.record.functions.ReduceFunction in org.apache.flink.api.java.record.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/typeutils/runtime/kryo/KryoVersusAvroMinibenchmark.java:[471,46] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/typeutils/runtime/TestDataOutputSerializer.java:[282,38] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/src/test/java/org/apache/flink/api/java/typeutils/runtime/kryo/SerializersTest.java:[55,39] unchecked call to KryoSerializer(java.lang.Class<T>,org.apache.flink.api.common.ExecutionConfig) as a member of the raw type org.apache.flink.api.java.typeutils.runtime.kryo.KryoSerializer
+[INFO] 
+[INFO] --- surefire:2.17:test (default-test) @ flink-java ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-java/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.flink.api.java.operator.FirstNOperatorTest
+Running org.apache.flink.api.java.operator.GroupingTest
+Running org.apache.flink.api.java.operator.CoGroupOperatorTest
+Running org.apache.flink.api.java.operator.AggregateOperatorTest
+Running org.apache.flink.api.java.operator.JoinOperatorTest
+Running org.apache.flink.api.java.operator.ProjectionOperatorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.702 sec - in org.apache.flink.api.java.operator.FirstNOperatorTest
+Running org.apache.flink.api.java.operator.CrossOperatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.666 sec - in org.apache.flink.api.java.operator.AggregateOperatorTest
+Running org.apache.flink.api.java.operator.MaxByOperatorTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.117 sec - in org.apache.flink.api.java.operator.CrossOperatorTest
+Running org.apache.flink.api.java.operator.MinByOperatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec - in org.apache.flink.api.java.operator.MinByOperatorTest
+Running org.apache.flink.api.java.operator.DistinctOperatorTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.flink.api.java.operator.DistinctOperatorTest
+Running org.apache.flink.api.java.operator.DataSinkTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 sec - in org.apache.flink.api.java.operator.MaxByOperatorTest
+Running org.apache.flink.api.java.operators.translation.DeltaIterationTranslationTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.668 sec - in org.apache.flink.api.java.operator.ProjectionOperatorTest
+Running org.apache.flink.api.java.operators.translation.AggregateTranslationTest
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.896 sec - in org.apache.flink.api.java.operator.CoGroupOperatorTest
+Running org.apache.flink.api.java.operators.translation.DistinctTranslationTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 sec - in org.apache.flink.api.java.operator.DataSinkTest
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.919 sec - in org.apache.flink.api.java.operator.GroupingTest
+Running org.apache.flink.api.java.operators.translation.CoGroupSortTranslationTest
+Running org.apache.flink.api.java.operators.NamesTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.169 sec - in org.apache.flink.api.java.operators.translation.CoGroupSortTranslationTest
+Running org.apache.flink.api.java.operators.KeysTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.191 sec - in org.apache.flink.api.java.operators.translation.DistinctTranslationTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD1Test
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.23 sec - in org.apache.flink.api.java.operators.translation.AggregateTranslationTest
+Running org.apache.flink.api.java.typeutils.runtime.PojoSubclassSerializerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.205 sec - in org.apache.flink.api.java.operators.NamesTest
+Running org.apache.flink.api.java.typeutils.runtime.AvroGenericTypeComparatorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.297 sec - in org.apache.flink.api.java.operators.translation.DeltaIterationTranslationTest
+Running org.apache.flink.api.java.typeutils.runtime.MultidimensionalArraySerializerTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.057 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD1Test
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILD2Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILD2Test
+Running org.apache.flink.api.java.typeutils.runtime.WritableSerializerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.548 sec - in org.apache.flink.api.java.typeutils.runtime.WritableSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.SubclassFromInterfaceSerializerTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.913 sec - in org.apache.flink.api.java.operators.KeysTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD2Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.093 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD2Test
+Running org.apache.flink.api.java.typeutils.runtime.ValueComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.362 sec - in org.apache.flink.api.java.typeutils.runtime.ValueComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.CopyableValueComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.034 sec - in org.apache.flink.api.java.typeutils.runtime.CopyableValueComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.WritableComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 sec - in org.apache.flink.api.java.typeutils.runtime.WritableComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericTypeComparatorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.023 sec - in org.apache.flink.api.java.typeutils.runtime.AvroGenericTypeComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericTypeSerializerTest
+Tests run: 52, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.328 sec - in org.apache.flink.api.java.operator.JoinOperatorTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.KryoWithCustomSerializersTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.448 sec - in org.apache.flink.api.java.typeutils.runtime.MultidimensionalArraySerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericArraySerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.535 sec - in org.apache.flink.api.java.typeutils.runtime.PojoSubclassSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.SerializersTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.941 sec - in org.apache.flink.api.java.typeutils.runtime.SubclassFromInterfaceSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleSerializerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.108 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.SerializersTest
+Running org.apache.flink.api.java.typeutils.runtime.AvroGenericTypeSerializerTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.169 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericArraySerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.PojoSubclassComparatorTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.347 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.KryoWithCustomSerializersTest
+Running org.apache.flink.api.java.typeutils.runtime.AvroGenericArraySerializerTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.165 sec - in org.apache.flink.api.java.typeutils.runtime.AvroGenericTypeSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT3Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.165 sec - in org.apache.flink.api.java.typeutils.runtime.PojoSubclassComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.PojoComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 sec - in org.apache.flink.api.java.typeutils.runtime.PojoComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD3Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD3Test
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILD3Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.14 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT3Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILD3Test
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDC3Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDC3Test
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT1Test
+Running org.apache.flink.api.java.typeutils.runtime.PojoGenericTypeSerializerTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT1Test
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT2Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.04 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT2Test
+Running org.apache.flink.api.java.typeutils.runtime.GenericPairComparatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.runtime.GenericPairComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 sec - in org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.AvroSerializerEmptyArrayTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 sec - in org.apache.flink.api.java.typeutils.runtime.AvroSerializerEmptyArrayTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDX1Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDX1Test
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDXC2Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDXC2Test
+Running org.apache.flink.api.java.typeutils.PojoTypeInfoTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.PojoTypeInfoTest
+Running org.apache.flink.api.java.typeutils.TypeInfoParserTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.748 sec - in org.apache.flink.api.java.typeutils.runtime.TupleSerializerTest
+Running org.apache.flink.api.java.typeutils.CompositeTypeTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.CompositeTypeTest
+Running org.apache.flink.api.java.MultipleInvokationsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.MultipleInvokationsTest
+Running org.apache.flink.api.java.record.CoGroupWrappingFunctionTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 sec - in org.apache.flink.api.java.typeutils.TypeInfoParserTest
+Running org.apache.flink.api.java.record.ReduceWrappingFunctionTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.448 sec - in org.apache.flink.api.java.typeutils.runtime.PojoGenericTypeSerializerTest
+Running org.apache.flink.api.java.record.io.TextInputFormatTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.074 sec - in org.apache.flink.api.java.record.CoGroupWrappingFunctionTest
+Running org.apache.flink.api.java.record.io.FixedLenghtInputFormatTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 sec - in org.apache.flink.api.java.record.ReduceWrappingFunctionTest
+Running org.apache.flink.api.java.record.io.ExternalProcessFixedLengthInputFormatTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.142 sec - in org.apache.flink.api.java.record.io.TextInputFormatTest
+Running org.apache.flink.api.java.record.io.CsvInputFormatTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.144 sec - in org.apache.flink.api.java.record.io.FixedLenghtInputFormatTest
+Running org.apache.flink.api.java.record.io.ExternalProcessInputFormatTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.151 sec - in org.apache.flink.api.java.record.io.CsvInputFormatTest
+Running org.apache.flink.api.java.record.io.CsvOutputFormatTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.flink.api.java.record.io.CsvOutputFormatTest
+Running org.apache.flink.api.java.tuple.Tuple2Test
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.tuple.Tuple2Test
+Running org.apache.flink.api.java.functions.SemanticPropertiesProjectionTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 sec - in org.apache.flink.api.java.functions.SemanticPropertiesProjectionTest
+Running org.apache.flink.api.java.functions.SemanticPropertiesTranslationTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.222 sec - in org.apache.flink.api.java.record.io.ExternalProcessInputFormatTest
+Running org.apache.flink.api.java.functions.SemanticPropUtilTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.349 sec - in org.apache.flink.api.java.record.io.ExternalProcessFixedLengthInputFormatTest
+Running org.apache.flink.api.java.functions.ClosureCleanerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.867 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericTypeSerializerTest
+Running org.apache.flink.api.java.functions.SelectByFunctionsTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.functions.SelectByFunctionsTest
+Running org.apache.flink.api.java.io.TextInputFormatTest
+Tests run: 63, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.135 sec - in org.apache.flink.api.java.functions.SemanticPropUtilTest
+Running org.apache.flink.api.java.io.PrimitiveInputFormatTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.213 sec - in org.apache.flink.api.java.functions.SemanticPropertiesTranslationTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.185 sec - in org.apache.flink.api.java.functions.ClosureCleanerTest
+Running org.apache.flink.api.java.io.CSVReaderTest
+Running org.apache.flink.api.java.io.CsvInputFormatTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.157 sec - in org.apache.flink.api.java.io.TextInputFormatTest
+Running org.apache.flink.api.java.io.CollectionInputFormatTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.051 sec - in org.apache.flink.api.java.io.CSVReaderTest
+Running org.apache.flink.api.java.io.TypeSerializerFormatTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.148 sec - in org.apache.flink.api.java.io.PrimitiveInputFormatTest
+Running org.apache.flink.api.java.hadoop.mapreduce.HadoopInputFormatTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.101 sec - in org.apache.flink.api.java.io.CollectionInputFormatTest
+Running org.apache.flink.api.java.hadoop.mapred.HadoopInputFormatTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.356 sec - in org.apache.flink.api.java.io.CsvInputFormatTest
+Running org.apache.flink.api.java.type.extractor.PojoTypeInformationTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.type.extractor.PojoTypeInformationTest
+Running org.apache.flink.api.java.type.extractor.PojoTypeExtractionTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.04 sec - in org.apache.flink.api.java.type.extractor.PojoTypeExtractionTest
+Running org.apache.flink.api.java.type.extractor.TypeExtractorInputFormatsTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.type.extractor.TypeExtractorInputFormatsTest
+Running org.apache.flink.api.java.type.extractor.TypeExtractorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.019 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericTypeComparatorTest
+Running org.apache.flink.api.common.operators.CollectionExecutionIterationTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.966 sec - in org.apache.flink.api.java.typeutils.runtime.AvroGenericArraySerializerTest
+Running org.apache.flink.api.common.operators.CollectionExecutionAccumulatorsTest
+Tests run: 58, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.166 sec - in org.apache.flink.api.java.type.extractor.TypeExtractorTest
+Running org.apache.flink.api.common.operators.CollectionExecutionWithBroadcastVariableTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.156 sec - in org.apache.flink.api.common.operators.CollectionExecutionIterationTest
+Running org.apache.flink.api.common.operators.base.JoinOperatorBaseTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.operators.base.JoinOperatorBaseTest
+Running org.apache.flink.api.common.operators.base.ReduceOperatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec - in org.apache.flink.api.common.operators.base.ReduceOperatorTest
+Running org.apache.flink.api.common.operators.base.GroupReduceOperatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.operators.base.GroupReduceOperatorTest
+Running org.apache.flink.api.common.operators.base.CoGroupOperatorCollectionTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.operators.base.CoGroupOperatorCollectionTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.117 sec - in org.apache.flink.api.common.operators.CollectionExecutionWithBroadcastVariableTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.142 sec - in org.apache.flink.api.common.operators.CollectionExecutionAccumulatorsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.87 sec - in org.apache.flink.api.java.hadoop.mapred.HadoopInputFormatTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.912 sec - in org.apache.flink.api.java.hadoop.mapreduce.HadoopInputFormatTest
+Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.191 sec - in org.apache.flink.api.java.io.TypeSerializerFormatTest
+
+Results :
+
+Tests run: 784, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -------------------< org.apache.flink:flink-runtime >-------------------
+[INFO] Building flink-runtime 0.9-SNAPSHOT                                [6/6]
+[INFO]   from flink-runtime/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- checkstyle:2.12.1:check (validate) @ flink-runtime ---
+[INFO] 
+[INFO] --- enforcer:1.3.1:enforce (enforce-maven) @ flink-runtime ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- git-commit-id:2.1.5:revision (default) @ flink-runtime ---
+[info] 
+[info] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/.git
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[INFO] 
+[INFO] --- build-helper:1.7:add-source (add-source) @ flink-runtime ---
+[INFO] Source directory: /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/scala added.
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ flink-runtime ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ flink-runtime ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 64 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- scala:3.1.4:compile (scala-compile-first) @ flink-runtime ---
+[INFO] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java:-1: info: compiling
+[INFO] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/scala:-1: info: compiling
+[INFO] Compiling 437 source files to /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/target/classes at 1794725361112
+[INFO] Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+[WARNING] warning: Class javax.annotation.Nullable not found - continuing with a stub.
+[WARNING] warning: there were 1 feature warning(s); re-run with -feature for details
+[WARNING] two warnings found
+[INFO] prepare-compile in 0 s
+[INFO] compile in 34 s
+[INFO] 
+[INFO] --- compiler:3.1:compile (default-compile) @ flink-runtime ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 410 source files to /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/target/classes
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/operators/chaining/ChainedCollectorMapDriver.java:[22,45] org.apache.flink.api.common.functions.GenericCollectorMap in org.apache.flink.api.common.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/util/SignalHandler.java:[21,16] sun.misc.Signal is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/operators/CollectorMapDriver.java:[23,45] org.apache.flink.api.common.functions.GenericCollectorMap in org.apache.flink.api.common.functions has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/io/network/api/writer/RecordWriter.java:[70,36] unchecked conversion
+  required: org.apache.flink.runtime.io.network.api.serialization.RecordSerializer<T>[]
+  found:    org.apache.flink.runtime.io.network.api.serialization.SpanningRecordSerializer[]
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/memorymanager/UnsafeMemorySegment.java:[385,38] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/io/network/api/reader/AbstractRecordReader.java:[50,44] unchecked conversion
+  required: org.apache.flink.runtime.io.network.api.serialization.RecordDeserializer<T>[]
+  found:    org.apache.flink.runtime.io.network.serialization.SpillingAdaptiveSpanningRecordDeserializer[]
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/util/DataInputDeserializer.java:[316,38] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/util/SignalHandler.java:[32,57] sun.misc.SignalHandler is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/util/SignalHandler.java:[34,39] sun.misc.SignalHandler is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/util/SignalHandler.java:[38,57] sun.misc.Signal is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/util/SignalHandler.java:[38,39] sun.misc.Signal is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/util/SignalHandler.java:[47,36] sun.misc.Signal is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/main/java/org/apache/flink/runtime/util/DataOutputSerializer.java:[303,38] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[INFO] 
+[INFO] --- build-helper:1.7:add-test-source (add-test-source) @ flink-runtime ---
+[INFO] Test Source directory: /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/test/scala added.
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ flink-runtime ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- scala:3.1.4:testCompile (scala-test-compile) @ flink-runtime ---
+[WARNING] Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+[INFO] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/test/java:-1: info: compiling
+[INFO] /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/src/test/scala:-1: info: compiling
+[INFO] Compiling 239 source files to /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/target/test-classes at 1794725401208
+[INFO] Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+[INFO] prepare-compile in 0 s
+[INFO] compile in 32 s
+[INFO] 
+[INFO] --- compiler:3.1:testCompile (default-testCompile) @ flink-runtime ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 221 source files to /tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/target/test-classes
