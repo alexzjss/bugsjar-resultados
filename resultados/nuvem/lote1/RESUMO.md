@@ -17,7 +17,7 @@ Tempo de relógio: 0.06 h; 310 bugs; 5391.3 bugs/hora
 | accumulo | 43 | 40 | 3 | 0 | 0 | 0 | 22 | 127 | 1.52 |
 | camel | 39 | 14 | 25 | 0 | 0 | 0 | 4 | 508 | 5.51 |
 | commons-math | 88 | 86 | 2 | 0 | 0 | 0 | 64 | 91 | 2.22 |
-| flink | 45 | 21 | 3 | 21 | 0 | 0 | 9 | 780 | 9.75 |
+| flink | 45 | 21 | 2 | 22 | 0 | 0 | 9 | 809 | 10.11 |
 | logging-log4j2 | 62 | 61 | 1 | 0 | 0 | 0 | 10 | 210 | 3.62 |
 | maven | 33 | 33 | 0 | 0 | 0 | 0 | 20 | 40 | 0.36 |
 
@@ -58,7 +58,7 @@ Tempo de relógio: 0.06 h; 310 bugs; 5391.3 bugs/hora
 - `bugs-dot-jar_FLINK-1922_ccd574a4` (falha_build): [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.17:test (default-test) on project flink-runtime: ExecutionException: java.lang.RuntimeException: The forked VM terminate
 - `bugs-dot-jar_FLINK-1930_4dbf030a` (timeout): 
 - `bugs-dot-jar_FLINK-1951_adb321d6` (timeout): 
-- `bugs-dot-jar_FLINK-1985_495a5c3c` (falha_build): 
+- `bugs-dot-jar_FLINK-1985_495a5c3c` (timeout): 
 - `bugs-dot-jar_FLINK-2082_0cfa43d7` (timeout): 
 - `bugs-dot-jar_FLINK-2109_d594d024` (timeout): [ERROR] There are test failures.
 - `bugs-dot-jar_FLINK-2294_fef9f115` (timeout): 
