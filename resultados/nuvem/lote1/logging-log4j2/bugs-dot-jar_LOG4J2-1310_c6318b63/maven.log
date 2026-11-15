@@ -1,0 +1,673 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/maven
+Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.18.44-fc-v470", arch: "amd64", family: "unix"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.apache.logging.log4j:log4j-jmx-gui:jar:2.6-SNAPSHOT
+[WARNING] 'dependencies.dependency.systemPath' for com.sun:jconsole:jar refers to a non-existing file /usr/lib/jvm/java-8-openjdk-amd64/jre/../lib/jconsole.jar. Please verify that you run Maven using a JDK and not just a JRE. @ line 199, column 23
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Apache Log4j 2                                                     [pom]
+[INFO] Apache Log4j API                                                   [jar]
+[INFO] Apache Log4j Core                                                  [jar]
+[INFO] 
+[INFO] -------------------< org.apache.logging.log4j:log4j >-------------------
+[INFO] Building Apache Log4j 2 2.6-SNAPSHOT                               [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] -----------------< org.apache.logging.log4j:log4j-api >-----------------
+[INFO] Building Apache Log4j API 2.6-SNAPSHOT                             [2/3]
+[INFO]   from log4j-api/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/plugins/maven-compiler-plugin/3.5.1/maven-compiler-plugin-3.5.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.5.1/maven-compiler-plugin-3.5.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.5.1/maven-compiler-plugin-3.5.1.pom (10 kB at 26 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/plugins/maven-plugins/28/maven-plugins-28.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/28/maven-plugins-28.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/28/maven-plugins-28.pom (12 kB at 317 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-parent/27/maven-parent-27.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/27/maven-parent-27.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/27/maven-parent-27.pom (41 kB at 885 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/plugins/maven-compiler-plugin/3.5.1/maven-compiler-plugin-3.5.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.5.1/maven-compiler-plugin-3.5.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.5.1/maven-compiler-plugin-3.5.1.jar (50 kB at 1.0 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.2/jackson-core-2.7.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.2/jackson-core-2.7.2.pom (5.1 kB at 158 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.7.2/jackson-databind-2.7.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.7.2/jackson-databind-2.7.2.pom (5.2 kB at 157 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.2/jackson-core-2.7.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.2/jackson-core-2.7.2.jar (253 kB at 4.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.7.2/jackson-databind-2.7.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.7.2/jackson-databind-2.7.2.jar (1.2 MB at 7.9 MB/s)
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-api ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ log4j-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.5.1:compile (default-compile) @ log4j-api ---
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-artifact/3.0/maven-artifact-3.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.0/maven-artifact-3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.0/maven-artifact-3.0.pom (1.9 kB at 58 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-core/3.0/maven-core-3.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.0/maven-core-3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.0/maven-core-3.0.pom (6.6 kB at 207 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-settings/3.0/maven-settings-3.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.0/maven-settings-3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.0/maven-settings-3.0.pom (1.9 kB at 51 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-settings-builder/3.0/maven-settings-builder-3.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.0/maven-settings-builder-3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.0/maven-settings-builder-3.0.pom (2.2 kB at 74 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-repository-metadata/3.0/maven-repository-metadata-3.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.0/maven-repository-metadata-3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.0/maven-repository-metadata-3.0.pom (1.9 kB at 57 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-model-builder/3.0/maven-model-builder-3.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.0/maven-model-builder-3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.0/maven-model-builder-3.0.pom (2.2 kB at 70 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-aether-provider/3.0/maven-aether-provider-3.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.0/maven-aether-provider-3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.0/maven-aether-provider-3.0.pom (2.5 kB at 67 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/aether/aether-api/1.7/aether-api-1.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-api/1.7/aether-api-1.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-api/1.7/aether-api-1.7.pom (1.7 kB at 46 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/aether/aether-parent/1.7/aether-parent-1.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-parent/1.7/aether-parent-1.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-parent/1.7/aether-parent-1.7.pom (7.7 kB at 221 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/aether/aether-util/1.7/aether-util-1.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-util/1.7/aether-util-1.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-util/1.7/aether-util-1.7.pom (2.1 kB at 59 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/aether/aether-impl/1.7/aether-impl-1.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-impl/1.7/aether-impl-1.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-impl/1.7/aether-impl-1.7.pom (3.7 kB at 92 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/aether/aether-spi/1.7/aether-spi-1.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-spi/1.7/aether-spi-1.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-spi/1.7/aether-spi-1.7.pom (1.7 kB at 58 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/shared/maven-shared-utils/3.0.0/maven-shared-utils-3.0.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.0.0/maven-shared-utils-3.0.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.0.0/maven-shared-utils-3.0.0.pom (5.6 kB at 180 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/codehaus/plexus/plexus-compiler-api/2.7/plexus-compiler-api-2.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.7/plexus-compiler-api-2.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.7/plexus-compiler-api-2.7.pom (891 B at 26 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/codehaus/plexus/plexus-compiler/2.7/plexus-compiler-2.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.7/plexus-compiler-2.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.7/plexus-compiler-2.7.pom (4.9 kB at 150 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/codehaus/plexus/plexus-utils/3.0.22/plexus-utils-3.0.22.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.22/plexus-utils-3.0.22.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.22/plexus-utils-3.0.22.pom (3.8 kB at 116 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/codehaus/plexus/plexus-compiler-manager/2.7/plexus-compiler-manager-2.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.7/plexus-compiler-manager-2.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.7/plexus-compiler-manager-2.7.pom (711 B at 22 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/codehaus/plexus/plexus-compiler-javac/2.7/plexus-compiler-javac-2.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.7/plexus-compiler-javac-2.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.7/plexus-compiler-javac-2.7.pom (792 B at 23 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/codehaus/plexus/plexus-compilers/2.7/plexus-compilers-2.7.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.7/plexus-compilers-2.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.7/plexus-compilers-2.7.pom (1.4 kB at 42 kB/s)
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-plugin-api/3.0/maven-plugin-api-3.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-model/3.0/maven-model-3.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/sisu/sisu-inject-bean/1.4.2/sisu-inject-bean-1.4.2.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/sisu/sisu-guice/2.1.7/sisu-guice-2.1.7-noaop.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-artifact/3.0/maven-artifact-3.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-core/3.0/maven-core-3.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-settings-builder/3.0/maven-settings-builder-3.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-repository-metadata/3.0/maven-repository-metadata-3.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-settings/3.0/maven-settings-3.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/sisu/sisu-inject-plexus/1.4.2/sisu-inject-plexus-1.4.2.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/aether/aether-impl/1.7/aether-impl-1.7.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-aether-provider/3.0/maven-aether-provider-3.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/aether/aether-spi/1.7/aether-spi-1.7.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/aether/aether-api/1.7/aether-api-1.7.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/sonatype/aether/aether-util/1.7/aether-util-1.7.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/shared/maven-shared-utils/3.0.0/maven-shared-utils-3.0.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/codehaus/plexus/plexus-compiler-api/2.7/plexus-compiler-api-2.7.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/codehaus/plexus/plexus-compiler-manager/2.7/plexus-compiler-manager-2.7.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/apache/maven/maven-model-builder/3.0/maven-model-builder-3.0.jar
+[INFO] Downloading from apache: https://repository.apache.org/content/repositories/releases/org/codehaus/plexus/plexus-compiler-javac/2.7/plexus-compiler-javac-2.7.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.0/maven-plugin-api-3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.0/maven-plugin-api-3.0.jar (49 kB at 1.3 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.0/maven-model-3.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-plexus/1.4.2/sisu-inject-plexus-1.4.2.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-bean/1.4.2/sisu-inject-bean-1.4.2.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guice/2.1.7/sisu-guice-2.1.7-noaop.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.0/maven-artifact-3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.0/maven-model-3.0.jar (165 kB at 1.9 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.0/maven-core-3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.0/maven-core-3.0.jar (527 kB at 4.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.0/maven-settings-3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.0/maven-artifact-3.0.jar (52 kB at 342 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-bean/1.4.2/sisu-inject-bean-1.4.2.jar (153 kB at 944 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.0/maven-settings-builder-3.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.0/maven-repository-metadata-3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-plexus/1.4.2/sisu-inject-plexus-1.4.2.jar (202 kB at 1.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.0/maven-model-builder-3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.0/maven-repository-metadata-3.0.jar (30 kB at 149 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.0/maven-settings-3.0.jar (47 kB at 228 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.0/maven-aether-provider-3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.0/maven-settings-builder-3.0.jar (38 kB at 178 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-impl/1.7/aether-impl-1.7.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-spi/1.7/aether-spi-1.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.0/maven-model-builder-3.0.jar (148 kB at 664 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guice/2.1.7/sisu-guice-2.1.7-noaop.jar (472 kB at 2.0 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-api/1.7/aether-api-1.7.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-util/1.7/aether-util-1.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.0/maven-aether-provider-3.0.jar (51 kB at 210 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.0.0/maven-shared-utils-3.0.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-spi/1.7/aether-spi-1.7.jar (14 kB at 53 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.7/plexus-compiler-api-2.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-impl/1.7/aether-impl-1.7.jar (106 kB at 412 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.7/plexus-compiler-manager-2.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-api/1.7/aether-api-1.7.jar (74 kB at 279 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-util/1.7/aether-util-1.7.jar (108 kB at 404 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.7/plexus-compiler-javac-2.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.7/plexus-compiler-api-2.7.jar (26 kB at 89 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.7/plexus-compiler-manager-2.7.jar (4.7 kB at 16 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.0.0/maven-shared-utils-3.0.0.jar (155 kB at 524 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.7/plexus-compiler-javac-2.7.jar (19 kB at 66 kB/s)
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 91 source files to /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.7
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[35,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/ExtendedLogger.java:[23,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/Logger.java:[22,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1133,16] [deprecation] logIfEnabled(String,Level,Marker,MessageSupplier,Throwable) in ExtendedLogger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1571,16] [deprecation] warn(MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1566,16] [deprecation] warn(MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1561,16] [deprecation] warn(Marker,MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1556,16] [deprecation] warn(Marker,MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1388,16] [deprecation] trace(MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1383,16] [deprecation] trace(MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1378,16] [deprecation] trace(Marker,MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1373,16] [deprecation] trace(Marker,MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1120,16] [deprecation] log(Level,MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1115,16] [deprecation] log(Level,MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1110,16] [deprecation] log(Level,Marker,MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1105,16] [deprecation] log(Level,Marker,MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[928,16] [deprecation] info(MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[923,16] [deprecation] info(MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[918,16] [deprecation] info(Marker,MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[913,16] [deprecation] info(Marker,MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[798,16] [deprecation] fatal(MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[793,16] [deprecation] fatal(MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[788,16] [deprecation] fatal(Marker,MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[783,16] [deprecation] fatal(Marker,MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[638,17] [deprecation] <R>exit(R) in Logger has been deprecated
+[WARNING]   where R is a type-variable:
+    R extends Object declared in method <R>exit(R)
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[633,16] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[628,16] [deprecation] error(MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[623,16] [deprecation] error(MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[618,16] [deprecation] error(Marker,MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[613,16] [deprecation] error(Marker,MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[441,16] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[356,16] [deprecation] debug(MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[351,16] [deprecation] debug(MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[346,16] [deprecation] debug(Marker,MessageSupplier,Throwable) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[341,16] [deprecation] debug(Marker,MessageSupplier) in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[341,49] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[346,49] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[351,28] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[356,28] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[490,63] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[613,49] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[618,49] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[623,28] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[628,28] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[783,49] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[788,49] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[793,28] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[798,28] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[913,48] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[918,48] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[923,27] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[928,27] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1105,66] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1110,66] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1115,45] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1120,45] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1134,18] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1193,18] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1373,49] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1378,49] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1383,28] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1388,28] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1556,48] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1561,48] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1566,27] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/spi/AbstractLogger.java:[1571,27] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/main/java/org/apache/logging/log4j/util/LambdaUtil.java:[73,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[INFO] 
+[INFO] --- bundle:2.5.3:manifest (default) @ log4j-api ---
+[INFO] 
+[INFO] --- resources:2.7:testResources (default-testResources) @ log4j-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 8 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.5.1:testCompile (default-testCompile) @ log4j-api ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 53 source files to /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/target/test-classes
+[WARNING] Signature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/ReflectionUtilTest.java:[26,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] Signature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/ReflectionUtilTest.java:[26,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] Signature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/ReflectionUtilTest.java:[26,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/message/FormattedMessageTest.java:[117,61] non-varargs call of varargs method with inexact argument type for last parameter;
+[WARNING] for a non-varargs call and to suppress this warning
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/LambdaUtilTest.java:[46,50] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/LambdaUtilTest.java:[63,46] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/LambdaUtilTest.java:[79,27] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/message/ReusableParameterizedMessageTest.java:[33,25] non-varargs call of varargs method with inexact argument type for last parameter;
+[WARNING] for a non-varargs call and to suppress this warning
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/ReflectionUtilTest.java:[44,16] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/ReflectionUtilTest.java:[44,26] [deprecation] getCallerClass(int) in Reflection has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/ReflectionUtilTest.java:[53,38] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/util/ReflectionUtilTest.java:[53,48] [deprecation] getCallerClass(int) in Reflection has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-api/src/test/java/org/apache/logging/log4j/message/ObjectMessageTest.java:[81,8] [overrides] Class NonSerializable overrides equals, but neither it nor any superclass overrides hashCode method
+[INFO] 
+[INFO] --- surefire:2.19.1:test (default-test) @ log4j-api ---
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.spi.DefaultThreadContextStackTest
+Running org.apache.logging.log4j.spi.DefaultThreadContextMapTest
+Running org.apache.logging.log4j.spi.MutableThreadContextStackTest
+Running org.apache.logging.log4j.util.PropertiesUtilTest
+Running org.apache.logging.log4j.util.ReflectionUtilTest
+Running org.apache.logging.log4j.util.LambdaUtilTest
+Running org.apache.logging.log4j.util.StringsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.139 sec - in org.apache.logging.log4j.util.PropertiesUtilTest
+Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.204 sec - in org.apache.logging.log4j.spi.DefaultThreadContextStackTest
+Running org.apache.logging.log4j.EventLoggerTest
+Running org.apache.logging.log4j.simple.SimpleLoggerTest
+Running org.apache.logging.log4j.ThreadContextTest
+Tests run: 32, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.244 sec - in org.apache.logging.log4j.spi.MutableThreadContextStackTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.24 sec - in org.apache.logging.log4j.spi.DefaultThreadContextMapTest
+Running org.apache.logging.log4j.LoggerTest
+Running org.apache.logging.log4j.NoopThreadContextTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.115 sec - in org.apache.logging.log4j.EventLoggerTest
+Running org.apache.logging.log4j.LogManagerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.logging.log4j.LogManagerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.099 sec - in org.apache.logging.log4j.NoopThreadContextTest
+Running org.apache.logging.log4j.MarkerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.213 sec - in org.apache.logging.log4j.util.StringsTest
+Running org.apache.logging.log4j.message.MessageFormatMessageTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.logging.log4j.MarkerTest
+Running org.apache.logging.log4j.message.StructuredDataMessageTest
+Running org.apache.logging.log4j.message.ReusableParameterizedMessageTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec - in org.apache.logging.log4j.message.StructuredDataMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec - in org.apache.logging.log4j.message.ReusableParameterizedMessageTest
+Running org.apache.logging.log4j.message.ParameterizedMessageTest
+Running org.apache.logging.log4j.message.ObjectMessageTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.logging.log4j.message.ParameterizedMessageTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.278 sec - in org.apache.logging.log4j.util.LambdaUtilTest
+Running org.apache.logging.log4j.message.ParameterFormatterTest
+Running org.apache.logging.log4j.message.MessageFormatsPerfTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.344 sec - in org.apache.logging.log4j.util.ReflectionUtilTest
+Running org.apache.logging.log4j.message.LocalizedMessageTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec - in org.apache.logging.log4j.message.ParameterFormatterTest
+Timer ThreadContextCopy stopped. Elapsed time: 0.093980943 seconds Average per iteration: 0.000000093 seconds
+Running org.apache.logging.log4j.message.ObjectArrayMessageTest
+Timer ThreadContextTest stopped. Elapsed time: 0.094066261 seconds
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.228 sec - in org.apache.logging.log4j.ThreadContextTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 sec - in org.apache.logging.log4j.message.MessageFormatMessageTest
+Running org.apache.logging.log4j.message.ThreadDumpMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec - in org.apache.logging.log4j.message.ObjectArrayMessageTest
+Running org.apache.logging.log4j.message.ReusableSimpleMessageTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.logging.log4j.message.ReusableSimpleMessageTest
+Running org.apache.logging.log4j.message.ReusableObjectMessageTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.logging.log4j.message.ReusableObjectMessageTest
+Running org.apache.logging.log4j.message.MessageFormatMessageSerializationTest
+Running org.apache.logging.log4j.message.MapMessageTest
+Timer Parameterized stopped. Elapsed time: 0.024923928 seconds Average per iteration: 0.000049847 seconds
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.logging.log4j.message.MapMessageTest
+Running org.apache.logging.log4j.message.FormattedMessageTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec - in org.apache.logging.log4j.message.FormattedMessageTest
+Timer FormattedParameterized stopped. Elapsed time: 0.032733719 seconds Average per iteration: 0.000065467 seconds
+Running org.apache.logging.log4j.message.StringFormattedMessageTest
+ERROR TestError [Ljava.lang.Object;@555590
+ERROR TestError Logging with a size 1 Object[] only one param {}
+ERROR TestError Logging with an empty Object[] {} {}
+ERROR TestError Logging without args {}
+ERROR TestError Logging without args
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.359 sec - in org.apache.logging.log4j.simple.SimpleLoggerTest
+Running org.apache.logging.log4j.osgi.felix.FelixLoadApiBundleTest
+Timer MessageFormat stopped. Elapsed time: 0.065774511 seconds Average per iteration: 0.000131549 seconds
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.249 sec - in org.apache.logging.log4j.message.ObjectMessageTest
+Timer StringFormat stopped. Elapsed time: 0.031138431 seconds Average per iteration: 0.000062276 seconds
+Parameterized is 1.25 times faster than StringFormat.
+Parameterized is 2.64 times faster than MessageFormat.
+Parameterized is 1.31 times faster than Formatted.
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.235 sec - in org.apache.logging.log4j.message.MessageFormatsPerfTest
+Running org.apache.logging.log4j.LambdaLoggerTest
+Running org.apache.logging.log4j.osgi.equinox.EquinoxLoadApiBundleTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.242 sec - in org.apache.logging.log4j.message.LocalizedMessageTest
+Running org.apache.logging.log4j.LevelTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.logging.log4j.LevelTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.232 sec - in org.apache.logging.log4j.message.MessageFormatMessageSerializationTest
+Running org.apache.logging.log4j.status.StatusLoggerSerializationTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.016 sec - in org.apache.logging.log4j.status.StatusLoggerSerializationTest
+Running org.apache.logging.log4j.ThreadContextInheritanceTest
+Running org.apache.logging.log4j.LoggerSupplierTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.215 sec - in org.apache.logging.log4j.message.StringFormattedMessageTest
+Running org.apache.logging.log4j.AbstractLoggerTest
+Tests run: 70, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.106 sec - in org.apache.logging.log4j.LambdaLoggerTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.364 sec - in org.apache.logging.log4j.message.ThreadDumpMessageTest
+Timer ThreadContextCopy stopped. Elapsed time: 0.055053364 seconds Average per iteration: 0.000000055 seconds
+Timer ThreadContextTest stopped. Elapsed time: 0.055170891 seconds
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.086 sec - in org.apache.logging.log4j.AbstractLoggerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.119 sec - in org.apache.logging.log4j.ThreadContextInheritanceTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.5 sec - in org.apache.logging.log4j.LoggerSupplierTest
+Tests run: 45, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.016 sec - in org.apache.logging.log4j.LoggerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 0.93 sec - in org.apache.logging.log4j.osgi.felix.FelixLoadApiBundleTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 0.904 sec - in org.apache.logging.log4j.osgi.equinox.EquinoxLoadApiBundleTest
+
+Results :
+
+Tests run: 401, Failures: 0, Errors: 0, Skipped: 7
+
+[INFO] 
+[INFO] ----------------< org.apache.logging.log4j:log4j-core >-----------------
+[INFO] Building Apache Log4j Core 2.6-SNAPSHOT                            [3/3]
+[INFO]   from log4j-core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/lmax/disruptor/3.3.4/disruptor-3.3.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/lmax/disruptor/3.3.4/disruptor-3.3.4.pom (1.7 kB at 37 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.7.2/jackson-dataformat-yaml-2.7.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.7.2/jackson-dataformat-yaml-2.7.2.pom (7.2 kB at 233 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.7.2/jackson-dataformat-xml-2.7.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.7.2/jackson-dataformat-xml-2.7.2.pom (5.4 kB at 95 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.7.2/jackson-module-jaxb-annotations-2.7.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.7.2/jackson-module-jaxb-annotations-2.7.2.pom (3.6 kB at 112 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/kafka/kafka-clients/0.9.0.1/kafka-clients-0.9.0.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/kafka/kafka-clients/0.9.0.1/kafka-clients-0.9.0.1.pom (1.8 kB at 59 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/lmax/disruptor/3.3.4/disruptor-3.3.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/lmax/disruptor/3.3.4/disruptor-3.3.4.jar (80 kB at 2.3 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.7.2/jackson-dataformat-yaml-2.7.2.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.7.2/jackson-dataformat-xml-2.7.2.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/kafka/kafka-clients/0.9.0.1/kafka-clients-0.9.0.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.7.2/jackson-module-jaxb-annotations-2.7.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.7.2/jackson-dataformat-xml-2.7.2.jar (95 kB at 1.7 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/kafka/kafka-clients/0.9.0.1/kafka-clients-0.9.0.1.jar (641 kB at 12 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.7.2/jackson-module-jaxb-annotations-2.7.2.jar (35 kB at 557 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.7.2/jackson-dataformat-yaml-2.7.2.jar (321 kB at 3.8 MB/s)
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ log4j-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 8 resources
+[INFO] 
+[INFO] --- compiler:3.5.1:compile (default-compile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 552 source files to /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.7
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/async/AsyncLogger.java:[63,7] [serial] serializable class AsyncLogger has no definition of serialVersionUID
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/async/RingBufferLogEvent.java:[65,19] [serial] serializable class StringBuilderWrapperMessage has no definition of serialVersionUID
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/async/AsyncLoggerDisruptor.java:[93,17] [deprecation] handleExceptionsWith(ExceptionHandler<? super T>) in Disruptor has been deprecated
+[WARNING]   where T is a type-variable:
+    T extends Object declared in class Disruptor
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/util/datetime/FastDateParser.java:[634,72] [rawtypes] found raw type: ConcurrentMap
+[WARNING]   missing type arguments for generic class ConcurrentMap<K,V>
+  where K,V are type-variables:
+    K extends Object declared in interface ConcurrentMap
+    V extends Object declared in interface ConcurrentMap
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/util/datetime/FastDateParser.java:[425,12] [fallthrough] possible fall-through into case
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/util/datetime/FastDateParser.java:[581,8] [fallthrough] possible fall-through into case
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/util/datetime/FastDateParser.java:[627,8] [fallthrough] possible fall-through into case
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/async/AsyncLoggerConfigDisruptor.java:[171,17] [deprecation] handleExceptionsWith(ExceptionHandler<? super T>) in Disruptor has been deprecated
+[WARNING]   where T is a type-variable:
+    T extends Object declared in class Disruptor
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/async/AsyncEventRouterFactory.java:[93,101] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/lookup/MainMapLookup.java:[74,23] [deprecation] setMainArguments(String...) in MapLookup has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/appender/RollingRandomAccessFileAppender.java:[87,55] [cast] redundant cast to RollingRandomAccessFileManager
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/net/server/TcpSocketServer.java:[59,18] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/net/server/TcpSocketServer.java:[83,18] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/net/server/TcpSocketServer.java:[221,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/net/server/TcpSocketServer.java:[243,26] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/net/server/TcpSocketServer.java:[258,14] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/net/server/TcpSocketServer.java:[267,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/main/java/org/apache/logging/log4j/core/net/server/TcpSocketServer.java:[271,14] [deprecation] exit() in Logger has been deprecated
+[INFO] 
+[INFO] --- compiler:3.5.1:compile (process-plugins) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 552 source files to /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/target/classes
+[INFO] 
+[INFO] --- bundle:2.5.3:manifest (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.7:testResources (default-testResources) @ log4j-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 205 resources
+[INFO] 
+[INFO] --- compiler:3.5.1:testCompile (default-testCompile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 393 source files to /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.7
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[42,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[44,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] warning: Supported source version 'RELEASE_5' from annotation processor 'ch.qos.cal10n.verifier.processor.CAL10NAnnotationProcessor' less than -source '1.7'
+warning: No processor claimed any of these annotations: com.fasterxml.jackson.annotation.JsonProperty,org.junit.BeforeClass,org.junit.runner.RunWith,org.junit.runners.Parameterized.Parameters,javax.persistence.Table,org.junit.After,org.junit.ClassRule,org.junit.Before,javax.persistence.Id,javax.persistence.Entity,org.junit.AfterClass,org.junit.Test,org.junit.experimental.categories.Category,javax.persistence.Basic,javax.persistence.Column,org.junit.Rule,org.junit.Ignore,javax.persistence.GeneratedValue,javax.persistence.Temporal,javax.persistence.Transient,com.fasterxml.jackson.databind.annotation.JsonDeserialize,javax.persistence.Convert
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[42,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[44,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[42,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[44,36] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/appender/rolling/action/FileRenameActionTest.java:[71,31] [try] auto-closeable resource pos is never referenced in body of corresponding try statement
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/LoggerTest.java:[91,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/LoggerTest.java:[92,14] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/LoggerTest.java:[100,14] [deprecation] <R>exit(R) in Logger has been deprecated
+[WARNING]   where R is a type-variable:
+    R extends Object declared in method <R>exit(R)
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/filter/AbstractScriptFilterTest.java:[41,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/filter/AbstractScriptFilterTest.java:[59,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelTest.java:[56,15] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelTest.java:[61,15] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelTest.java:[70,15] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelTest.java:[75,15] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelTest.java:[84,15] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelTest.java:[89,15] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/PatternSelectorTest.java:[43,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/PatternSelectorTest.java:[45,14] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/PatternSelectorTest.java:[62,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/PatternSelectorTest.java:[65,14] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/PatternSelectorTest.java:[85,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/PatternSelectorTest.java:[88,14] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/StrictXmlConfigTest.java:[54,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/StrictXmlConfigTest.java:[55,14] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/StrictXmlConfigTest.java:[63,14] [deprecation] <R>exit(R) in Logger has been deprecated
+[WARNING]   where R is a type-variable:
+    R extends Object declared in method <R>exit(R)
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/net/ssl/SslConfigurationTest.java:[45,24] [try] explicit call to close() on an auto-closeable resource
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/config/TestConfigurator.java:[406,8] [rawtypes] found raw type: ComponentBuilder
+[WARNING]   missing type arguments for generic class ComponentBuilder<T>
+  where T is a type-variable:
+    T extends ComponentBuilder<T> declared in interface ComponentBuilder
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[94,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[95,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[96,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[97,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[123,54] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[124,54] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[128,40] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[129,40] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateCustomLoggerTest.java:[136,66] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[96,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[97,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[98,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[99,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[125,54] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[126,54] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[130,40] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[131,40] [deprecation] MessageSupplier in org.apache.logging.log4j.util has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/tools/GenerateExtendedLoggerTest.java:[138,66] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+/tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/lookup/MapLookupTest.java:[58,17] [deprecation] setMainArguments(String...) in MapLookup has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelJsonTest.java:[55,15] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelJsonTest.java:[60,15] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelJsonTest.java:[67,15] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelJsonTest.java:[72,15] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelJsonTest.java:[79,15] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/AppenderRefLevelJsonTest.java:[84,15] [deprecation] exit() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/LoggerUpdateTest.java:[51,14] [deprecation] entry() in Logger has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1310_c6318b63/log4j-core/src/test/java/org/apache/logging/log4j/core/LoggerUpdateTest.java:[63,14] [deprecation] entry() in Logger has been deprecated
+[INFO] 
+[INFO] --- surefire:2.19.1:test (default-test) @ log4j-core ---
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.MarkerMixInTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.186 sec - in org.apache.logging.log4j.MarkerMixInTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.FileConfigTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.113 sec - in org.apache.logging.log4j.core.FileConfigTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.ThrowablesTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.logging.log4j.core.util.ThrowablesTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.UuidTest
+Elapsed for 2000 UUIDS = 309562107 Average = 154781 ns
+Elapsed for 200 UUIDS = 15769 Average = 78 ns
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.086 sec - in org.apache.logging.log4j.core.util.UuidTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.DummyNanoClockTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.logging.log4j.core.util.DummyNanoClockTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.SystemClockTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.108 sec - in org.apache.logging.log4j.core.util.SystemClockTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.ShutdownCallbackRegistryTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.507 sec - in org.apache.logging.log4j.core.util.ShutdownCallbackRegistryTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.datetime.FixedDateFormatTest
+Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.355 sec - in org.apache.logging.log4j.core.util.datetime.FixedDateFormatTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.NetUtilsTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.02 sec - in org.apache.logging.log4j.core.util.NetUtilsTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.IntegersTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.logging.log4j.core.util.IntegersTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.CronExpressionTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec - in org.apache.logging.log4j.core.util.CronExpressionTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.WatchManagerTest
+target/testWatchFile was modified
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.027 sec - in org.apache.logging.log4j.core.util.WatchManagerTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.SystemNanoClockTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec - in org.apache.logging.log4j.core.util.SystemNanoClockTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.FileUtilsTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec - in org.apache.logging.log4j.core.util.FileUtilsTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.util.ClockFactoryTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 sec - in org.apache.logging.log4j.core.util.ClockFactoryTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.WriterAppenderTest
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+09:25:36.049 [main] ERROR CharArrayWriter.testWriterAppenderToCharArrayWriter - FOO ERROR
+09:25:36.055 [main] ERROR OutputStreamWriter.testWriterAppenderToOutputStreamWriter - FOO ERROR
+09:25:36.060 [main] ERROR PrintWriter.testWriterAppenderToPrintWriter - FOO ERROR
+09:25:36.060 [main] ERROR StringWriter.testWriterAppenderToStringWriter - FOO ERROR
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.44 sec - in org.apache.logging.log4j.core.appender.WriterAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.MemoryMappedFileAppenderRemapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.391 sec - in org.apache.logging.log4j.core.appender.MemoryMappedFileAppenderRemapTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.RollingRandomAccessFileAppenderRolloverTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.003 sec - in org.apache.logging.log4j.core.appender.RollingRandomAccessFileAppenderRolloverTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.routing.RoutingAppenderWithJndiTest
+Context [Test ] This is a message from unknown context
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+Context [Test ] This is a message from Application1
+Context [Test ] This is a message from Application2
+Context [Test ] This is another message from Application2
+Context [Test ] This is a message from Application3
+Context [Test ] This is a message from Application4
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.225 sec - in org.apache.logging.log4j.core.appender.routing.RoutingAppenderWithJndiTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.routing.JsonRoutingAppender2Test
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.041 sec - in org.apache.logging.log4j.core.appender.routing.JsonRoutingAppender2Test
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.routing.PropertiesRoutingAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.477 sec - in org.apache.logging.log4j.core.appender.routing.PropertiesRoutingAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.routing.RoutingDefaultAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.479 sec - in org.apache.logging.log4j.core.appender.routing.RoutingDefaultAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.567 sec - in org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.routing.RoutingAppenderWithPurgingTest
