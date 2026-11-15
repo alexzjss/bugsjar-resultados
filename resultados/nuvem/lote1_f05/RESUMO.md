@@ -10,12 +10,12 @@ Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cace
 fim=2026-11-15T13:05:57+00:00
 ```
 
-Tempo de relógio: 1.24 h; 57 bugs; 46.0 bugs/hora
+Tempo de relógio: 1.24 h; 58 bugs; 46.8 bugs/hora
 
 | projeto | bugs | ok | falha_build | timeout | sem_testes | outros | ref reproduzida | média s | horas somadas |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | accumulo | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 290 | 0.16 |
-| camel | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 1318 | 1.83 |
+| camel | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 1308 | 2.18 |
 | flink | 2 | 0 | 0 | 2 | 0 | 0 | 1 | 1505 | 0.84 |
 | jackrabbit-oak | 20 | 17 | 3 | 0 | 0 | 0 | 6 | 280 | 1.55 |
 | wicket | 28 | 7 | 21 | 0 | 0 | 0 | 1 | 33 | 0.26 |
