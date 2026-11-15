@@ -1,16 +1,16 @@
 # Lote lote1_f06 - resumo
 
 ```
-inicio=2026-11-15T11:51:32+00:00
+inicio=2026-11-15T13:07:40+00:00
 workers=4
 nproc=4
-Mem:              15           0          14           0           0          15
+Mem:              15           0          15           0           0          15
 Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33801 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
 Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33801 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-11-15T13:02:23+00:00
+fim=2026-11-15T13:11:14+00:00
 ```
 
-Tempo de relógio: 1.18 h; 57 bugs; 48.3 bugs/hora
+Tempo de relógio: 0.06 h; 57 bugs; 958.9 bugs/hora
 
 | projeto | bugs | ok | falha_build | timeout | sem_testes | outros | ref reproduzida | média s | horas somadas |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -18,7 +18,7 @@ Tempo de relógio: 1.18 h; 57 bugs; 48.3 bugs/hora
 | camel | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 1330 | 1.85 |
 | flink | 2 | 1 | 0 | 1 | 0 | 0 | 1 | 770 | 0.43 |
 | jackrabbit-oak | 20 | 13 | 7 | 0 | 0 | 0 | 7 | 249 | 1.39 |
-| wicket | 28 | 1 | 27 | 0 | 0 | 0 | 1 | 16 | 0.13 |
+| wicket | 28 | 6 | 22 | 0 | 0 | 0 | 3 | 34 | 0.26 |
 
 ## Bugs que não deram ok
 
@@ -52,11 +52,6 @@ Tempo de relógio: 1.18 h; 57 bugs; 48.3 bugs/hora
 - `bugs-dot-jar_WICKET-5147_184e51e9` (falha_build): [ERROR] COMPILATION ERROR :
 - `bugs-dot-jar_WICKET-5247_44a4132f` (falha_build): [ERROR] COMPILATION ERROR :
 - `bugs-dot-jar_WICKET-5398_19e7c1cd` (falha_build): [ERROR] COMPILATION ERROR :
-- `bugs-dot-jar_WICKET-5476_813d8bee` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.3.2:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5565_204849bc` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.4.0:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5662_9aec4f33` (falha_build): [ERROR] There are test failures.
-- `bugs-dot-jar_WICKET-5728_3cc3fe95` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.4.0:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5968_8b7946d8` (falha_build): [ERROR] Failed to execute goal org.codehaus.mojo:clirr-maven-plugin:2.6.1:check (clirr-check) on project wicket-util: Execution clirr-check of goal org.codehaus.mojo:clirr-maven-plugin:2.6.1:check fai
 
 ## Bugs ok com falhas diferentes da referência
 
