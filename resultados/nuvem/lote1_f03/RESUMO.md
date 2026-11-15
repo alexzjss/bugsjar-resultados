@@ -19,7 +19,7 @@ Tempo de relógio: 1.25 h; 58 bugs; 46.3 bugs/hora
 | flink | 2 | 0 | 0 | 2 | 0 | 0 | 2 | 1505 | 0.84 |
 | jackrabbit-oak | 20 | 13 | 6 | 1 | 0 | 0 | 3 | 325 | 1.81 |
 | maven | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 56 | 0.02 |
-| wicket | 28 | 1 | 27 | 0 | 0 | 0 | 0 | 16 | 0.12 |
+| wicket | 28 | 7 | 21 | 0 | 0 | 0 | 2 | 38 | 0.29 |
 
 ## Bugs que não deram ok
 
@@ -53,12 +53,6 @@ Tempo de relógio: 1.25 h; 58 bugs; 46.3 bugs/hora
 - `bugs-dot-jar_WICKET-5071_a2f848f2` (falha_build): [ERROR] COMPILATION ERROR :
 - `bugs-dot-jar_WICKET-5114_518c933b` (falha_build): [ERROR] COMPILATION ERROR :
 - `bugs-dot-jar_WICKET-5226_8e518d88` (falha_build): [ERROR] COMPILATION ERROR :
-- `bugs-dot-jar_WICKET-5326_ded3c583` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.4.0:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5447_2abc18f1` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.3.2:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5522_5b730c0b` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.4.0:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5603_240ab3c3` (falha_build): [ERROR] There are test failures.
-- `bugs-dot-jar_WICKET-5712_145da021` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.4.0:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5964_86066852` (falha_build): [ERROR] Failed to execute goal org.codehaus.mojo:clirr-maven-plugin:2.6.1:check (clirr-check) on project wicket-util: Execution clirr-check of goal org.codehaus.mojo:clirr-maven-plugin:2.6.1:check fai
 
 ## Bugs ok com falhas diferentes da referência
 
