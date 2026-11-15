@@ -52,3 +52,327 @@ OS name: "linux", version: "6.18.44-fc-v470", arch: "amd64", family: "unix"
 [INFO] --- resources:2.6:testResources (default-testResources) @ oak-mk-api ---
 [INFO] Using 'UTF-8' encoding to copy filtered resources.
 [INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-mk-api/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-mk-api ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-mk-api ---
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-mk-api ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] -----------------< org.apache.jackrabbit:oak-commons >------------------
+[INFO] Building Oak Commons 1.1-SNAPSHOT                                  [3/5]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-commons/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-commons ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-commons ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-commons ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-commons/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-commons ---
+[INFO] Compiling 24 source files to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-commons/target/classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-commons ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-commons ---
+[INFO] Compiling 14 source files to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-commons/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-commons ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-commons/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33801 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.commons.json.JsopTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.jackrabbit.oak.commons.json.JsopStreamTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.commons.cache.ConcurrentCacheTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.022 sec
+Running org.apache.jackrabbit.oak.commons.sort.ExternalSortTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.056 sec
+Running org.apache.jackrabbit.oak.commons.PropertiesUtilTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.06 sec
+Running org.apache.jackrabbit.oak.commons.StringUtilsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.commons.IOUtilsTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.829 sec
+Running org.apache.jackrabbit.oak.commons.mk.MicroKernelInputStreamTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.jackrabbit.oak.commons.PathUtilsTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.commons.jmx.AnnotatedStandardMBeanTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.078 sec
+
+Results :
+
+Tests run: 53, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-commons ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-blob >-------------------
+[INFO] Building Oak Blob Store 1.1-SNAPSHOT                               [4/5]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-blob/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-blob ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-blob ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-blob ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-blob/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-blob ---
+[INFO] Compiling 8 source files to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-blob/target/classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-blob ---
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-blob/target/classes/OSGI-INF/org.apache.jackrabbit.oak.spi.blob.osgi.FileBlobStoreService.xml
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-blob ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-blob ---
+[INFO] Compiling 4 source files to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-blob/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-blob ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-blob/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33801 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.spi.blob.FileBlobStoreTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.542 sec
+Running org.apache.jackrabbit.oak.spi.blob.ConcurrentBlobTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.spi.blob.MemoryBlobStoreTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 sec
+
+Results :
+
+Tests run: 31, Failures: 0, Errors: 0, Skipped: 1
+
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-blob ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-core >-------------------
+[INFO] Building Oak Core 1.1-SNAPSHOT                                     [5/5]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[WARNING] Could not transfer metadata joda-time:joda-time/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-core ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-core ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-core ---
+[INFO] Compiling 844 source files to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-core ---
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.spi.security.user.action.DefaultAuthorizableActionProvider.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.user.UserConfigurationImpl.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.user.RandomAuthorizableNodeName.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.authorization.AuthorizationConfigurationImpl.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.authentication.AuthenticationConfigurationImpl.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.authentication.token.TokenConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.spi.security.user.action.DefaultAuthorizableActionProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.cache.ConsolidatedCacheStats.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.name.NameValidatorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.name.NamespaceEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.datastore.S3DataStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.datastore.FileDataStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.datastore.DbDataStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.nodetype.TypeEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.document.DocumentNodeStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.commit.ConflictValidatorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.version.VersionEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.itemsave.ItemSaveValidatorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.nodetype.NodeTypeIndexProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.reference.ReferenceIndexProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.reference.ReferenceEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.OrderedPropertyIndexProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.OrderedPropertyIndexEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.counter.NodeCounterEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.segment.SegmentNodeStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.privilege.PrivilegeConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.user.UserConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.user.RandomAuthorizableNodeName.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.user.UserAuthenticationFactoryImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.principal.PrincipalConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.SecurityProviderImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.authorization.restriction.RestrictionProviderImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.authorization.AuthorizationConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.authentication.AuthenticationConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.authentication.token.TokenConfigurationImpl.xml
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 13 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-core ---
+[INFO] Compiling 329 source files to /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-core ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-2465_60186813/oak-core/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33801 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.json.TypeCodesTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.jackrabbit.oak.json.JsopDiffTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec
+Running org.apache.jackrabbit.oak.spi.whiteboard.WhiteboardUserAuthenticationFactoryTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.733 sec
+Running org.apache.jackrabbit.oak.spi.commit.SubtreeValidatorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.spi.commit.BackgroundObserverTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.193 sec
+Running org.apache.jackrabbit.oak.spi.commit.MoveTrackerTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.019 sec
+Running org.apache.jackrabbit.oak.spi.query.CursorsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.spi.query.PropertyStateValueTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec
+Running org.apache.jackrabbit.oak.spi.state.NodeStoreTest
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.224 sec
+Running org.apache.jackrabbit.oak.spi.state.NodeBuilderTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.jackrabbit.oak.spi.state.AbstractRebaseDiffTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec
+Running org.apache.jackrabbit.oak.spi.state.NodeStateTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.jackrabbit.oak.spi.state.MoveDetectorTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.jackrabbit.oak.spi.state.LargeNodeStateTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.jackrabbit.oak.spi.state.CheckpointTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.525 sec
+Running org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.21 sec
+Running org.apache.jackrabbit.oak.spi.security.user.util.PasswordUtilTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.09 sec
+Running org.apache.jackrabbit.oak.spi.security.user.action.PasswordValidationActionTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.132 sec
+Running org.apache.jackrabbit.oak.spi.security.user.action.PasswordChangeActionTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.119 sec
+Running org.apache.jackrabbit.oak.spi.security.user.action.AccessControlActionTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.075 sec
+Running org.apache.jackrabbit.oak.spi.security.ConfigurationParametersTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.jackrabbit.oak.spi.security.principal.EveryonePrincipalTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.spi.security.principal.PrincipalImplTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.121 sec
+Running org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 sec
+Running org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.51 sec
+Running org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.314 sec
+Running org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest
+Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.444 sec
+Running org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.368 sec
+Running org.apache.jackrabbit.oak.spi.security.authorization.permission.PermissionsTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 sec
+Running org.apache.jackrabbit.oak.spi.security.authentication.GuestLoginModuleTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.jackrabbit.oak.spi.security.authentication.AbstractLoginModuleTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.spi.security.authentication.PreAuthTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.106 sec
+Running org.apache.jackrabbit.oak.util.ApproximateCounterTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec
+Running org.apache.jackrabbit.oak.stats.ClockTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.216 sec
+Running org.apache.jackrabbit.oak.cache.ConcurrentTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.193 sec
+Running org.apache.jackrabbit.oak.cache.CacheTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.255 sec
+Running org.apache.jackrabbit.oak.management.ManagementOperationTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.04 sec
+Running org.apache.jackrabbit.oak.api.TreeTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.06 sec
+Running org.apache.jackrabbit.oak.api.UniquePropertyTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.03 sec
+Running org.apache.jackrabbit.oak.api.ContentSessionTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec
+Running org.apache.jackrabbit.oak.api.QueryTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec
+Running org.apache.jackrabbit.oak.api.RootTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.query.IteratorsTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.jackrabbit.oak.query.FilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.query.SQL2ParserTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running org.apache.jackrabbit.oak.query.ast.LikePatternTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.query.ast.SimplifyTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.query.ast.FullTextTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.jackrabbit.oak.query.index.TraversingIndexTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.query.index.AdvancedIndexTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.query.index.FilterTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.129 sec
+Running org.apache.jackrabbit.oak.query.index.TraversingIndexQueryTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.585 sec
+Running org.apache.jackrabbit.oak.OakTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.namepath.NamePathMapperImplTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.jackrabbit.oak.namepath.GlobalNameMapperTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.core.ImmutableRootTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.jackrabbit.oak.core.DefaultConflictHandlerOursTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.jackrabbit.oak.core.MutableTreeTest
+Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.235 sec
+Running org.apache.jackrabbit.oak.core.RootTest
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.118 sec
+Running org.apache.jackrabbit.oak.core.DefaultConflictHandlerTheirsTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.jackrabbit.oak.plugins.observation.CommitRateLimiterTest
