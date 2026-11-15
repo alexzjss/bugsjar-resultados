@@ -2,20 +2,20 @@
  "projeto": "wicket",
  "bug": "bugs-dot-jar_WICKET-5570_57d8f051",
  "modulos": "wicket-core",
- "status": "falha_build",
- "rc": "1",
- "segundos_total": 27,
- "segundos_maven": 22,
- "testes": 275,
- "passaram": 274,
- "falhas": 1,
- "erros": 0,
- "pulados": 0,
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 134,
+ "segundos_maven": 132,
+ "testes": 1911,
+ "passaram": 1900,
+ "falhas": 7,
+ "erros": 2,
+ "pulados": 2,
  "tests_run_final": [
-  96,
-  0,
-  0,
-  0
+  1636,
+  7,
+  2,
+  2
  ],
  "ref_tests_run_final": [
   1636,
@@ -24,7 +24,15 @@
   2
  ],
  "testes_falhando": [
-  "org.apache.wicket.util.file.FilesTest.removeFolderAsync"
+  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.addedInAjaxSetsTimout",
+  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.ajaxUpdateDoesNotSetTimeout",
+  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.pageRenderSetsTimeout",
+  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.restartResultsInAddTimeout",
+  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.setDisabledClearsTimeout",
+  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.setVisibleSetsTimeout",
+  "org.apache.wicket.ajax.markup.html.componentMap.SimpleTestPanelTest.renderHomePage_2",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath1",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath2"
  ],
  "ref_testes_falhando": [
   "org.apache.wicket.ajax.AjaxTimerBehaviorTest.ajaxUpdateDoesNotSetTimeout",
@@ -33,16 +41,13 @@
   "org.apache.wicket.ajax.AjaxTimerBehaviorTest.setDisabledClearsTimeout",
   "org.apache.wicket.ajax.AjaxTimerBehaviorTest.setVisibleSetsTimeout"
  ],
- "ref_reproduzida": false,
- "ref_ausentes": [
-  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.ajaxUpdateDoesNotSetTimeout",
-  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.pageRenderSetsTimeout",
-  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.restartResultsInAddTimeout",
-  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.setDisabledClearsTimeout",
-  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.setVisibleSetsTimeout"
- ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
  "falhas_extras": [
-  "org.apache.wicket.util.file.FilesTest.removeFolderAsync"
+  "org.apache.wicket.ajax.AjaxTimerBehaviorTest.addedInAjaxSetsTimout",
+  "org.apache.wicket.ajax.markup.html.componentMap.SimpleTestPanelTest.renderHomePage_2",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath1",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath2"
  ],
  "primeiro_erro": "[ERROR] There are test failures.",
  "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
