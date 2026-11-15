@@ -1,0 +1,48 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-2763_af477563",
+ "modulos": "flink-runtime",
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 333,
+ "segundos_maven": 329,
+ "testes": 3083,
+ "passaram": 3070,
+ "falhas": 2,
+ "erros": 11,
+ "pulados": 0,
+ "tests_run_final": [
+  832,
+  2,
+  11,
+  0
+ ],
+ "ref_tests_run_final": [
+  832,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderElection",
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testEphemeralZooKeeperNodes",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testExceptionForwarding",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testMultipleLeaders",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperLeaderElectionRetrieval",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelectionWithReplacement",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testConnectingAddressRetrievalWithDelayedLeaderElection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testTimeoutOfFindConnectingAddress",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testUnionDataSinkTask",
+  "org.apache.flink.runtime.operators.hash.HashTableTest.testSpillingFreesOnlyOverflowSegments",
+  "org.apache.flink.runtime.util.ZooKeeperUtilTest.testZooKeeperEnsembleConnectStringConfiguration"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
