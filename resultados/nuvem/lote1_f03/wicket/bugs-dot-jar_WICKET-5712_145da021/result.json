@@ -2,20 +2,20 @@
  "projeto": "wicket",
  "bug": "bugs-dot-jar_WICKET-5712_145da021",
  "modulos": "wicket-core",
- "status": "falha_build",
- "rc": "1",
- "segundos_total": 22,
- "segundos_maven": 17,
- "testes": 281,
- "passaram": 279,
- "falhas": 0,
- "erros": 0,
- "pulados": 2,
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 139,
+ "segundos_maven": 136,
+ "testes": 1971,
+ "passaram": 1964,
+ "falhas": 2,
+ "erros": 2,
+ "pulados": 3,
  "tests_run_final": [
-  101,
-  0,
-  0,
-  0
+  1690,
+  2,
+  2,
+  1
  ],
  "ref_tests_run_final": [
   1690,
@@ -23,16 +23,23 @@
   0,
   1
  ],
- "testes_falhando": [],
+ "testes_falhando": [
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath1",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath2",
+  "org.apache.wicket.settings.ISecuritySettingsTest.enforceMounts",
+  "org.apache.wicket.settings.ISecuritySettingsTest.enforceMountsWithCryptoMapper"
+ ],
  "ref_testes_falhando": [
   "org.apache.wicket.settings.ISecuritySettingsTest.enforceMountsWithCryptoMapper"
  ],
- "ref_reproduzida": false,
- "ref_ausentes": [
-  "org.apache.wicket.settings.ISecuritySettingsTest.enforceMountsWithCryptoMapper"
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath1",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath2",
+  "org.apache.wicket.settings.ISecuritySettingsTest.enforceMounts"
  ],
- "falhas_extras": [],
- "primeiro_erro": "[ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.4.0:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.4.0:compress failed: A required class was missing while executing net.alchim31.maven:yuicompressor-m",
+ "primeiro_erro": "[ERROR] There are test failures.",
  "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }
