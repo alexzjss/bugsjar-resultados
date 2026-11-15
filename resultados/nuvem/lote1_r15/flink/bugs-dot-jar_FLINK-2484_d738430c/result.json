@@ -1,0 +1,66 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-2484_d738430c",
+ "modulos": "flink-staging/flink-streaming/flink-streaming-core",
+ "status": "timeout",
+ "rc": "124",
+ "segundos_total": 3606,
+ "segundos_maven": 3601,
+ "testes": 2525,
+ "passaram": 2519,
+ "falhas": 6,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  966,
+  0,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  213,
+  10,
+  0,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.blob.BlobServerDeleteTest.testDeleteFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutBufferFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutNamedBufferFails",
+  "org.apache.flink.runtime.blob.BlobUtilsTest.testExceptionOnCreateStorageDirectoryFailure",
+  "org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest.testRegisterAndDownload"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testEarlyCleanup",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelNoBarriers",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelSkippingCheckpoints",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelSkippingCheckpointsViaBlockedInputs",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelTrailingBlockedData",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelWithBarriers",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelWithQueuedFutureBarriers",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testSingleChannelNoBarriers",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testSingleChannelWithBarriers"
+ ],
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testEarlyCleanup",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelNoBarriers",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelSkippingCheckpoints",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelSkippingCheckpointsViaBlockedInputs",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelTrailingBlockedData",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelWithBarriers",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testMultiChannelWithQueuedFutureBarriers",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testSingleChannelNoBarriers",
+  "org.apache.flink.streaming.runtime.io.BarrierBufferTest.testSingleChannelWithBarriers"
+ ],
+ "falhas_extras": [
+  "org.apache.flink.runtime.blob.BlobServerDeleteTest.testDeleteFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutBufferFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutNamedBufferFails",
+  "org.apache.flink.runtime.blob.BlobUtilsTest.testExceptionOnCreateStorageDirectoryFailure",
+  "org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest.testRegisterAndDownload"
+ ],
+ "primeiro_erro": "",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
