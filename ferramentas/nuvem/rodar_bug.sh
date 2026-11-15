@@ -34,11 +34,24 @@ else
   t0=$(date +%s)
   timeout "$TIMEOUT_S" mvn -B -V -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true \
     -Drat.skip=true -Drat.ignoreErrors=true -Drat.numUnapprovedLicenses=100000 -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true \
-    -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true \
+    -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dclirr.skip=true -Dmaven.yuicompressor.skip=true \
     "${ESC[@]}" test > "$OUT/maven.log" 2>&1
   rc=$?
   # o timeout só mata o mvn; as JVMs forkadas do Surefire ficariam órfãs consumindo RAM
   pkill -9 -f "$WT/" 2>/dev/null; sleep 1
+  # plugins antigos (ex.: yuicompressor 1.4.0 no wicket 6/7) dependem do plexus-utils que o Maven 3.9 não injeta
+  # mais; nesse caso repete com o Maven 3.8 (MVN38), guardando o log da 1a tentativa em maven_mvn39.log.gz
+  MVN38="${MVN38:-/opt/mvn38/apache-maven-3.8.8/bin/mvn}"
+  if [ $rc -ne 124 ] && [ -x "$MVN38" ] && ! grep -q "BUILD SUCCESS" "$OUT/maven.log" && \
+     grep -q "A required class was missing.*org/codehaus/plexus/util" "$OUT/maven.log"; then
+    gzip -c "$OUT/maven.log" > "$OUT/maven_mvn39.log.gz"
+    timeout "$TIMEOUT_S" "$MVN38" -B -V -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true \
+      -Drat.skip=true -Drat.ignoreErrors=true -Drat.numUnapprovedLicenses=100000 -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true \
+      -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dclirr.skip=true -Dmaven.yuicompressor.skip=true \
+      "${ESC[@]}" test > "$OUT/maven.log" 2>&1
+    rc=$?
+    pkill -9 -f "$WT/" 2>/dev/null; sleep 1
+  fi
   mvn_s=$(( $(date +%s) - t0 ))
   if [ $rc -eq 124 ]; then st=timeout
   elif grep -q "BUILD SUCCESS" "$OUT/maven.log"; then st=ok
