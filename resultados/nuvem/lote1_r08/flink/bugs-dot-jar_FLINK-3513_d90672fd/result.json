@@ -1,0 +1,40 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-3513_d90672fd",
+ "modulos": "flink-streaming-java",
+ "status": "timeout",
+ "rc": "124",
+ "segundos_total": 3608,
+ "segundos_maven": 3602,
+ "testes": 3394,
+ "passaram": 3387,
+ "falhas": 6,
+ "erros": 0,
+ "pulados": 1,
+ "tests_run_final": [
+  654,
+  0,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  274,
+  1,
+  0,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.blob.BlobServerDeleteTest.testDeleteFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutBufferFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutNamedBufferFails",
+  "org.apache.flink.runtime.blob.BlobUtilsTest.testExceptionOnCreateStorageDirectoryFailure",
+  "org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest.testRegisterAndDownload"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "primeiro_erro": "[ERROR] [11/15/2026 15:03:23.762] [TestingActorSystem-akka.actor.default-dispatcher-2] [akka://TestingActorSystem/user/$a] Kill (akka.actor.ActorKilledException)",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
