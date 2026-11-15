@@ -224,3 +224,67 @@ Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
 [INFO] --- compiler:3.3:compile (default-compile) @ camel-package-maven-plugin ---
 [INFO] Changes detected - recompiling the module!
 [INFO] Compiling 13 source files to /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/tooling/maven/camel-package-maven-plugin/target/classes
+[INFO] 
+[INFO] --- plugin:3.2:descriptor (default-descriptor) @ camel-package-maven-plugin ---
+[INFO] Using 'UTF-8' encoding to read mojo metadata.
+[INFO] Applying mojo extractor for language: java
+[INFO] Mojo extractor for language: java found 8 mojo descriptors.
+[INFO] Applying mojo extractor for language: bsh
+[INFO] Mojo extractor for language: bsh found 0 mojo descriptors.
+[INFO] Applying mojo extractor for language: java-annotations
+[INFO] Mojo extractor for language: java-annotations found 0 mojo descriptors.
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ camel-package-maven-plugin ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/tooling/maven/camel-package-maven-plugin/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:testCompile (default-testCompile) @ camel-package-maven-plugin ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.16:test (default-test) @ camel-package-maven-plugin ---
+[INFO] 
+[INFO] --------------------< org.apache.camel:camel-core >---------------------
+[INFO] Building Camel :: Core 2.17-SNAPSHOT                               [8/8]
+[INFO]   from camel-core/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.6.4/jackson-databind-2.6.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.6.4/jackson-databind-2.6.4.pom (6.1 kB at 155 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.6.2/jackson-parent-2.6.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.6.2/jackson-parent-2.6.2.pom (7.8 kB at 195 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/24/oss-parent-24.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/24/oss-parent-24.pom (19 kB at 511 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.6.0/jackson-annotations-2.6.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.6.0/jackson-annotations-2.6.0.pom (1.2 kB at 39 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.6.1/jackson-parent-2.6.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.6.1/jackson-parent-2.6.1.pom (7.8 kB at 260 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/23/oss-parent-23.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/23/oss-parent-23.pom (19 kB at 471 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.4/jackson-core-2.6.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.4/jackson-core-2.6.4.pom (4.9 kB at 139 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.6.4/jackson-databind-2.6.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.6.4/jackson-databind-2.6.4.jar (1.2 MB at 18 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.6.0/jackson-annotations-2.6.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.4/jackson-core-2.6.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.4/jackson-core-2.6.4.jar (259 kB at 7.2 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.6.0/jackson-annotations-2.6.0.jar (47 kB at 1.2 MB/s)
+[INFO] 
+[INFO] --- enforcer:1.4:enforce (enforce-maven) @ camel-core ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-core ---
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ camel-core ---
+[INFO] 
+[INFO] --- camel-package:2.17-SNAPSHOT:generate-components-list (components) @ camel-core ---
+[INFO] Generated /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/camel-core/target/generated/camel/components/META-INF/services/org/apache/camel/component.properties containing 25 Camel components: file xslt log rest mock binding direct bean rest-api direct-vm class test scheduler browse controlbus validator dataformat vm properties ref seda timer stub language dataset
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ camel-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 50 resources
+[INFO] Copying 3 resources
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- compiler:3.3:compile (default-compile) @ camel-core ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1391 source files to /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/camel-core/target/classes
