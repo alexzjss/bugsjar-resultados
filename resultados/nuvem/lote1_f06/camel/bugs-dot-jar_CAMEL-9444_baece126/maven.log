@@ -544,3 +544,56 @@ Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/2.5/maven-jar-plugin-2.5.jar
 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/2.5/maven-jar-plugin-2.5.jar (25 kB at 622 kB/s)
 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.7.1/jackson-databind-2.7.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.7.1/jackson-databind-2.7.1.pom (5.2 kB at 137 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.7/jackson-parent-2.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.7/jackson-parent-2.7.pom (8.1 kB at 255 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/25/oss-parent-25.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/25/oss-parent-25.pom (19 kB at 647 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.7.0/jackson-annotations-2.7.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.7.0/jackson-annotations-2.7.0.pom (1.5 kB at 43 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.1/jackson-core-2.7.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.1/jackson-core-2.7.1.pom (5.1 kB at 123 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.7.1/jackson-databind-2.7.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.7.1/jackson-databind-2.7.1.jar (1.2 MB at 21 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.1/jackson-core-2.7.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.7.0/jackson-annotations-2.7.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.7.0/jackson-annotations-2.7.0.jar (51 kB at 1.2 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.1/jackson-core-2.7.1.jar (252 kB at 5.3 MB/s)
+[INFO] 
+[INFO] --- enforcer:1.4:enforce (enforce-maven) @ camel-core ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-core ---
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ camel-core ---
+[INFO] 
+[INFO] --- camel-package:2.17-SNAPSHOT:generate-components-list (components) @ camel-core ---
+[INFO] Generated /tmp/w/bugs-dot-jar_CAMEL-9444_baece126/camel-core/target/generated/camel/components/META-INF/services/org/apache/camel/component.properties containing 25 Camel components: file xslt log rest mock binding direct bean rest-api direct-vm class test scheduler browse controlbus validator dataformat vm properties ref seda timer stub language dataset
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ camel-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 50 resources
+[INFO] Copying 3 resources
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- compiler:3.5:compile (default-compile) @ camel-core ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1401 source files to /tmp/w/bugs-dot-jar_CAMEL-9444_baece126/camel-core/target/classes
+[INFO] 
+[INFO] --- camel-package:2.17-SNAPSHOT:generate-eips-list (eips) @ camel-core ---
+[INFO] Generated /tmp/w/bugs-dot-jar_CAMEL-9444_baece126/camel-core/target/generated/camel/models/META-INF/services/org/apache/camel/model.properties containing 166 Camel models
+[INFO] 
+[INFO] --- camel-package:2.17-SNAPSHOT:generate-dataformats-list (dataformats) @ camel-core ---
+[INFO] Generated /tmp/w/bugs-dot-jar_CAMEL-9444_baece126/camel-core/target/generated/camel/dataformats/META-INF/services/org/apache/camel/dataformat.properties containing 4 Camel dataformats: gzip string zip serialization
+[INFO] 
+[INFO] --- camel-package:2.17-SNAPSHOT:generate-languages-list (languages) @ camel-core ---
+[INFO] Generated /tmp/w/bugs-dot-jar_CAMEL-9444_baece126/camel-core/target/generated/camel/languages/META-INF/services/org/apache/camel/language.properties containing 10 Camel languages: file bean exchangeProperty constant xtokenize header simple ref tokenize xpath
+[INFO] 
+[INFO] --- resources:2.7:testResources (default-testResources) @ camel-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 132 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.5:testCompile (default-testCompile) @ camel-core ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 2446 source files to /tmp/w/bugs-dot-jar_CAMEL-9444_baece126/camel-core/target/test-classes
