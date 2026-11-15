@@ -1574,3 +1574,847 @@ o.a.l.l.c.a.d.j.AbstractJpaAppenderTest A final warning has been issued. WARN MD
 [EL Info]: 2026-11-15 09:45:47.566--ServerSession(1119622337)--EclipseLink, version: Eclipse Persistence Services - 2.5.0.v20130507-3faac2b
 [EL Info]: connection: 2026-11-15 09:45:47.568--ServerSession(1119622337)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_hyperSqlJpaAppenderTestUnit login successful
 Starting a performance test for JPA Appender for hsqldb.
+Wrote 10,000 log events in 3408540221 nanoseconds (3408 milliseconds) for hsqldb.
+[EL Info]: connection: 2026-11-15 09:45:51.093--ServerSession(1119622337)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_hyperSqlJpaAppenderTestUnit logout successful
+2026-11-15 09:45:51,223 DEBUG Generated plugins in 0.038402762 seconds
+2026-11-15 09:45:51,223 DEBUG Found Plugin Map at file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/classes/org/apache/logging/log4j/core/config/plugins/Log4j2Plugins.dat
+2026-11-15 09:45:51,249 DEBUG Generated plugins in 0.025179074 seconds
+2026-11-15 09:45:51,276 DEBUG Generated plugins in 0.026054065 seconds
+2026-11-15 09:45:51,276 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m %level MDC%X%n", Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-hsqldb-jpa-basic.xml), null, charset="null", alwaysWriteExceptions="null", noConsoleNoAnsi="null")
+2026-11-15 09:45:51,308 DEBUG Generated plugins in 0.030914993 seconds
+2026-11-15 09:45:51,308 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1.} %m %level MDC%X%n), null, target="null", name="STDOUT", follow="null", ignoreExceptions="null")
+2026-11-15 09:45:51,309 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.db.jpa.JPAAppender for element Jpa with params(name="databaseAppender", ignoreExceptions="false", null, bufferSize="null", entityClassName="org.apache.logging.log4j.core.appender.db.jpa.TestBasicEntity", persistenceUnitName="hyperSqlJpaAppenderTestUnit")
+2026-11-15 09:45:51,309 DEBUG Starting JPADatabaseManager jpaManager{ description=databaseAppender, bufferSize=0, persistenceUnitName=hyperSqlJpaAppenderTestUnit, entityClass=org.apache.logging.log4j.core.appender.db.jpa.TestBasicEntity}
+2026-11-15 09:45:51,309 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element Appenders with params(Appenders={STDOUT, databaseAppender{ manager=jpaManager{ description=databaseAppender, bufferSize=0, persistenceUnitName=hyperSqlJpaAppenderTestUnit, entityClass=org.apache.logging.log4j.core.appender.db.jpa.TestBasicEntity} }})
+2026-11-15 09:45:51,309 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(ref="databaseAppender", level="null", null)
+2026-11-15 09:45:51,310 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element Logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.core.appender.db", includeLocation="null", AppenderRef={databaseAppender}, Properties={}, Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-hsqldb-jpa-basic.xml), null)
+2026-11-15 09:45:51,310 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(ref="STDOUT", level="null", null)
+2026-11-15 09:45:51,311 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element Root with params(additivity="null", level="error", includeLocation="null", AppenderRef={STDOUT}, Properties={}, Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-hsqldb-jpa-basic.xml), null)
+2026-11-15 09:45:51,311 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element Loggers with params(Loggers={org.apache.logging.log4j.core.appender.db, root})
+2026-11-15 09:45:51,408 DEBUG Unregistering MBean org.apache.logging.log4j2:type=StatusLogger
+2026-11-15 09:45:51,409 DEBUG Unregistering MBean org.apache.logging.log4j2:type=ContextSelector
+2026-11-15 09:45:51,409 DEBUG Unregistering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6
+2026-11-15 09:45:51,409 DEBUG Unregistering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=Console
+2026-11-15 09:45:51,410 DEBUG Registering MBean org.apache.logging.log4j2:type=StatusLogger
+2026-11-15 09:45:51,410 DEBUG Registering MBean org.apache.logging.log4j2:type=ContextSelector
+2026-11-15 09:45:51,410 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6
+2026-11-15 09:45:51,410 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=LoggerConfig,name=
+2026-11-15 09:45:51,411 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=LoggerConfig,name=org.apache.logging.log4j.core.appender.db
+2026-11-15 09:45:51,411 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=databaseAppender
+2026-11-15 09:45:51,411 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=STDOUT
+2026-11-15 09:45:51,411 DEBUG Reconfiguration completed
+[EL Info]: 2026-11-15 09:45:51.413--ServerSession(2003467974)--EclipseLink, version: Eclipse Persistence Services - 2.5.0.v20130507-3faac2b
+[EL Info]: connection: 2026-11-15 09:45:51.42--ServerSession(2003467974)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_hyperSqlJpaAppenderTestUnit login successful
+[EL Info]: connection: 2026-11-15 09:45:51.432--ServerSession(2003467974)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_hyperSqlJpaAppenderTestUnit logout successful
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.601 sec - in org.apache.logging.log4j.core.appender.db.jpa.JpaHyperSqlAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.db.jpa.JpaH2AppenderTest
+2026-11-15 09:45:52,311 DEBUG Generated plugins in 0.000015583 seconds
+2026-11-15 09:45:52,313 DEBUG Found Plugin Map at file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/classes/org/apache/logging/log4j/core/config/plugins/Log4j2Plugins.dat
+2026-11-15 09:45:52,523 DEBUG Generated plugins in 0.210678494 seconds
+2026-11-15 09:45:52,565 DEBUG Generated plugins in 0.040733191 seconds
+2026-11-15 09:45:52,570 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m %level MDC%X%n", Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-h2-jpa-base.xml), null, charset="null", alwaysWriteExceptions="null", noConsoleNoAnsi="null")
+2026-11-15 09:45:52,618 DEBUG Generated plugins in 0.046787754 seconds
+2026-11-15 09:45:52,619 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1.} %m %level MDC%X%n), null, target="null", name="STDOUT", follow="null", ignoreExceptions="null")
+2026-11-15 09:45:52,620 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.db.jpa.JPAAppender for element Jpa with params(name="databaseAppender", ignoreExceptions="false", null, bufferSize="null", entityClassName="org.apache.logging.log4j.core.appender.db.jpa.TestBaseEntity", persistenceUnitName="h2JpaAppenderTestUnit")
+2026-11-15 09:45:52,621 DEBUG Starting JPADatabaseManager jpaManager{ description=databaseAppender, bufferSize=0, persistenceUnitName=h2JpaAppenderTestUnit, entityClass=org.apache.logging.log4j.core.appender.db.jpa.TestBaseEntity}
+2026-11-15 09:45:52,622 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element Appenders with params(Appenders={STDOUT, databaseAppender{ manager=jpaManager{ description=databaseAppender, bufferSize=0, persistenceUnitName=h2JpaAppenderTestUnit, entityClass=org.apache.logging.log4j.core.appender.db.jpa.TestBaseEntity} }})
+2026-11-15 09:45:52,622 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(ref="databaseAppender", level="null", null)
+2026-11-15 09:45:52,624 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element Logger with params(additivity="null", level="debug", name="org.apache.logging.log4j.core.appender.db", includeLocation="null", AppenderRef={databaseAppender}, Properties={}, Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-h2-jpa-base.xml), null)
+2026-11-15 09:45:52,624 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(ref="STDOUT", level="null", null)
+2026-11-15 09:45:52,625 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element Root with params(additivity="null", level="error", includeLocation="null", AppenderRef={STDOUT}, Properties={}, Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-h2-jpa-base.xml), null)
+2026-11-15 09:45:52,625 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element Loggers with params(Loggers={org.apache.logging.log4j.core.appender.db, root})
+2026-11-15 09:45:53,213 DEBUG Registering MBean org.apache.logging.log4j2:type=StatusLogger
+2026-11-15 09:45:53,214 DEBUG Registering MBean org.apache.logging.log4j2:type=ContextSelector
+2026-11-15 09:45:53,215 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6
+2026-11-15 09:45:53,215 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=LoggerConfig,name=
+2026-11-15 09:45:53,216 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=LoggerConfig,name=org.apache.logging.log4j.core.appender.db
+2026-11-15 09:45:53,216 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=databaseAppender
+2026-11-15 09:45:53,216 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=STDOUT
+2026-11-15 09:45:53,216 DEBUG Reconfiguration completed
+[EL Info]: 2026-11-15 09:45:53.26--ServerSession(1281414889)--EclipseLink, version: Eclipse Persistence Services - 2.5.0.v20130507-3faac2b
+[EL Info]: connection: 2026-11-15 09:45:53.398--ServerSession(1281414889)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_h2JpaAppenderTestUnit login successful
+o.a.l.l.c.a.d.j.AbstractJpaAppenderTest Test my message 01. INFO MDC{}
+o.a.l.l.c.a.d.j.AbstractJpaAppenderTest This is another message 02. ERROR MDC{}
+java.lang.RuntimeException: Hello, world!
+	at org.apache.logging.log4j.core.appender.db.jpa.AbstractJpaAppenderTest.testBaseJpaEntityAppender(AbstractJpaAppenderTest.java:96) [test-classes/:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_512]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_512]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_512]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_512]
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47) [junit-4.11.jar:?]
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12) [junit-4.11.jar:?]
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44) [junit-4.11.jar:?]
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17) [junit-4.11.jar:?]
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271) [junit-4.11.jar:?]
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70) [junit-4.11.jar:?]
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50) [junit-4.11.jar:?]
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238) [junit-4.11.jar:?]
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63) [junit-4.11.jar:?]
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236) [junit-4.11.jar:?]
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53) [junit-4.11.jar:?]
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229) [junit-4.11.jar:?]
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309) [junit-4.11.jar:?]
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:264) [surefire-junit4-2.16.jar:2.16]
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153) [surefire-junit4-2.16.jar:2.16]
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:124) [surefire-junit4-2.16.jar:2.16]
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200) [surefire-booter-2.16.jar:2.16]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153) [surefire-booter-2.16.jar:2.16]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103) [surefire-booter-2.16.jar:2.16]
+o.a.l.l.c.a.d.j.AbstractJpaAppenderTest A final warning has been issued. WARN MDC{}
+[EL Info]: connection: 2026-11-15 09:45:53.46--ServerSession(1281414889)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_h2JpaAppenderTestUnit logout successful
+2026-11-15 09:45:53,581 DEBUG Generated plugins in 0.021681262 seconds
+2026-11-15 09:45:53,581 DEBUG Found Plugin Map at file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/classes/org/apache/logging/log4j/core/config/plugins/Log4j2Plugins.dat
+2026-11-15 09:45:53,606 DEBUG Generated plugins in 0.024869341 seconds
+2026-11-15 09:45:53,633 DEBUG Generated plugins in 0.025736071 seconds
+2026-11-15 09:45:53,634 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m %level MDC%X%n", Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-h2-jpa-basic.xml), null, charset="null", alwaysWriteExceptions="null", noConsoleNoAnsi="null")
+2026-11-15 09:45:53,683 DEBUG Generated plugins in 0.048114343 seconds
+2026-11-15 09:45:53,684 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1.} %m %level MDC%X%n), null, target="null", name="STDOUT", follow="null", ignoreExceptions="null")
+2026-11-15 09:45:53,685 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.db.jpa.JPAAppender for element Jpa with params(name="databaseAppender", ignoreExceptions="false", null, bufferSize="null", entityClassName="org.apache.logging.log4j.core.appender.db.jpa.TestBasicEntity", persistenceUnitName="h2JpaAppenderTestUnit")
+2026-11-15 09:45:53,685 DEBUG Starting JPADatabaseManager jpaManager{ description=databaseAppender, bufferSize=0, persistenceUnitName=h2JpaAppenderTestUnit, entityClass=org.apache.logging.log4j.core.appender.db.jpa.TestBasicEntity}
+2026-11-15 09:45:53,686 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element Appenders with params(Appenders={STDOUT, databaseAppender{ manager=jpaManager{ description=databaseAppender, bufferSize=0, persistenceUnitName=h2JpaAppenderTestUnit, entityClass=org.apache.logging.log4j.core.appender.db.jpa.TestBasicEntity} }})
+2026-11-15 09:45:53,687 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(ref="databaseAppender", level="null", null)
+2026-11-15 09:45:53,687 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element Logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.core.appender.db", includeLocation="null", AppenderRef={databaseAppender}, Properties={}, Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-h2-jpa-basic.xml), null)
+2026-11-15 09:45:53,688 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(ref="STDOUT", level="null", null)
+2026-11-15 09:45:53,689 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element Root with params(additivity="null", level="error", includeLocation="null", AppenderRef={STDOUT}, Properties={}, Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-h2-jpa-basic.xml), null)
+2026-11-15 09:45:53,690 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element Loggers with params(Loggers={org.apache.logging.log4j.core.appender.db, root})
+2026-11-15 09:45:53,748 DEBUG Unregistering MBean org.apache.logging.log4j2:type=StatusLogger
+2026-11-15 09:45:53,752 DEBUG Unregistering MBean org.apache.logging.log4j2:type=ContextSelector
+2026-11-15 09:45:53,754 DEBUG Unregistering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6
+2026-11-15 09:45:53,754 DEBUG Unregistering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=Console
+2026-11-15 09:45:53,755 DEBUG Registering MBean org.apache.logging.log4j2:type=StatusLogger
+2026-11-15 09:45:53,755 DEBUG Registering MBean org.apache.logging.log4j2:type=ContextSelector
+2026-11-15 09:45:53,759 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6
+2026-11-15 09:45:53,759 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=LoggerConfig,name=
+2026-11-15 09:45:53,759 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=LoggerConfig,name=org.apache.logging.log4j.core.appender.db
+2026-11-15 09:45:53,759 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=databaseAppender
+2026-11-15 09:45:53,760 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=STDOUT
+2026-11-15 09:45:53,760 DEBUG Reconfiguration completed
+[EL Info]: 2026-11-15 09:45:53.77--ServerSession(6422064)--EclipseLink, version: Eclipse Persistence Services - 2.5.0.v20130507-3faac2b
+[EL Info]: connection: 2026-11-15 09:45:53.775--ServerSession(6422064)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_h2JpaAppenderTestUnit login successful
+Starting a performance test for JPA Appender for h2.
+Wrote 10,000 log events in 2082858712 nanoseconds (2082 milliseconds) for h2.
+[EL Info]: connection: 2026-11-15 09:45:55.918--ServerSession(6422064)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_h2JpaAppenderTestUnit logout successful
+2026-11-15 09:45:56,047 DEBUG Generated plugins in 0.059976559 seconds
+2026-11-15 09:45:56,048 DEBUG Found Plugin Map at file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/classes/org/apache/logging/log4j/core/config/plugins/Log4j2Plugins.dat
+2026-11-15 09:45:56,074 DEBUG Generated plugins in 0.026200251 seconds
+2026-11-15 09:45:56,097 DEBUG Generated plugins in 0.022805732 seconds
+2026-11-15 09:45:56,098 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m %level MDC%X%n", Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-h2-jpa-basic.xml), null, charset="null", alwaysWriteExceptions="null", noConsoleNoAnsi="null")
+2026-11-15 09:45:56,125 DEBUG Generated plugins in 0.027178963 seconds
+2026-11-15 09:45:56,127 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1.} %m %level MDC%X%n), null, target="null", name="STDOUT", follow="null", ignoreExceptions="null")
+2026-11-15 09:45:56,128 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.db.jpa.JPAAppender for element Jpa with params(name="databaseAppender", ignoreExceptions="false", null, bufferSize="null", entityClassName="org.apache.logging.log4j.core.appender.db.jpa.TestBasicEntity", persistenceUnitName="h2JpaAppenderTestUnit")
+2026-11-15 09:45:56,128 DEBUG Starting JPADatabaseManager jpaManager{ description=databaseAppender, bufferSize=0, persistenceUnitName=h2JpaAppenderTestUnit, entityClass=org.apache.logging.log4j.core.appender.db.jpa.TestBasicEntity}
+2026-11-15 09:45:56,128 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element Appenders with params(Appenders={STDOUT, databaseAppender{ manager=jpaManager{ description=databaseAppender, bufferSize=0, persistenceUnitName=h2JpaAppenderTestUnit, entityClass=org.apache.logging.log4j.core.appender.db.jpa.TestBasicEntity} }})
+2026-11-15 09:45:56,129 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(ref="databaseAppender", level="null", null)
+2026-11-15 09:45:56,129 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element Logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.core.appender.db", includeLocation="null", AppenderRef={databaseAppender}, Properties={}, Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-h2-jpa-basic.xml), null)
+2026-11-15 09:45:56,130 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(ref="STDOUT", level="null", null)
+2026-11-15 09:45:56,130 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element Root with params(additivity="null", level="error", includeLocation="null", AppenderRef={STDOUT}, Properties={}, Configuration(/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/org/apache/logging/log4j/core/appender/db/jpa/log4j2-h2-jpa-basic.xml), null)
+2026-11-15 09:45:56,130 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element Loggers with params(Loggers={org.apache.logging.log4j.core.appender.db, root})
+2026-11-15 09:45:56,172 DEBUG Unregistering MBean org.apache.logging.log4j2:type=StatusLogger
+2026-11-15 09:45:56,173 DEBUG Unregistering MBean org.apache.logging.log4j2:type=ContextSelector
+2026-11-15 09:45:56,173 DEBUG Unregistering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6
+2026-11-15 09:45:56,175 DEBUG Unregistering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=Console
+2026-11-15 09:45:56,175 DEBUG Registering MBean org.apache.logging.log4j2:type=StatusLogger
+2026-11-15 09:45:56,176 DEBUG Registering MBean org.apache.logging.log4j2:type=ContextSelector
+2026-11-15 09:45:56,176 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6
+2026-11-15 09:45:56,177 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=LoggerConfig,name=
+2026-11-15 09:45:56,178 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=LoggerConfig,name=org.apache.logging.log4j.core.appender.db
+2026-11-15 09:45:56,178 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=databaseAppender
+2026-11-15 09:45:56,178 DEBUG Registering MBean org.apache.logging.log4j2:type=LoggerContext,ctx=sun.misc.Launcher$AppClassLoader@677327b6,sub=Appender,name=STDOUT
+2026-11-15 09:45:56,178 DEBUG Reconfiguration completed
+[EL Info]: 2026-11-15 09:45:56.18--ServerSession(1708793022)--EclipseLink, version: Eclipse Persistence Services - 2.5.0.v20130507-3faac2b
+[EL Info]: connection: 2026-11-15 09:45:56.186--ServerSession(1708793022)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_h2JpaAppenderTestUnit login successful
+[EL Info]: connection: 2026-11-15 09:45:56.192--ServerSession(1708793022)--file:/tmp/w/bugs-dot-jar_LOG4J2-385_7c2ce5cf/log4j-core/target/test-classes/_h2JpaAppenderTestUnit logout successful
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.29 sec - in org.apache.logging.log4j.core.appender.db.jpa.JpaH2AppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.FailoverAppenderTest
+2026-11-15 09:45:57,429 ERROR An exception occurred processing Appender Once org.apache.logging.log4j.LoggingException: Always fail
+	at org.apache.logging.log4j.test.appender.FailOnceAppender.append(FailOnceAppender.java:47)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.callAppender(FailoverAppender.java:123)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:577)
+	at org.apache.logging.log4j.core.appender.FailoverAppenderTest.testRecovery(FailoverAppenderTest.java:89)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:264)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:124)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+2026-11-15 09:45:58,534 ERROR An exception occurred processing Appender Fail org.apache.logging.log4j.LoggingException: Always fail
+	at org.apache.logging.log4j.test.appender.AlwaysFailAppender.append(AlwaysFailAppender.java:38)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.callAppender(FailoverAppender.java:123)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:577)
+	at org.apache.logging.log4j.core.appender.FailoverAppenderTest.testFailover(FailoverAppenderTest.java:75)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:264)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:124)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.656 sec - in org.apache.logging.log4j.core.appender.FailoverAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.TLSSyslogFrameTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 sec - in org.apache.logging.log4j.core.appender.TLSSyslogFrameTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.SMTPAppenderTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.628 sec - in org.apache.logging.log4j.core.appender.SMTPAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.432 sec - in org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.17 sec - in org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.JSONCompleteFileAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.438 sec - in org.apache.logging.log4j.core.appender.JSONCompleteFileAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.OutputStreamAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.199 sec - in org.apache.logging.log4j.core.appender.OutputStreamAppenderTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest
+java.io.IOException: java.net.SocketException: Broken pipe (Write failed)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.processFrames(MockTLSSyslogServer.java:122)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.run(MockTLSSyslogServer.java:66)
+Caused by: java.net.SocketException: Broken pipe (Write failed)
+	at java.net.SocketOutputStream.socketWrite0(Native Method)
+	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+	at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+	at sun.security.ssl.SSLSocketOutputRecord.flush(SSLSocketOutputRecord.java:251)
+	at sun.security.ssl.HandshakeOutStream.flush(HandshakeOutStream.java:89)
+	at sun.security.ssl.Finished$T13FinishedProducer.onProduceFinished(Finished.java:751)
+	at sun.security.ssl.Finished$T13FinishedProducer.produce(Finished.java:640)
+	at sun.security.ssl.SSLHandshake.produce(SSLHandshake.java:421)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.goServerHello(ClientHello.java:1141)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.consume(ClientHello.java:1077)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.onClientHello(ClientHello.java:714)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.consume(ClientHello.java:682)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:157)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1413)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1323)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:450)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:836)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:927)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:887)
+	at org.apache.logging.log4j.core.net.ssl.TLSSyslogInputStreamReader.readBytesUntilNextSpace(TLSSyslogInputStreamReader.java:74)
+	at org.apache.logging.log4j.core.net.ssl.TLSSyslogInputStreamReader.readMessageLength(TLSSyslogInputStreamReader.java:52)
+	at org.apache.logging.log4j.core.net.ssl.TLSSyslogInputStreamReader.read(TLSSyslogInputStreamReader.java:45)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.processFrames(MockTLSSyslogServer.java:111)
+	... 1 more
+java.io.IOException: java.net.SocketException: Broken pipe (Write failed)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.processFrames(MockTLSSyslogServer.java:122)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.run(MockTLSSyslogServer.java:66)
+Caused by: java.net.SocketException: Broken pipe (Write failed)
+	at java.net.SocketOutputStream.socketWrite0(Native Method)
+	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+	at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+	at sun.security.ssl.SSLSocketOutputRecord.flush(SSLSocketOutputRecord.java:251)
+	at sun.security.ssl.HandshakeOutStream.flush(HandshakeOutStream.java:89)
+	at sun.security.ssl.Finished$T13FinishedProducer.onProduceFinished(Finished.java:751)
+	at sun.security.ssl.Finished$T13FinishedProducer.produce(Finished.java:640)
+	at sun.security.ssl.SSLHandshake.produce(SSLHandshake.java:421)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.goServerHello(ClientHello.java:1141)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.consume(ClientHello.java:1077)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.onClientHello(ClientHello.java:714)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.consume(ClientHello.java:682)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:157)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1413)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1323)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:450)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:836)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:927)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:887)
+	at org.apache.logging.log4j.core.net.ssl.TLSSyslogInputStreamReader.readBytesUntilNextSpace(TLSSyslogInputStreamReader.java:74)
+	at org.apache.logging.log4j.core.net.ssl.TLSSyslogInputStreamReader.readMessageLength(TLSSyslogInputStreamReader.java:52)
+	at org.apache.logging.log4j.core.net.ssl.TLSSyslogInputStreamReader.read(TLSSyslogInputStreamReader.java:45)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.processFrames(MockTLSSyslogServer.java:111)
+	... 1 more
+java.io.IOException: javax.net.ssl.SSLHandshakeException: Received fatal alert: certificate_unknown
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.processFrames(MockTLSSyslogServer.java:122)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.run(MockTLSSyslogServer.java:66)
+Caused by: javax.net.ssl.SSLHandshakeException: Received fatal alert: certificate_unknown
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.Alert.createSSLException(Alert.java:117)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:319)
+	at sun.security.ssl.Alert$AlertConsumer.consume(Alert.java:305)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:186)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:157)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1413)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1323)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:450)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:836)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:927)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:887)
+	at org.apache.logging.log4j.core.net.ssl.LegacyBSDTLSSyslogInputStreamReader.read(LegacyBSDTLSSyslogInputStreamReader.java:37)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.processFrames(MockTLSSyslogServer.java:111)
+	... 1 more
+java.io.IOException: javax.net.ssl.SSLHandshakeException: Received fatal alert: certificate_unknown
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.processFrames(MockTLSSyslogServer.java:122)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.run(MockTLSSyslogServer.java:66)
+Caused by: javax.net.ssl.SSLHandshakeException: Received fatal alert: certificate_unknown
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.Alert.createSSLException(Alert.java:117)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:319)
+	at sun.security.ssl.Alert$AlertConsumer.consume(Alert.java:305)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:186)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:157)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1413)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1323)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:450)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:836)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:927)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:887)
+	at org.apache.logging.log4j.core.net.ssl.LegacyBSDTLSSyslogInputStreamReader.read(LegacyBSDTLSSyslogInputStreamReader.java:37)
+	at org.apache.logging.log4j.core.net.mock.MockTLSSyslogServer.processFrames(MockTLSSyslogServer.java:111)
+	... 1 more
+Tests run: 9, Failures: 2, Errors: 4, Skipped: 0, Time elapsed: 3.06 sec <<< FAILURE! - in org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest
+sendStructuredMessagesOverTLS(org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest)  Time elapsed: 0.26 sec  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:157)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1413)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1323)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:450)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:836)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1198)
+	at org.apache.logging.log4j.core.net.TCPSocketManager.write(TCPSocketManager.java:125)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:129)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:113)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.info(AbstractLogger.java:884)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendStructuredMessage(SyslogAppenderTestBase.java:101)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckStructuredMessages(SyslogAppenderTestBase.java:79)
+	at org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest.sendStructuredMessagesOverTLS(TLSSyslogAppenderTest.java:73)
+
+sendStructuredMessageOverTLS(org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest)  Time elapsed: 0.051 sec  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:157)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1413)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1323)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:450)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:836)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1198)
+	at org.apache.logging.log4j.core.net.TCPSocketManager.write(TCPSocketManager.java:125)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:129)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:113)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.info(AbstractLogger.java:884)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendStructuredMessage(SyslogAppenderTestBase.java:101)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckStructuredMessage(SyslogAppenderTestBase.java:86)
+	at org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest.sendStructuredMessageOverTLS(TLSSyslogAppenderTest.java:65)
+
+sendLargeLegacyBSDMessageOverTLS(org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest)  Time elapsed: 0.255 sec  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:157)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1413)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1323)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:450)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:836)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1198)
+	at org.apache.logging.log4j.core.net.TCPSocketManager.write(TCPSocketManager.java:125)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:129)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:113)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:338)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendLegacyBSDMessage(SyslogAppenderTestBase.java:74)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckLegacyBSDMessage(SyslogAppenderTestBase.java:67)
+	at org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest.sendLargeLegacyBSDMessageOverTLS(TLSSyslogAppenderTest.java:49)
+
+sendLegacyBSDMessagesOverTLS(org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest)  Time elapsed: 0.069 sec  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:157)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1413)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1323)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:450)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:836)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1198)
+	at org.apache.logging.log4j.core.net.TCPSocketManager.write(TCPSocketManager.java:125)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:129)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:113)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:338)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendLegacyBSDMessage(SyslogAppenderTestBase.java:74)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckLegacyBSDMessages(SyslogAppenderTestBase.java:60)
+	at org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest.sendLegacyBSDMessagesOverTLS(TLSSyslogAppenderTest.java:58)
+
+testUDPStructuredAppender(org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest)  Time elapsed: 0.224 sec  <<< FAILURE!
+java.lang.AssertionError: Incorrect message received: <134>1 2026-11-15T09:46:05.810Z vm TestApp - Audit [RequestContext@18060 ipAddress="192.168.0.120" loginId="JohnDoe"][Transfer@18060 Amount="200.00" FromAccount="123457" ToAccount="123456"] Transfer Complete
+
+	at org.junit.Assert.fail(Assert.java:88)
+	at org.junit.Assert.assertTrue(Assert.java:41)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.checkTheEqualityOfSentAndReceivedMessages(SyslogAppenderTestBase.java:117)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckStructuredMessage(SyslogAppenderTestBase.java:88)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTest.testUDPStructuredAppender(SyslogAppenderTest.java:85)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:264)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:124)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+testTCPStructuredAppender(org.apache.logging.log4j.core.appender.TLSSyslogAppenderTest)  Time elapsed: 0.215 sec  <<< FAILURE!
+java.lang.AssertionError: Incorrect message received: <134>1 2026-11-15T09:46:06.039Z vm TestApp - Audit [RequestContext@18060 ipAddress="192.168.0.120" loginId="JohnDoe"][Transfer@18060 Amount="200.00" FromAccount="123457" ToAccount="123456"] Transfer Complete
+
+	at org.junit.Assert.fail(Assert.java:88)
+	at org.junit.Assert.assertTrue(Assert.java:41)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.checkTheEqualityOfSentAndReceivedMessages(SyslogAppenderTestBase.java:117)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckStructuredMessage(SyslogAppenderTestBase.java:88)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTest.testTCPStructuredAppender(SyslogAppenderTest.java:69)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:264)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:124)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.LateConfigTest
+2026-11-15 09:46:07,424 WARN The bufferSize is set to 8192 but bufferedIO is not true: false
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.507 sec - in org.apache.logging.log4j.core.LateConfigTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.net.JMSTopicFailoverTest
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+2026-11-15 09:46:08,412 ERROR An exception occurred processing Appender Log4j2Topic org.apache.logging.log4j.core.appender.AppenderLoggingException: javax.naming.NameNotFoundException: Name Log4j2Topic not found. 
+	at org.apache.logging.log4j.core.appender.JMSTopicAppender.append(JMSTopicAppender.java:56)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.rewrite.RewriteAppender.append(RewriteAppender.java:88)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.callAppender(FailoverAppender.java:123)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:338)
+	at org.apache.logging.log4j.core.net.JMSTopicFailoverTest.testFailover(JMSTopicFailoverTest.java:108)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:264)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:124)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+Caused by: javax.naming.NameNotFoundException: Name Log4j2Topic not found. 
+	at org.mockejb.jndi.MockContext.lookup(MockContext.java:543)
+	at org.mockejb.jndi.MockContext$$FastClassByCGLIB$$8f78c5.invoke(<generated>)
+	at net.sf.cglib.reflect.FastMethod.invoke(FastMethod.java:53)
+	at org.mockejb.interceptor.InterceptorInvoker$CglibMethodInvoker.intercept(InterceptorInvoker.java:95)
+	at org.mockejb.interceptor.InvocationContext.proceed(InvocationContext.java:177)
+	at org.mockejb.interceptor.InterceptorInvoker.invoke(InterceptorInvoker.java:53)
+	at org.mockejb.interceptor.InterceptableProxy.intercept(InterceptableProxy.java:58)
+	at $javax.naming.Context$$EnhancerByCGLIB$$c6e61f21.lookup(<generated>)
+	at javax.naming.InitialContext.lookup(InitialContext.java:417)
+	at org.apache.logging.log4j.core.net.AbstractJMSManager.lookup(AbstractJMSManager.java:77)
+	at org.apache.logging.log4j.core.net.JMSTopicManager.connect(JMSTopicManager.java:182)
+	at org.apache.logging.log4j.core.net.JMSTopicManager.send(JMSTopicManager.java:105)
+	at org.apache.logging.log4j.core.appender.JMSTopicAppender.append(JMSTopicAppender.java:54)
+	... 38 more
+
+2026-11-15 09:46:08,419 ERROR An exception occurred processing Appender Rewrite org.apache.logging.log4j.core.appender.AppenderLoggingException: javax.naming.NameNotFoundException: Name Log4j2Topic not found. 
+	at org.apache.logging.log4j.core.appender.JMSTopicAppender.append(JMSTopicAppender.java:56)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.rewrite.RewriteAppender.append(RewriteAppender.java:88)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.callAppender(FailoverAppender.java:123)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:338)
+	at org.apache.logging.log4j.core.net.JMSTopicFailoverTest.testFailover(JMSTopicFailoverTest.java:108)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:264)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:124)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+Caused by: javax.naming.NameNotFoundException: Name Log4j2Topic not found. 
+	at org.mockejb.jndi.MockContext.lookup(MockContext.java:543)
+	at org.mockejb.jndi.MockContext$$FastClassByCGLIB$$8f78c5.invoke(<generated>)
+	at net.sf.cglib.reflect.FastMethod.invoke(FastMethod.java:53)
+	at org.mockejb.interceptor.InterceptorInvoker$CglibMethodInvoker.intercept(InterceptorInvoker.java:95)
+	at org.mockejb.interceptor.InvocationContext.proceed(InvocationContext.java:177)
+	at org.mockejb.interceptor.InterceptorInvoker.invoke(InterceptorInvoker.java:53)
+	at org.mockejb.interceptor.InterceptableProxy.intercept(InterceptableProxy.java:58)
+	at $javax.naming.Context$$EnhancerByCGLIB$$c6e61f21.lookup(<generated>)
+	at javax.naming.InitialContext.lookup(InitialContext.java:417)
+	at org.apache.logging.log4j.core.net.AbstractJMSManager.lookup(AbstractJMSManager.java:77)
+	at org.apache.logging.log4j.core.net.JMSTopicManager.connect(JMSTopicManager.java:182)
+	at org.apache.logging.log4j.core.net.JMSTopicManager.send(JMSTopicManager.java:105)
+	at org.apache.logging.log4j.core.appender.JMSTopicAppender.append(JMSTopicAppender.java:54)
+	... 38 more
+
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.558 sec - in org.apache.logging.log4j.core.net.JMSTopicFailoverTest
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.net.JMSQueueFailoverTest
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+2026-11-15 09:46:09,423 ERROR An exception occurred processing Appender Log4j2Queue org.apache.logging.log4j.core.appender.AppenderLoggingException: javax.naming.NameNotFoundException: Name Log4j2Queue not found. 
+	at org.apache.logging.log4j.core.appender.JMSQueueAppender.append(JMSQueueAppender.java:56)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.rewrite.RewriteAppender.append(RewriteAppender.java:88)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.callAppender(FailoverAppender.java:123)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:338)
+	at org.apache.logging.log4j.core.net.JMSQueueFailoverTest.testFailover(JMSQueueFailoverTest.java:109)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:264)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:124)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+Caused by: javax.naming.NameNotFoundException: Name Log4j2Queue not found. 
+	at org.mockejb.jndi.MockContext.lookup(MockContext.java:543)
+	at org.mockejb.jndi.MockContext$$FastClassByCGLIB$$8f78c5.invoke(<generated>)
+	at net.sf.cglib.reflect.FastMethod.invoke(FastMethod.java:53)
+	at org.mockejb.interceptor.InterceptorInvoker$CglibMethodInvoker.intercept(InterceptorInvoker.java:95)
+	at org.mockejb.interceptor.InvocationContext.proceed(InvocationContext.java:177)
+	at org.mockejb.interceptor.InterceptorInvoker.invoke(InterceptorInvoker.java:53)
+	at org.mockejb.interceptor.InterceptableProxy.intercept(InterceptableProxy.java:58)
+	at $javax.naming.Context$$EnhancerByCGLIB$$c6e61f21.lookup(<generated>)
+	at javax.naming.InitialContext.lookup(InitialContext.java:417)
+	at org.apache.logging.log4j.core.net.AbstractJMSManager.lookup(AbstractJMSManager.java:77)
+	at org.apache.logging.log4j.core.net.JMSQueueManager.connect(JMSQueueManager.java:182)
+	at org.apache.logging.log4j.core.net.JMSQueueManager.send(JMSQueueManager.java:105)
+	at org.apache.logging.log4j.core.appender.JMSQueueAppender.append(JMSQueueAppender.java:54)
+	... 38 more
+
+2026-11-15 09:46:09,424 ERROR An exception occurred processing Appender Rewrite org.apache.logging.log4j.core.appender.AppenderLoggingException: javax.naming.NameNotFoundException: Name Log4j2Queue not found. 
+	at org.apache.logging.log4j.core.appender.JMSQueueAppender.append(JMSQueueAppender.java:56)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.rewrite.RewriteAppender.append(RewriteAppender.java:88)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.callAppender(FailoverAppender.java:123)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:425)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:406)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:338)
+	at org.apache.logging.log4j.core.net.JMSQueueFailoverTest.testFailover(JMSQueueFailoverTest.java:109)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:264)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:124)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+Caused by: javax.naming.NameNotFoundException: Name Log4j2Queue not found. 
+	at org.mockejb.jndi.MockContext.lookup(MockContext.java:543)
+	at org.mockejb.jndi.MockContext$$FastClassByCGLIB$$8f78c5.invoke(<generated>)
+	at net.sf.cglib.reflect.FastMethod.invoke(FastMethod.java:53)
+	at org.mockejb.interceptor.InterceptorInvoker$CglibMethodInvoker.intercept(InterceptorInvoker.java:95)
+	at org.mockejb.interceptor.InvocationContext.proceed(InvocationContext.java:177)
+	at org.mockejb.interceptor.InterceptorInvoker.invoke(InterceptorInvoker.java:53)
+	at org.mockejb.interceptor.InterceptableProxy.intercept(InterceptableProxy.java:58)
+	at $javax.naming.Context$$EnhancerByCGLIB$$c6e61f21.lookup(<generated>)
+	at javax.naming.InitialContext.lookup(InitialContext.java:417)
+	at org.apache.logging.log4j.core.net.AbstractJMSManager.lookup(AbstractJMSManager.java:77)
+	at org.apache.logging.log4j.core.net.JMSQueueManager.connect(JMSQueueManager.java:182)
+	at org.apache.logging.log4j.core.net.JMSQueueManager.send(JMSQueueManager.java:105)
+	at org.apache.logging.log4j.core.appender.JMSQueueAppender.append(JMSQueueAppender.java:54)
+	... 38 more
+
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.495 sec - in org.apache.logging.log4j.core.net.JMSQueueFailoverTest
