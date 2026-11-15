@@ -303,3 +303,246 @@ Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in o
 Running org.apache.wicket.util.lang.ArgsTest
 Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec - in org.apache.wicket.util.lang.ArgsTest
 Running org.apache.wicket.util.crypt.Base64Test
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.189 sec - in org.apache.wicket.util.crypt.Base64Test
+Running org.apache.wicket.util.crypt.UnlimitedStrengthJurisdictionPolicyTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.21 sec - in org.apache.wicket.util.crypt.UnlimitedStrengthJurisdictionPolicyTest
+Running org.apache.wicket.util.crypt.SunJceCryptTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.wicket.util.crypt.SunJceCryptTest
+Running org.apache.wicket.util.io.XmlReaderTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec - in org.apache.wicket.util.io.XmlReaderTest
+Running org.apache.wicket.util.io.LastModifiedTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec - in org.apache.wicket.util.io.LastModifiedTest
+Running org.apache.wicket.util.io.ConnectionsTest
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.037 sec <<< FAILURE! - in org.apache.wicket.util.io.ConnectionsTest
+getLastModified(org.apache.wicket.util.io.ConnectionsTest)  Time elapsed: 0.03 sec  <<< FAILURE!
+java.lang.AssertionError: 
+Expected: is not null
+     but: was null
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.junit.Assert.assertThat(Assert.java:956)
+	at org.junit.Assert.assertThat(Assert.java:923)
+	at org.apache.wicket.util.io.ConnectionsTest.getLastModified(ConnectionsTest.java:40)
+
+Running org.apache.wicket.util.io.FullyBufferedReaderTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.wicket.util.io.FullyBufferedReaderTest
+Running org.apache.wicket.util.collections.ReverseListIteratorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.wicket.util.collections.ReverseListIteratorTest
+Running org.apache.wicket.util.collections.MiniMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.wicket.util.collections.MiniMapTest
+Running org.apache.wicket.util.collections.MostRecentlyUsedMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.wicket.util.collections.MostRecentlyUsedMapTest
+Running org.apache.wicket.util.collections.IntHashMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.wicket.util.collections.IntHashMapTest
+Running org.apache.wicket.util.collections.MicroMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.wicket.util.collections.MicroMapTest
+
+Results :
+
+Failed tests: 
+  ConnectionsTest.getLastModified:40->Assert.assertThat:923->Assert.assertThat:956 
+Expected: is not null
+     but: was null
+
+
+
+Tests run: 188, Failures: 1, Errors: 0, Skipped: 2
+
+[ERROR] There are test failures.
+
+Please refer to /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-util/target/surefire-reports for the individual test results.
+[INFO] 
+[INFO] ------------------< org.apache.wicket:wicket-request >------------------
+[INFO] Building Wicket Request 7.0.0-SNAPSHOT                             [3/4]
+[INFO]   from wicket-request/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ wicket-request ---
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ wicket-request ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-request/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:compile (default-compile) @ wicket-request ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 51 source files to /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-request/target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.7
+[INFO] 
+[INFO] >>> clirr:2.6.1:check (clirr-check) > compile @ wicket-request >>>
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ wicket-request ---
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ wicket-request ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-request/src/main/resources
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:compile (default-compile) @ wicket-request ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< clirr:2.6.1:check (clirr-check) < compile @ wicket-request <<<
+[INFO] 
+[INFO] 
+[INFO] --- clirr:2.6.1:check (clirr-check) @ wicket-request ---
+[INFO] Skipping execution
+[INFO] 
+[INFO] --- bundle:2.5.3:manifest (bundle-manifest) @ wicket-request ---
+[INFO] 
+[INFO] --- resources:2.7:testResources (default-testResources) @ wicket-request ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:testCompile (default-testCompile) @ wicket-request ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 10 source files to /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-request/target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.7
+[INFO] 
+[INFO] --- surefire:2.18:test (default-test) @ wicket-request ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-request/target/surefire-reports
+[INFO] Using configured provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] parallel='none', perCoreThreadCount=true, threadCount=0, useUnlimitedThreads=false, threadCountSuites=0, threadCountClasses=0, threadCountMethods=0, parallelOptimized=true
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39645 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.wicket.request.util.license.ApacheLicenceHeaderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 sec - in org.apache.wicket.request.util.license.ApacheLicenceHeaderTest
+Running org.apache.wicket.request.HttpHeaderCollectionTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.045 sec - in org.apache.wicket.request.HttpHeaderCollectionTest
+Running org.apache.wicket.request.parameter.CombinedRequestParametersAdapterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.wicket.request.parameter.CombinedRequestParametersAdapterTest
+Running org.apache.wicket.request.UrlUtilsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.wicket.request.UrlUtilsTest
+Running org.apache.wicket.request.http.handler.RedirectRequestHandlerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.207 sec - in org.apache.wicket.request.http.handler.RedirectRequestHandlerTest
+Running org.apache.wicket.request.mapper.parameter.PageParametersTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.wicket.request.mapper.parameter.PageParametersTest
+Running org.apache.wicket.request.mapper.parameter.PageParametersEncoderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.wicket.request.mapper.parameter.PageParametersEncoderTest
+Running org.apache.wicket.request.mapper.parameter.UrlPathPageParametersEncoderTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.wicket.request.mapper.parameter.UrlPathPageParametersEncoderTest
+Running org.apache.wicket.request.mapper.CompoundRequestMapperTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.wicket.request.mapper.CompoundRequestMapperTest
+Running org.apache.wicket.request.UrlTest
+Tests run: 73, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.056 sec - in org.apache.wicket.request.UrlTest
+
+Results :
+
+
+
+
+Tests run: 106, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -------------------< org.apache.wicket:wicket-core >--------------------
+[INFO] Building Wicket Core 7.0.0-SNAPSHOT                                [4/4]
+[INFO]   from wicket-core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/net/alchim31/maven/yuicompressor-maven-plugin/1.5.1/yuicompressor-maven-plugin-1.5.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/net/alchim31/maven/yuicompressor-maven-plugin/1.5.1/yuicompressor-maven-plugin-1.5.1.pom (14 kB at 212 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/net/alchim31/maven/yuicompressor-maven-plugin/1.5.1/yuicompressor-maven-plugin-1.5.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/net/alchim31/maven/yuicompressor-maven-plugin/1.5.1/yuicompressor-maven-plugin-1.5.1.jar (48 kB at 1.4 MB/s)
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ wicket-core ---
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ wicket-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 67 resources
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- yuicompressor:1.5.1:compress (default) @ wicket-core ---
+[INFO] MultiFileUploadField.js (6178b) -> MultiFileUploadField.min.js (2143b)[34%]
+[INFO] CheckSelector.js (5010b) -> CheckSelector.min.js (1135b)[22%]
+[INFO] wicket-browser-info.js (3378b) -> wicket-browser-info.min.js (1471b)[43%]
+[INFO] AjaxFormChoiceComponentUpdatingBehavior.js (1878b) -> AjaxFormChoiceComponentUpdatingBehavior.min.js (411b)[21%]
+[INFO] wicket-event-jquery.js (9393b) -> wicket-event-jquery.min.js (4014b)[42%]
+[INFO] wicket-ajax-jquery-debug.js (9018b) -> wicket-ajax-jquery-debug.min.js (6109b)[67%]
+[INFO] wicket-ajax-jquery.js (86401b) -> wicket-ajax-jquery.min.js (43068b)[49%]
+[INFO] total input (121256b) -> output (58351b)[48%]
+[INFO] nb warnings: 0, nb errors: 0
+[INFO] 
+[INFO] --- compiler:3.3:compile (default-compile) @ wicket-core ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 814 source files to /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.7
+[INFO] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/main/java/org/apache/wicket/MarkupContainer.java: Some input files use or override a deprecated API.
+[INFO] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/main/java/org/apache/wicket/MarkupContainer.java: Recompile with -Xlint:deprecation for details.
+[INFO] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/main/java/org/apache/wicket/request/cycle/RequestCycle.java: Some input files use unchecked or unsafe operations.
+[INFO] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/main/java/org/apache/wicket/request/cycle/RequestCycle.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] >>> clirr:2.6.1:check (clirr-check) > compile @ wicket-core >>>
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ wicket-core ---
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ wicket-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 67 resources
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- yuicompressor:1.5.1:compress (default) @ wicket-core ---
+[INFO] nothing to do, /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/classes/org/apache/wicket/markup/html/form/upload/MultiFileUploadField.min.js is younger than original, use 'force' option or clean your target
+[INFO] nothing to do, /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/classes/org/apache/wicket/markup/html/form/CheckSelector.min.js is younger than original, use 'force' option or clean your target
+[INFO] nothing to do, /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/classes/org/apache/wicket/markup/html/pages/wicket-browser-info.min.js is younger than original, use 'force' option or clean your target
+[INFO] nothing to do, /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/classes/org/apache/wicket/ajax/form/AjaxFormChoiceComponentUpdatingBehavior.min.js is younger than original, use 'force' option or clean your target
+[INFO] nothing to do, /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/classes/org/apache/wicket/ajax/res/js/wicket-event-jquery.min.js is younger than original, use 'force' option or clean your target
+[INFO] nothing to do, /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/classes/org/apache/wicket/ajax/res/js/wicket-ajax-jquery-debug.min.js is younger than original, use 'force' option or clean your target
+[INFO] nothing to do, /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/classes/org/apache/wicket/ajax/res/js/wicket-ajax-jquery.min.js is younger than original, use 'force' option or clean your target
+[INFO] nb warnings: 0, nb errors: 0
+[INFO] 
+[INFO] --- compiler:3.3:compile (default-compile) @ wicket-core ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< clirr:2.6.1:check (clirr-check) < compile @ wicket-core <<<
+[INFO] 
+[INFO] 
+[INFO] --- clirr:2.6.1:check (clirr-check) @ wicket-core ---
+[INFO] Skipping execution
+[INFO] 
+[INFO] --- bundle:2.5.3:manifest (bundle-manifest) @ wicket-core ---
+[INFO] 
+[INFO] --- resources:2.7:testResources (default-testResources) @ wicket-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 978 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:testCompile (default-testCompile) @ wicket-core ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1025 source files to /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.7
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/util/tester/WicketTesterTest.java:[248,39] '_' used as an identifier
+  (use of '_' as an identifier might not be supported in releases after Java SE 8)
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/util/tester/WicketTesterTest.java:[272,39] '_' used as an identifier
+  (use of '_' as an identifier might not be supported in releases after Java SE 8)
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/util/tester/WicketTesterTest.java:[296,39] '_' used as an identifier
+  (use of '_' as an identifier might not be supported in releases after Java SE 8)
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/util/tester/WicketTesterTest.java:[320,39] '_' used as an identifier
+  (use of '_' as an identifier might not be supported in releases after Java SE 8)
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/util/tester/WicketTesterTest.java:[348,39] '_' used as an identifier
+  (use of '_' as an identifier might not be supported in releases after Java SE 8)
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/util/tester/WicketTesterTest.java:[358,39] '_' used as an identifier
+  (use of '_' as an identifier might not be supported in releases after Java SE 8)
+[INFO] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/util/iterator/AbstractHierarchyIteratorTest.java: Some input files use or override a deprecated API.
+[INFO] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/util/iterator/AbstractHierarchyIteratorTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/request/handler/render/Variation.java: Some input files use unchecked or unsafe operations.
+[INFO] /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/src/test/java/org/apache/wicket/request/handler/render/Variation.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:2.18:test (default-test) @ wicket-core ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_WICKET-5883_cd3b9234/wicket-core/target/surefire-reports
+[INFO] Using configured provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] parallel='none', perCoreThreadCount=true, threadCount=0, useUnlimitedThreads=false, threadCountSuites=0, threadCountClasses=0, threadCountMethods=0, parallelOptimized=true
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39645 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.wicket.page.persistent.disk.PageWindowManagerTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.323 sec - in org.apache.wicket.page.persistent.disk.PageWindowManagerTest
+Running org.apache.wicket.page.PageAccessSynchronizerTest
