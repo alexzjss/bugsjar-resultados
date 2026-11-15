@@ -10,12 +10,12 @@ Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cace
 fim=2026-11-15T13:06:52+00:00
 ```
 
-Tempo de relógio: 1.25 h; 58 bugs; 46.3 bugs/hora
+Tempo de relógio: 1.25 h; 59 bugs; 47.1 bugs/hora
 
 | projeto | bugs | ok | falha_build | timeout | sem_testes | outros | ref reproduzida | média s | horas somadas |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | accumulo | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 312 | 0.17 |
-| camel | 5 | 5 | 0 | 0 | 0 | 0 | 1 | 1294 | 1.80 |
+| camel | 6 | 6 | 0 | 0 | 0 | 0 | 1 | 1294 | 2.16 |
 | flink | 2 | 0 | 0 | 2 | 0 | 0 | 2 | 1505 | 0.84 |
 | jackrabbit-oak | 20 | 13 | 6 | 1 | 0 | 0 | 3 | 325 | 1.81 |
 | maven | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 56 | 0.02 |
@@ -56,3 +56,4 @@ Tempo de relógio: 1.25 h; 58 bugs; 46.3 bugs/hora
 
 ## Bugs ok com falhas diferentes da referência
 
+- `bugs-dot-jar_CAMEL-7364_7bbb88ba`: ausentes ['org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest.testAddRouteDefinitionsFromXml', 'org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest.testAddRouteDefinitionsFromXml2', 'org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest.testAddRouteDefinitionsFromXml3', 'org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest.testRemoveRouteDefinitionsFromXml', 'org.apache.camel.management.ManagedCamelContextUpdateRoutesWithPropertyPlaceholdersFromXmlPTest.testUpdate'], extras ['org.apache.camel.UnitOfWorkSyncProcessTest.testUnitOfWorkSync', 'org.apache.camel.component.rest.FromRestConfigurationTest.testFromRestModel', 'org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent', 'org.apache.camel.language.tokenizer.XMLTokenizeLanguageTest.testSendMoreParentsMessageToTokenize', 'org.apache.camel.processor.aggregator.AggregateTimeoutTest.testAggregateTimeout']
