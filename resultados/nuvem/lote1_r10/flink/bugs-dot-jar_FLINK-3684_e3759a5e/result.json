@@ -1,0 +1,50 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-3684_e3759a5e",
+ "modulos": "flink-libraries/flink-cep",
+ "status": "timeout",
+ "rc": "124",
+ "segundos_total": 3607,
+ "segundos_maven": 3601,
+ "testes": 3430,
+ "passaram": 3423,
+ "falhas": 6,
+ "erros": 0,
+ "pulados": 1,
+ "tests_run_final": [
+  682,
+  0,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  15,
+  2,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.blob.BlobServerDeleteTest.testDeleteFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutBufferFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutNamedBufferFails",
+  "org.apache.flink.runtime.blob.BlobUtilsTest.testExceptionOnCreateStorageDirectoryFailure",
+  "org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest.testRegisterAndDownload"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.flink.cep.operator.CEPOperatorTest.testKeyedCEPOperatorWatermarkForwarding"
+ ],
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.flink.cep.operator.CEPOperatorTest.testKeyedCEPOperatorWatermarkForwarding"
+ ],
+ "falhas_extras": [
+  "org.apache.flink.runtime.blob.BlobServerDeleteTest.testDeleteFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutBufferFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutNamedBufferFails",
+  "org.apache.flink.runtime.blob.BlobUtilsTest.testExceptionOnCreateStorageDirectoryFailure",
+  "org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest.testRegisterAndDownload"
+ ],
+ "primeiro_erro": "[ERROR] [11/15/2026 15:01:59.002] [TestingActorSystem-akka.actor.default-dispatcher-2] [akka://TestingActorSystem/user/$a] Kill (akka.actor.ActorKilledException)",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
