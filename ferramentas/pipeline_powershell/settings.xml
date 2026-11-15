@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Usado com `mvn -s`. Os POMs antigos do bugs.jar apontam para repositorios http://,
+     bloqueados pelo Maven >= 3.8.1. Em vez de desativar o bloqueio, redireciona tudo
+     para o Maven Central via HTTPS. Limitacao: artefatos so existentes em repositorios
+     extintos (snapshots antigos do Apache, JBoss etc.) continuam indisponiveis.
+     Nao altera ~/.m2/settings.xml. -->
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0">
+  <mirrors>
+    <mirror>
+      <id>central-https</id>
+      <mirrorOf>*</mirrorOf>
+      <name>Maven Central (HTTPS)</name>
+      <url>https://repo.maven.apache.org/maven2</url>
+    </mirror>
+  </mirrors>
+</settings>

@@ -1,2 +1,89 @@
 # bugsjar-resultados
-Resultados de execucoes Maven/Jaguar em lote do Bugs.jar (nuvem)
+
+Resultados completos das execuções de **Maven**, **Jaguar 1** e **Jaguar 2** sobre o benchmark
+[Bugs.jar](https://github.com/bugs-dot-jar/bugs-dot-jar) (1158 bugs de 8 projetos), as ferramentas usadas e os
+lotes/prompts para continuar as execuções numa sessão de nuvem do Claude.
+
+- Para o Claude: comece pelo [CLAUDE.md](CLAUDE.md) e pelo [INSTRUCOES_CLAUDE.md](INSTRUCOES_CLAUDE.md).
+- Para disparar um lote pelo celular: crie uma sessão de nuvem neste repositório e cole um prompt de [prompts/](prompts/).
+
+## Estado (2026-11-15)
+
+Estado por bug e por ferramenta: [dados/estado_bugs.csv](dados/estado_bugs.csv)
+(gerado por `ferramentas/consolidacao/estado_bugs.py`).
+
+Maven, rodada `maven_lotes` (a mais recente, ver [resultados/maven_lotes/RESUMO.md](resultados/maven_lotes/RESUMO.md)):
+
+| projeto | bugs | testados antes | rodados | ok | falha_build | timeout | pendentes |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| accumulo | 98 | 36 | 1 | 1 | 0 | 0 | 61 |
+| camel | 147 | 0 | 77 | 51 | 26 | 0 | 70 |
+| commons-math | 147 | 58 | 1 | 1 | 0 | 0 | 88 |
+| flink | 70 | 5 | 1 | 1 | 0 | 0 | 64 |
+| jackrabbit-oak | 278 | 3 | 125 | 76 | 47 | 2 | 150 |
+| logging-log4j2 | 81 | 5 | 16 | 14 | 0 | 2 | 60 |
+| maven | 48 | 6 | 3 | 3 | 0 | 0 | 39 |
+| wicket | 289 | 2 | 69 | 5 | 61 | 0 | 218 |
+| **total** | **1158** | **115** | **293** | **152** | **134** | **4** | **750** |
+
+Jaguar 1 e Jaguar 2 (catálogo de 2026-11-11, ver [resultados/matrizes_consolidadas/CATALOGO.md](resultados/matrizes_consolidadas/CATALOGO.md)):
+
+| projeto | jaguar1 ok | jaguar2 ok |
+|---|--:|--:|
+| accumulo | 3 | 7 |
+| camel | 1 | 3 |
+| commons-math | 58 | 12 |
+| flink | 4 | 6 |
+| jackrabbit-oak | 2 | 9 |
+| logging-log4j2 | 2 | 0 |
+| maven | 4 | 12 |
+| wicket | 3 | 4 |
+
+Nuvem: [piloto de 6 bugs](resultados/nuvem/piloto/RESULTADO.md) (1,5 a 5 vezes mais rápido que o PC em 5 dos 6).
+Próximo: [lote1](lotes/lote1.txt), 191 bugs, prompt em [prompts/lote1.md](prompts/lote1.md).
+
+## Organização
+
+```
+CLAUDE.md, INSTRUCOES_CLAUDE.md   guia para sessões do Claude
+prompts/                          prompts prontos (lote1.md) e histórico (piloto, versões antigas)
+lotes/                            listas de bugs para rodar (projeto bug modulos)
+dados/                            índices: estado_bugs.csv, catalogo_bugs.jsonl, indice.csv
+ferramentas/
+  nuvem/                          scripts Linux: rodar_lote.sh, rodar_bug.sh, resumo_*.py, surefire_tsv.py
+  maven_lotes/                    mvnlote.py + painel.py (rodador em lotes do PC, Windows)
+  pipeline_powershell/            run_bug*.ps1, run_batch.ps1 (Maven + Jaguar 1, primeira fase)
+  consolidacao/                   consolidar*.py, catalogo.py, estado_bugs.py
+  jaguar1/                        jars do Jaguar 1 e agente JaCoCo
+  rascunhos/                      Run-JaguarBatch.ps1, run_all.ps1 (rascunhos antigos, não usar)
+resultados/
+  maven_lotes/                    rodada Maven em lotes (nov/2026): out/<projeto>/<bug>/{result.json,maven.log.gz,tests.tsv.gz}
+  maven_puro/                     rodada Maven "puro" (11/11/2026): <projeto>/<bug>/{summary.txt,maven.log,checkout.log}
+  pipeline_powershell/            pipeline PowerShell (out/2026): <projeto>/<bug>/{summary.json,maven.log,jaguar*.xml,control-flow.xml,...}
+  jflp_studio/                    JFLP Studio: runs/<projeto>/<bug>/<data>-<ferramenta>/ e a base jflp.db
+  matrizes_consolidadas/          consolidação das melhores saídas por bug e ferramenta (maven/jaguar1/jaguar2)
+  nuvem/                          execuções nas sessões de nuvem: piloto/, lote1/, ...
+```
+
+## Convenções dos dados
+
+- **Arquivos `.gz`**: todo arquivo de saída com 1 MB ou mais foi comprimido com gzip ao ser copiado
+  (ex.: `control-flow.xml.gz`, `jacoco.exec.gz`). O conteúdo é o original, byte a byte: `gunzip -k arquivo.gz`.
+  Nada foi resumido ou truncado. Total: 4,2 GB de saídas originais, 0,68 GB aqui (34 966 arquivos).
+- **Fora do repositório** (de propósito): `checkout.zip` do JFLP (cópia do código-fonte do bug, reconstruível pela
+  branch do Bugs.jar), JDKs, Mavens, venvs e caches, worktrees de trabalho e o `config.toml` do JFLP (tem um token).
+- Caminhos `E:\...` e `C:\...` dentro dos logs e JSONs são do PC original.
+- Separador dos CSVs: `;`, UTF-8.
+- No Windows, clone com `git -c core.longpaths=true clone ...` (alguns caminhos do Camel passam de 260 caracteres).
+
+## Fontes originais (PC)
+
+| pasta aqui | origem no PC |
+|---|---|
+| `resultados/maven_lotes` | `E:\Documentos\GitHub\bugs-dot-jar\maven_lotes` |
+| `resultados/maven_puro` | `E:\bugsjar-maven-puro` |
+| `resultados/pipeline_powershell` | `E:\Documentos\GitHub\bugs-dot-jar\relatorios_cobertura` |
+| `resultados/jflp_studio` | `E:\JFLP\home\runs\bugsjar` e `E:\JFLP\home\jflp.db` |
+| `resultados/matrizes_consolidadas` | `E:\Documentos\GitHub\bugs-dot-jar\matrizes_consolidadas` |
+
+Ferramenta JFLP Studio: repositório [alexzjss/jflp](https://github.com/alexzjss/jflp).
