@@ -1,0 +1,51 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-3256_44061882",
+ "modulos": "flink-runtime",
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 403,
+ "segundos_maven": 400,
+ "testes": 3296,
+ "passaram": 3279,
+ "falhas": 5,
+ "erros": 11,
+ "pulados": 1,
+ "tests_run_final": [
+  943,
+  5,
+  11,
+  1
+ ],
+ "ref_tests_run_final": [
+  943,
+  1,
+  0,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.executiongraph.ExecutionGraphRestartTest.testConstraintsAfterRestart",
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderElection",
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testEphemeralZooKeeperNodes",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testExceptionForwarding",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testMultipleLeaders",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperLeaderElectionRetrieval",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelectionWithReplacement",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testConnectingAddressRetrievalWithDelayedLeaderElection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testTimeoutOfFindConnectingAddress",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testDataSinkTask",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testSortingDataSinkTask",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testUnionDataSinkTask",
+  "org.apache.flink.runtime.operators.DataSourceTaskTest.testDataSourceTask",
+  "org.apache.flink.runtime.util.ZooKeeperUtilTest.testZooKeeperEnsembleConnectStringConfiguration"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
