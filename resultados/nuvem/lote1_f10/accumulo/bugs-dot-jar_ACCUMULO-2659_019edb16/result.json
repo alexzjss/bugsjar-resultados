@@ -1,0 +1,55 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-2659_019edb16",
+ "modulos": "core",
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 279,
+ "segundos_maven": 277,
+ "testes": 673,
+ "passaram": 662,
+ "falhas": 1,
+ "erros": 8,
+ "pulados": 2,
+ "tests_run_final": [
+  629,
+  1,
+  8,
+  1
+ ],
+ "ref_tests_run_final": [
+  629,
+  0,
+  8,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.testEmptyWrite",
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.testRealWrite",
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.writeBadVisibility",
+  "org.apache.accumulo.core.client.mapred.AccumuloInputFormatTest.testMap",
+  "org.apache.accumulo.core.client.mapred.AccumuloMultiTableInputFormatTest.testMap",
+  "org.apache.accumulo.core.client.mapred.AccumuloOutputFormatTest.testMR",
+  "org.apache.accumulo.core.client.mapred.AccumuloRowInputFormatTest.test",
+  "org.apache.accumulo.core.client.mapred.TokenFileTest.testMR",
+  "org.apache.accumulo.core.util.format.ShardedTableDistributionFormatterTest.testAggregate"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.testRealWrite",
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.writeBadVisibility"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.testEmptyWrite",
+  "org.apache.accumulo.core.client.mapred.AccumuloInputFormatTest.testMap",
+  "org.apache.accumulo.core.client.mapred.AccumuloMultiTableInputFormatTest.testMap",
+  "org.apache.accumulo.core.client.mapred.AccumuloOutputFormatTest.testMR",
+  "org.apache.accumulo.core.client.mapred.AccumuloRowInputFormatTest.test",
+  "org.apache.accumulo.core.client.mapred.TokenFileTest.testMR",
+  "org.apache.accumulo.core.util.format.ShardedTableDistributionFormatterTest.testAggregate"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
