@@ -1394,3 +1394,56 @@ Running org.apache.flink.runtime.io.network.NetworkEnvironmentTest
 Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 sec - in org.apache.flink.runtime.io.network.NetworkEnvironmentTest
 Running org.apache.flink.runtime.io.disk.SpillingBufferTest
 Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.309 sec - in org.apache.flink.runtime.io.disk.SpillingBufferTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.373 sec - in org.apache.flink.runtime.taskmanager.TaskManagerTest
+Running org.apache.flink.runtime.taskmanager.TaskExecutionStateTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.flink.runtime.taskmanager.TaskExecutionStateTest
+Running org.apache.flink.runtime.taskmanager.TaskCancelTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.327 sec - in org.apache.flink.runtime.taskmanager.TaskCancelTest
+Running org.apache.flink.runtime.taskmanager.TaskInputSplitProviderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.runtime.taskmanager.TaskInputSplitProviderTest
+Running org.apache.flink.runtime.memory.MemoryManagerLazyAllocationTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.098 sec - in org.apache.flink.runtime.memory.MemoryManagerLazyAllocationTest
+Running org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 1.2 sec <<< FAILURE! - in org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest
+testRegisterAndDownload(org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest)  Time elapsed: 0.103 sec  <<< FAILURE!
+java.lang.AssertionError: This should fail with an IOException
+	at org.junit.Assert.fail(Assert.java:88)
+	at org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest.testRegisterAndDownload(BlobLibraryCacheManagerTest.java:205)
+
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 37.66 sec - in org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest
+Running org.apache.flink.runtime.deployment.TaskDeploymentDescriptorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.flink.runtime.deployment.TaskDeploymentDescriptorTest
+Running org.apache.flink.runtime.io.network.DataExchangeModeTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.runtime.io.network.DataExchangeModeTest
+Running org.apache.flink.runtime.io.network.api.serialization.EventSerializerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.runtime.io.network.api.serialization.EventSerializerTest
+Running org.apache.flink.runtime.io.network.partition.ProducerFailedExceptionTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.flink.runtime.io.network.partition.ProducerFailedExceptionTest
+Running org.apache.flink.runtime.io.network.partition.SpilledSubpartitionViewAsyncIOTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.086 sec - in org.apache.flink.runtime.io.network.partition.SpilledSubpartitionViewAsyncIOTest
+Running org.apache.flink.runtime.io.network.partition.consumer.InputChannelTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.flink.runtime.io.network.partition.consumer.InputChannelTest
+Running org.apache.flink.runtime.io.network.partition.consumer.RemoteInputChannelTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.108 sec - in org.apache.flink.runtime.io.network.partition.consumer.RemoteInputChannelTest
+Running org.apache.flink.runtime.io.network.partition.SpilledSubpartitionViewTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 sec - in org.apache.flink.runtime.io.network.partition.SpilledSubpartitionViewTest
+Running org.apache.flink.runtime.io.network.partition.SpilledSubpartitionViewSyncIOTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 sec - in org.apache.flink.runtime.io.network.partition.SpilledSubpartitionViewSyncIOTest
+Running org.apache.flink.runtime.io.network.partition.SpillableSubpartitionTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec - in org.apache.flink.runtime.io.network.partition.SpillableSubpartitionTest
+Running org.apache.flink.runtime.io.network.partition.PartialConsumePipelinedResultTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.644 sec - in org.apache.flink.runtime.io.network.partition.PartialConsumePipelinedResultTest
+Running org.apache.flink.runtime.io.network.buffer.BufferPoolFactoryTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.flink.runtime.io.network.buffer.BufferPoolFactoryTest
+Running org.apache.flink.runtime.io.network.buffer.NetworkBufferPoolTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.flink.runtime.io.network.buffer.NetworkBufferPoolTest
+Running org.apache.flink.runtime.io.disk.iomanager.AsynchronousBufferFileWriterTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.302 sec - in org.apache.flink.runtime.io.disk.iomanager.AsynchronousBufferFileWriterTest
+Running org.apache.flink.runtime.taskmanager.TaskManagerProcessReapingTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.099 sec - in org.apache.flink.runtime.taskmanager.TaskManagerProcessReapingTest
+Running org.apache.flink.runtime.taskmanager.TaskAsyncCallTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 sec - in org.apache.flink.runtime.taskmanager.TaskAsyncCallTest
+Running org.apache.flink.runtime.taskmanager.TaskManagerConfigurationTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.flink.runtime.taskmanager.TaskManagerConfigurationTest
+Running org.apache.flink.runtime.memory.MemorySegmentSimpleTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.244 sec - in org.apache.flink.runtime.memory.MemorySegmentSimpleTest
