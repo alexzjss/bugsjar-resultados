@@ -31,7 +31,7 @@ else
   export MAVEN_OPTS="${MAVEN_OPTS:--Xmx2g}"
   t0=$(date +%s)
   timeout "$TIMEOUT_S" mvn -B -V -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true \
-    -Drat.skip=true -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true \
+    -Drat.skip=true -Drat.ignoreErrors=true -Drat.numUnapprovedLicenses=100000 -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true \
     -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true \
     "${ESC[@]}" test > "$OUT/maven.log" 2>&1
   rc=$?
