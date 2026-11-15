@@ -1,0 +1,954 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Apache Log4j 2                                                     [pom]
+[INFO] Apache Log4j API                                                   [jar]
+[INFO] Apache Log4J Core                                                  [jar]
+[INFO] Apache Log4j 1.x Compatibility API                                 [jar]
+[INFO] Apache Log4j SLF4J Binding                                         [jar]
+[INFO] Apache Log4j Commons Logging Bridge                                [jar]
+[INFO] Apache Log4j Flume NG Bridge                                       [jar]
+[INFO] Log4j Web Adapters                                                 [jar]
+[INFO] 
+[INFO] -------------------< org.apache.logging.log4j:log4j >-------------------
+[INFO] Building Apache Log4j 2 2.0-beta3-SNAPSHOT                         [1/8]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j ---
+[WARNING] Ignoring project type pom - supportedProjectTypes = [jar, bundle]
+[INFO] 
+[INFO] -----------------< org.apache.logging.log4j:log4j-api >-----------------
+[INFO] Building Apache Log4j API 2.0-beta3-SNAPSHOT                       [2/8]
+[INFO]   from api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-api ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-api ---
+[INFO] Compiling 40 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-api ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-api ---
+[INFO] Compiling 15 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.7.2:test (default-test) @ log4j-api ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.AbstractLoggerTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 sec
+Running org.apache.logging.log4j.EventLoggerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.148 sec
+Running org.apache.logging.log4j.LevelTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.057 sec
+Running org.apache.logging.log4j.LoggerTest
+Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.173 sec
+Running org.apache.logging.log4j.message.MapMessageTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 sec
+Running org.apache.logging.log4j.message.ObjectMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.057 sec
+Running org.apache.logging.log4j.message.ParameterizedMessageTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.057 sec
+Running org.apache.logging.log4j.message.StringFormattedMessageTest
+Timer Parameterized stopped. Elapsed time: 0.005931300 seconds Average per iteration: 0.000011862 seconds
+Timer StringFormat stopped. Elapsed time: 0.036020100 seconds Average per iteration: 0.000072040 seconds
+Parameterized is 6,07 times faster than StringFormat.
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.108 sec
+Running org.apache.logging.log4j.message.StructuredDataMessageTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.384 sec
+Running org.apache.logging.log4j.message.ThreadDumpMessageTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.28 sec
+Running org.apache.logging.log4j.NoopThreadContextTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.063 sec
+
+Results :
+
+Tests run: 45, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] ----------------< org.apache.logging.log4j:log4j-core >-----------------
+[INFO] Building Apache Log4J Core 2.0-beta3-SNAPSHOT                      [3/8]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-core ---
+[INFO] Compiling 214 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-core ---
+[INFO] 
+[INFO] >>> exec:1.2.1:java (default) > validate @ log4j-core >>>
+[INFO] 
+[INFO] <<< exec:1.2.1:java (default) < validate @ log4j-core <<<
+[INFO] 
+[INFO] 
+[INFO] --- exec:1.2.1:java (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 39 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-core ---
+[INFO] Compiling 92 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\test-classes
+[WARNING] \Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\src\test\java\org\apache\logging\log4j\ReflectionComparison.java:[25,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] \Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\src\test\java\org\apache\logging\log4j\ReflectionComparison.java:[83,12] Reflection is internal proprietary API and may be removed in a future release
+[INFO] 
+[INFO] --- surefire:2.7.2:test (default-test) @ log4j-core ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.core.appender.AsynchAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.155 sec
+Running org.apache.logging.log4j.core.appender.FailoverAppenderTest
+2026-10-29 00:19:34,292 ERROR An exception occurred processing Appender Fail org.apache.logging.log4j.LoggingException: Always fail
+	at org.apache.logging.log4j.test.appender.AlwaysFailAppender.append(AlwaysFailAppender.java:37)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:99)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:334)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:315)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:987)
+	at org.apache.logging.log4j.core.appender.FailoverAppenderTest.testFailover(FailoverAppenderTest.java:70)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4TestSet.execute(JUnit4TestSet.java:35)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:115)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:97)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.booter.ProviderFactory$ClassLoaderProxy.invoke(ProviderFactory.java:103)
+	at com.sun.proxy.$Proxy0.invoke(Unknown Source)
+	at org.apache.maven.surefire.booter.SurefireStarter.invokeProvider(SurefireStarter.java:150)
+	at org.apache.maven.surefire.booter.SurefireStarter.runSuitesInProcess(SurefireStarter.java:74)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:69)
+
+2026-10-29 00:19:34,295 ERROR An exception occurred processing Appender Fail org.apache.logging.log4j.LoggingException: Always fail
+	at org.apache.logging.log4j.test.appender.AlwaysFailAppender.append(AlwaysFailAppender.java:37)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:99)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:334)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:315)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:987)
+	at org.apache.logging.log4j.core.appender.FailoverAppenderTest.testFailover(FailoverAppenderTest.java:75)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4TestSet.execute(JUnit4TestSet.java:35)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:115)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:97)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.booter.ProviderFactory$ClassLoaderProxy.invoke(ProviderFactory.java:103)
+	at com.sun.proxy.$Proxy0.invoke(Unknown Source)
+	at org.apache.maven.surefire.booter.SurefireStarter.invokeProvider(SurefireStarter.java:150)
+	at org.apache.maven.surefire.booter.SurefireStarter.runSuitesInProcess(SurefireStarter.java:74)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:69)
+
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.299 sec
+Running org.apache.logging.log4j.core.appender.FileAppenderTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.098 sec
+Running org.apache.logging.log4j.core.appender.OutputStreamAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.245 sec
+Running org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.5 sec
+Running org.apache.logging.log4j.core.appender.rolling.OnStartupTriggeringPolicyTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.24 sec
+Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderSizeTest
+2026-10-29 00:19:42,513 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:42,535 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:42,544 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:43,151 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:43,153 WARN No Loggers were configured, using default
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.802 sec
+Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeAndSizeTest
+2026-10-29 00:19:43,988 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:44,010 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:44,019 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:54,308 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:54,310 WARN No Loggers were configured, using default
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.773 sec
+Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeTest
+2026-10-29 00:19:55,477 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:55,498 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:19:55,508 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:05,939 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:05,941 WARN No Loggers were configured, using default
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.159 sec
+Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderUncompressedTest
+2026-10-29 00:20:06,782 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:06,805 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:06,816 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:06,947 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:06,948 WARN No Loggers were configured, using default
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.615 sec
+Running org.apache.logging.log4j.core.appender.routing.JSONRoutingAppender2Test
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.638 sec
+Running org.apache.logging.log4j.core.appender.routing.JSONRoutingAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.646 sec
+Running org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest
+2026-10-29 00:20:10,526 DEBUG Generated plugins in 0.005473800 seconds
+2026-10-29 00:20:10,535 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/rolling1/rollingtest-${sd:type}.log")
+2026-10-29 00:20:10,537 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/rolling1/rollingtest-${sd:type}.log})
+2026-10-29 00:20:10,538 DEBUG Generated plugins in 0.001055700 seconds
+2026-10-29 00:20:10,542 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="debug", onMatch="null", onMismatch="null")
+2026-10-29 00:20:10,544 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%m%n", Configuration(RoutingTest), null, charset="null")
+2026-10-29 00:20:10,545 DEBUG Generated plugins in 0.001100500 seconds
+2026-10-29 00:20:10,546 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%m%n), null, target="null", name="STDOUT", suppressExceptions="null")
+2026-10-29 00:20:10,546 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:10,547 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="debug", onMatch="null", onMismatch="null")
+2026-10-29 00:20:10,548 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", null, ThresholdFilter(DEBUG))
+2026-10-29 00:20:10,550 DEBUG Calling createRoute on class org.apache.logging.log4j.core.appender.routing.Route for element Route with params(ref="null", key="null", Node=Route)
+2026-10-29 00:20:10,550 DEBUG Calling createRoute on class org.apache.logging.log4j.core.appender.routing.Route for element Route with params(ref="STDOUT", key="Audit", Node=Route)
+2026-10-29 00:20:10,550 DEBUG Calling createRoute on class org.apache.logging.log4j.core.appender.routing.Route for element Route with params(ref="List", key="Service", Node=Route)
+2026-10-29 00:20:10,551 DEBUG Calling createRoutes on class org.apache.logging.log4j.core.appender.routing.Routes for element Routes with params(pattern="${sd:type}", routes={Route(type=dynamic default), Route(type=static Reference=STDOUT key='Audit'), Route(type=static Reference=List key='Service')})
+2026-10-29 00:20:10,551 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.routing.RoutingAppender for element Routing with params(name="Routing", suppressExceptions="null", Routes({Route(type=dynamic default),Route(type=static Reference=STDOUT key='Audit'),Route(type=static Reference=List key='Service')}), Configuration(RoutingTest), null, null)
+2026-10-29 00:20:10,552 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={STDOUT, List, Routing})
+2026-10-29 00:20:10,552 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="Routing", level="null", null)
+2026-10-29 00:20:10,553 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="info", name="EventLogger", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@f5f2bb7}, properties={}, Configuration(RoutingTest), null)
+2026-10-29 00:20:10,554 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="STDOUT", level="null", null)
+2026-10-29 00:20:10,554 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="error", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@3ecf72fd}, properties={}, Configuration(RoutingTest), null)
+2026-10-29 00:20:10,556 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={EventLogger, root})
+2026-10-29 00:20:10,557 DEBUG Reconfiguration completed
+2026-10-29 00:20:10,577 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(RoutingTest), null, charset="null")
+2026-10-29 00:20:10,579 DEBUG Calling createPolicy on class org.apache.logging.log4j.core.appender.rolling.SizeBasedTriggeringPolicy for element SizeBasedTriggeringPolicy with params(size="500")
+2026-10-29 00:20:10,581 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.RollingFileAppender for element RollingFile with params(fileName="target/rolling1/rollingtest-Unknown.log", filePattern="target/rolling1/test1-Unknown.%i.log.gz", append="null", name="Rolling-Unknown", bufferedIO="null", immediateFlush="null", SizeBasedTriggeringPolicy(SizeBasedTriggeringPolicy(size=500)), null, PatternLayout(%d %p %C{1.} [%t] %m%n), null, suppressExceptions="null", Configuration(RoutingTest))
+2026-10-29 00:20:10,686 DEBUG Starting RollingFileManager target/rolling1/rollingtest-Unknown.log
+2026-10-29 00:20:10,689 DEBUG Generated plugins in 0.001369800 seconds
+2026-10-29 00:20:10,695 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@3d4eac69
+2026-10-29 00:20:10,696 DEBUG Generated plugins in 0.000951600 seconds
+2026-10-29 00:20:10,716 DEBUG Generated plugins in 0.000967600 seconds
+2026-10-29 00:20:10,717 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:10,718 DEBUG Generated plugins in 0.000868600 seconds
+2026-10-29 00:20:10,719 WARN No Loggers were configured, using default
+2026-10-29 00:20:10,720 DEBUG Shutting down RollingFileManager target/rolling1/rollingtest-Unknown.log
+2026-10-29 00:20:10,720 DEBUG Reconfiguration completed
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.618 sec
+Running org.apache.logging.log4j.core.appender.SocketAppenderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.536 sec
+Running org.apache.logging.log4j.core.appender.SyslogAppenderTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.509 sec
+Running org.apache.logging.log4j.core.AppenderRefLevelTest
+2026-10-29 00:20:14,308 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:14,362 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:14,363 WARN No Loggers were configured, using default
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.488 sec
+Running org.apache.logging.log4j.core.BasicLoggingTest
+00:20:15.164 [main] ERROR org.apache.logging.log4j.core.BasicLoggingTest - Test message
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.422 sec
+Running org.apache.logging.log4j.core.CollectionLoggingTest
+00:20:16.126 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - {Big5=Big5, Big5-HKSCS=Big5-HKSCS, CESU-8=CESU-8, EUC-JP=EUC-JP, EUC-KR=EUC-KR, GB18030=GB18030, GB2312=GB2312, GBK=GBK, IBM-Thai=IBM-Thai, IBM00858=IBM00858, IBM01140=IBM01140, IBM01141=IBM01141, IBM01142=IBM01142, IBM01143=IBM01143, IBM01144=IBM01144, IBM01145=IBM01145, IBM01146=IBM01146, IBM01147=IBM01147, IBM01148=IBM01148, IBM01149=IBM01149, IBM037=IBM037, IBM1026=IBM1026, IBM1047=IBM1047, IBM273=IBM273, IBM277=IBM277, IBM278=IBM278, IBM280=IBM280, IBM284=IBM284, IBM285=IBM285, IBM290=IBM290, IBM297=IBM297, IBM420=IBM420, IBM424=IBM424, IBM437=IBM437, IBM500=IBM500, IBM775=IBM775, IBM850=IBM850, IBM852=IBM852, IBM855=IBM855, IBM857=IBM857, IBM860=IBM860, IBM861=IBM861, IBM862=IBM862, IBM863=IBM863, IBM864=IBM864, IBM865=IBM865, IBM866=IBM866, IBM868=IBM868, IBM869=IBM869, IBM870=IBM870, IBM871=IBM871, IBM918=IBM918, ISO-2022-CN=ISO-2022-CN, ISO-2022-JP=ISO-2022-JP, ISO-2022-JP-2=ISO-2022-JP-2, ISO-2022-KR=ISO-2022-KR, ISO-8859-1=ISO-8859-1, ISO-8859-13=ISO-8859-13, ISO-8859-15=ISO-8859-15, ISO-8859-2=ISO-8859-2, ISO-8859-3=ISO-8859-3, ISO-8859-4=ISO-8859-4, ISO-8859-5=ISO-8859-5, ISO-8859-6=ISO-8859-6, ISO-8859-7=ISO-8859-7, ISO-8859-8=ISO-8859-8, ISO-8859-9=ISO-8859-9, JIS_X0201=JIS_X0201, JIS_X0212-1990=JIS_X0212-1990, KOI8-R=KOI8-R, KOI8-U=KOI8-U, Shift_JIS=Shift_JIS, TIS-620=TIS-620, US-ASCII=US-ASCII, UTF-16=UTF-16, UTF-16BE=UTF-16BE, UTF-16LE=UTF-16LE, UTF-32=UTF-32, UTF-32BE=UTF-32BE, UTF-32LE=UTF-32LE, UTF-8=UTF-8, windows-1250=windows-1250, windows-1251=windows-1251, windows-1252=windows-1252, windows-1253=windows-1253, windows-1254=windows-1254, windows-1255=windows-1255, windows-1256=windows-1256, windows-1257=windows-1257, windows-1258=windows-1258, windows-31j=windows-31j, x-Big5-HKSCS-2001=x-Big5-HKSCS-2001, x-Big5-Solaris=x-Big5-Solaris, x-euc-jp-linux=x-euc-jp-linux, x-EUC-TW=x-EUC-TW, x-eucJP-Open=x-eucJP-Open, x-IBM1006=x-IBM1006, x-IBM1025=x-IBM1025, x-IBM1046=x-IBM1046, x-IBM1097=x-IBM1097, x-IBM1098=x-IBM1098, x-IBM1112=x-IBM1112, x-IBM1122=x-IBM1122, x-IBM1123=x-IBM1123, x-IBM1124=x-IBM1124, x-IBM1166=x-IBM1166, x-IBM1364=x-IBM1364, x-IBM1381=x-IBM1381, x-IBM1383=x-IBM1383, x-IBM300=x-IBM300, x-IBM33722=x-IBM33722, x-IBM737=x-IBM737, x-IBM833=x-IBM833, x-IBM834=x-IBM834, x-IBM856=x-IBM856, x-IBM874=x-IBM874, x-IBM875=x-IBM875, x-IBM921=x-IBM921, x-IBM922=x-IBM922, x-IBM930=x-IBM930, x-IBM933=x-IBM933, x-IBM935=x-IBM935, x-IBM937=x-IBM937, x-IBM939=x-IBM939, x-IBM942=x-IBM942, x-IBM942C=x-IBM942C, x-IBM943=x-IBM943, x-IBM943C=x-IBM943C, x-IBM948=x-IBM948, x-IBM949=x-IBM949, x-IBM949C=x-IBM949C, x-IBM950=x-IBM950, x-IBM964=x-IBM964, x-IBM970=x-IBM970, x-ISCII91=x-ISCII91, x-ISO-2022-CN-CNS=x-ISO-2022-CN-CNS, x-ISO-2022-CN-GB=x-ISO-2022-CN-GB, x-iso-8859-11=x-iso-8859-11, x-JIS0208=x-JIS0208, x-JISAutoDetect=x-JISAutoDetect, x-Johab=x-Johab, x-MacArabic=x-MacArabic, x-MacCentralEurope=x-MacCentralEurope, x-MacCroatian=x-MacCroatian, x-MacCyrillic=x-MacCyrillic, x-MacDingbat=x-MacDingbat, x-MacGreek=x-MacGreek, x-MacHebrew=x-MacHebrew, x-MacIceland=x-MacIceland, x-MacRoman=x-MacRoman, x-MacRomania=x-MacRomania, x-MacSymbol=x-MacSymbol, x-MacThai=x-MacThai, x-MacTurkish=x-MacTurkish, x-MacUkraine=x-MacUkraine, x-MS932_0213=x-MS932_0213, x-MS950-HKSCS=x-MS950-HKSCS, x-MS950-HKSCS-XP=x-MS950-HKSCS-XP, x-mswin-936=x-mswin-936, x-PCK=x-PCK, x-SJIS_0213=x-SJIS_0213, x-UTF-16LE-BOM=x-UTF-16LE-BOM, X-UTF-32BE-BOM=X-UTF-32BE-BOM, X-UTF-32LE-BOM=X-UTF-32LE-BOM, x-windows-50220=x-windows-50220, x-windows-50221=x-windows-50221, x-windows-874=x-windows-874, x-windows-949=x-windows-949, x-windows-950=x-windows-950, x-windows-iso2022jp=x-windows-iso2022jp}
+00:20:16.134 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - {java.runtime.name=OpenJDK Runtime Environment, sun.boot.library.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin, java.vm.version=25.504-b01, java.vm.vendor=Temurin, java.vendor.url=https://adoptium.net/, path.separator=;, java.vm.name=OpenJDK 64-Bit Server VM, file.encoding.pkg=sun.io, user.country=BR, user.script=, sun.java.launcher=SUN_STANDARD, sun.os.patch.level=, java.vm.specification.name=Java Virtual Machine Specification, user.dir=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core, checkstyle.skip=true, java.runtime.version=1.8.0_504-b01, basedir=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core, java.awt.graphicsenv=sun.awt.Win32GraphicsEnvironment, java.endorsed.dirs=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed, os.arch=amd64, java.io.tmpdir=C:\Users\lex\AppData\Local\Temp\, line.separator=
+, java.vm.specification.vendor=Oracle Corporation, user.variant=, os.name=Windows 11, sun.jnu.encoding=Cp1252, java.library.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI\;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;E:\Apps\IBM Bob\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\Program Files\GitHub CLI;;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\;., surefire.test.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\test-classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\classes;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-core-asl\1.9.2\jackson-core-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-mapper-asl\1.9.2\jackson-mapper-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\fusesource\jansi\jansi\1.9\jansi-1.9.jar;C:\Users\lex\.m2\repository\oro\oro\2.0.8\oro-2.0.8.jar;C:\Users\lex\.m2\repository\log4j\log4j\1.2.16\log4j-1.2.16.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-api\1.7.1\slf4j-api-1.7.1.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-ext\1.7.1\slf4j-ext-1.7.1.jar;C:\Users\lex\.m2\repository\ch\qos\cal10n\cal10n-api\0.7.4\cal10n-api-0.7.4.jar;C:\Users\lex\.m2\repository\junit\junit\4.7\junit-4.7.jar;C:\Users\lex\.m2\repository\org\mockejb\mockejb\0.6-beta2\mockejb-0.6-beta2.jar;C:\Users\lex\.m2\repository\cglib\cglib-full\2.0.2\cglib-full-2.0.2.jar;C:\Users\lex\.m2\repository\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-core\1.0.7\logback-core-1.0.7.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-classic\1.0.7\logback-classic-1.0.7.jar;C:\Users\lex\.m2\repository\org\apache\geronimo\specs\geronimo-jms_1.1_spec\1.0\geronimo-jms_1.1_spec-1.0.jar;, java.specification.name=Java Platform API Specification, java.class.version=52.0, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, maven.test.failure.ignore=true, os.version=10.0, user.home=C:\Users\lex, user.timezone=America/Sao_Paulo, java.awt.printerjob=sun.awt.windows.WPrinterJob, file.encoding=Cp1252, java.specification.version=1.8, jacoco.skip=true, java.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefirebooter7627597891392216087.jar, user.name=lex, java.vm.specification.version=1.8, sun.java.command=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefirebooter7627597891392216087.jar E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefire2071231478066411291tmp E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefire6952752159261907020tmp, java.home=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre, sun.arch.data.model=64, user.language=pt, java.specification.vendor=Oracle Corporation, awt.toolkit=sun.awt.windows.WToolkit, java.vm.info=mixed mode, java.version=1.8.0_504, java.ext.dirs=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext, sun.boot.class.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes, rat.skip=true, java.vendor=Temurin, java.specification.maintenance.version=6, localRepository=C:\Users\lex\.m2\repository, file.separator=\, java.vendor.url.bug=https://github.com/adoptium/adoptium-support/issues, sun.io.unicode.encoding=UnicodeLittle, sun.cpu.endian=little, argLine=, sun.desktop=windows, sun.cpu.isalist=amd64}
+00:20:16.533 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - java.net.NetworkInterface$2@3ac42916
+00:20:16.534 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - {java.runtime.name=OpenJDK Runtime Environment, sun.boot.library.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin, java.vm.version=25.504-b01, java.vm.vendor=Temurin, java.vendor.url=https://adoptium.net/, path.separator=;, java.vm.name=OpenJDK 64-Bit Server VM, file.encoding.pkg=sun.io, user.country=BR, user.script=, sun.java.launcher=SUN_STANDARD, sun.os.patch.level=, java.vm.specification.name=Java Virtual Machine Specification, user.dir=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core, checkstyle.skip=true, java.runtime.version=1.8.0_504-b01, basedir=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core, java.awt.graphicsenv=sun.awt.Win32GraphicsEnvironment, java.endorsed.dirs=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed, os.arch=amd64, java.io.tmpdir=C:\Users\lex\AppData\Local\Temp\, line.separator=
+, java.vm.specification.vendor=Oracle Corporation, user.variant=, os.name=Windows 11, sun.jnu.encoding=Cp1252, java.library.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI\;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;E:\Apps\IBM Bob\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\Program Files\GitHub CLI;;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\;., surefire.test.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\test-classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\classes;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-core-asl\1.9.2\jackson-core-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-mapper-asl\1.9.2\jackson-mapper-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\fusesource\jansi\jansi\1.9\jansi-1.9.jar;C:\Users\lex\.m2\repository\oro\oro\2.0.8\oro-2.0.8.jar;C:\Users\lex\.m2\repository\log4j\log4j\1.2.16\log4j-1.2.16.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-api\1.7.1\slf4j-api-1.7.1.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-ext\1.7.1\slf4j-ext-1.7.1.jar;C:\Users\lex\.m2\repository\ch\qos\cal10n\cal10n-api\0.7.4\cal10n-api-0.7.4.jar;C:\Users\lex\.m2\repository\junit\junit\4.7\junit-4.7.jar;C:\Users\lex\.m2\repository\org\mockejb\mockejb\0.6-beta2\mockejb-0.6-beta2.jar;C:\Users\lex\.m2\repository\cglib\cglib-full\2.0.2\cglib-full-2.0.2.jar;C:\Users\lex\.m2\repository\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-core\1.0.7\logback-core-1.0.7.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-classic\1.0.7\logback-classic-1.0.7.jar;C:\Users\lex\.m2\repository\org\apache\geronimo\specs\geronimo-jms_1.1_spec\1.0\geronimo-jms_1.1_spec-1.0.jar;, java.specification.name=Java Platform API Specification, java.class.version=52.0, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, maven.test.failure.ignore=true, os.version=10.0, user.home=C:\Users\lex, user.timezone=America/Sao_Paulo, java.awt.printerjob=sun.awt.windows.WPrinterJob, file.encoding=Cp1252, java.specification.version=1.8, jacoco.skip=true, java.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefirebooter7627597891392216087.jar, user.name=lex, java.vm.specification.version=1.8, sun.java.command=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefirebooter7627597891392216087.jar E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefire2071231478066411291tmp E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefire6952752159261907020tmp, java.home=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre, sun.arch.data.model=64, user.language=pt, java.specification.vendor=Oracle Corporation, awt.toolkit=sun.awt.windows.WToolkit, java.vm.info=mixed mode, java.version=1.8.0_504, java.ext.dirs=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext, sun.boot.class.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes, rat.skip=true, java.vendor=Temurin, java.specification.maintenance.version=6, localRepository=C:\Users\lex\.m2\repository, file.separator=\, java.vendor.url.bug=https://github.com/adoptium/adoptium-support/issues, sun.io.unicode.encoding=UnicodeLittle, sun.cpu.endian=little, argLine=, sun.desktop=windows, sun.cpu.isalist=amd64}
+00:20:16.536 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - MyKey1="MyValue1" MyKey2="MyValue2"
+00:20:16.536 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - {MyKey2=MyValue2, MyKey1=MyValue1}
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.887 sec
+Running org.apache.logging.log4j.core.config.FileOutputTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.48 sec
+Running org.apache.logging.log4j.core.config.TestConfigurator
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.095 sec
+Running org.apache.logging.log4j.core.config.XMLConfigurationPropsTest
+2026-10-29 00:20:20,348 DEBUG Generated plugins in 0.000232800 seconds
+2026-10-29 00:20:20,359 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="[%-5level] %msg%n", Configuration(DSI), null, charset="null")
+2026-10-29 00:20:20,359 DEBUG Generated plugins in 0.000175200 seconds
+2026-10-29 00:20:20,361 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout([%-5level] %msg%n), null, target="SYSTEM_OUT", name="Console", suppressExceptions="null")
+2026-10-29 00:20:20,361 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:20,362 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={Console})
+2026-10-29 00:20:20,362 DEBUG Generated plugins in 0.000207100 seconds
+2026-10-29 00:20:20,363 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="Console", level="null", null)
+2026-10-29 00:20:20,364 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="${sys:log.level}", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@1c53fd30}, properties={}, Configuration(DSI), null)
+2026-10-29 00:20:20,365 ERROR Invalid Log level specified: ${sys:log.level}. Defaulting to Error
+2026-10-29 00:20:20,366 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={root})
+2026-10-29 00:20:20,367 DEBUG Reconfiguration completed
+2026-10-29 00:20:20,367 DEBUG Reconfiguration started for context Default
+2026-10-29 00:20:20,367 DEBUG Generated plugins in 0.000229000 seconds
+2026-10-29 00:20:20,370 DEBUG Generated plugins in 0.000142900 seconds
+2026-10-29 00:20:20,371 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="[%-5level] %msg%n", Configuration(DSI), null, charset="null")
+2026-10-29 00:20:20,371 DEBUG Generated plugins in 0.000140200 seconds
+2026-10-29 00:20:20,372 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout([%-5level] %msg%n), null, target="SYSTEM_OUT", name="Console", suppressExceptions="null")
+2026-10-29 00:20:20,372 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:20,373 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={Console})
+2026-10-29 00:20:20,373 DEBUG Generated plugins in 0.000245800 seconds
+2026-10-29 00:20:20,374 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="Console", level="null", null)
+2026-10-29 00:20:20,374 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="${sys:log.level}", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@13b6d03}, properties={}, Configuration(DSI), null)
+2026-10-29 00:20:20,375 ERROR Invalid Log level specified: ${sys:log.level}. Defaulting to Error
+2026-10-29 00:20:20,376 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={root})
+2026-10-29 00:20:20,376 DEBUG Reconfiguration completed
+2026-10-29 00:20:20,380 DEBUG Reconfiguration started for context Default
+2026-10-29 00:20:20,381 DEBUG Generated plugins in 0.000220800 seconds
+2026-10-29 00:20:20,386 ERROR Invalid Log level specified: ${sys:log.level}. Defaulting to Error
+2026-10-29 00:20:20,390 DEBUG Generated plugins in 0.000132700 seconds
+2026-10-29 00:20:20,390 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="[%-5level] %msg%n", Configuration(DSI), null, charset="null")
+2026-10-29 00:20:20,390 DEBUG Generated plugins in 0.000136900 seconds
+2026-10-29 00:20:20,392 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout([%-5level] %msg%n), null, target="SYSTEM_OUT", name="Console", suppressExceptions="null")
+2026-10-29 00:20:20,392 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:20,392 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={Console})
+2026-10-29 00:20:20,393 DEBUG Generated plugins in 0.000129000 seconds
+2026-10-29 00:20:20,393 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="Console", level="null", null)
+2026-10-29 00:20:20,393 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="debug", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@21a06946}, properties={}, Configuration(DSI), null)
+2026-10-29 00:20:20,394 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={root})
+2026-10-29 00:20:20,394 DEBUG Reconfiguration completed
+2026-10-29 00:20:20,394 DEBUG Reconfiguration started for context Default
+2026-10-29 00:20:20,395 DEBUG Generated plugins in 0.000178700 seconds
+2026-10-29 00:20:20,436 DEBUG Generated plugins in 0.000179100 seconds
+2026-10-29 00:20:20,436 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:20,437 DEBUG Generated plugins in 0.000205100 seconds
+2026-10-29 00:20:20,437 WARN No Loggers were configured, using default
+2026-10-29 00:20:20,438 DEBUG Reconfiguration completed
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.531 sec
+Running org.apache.logging.log4j.core.config.XMLConfigurationTest
+2026-10-29 00:20:21,720 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:21,738 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:21,748 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:21,809 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:21,810 WARN No Loggers were configured, using default
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.932 sec
+Running org.apache.logging.log4j.core.config.XMLLoggerPropsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.488 sec
+Running org.apache.logging.log4j.core.filter.BurstFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.402 sec
+Running org.apache.logging.log4j.core.filter.DynamicThresholdFilterTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.519 sec
+Running org.apache.logging.log4j.core.filter.MapFilterTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.529 sec
+Running org.apache.logging.log4j.core.filter.MarkerFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.099 sec
+Running org.apache.logging.log4j.core.filter.RegexFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.093 sec
+Running org.apache.logging.log4j.core.filter.StructuredDataFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 sec
+Running org.apache.logging.log4j.core.filter.ThreadContextMapFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.085 sec
+Running org.apache.logging.log4j.core.filter.ThresholdFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.089 sec
+Running org.apache.logging.log4j.core.filter.TimeFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.102 sec
+Running org.apache.logging.log4j.core.helpers.UUIDTest
+Elapsed for 2000 UUIDS = 9535463200 Average = 4767731 ns
+Elapsed for 200 UUIDS = 8900 Average = 44 ns
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.031 sec
+Running org.apache.logging.log4j.core.layout.HTMLLayoutTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.449 sec <<< FAILURE!
+Running org.apache.logging.log4j.core.layout.PatternLayoutTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.908 sec
+Running org.apache.logging.log4j.core.layout.RFC5424LayoutTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.493 sec
+Running org.apache.logging.log4j.core.layout.SerializedLayoutTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.457 sec <<< FAILURE!
+Running org.apache.logging.log4j.core.layout.SyslogLayoutTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.972 sec
+Running org.apache.logging.log4j.core.layout.XMLLayoutTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.434 sec <<< FAILURE!
+Running org.apache.logging.log4j.core.LoggerTest
+2026-10-29 00:20:44,163 DEBUG Generated plugins in 0.005361700 seconds
+2026-10-29 00:20:44,172 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/test.log")
+2026-10-29 00:20:44,174 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/test.log})
+2026-10-29 00:20:44,176 DEBUG Generated plugins in 0.001053400 seconds
+2026-10-29 00:20:44,179 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="trace", onMatch="null", onMismatch="null")
+2026-10-29 00:20:44,181 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%m MDC%X%n", Configuration(XMLConfigTest), null, charset="null")
+2026-10-29 00:20:44,183 DEBUG Generated plugins in 0.001166100 seconds
+2026-10-29 00:20:44,184 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="FLOW", onMatch="DENY", onMismatch="NEUTRAL")
+2026-10-29 00:20:44,184 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="EXCEPTION", onMatch="DENY", onMismatch="ACCEPT")
+2026-10-29 00:20:44,185 DEBUG Calling createFilters on class org.apache.logging.log4j.core.filter.CompositeFilter for element filters with params(filters={FLOW, EXCEPTION})
+2026-10-29 00:20:44,185 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%m MDC%X%n), filters({FLOW, EXCEPTION}), target="null", name="STDOUT", suppressExceptions="null")
+2026-10-29 00:20:44,186 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:44,187 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1}.%M %m %ex%n", Configuration(XMLConfigTest), null, charset="null")
+2026-10-29 00:20:44,187 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="FLOW", onMatch="ACCEPT", onMismatch="NEUTRAL")
+2026-10-29 00:20:44,188 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="EXCEPTION", onMatch="ACCEPT", onMismatch="DENY")
+2026-10-29 00:20:44,188 DEBUG Calling createFilters on class org.apache.logging.log4j.core.filter.CompositeFilter for element filters with params(filters={FLOW, EXCEPTION})
+2026-10-29 00:20:44,188 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1}.%M %m %ex%n), filters({FLOW, EXCEPTION}), target="null", name="FLOW", suppressExceptions="null")
+2026-10-29 00:20:44,189 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:44,189 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(XMLConfigTest), null, charset="null")
+2026-10-29 00:20:44,192 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.FileAppender for element File with params(fileName="target/test.log", append="null", locking="null", name="File", immediateFlush="null", suppressExceptions="null", bufferedIO="null", PatternLayout(%d %p %C{1.} [%t] %m%n), null)
+2026-10-29 00:20:44,194 DEBUG Starting FileManager target/test.log
+2026-10-29 00:20:44,195 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", null, null)
+2026-10-29 00:20:44,196 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={STDOUT, FLOW, File, List})
+2026-10-29 00:20:44,196 DEBUG Calling createPair on class org.apache.logging.log4j.core.helpers.KeyValuePair for element KeyValuePair with params(key="test", value="123")
+2026-10-29 00:20:44,197 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThreadContextMapFilter for element ThreadContextMapFilter with params(pairs={test=123}, operator="null", onmatch="null", onmismatch="null")
+2026-10-29 00:20:44,198 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="STDOUT", level="null", null)
+2026-10-29 00:20:44,199 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test1", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@25618e91}, properties={}, Configuration(XMLConfigTest), ThreadContextMapFilter(isAnd=true, {test=[123]}))
+2026-10-29 00:20:44,199 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="File", level="null", null)
+2026-10-29 00:20:44,200 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test2", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@7a92922}, properties={}, Configuration(XMLConfigTest), null)
+2026-10-29 00:20:44,200 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="List", level="null", null)
+2026-10-29 00:20:44,200 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="trace", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@2cfb4a64}, properties={}, Configuration(XMLConfigTest), null)
+2026-10-29 00:20:44,202 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={org.apache.logging.log4j.test1, org.apache.logging.log4j.test2, root})
+2026-10-29 00:20:44,204 DEBUG Reconfiguration completed
+2026-10-29 00:20:44,251 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@3d4eac69
+2026-10-29 00:20:44,252 DEBUG Generated plugins in 0.000971700 seconds
+2026-10-29 00:20:44,269 DEBUG Generated plugins in 0.001011400 seconds
+2026-10-29 00:20:44,270 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:44,271 DEBUG Generated plugins in 0.000933000 seconds
+2026-10-29 00:20:44,271 WARN No Loggers were configured, using default
+2026-10-29 00:20:44,271 DEBUG Shutting down FileManager target/test.log
+2026-10-29 00:20:44,272 DEBUG Reconfiguration completed
+Tests run: 9, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.525 sec <<< FAILURE!
+Running org.apache.logging.log4j.core.lookup.ContextMapLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.075 sec
+Running org.apache.logging.log4j.core.lookup.DateLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 sec
+Running org.apache.logging.log4j.core.lookup.EnvironmentLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.06 sec
+Running org.apache.logging.log4j.core.lookup.InterpolatorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.565 sec
+Running org.apache.logging.log4j.core.lookup.StrSubstitutorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.23 sec
+Running org.apache.logging.log4j.core.lookup.StructuredDataLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 sec
+Running org.apache.logging.log4j.core.lookup.SystemPropertiesLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.07 sec
+Running org.apache.logging.log4j.core.net.JMSQueueTest
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.778 sec
+Running org.apache.logging.log4j.core.net.JMSTopicTest
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.775 sec
+Running org.apache.logging.log4j.core.net.PriorityTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 sec
+Running org.apache.logging.log4j.core.net.SocketServerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.613 sec
+Running org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.115 sec <<< FAILURE!
+Running org.apache.logging.log4j.core.pattern.ExtendedThrowableTest
+2026-10-29 00:20:54,436 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:54,484 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:20:54,485 WARN No Loggers were configured, using default
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.493 sec <<< FAILURE!
+Running org.apache.logging.log4j.core.pattern.MapPatternConverterTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.659 sec
+Running org.apache.logging.log4j.core.pattern.MarkerPatternConverterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.104 sec
+Running org.apache.logging.log4j.core.pattern.NameAbbreviatorTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 sec
+Running org.apache.logging.log4j.core.pattern.PatternParserTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.428 sec
+Running org.apache.logging.log4j.core.pattern.RegexReplacementConverterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.434 sec
+Running org.apache.logging.log4j.core.pattern.RegexReplacementTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.477 sec
+Running org.apache.logging.log4j.core.pattern.RootThrowablePatternConverterTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.099 sec <<< FAILURE!
+Running org.apache.logging.log4j.core.pattern.RootThrowableTest
+2026-10-29 00:21:00,392 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:21:00,439 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:21:00,441 WARN No Loggers were configured, using default
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.498 sec <<< FAILURE!
+Running org.apache.logging.log4j.core.pattern.StyleConverterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.477 sec
+Running org.apache.logging.log4j.core.SimplePerfTest
+Timer Setup stopped. Elapsed time: 0.055939300 seconds Average per iteration: 0.000000005 seconds
+Timer DebugDisabled stopped. Elapsed time: 0.031284800 seconds Average per iteration: 0.000000003 seconds
+Timer DebugLogger stopped. Elapsed time: 0.030794200 seconds Average per iteration: 0.000000003 seconds
+Timer DebugDisabled stopped. Elapsed time: 0.029808000 seconds Average per iteration: 0.000000002 seconds
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.651 sec
+Running org.apache.logging.log4j.core.StrictXMLConfigTest
+2026-10-29 00:21:03,151 DEBUG Generated plugins in 0.005112200 seconds
+2026-10-29 00:21:03,160 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/test.log")
+2026-10-29 00:21:03,162 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/test.log})
+2026-10-29 00:21:03,163 DEBUG Generated plugins in 0.001029600 seconds
+2026-10-29 00:21:03,166 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="trace", onMatch="null", onMismatch="null")
+2026-10-29 00:21:03,168 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%m MDC%X%n", Configuration(XMLConfigTest), null, charset="null")
+2026-10-29 00:21:03,170 DEBUG Generated plugins in 0.001112000 seconds
+2026-10-29 00:21:03,170 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="FLOW", onMatch="DENY", onMismatch="NEUTRAL")
+2026-10-29 00:21:03,171 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="EXCEPTION", onMatch="DENY", onMismatch="ACCEPT")
+2026-10-29 00:21:03,171 DEBUG Calling createFilters on class org.apache.logging.log4j.core.filter.CompositeFilter for element filters with params(filters={FLOW, EXCEPTION})
+2026-10-29 00:21:03,172 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%m MDC%X%n), filters({FLOW, EXCEPTION}), target="null", name="STDOUT", suppressExceptions="null")
+2026-10-29 00:21:03,173 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:21:03,174 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1}.%M %m %ex%n", Configuration(XMLConfigTest), null, charset="null")
+2026-10-29 00:21:03,174 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="FLOW", onMatch="ACCEPT", onMismatch="NEUTRAL")
+2026-10-29 00:21:03,175 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="EXCEPTION", onMatch="ACCEPT", onMismatch="DENY")
+2026-10-29 00:21:03,175 DEBUG Calling createFilters on class org.apache.logging.log4j.core.filter.CompositeFilter for element filters with params(filters={FLOW, EXCEPTION})
+2026-10-29 00:21:03,175 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1}.%M %m %ex%n), filters({FLOW, EXCEPTION}), target="null", name="FLOW", suppressExceptions="null")
+2026-10-29 00:21:03,176 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:21:03,176 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(XMLConfigTest), null, charset="null")
+2026-10-29 00:21:03,179 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.FileAppender for element File with params(fileName="target/test.log", append="null", locking="null", name="File", immediateFlush="null", suppressExceptions="null", bufferedIO="null", PatternLayout(%d %p %C{1.} [%t] %m%n), null)
+2026-10-29 00:21:03,181 DEBUG Starting FileManager target/test.log
+2026-10-29 00:21:03,182 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", null, null)
+2026-10-29 00:21:03,183 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={STDOUT, FLOW, File, List})
+2026-10-29 00:21:03,183 DEBUG Calling createPair on class org.apache.logging.log4j.core.helpers.KeyValuePair for element KeyValuePair with params(key="test", value="123")
+2026-10-29 00:21:03,184 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThreadContextMapFilter for element ThreadContextMapFilter with params(pairs={test=123}, operator="null", onmatch="null", onmismatch="null")
+2026-10-29 00:21:03,185 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="STDOUT", level="null", null)
+2026-10-29 00:21:03,186 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test1", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@25618e91}, properties={}, Configuration(XMLConfigTest), ThreadContextMapFilter(isAnd=true, {test=[123]}))
+2026-10-29 00:21:03,186 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="File", level="null", null)
+2026-10-29 00:21:03,187 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test2", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@7a92922}, properties={}, Configuration(XMLConfigTest), null)
+2026-10-29 00:21:03,187 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="List", level="null", null)
+2026-10-29 00:21:03,188 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="trace", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@2cfb4a64}, properties={}, Configuration(XMLConfigTest), null)
+2026-10-29 00:21:03,189 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={org.apache.logging.log4j.test1, org.apache.logging.log4j.test2, root})
+2026-10-29 00:21:03,191 DEBUG Reconfiguration completed
+2026-10-29 00:21:03,238 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@3d4eac69
+2026-10-29 00:21:03,240 DEBUG Generated plugins in 0.001026100 seconds
+2026-10-29 00:21:03,257 DEBUG Generated plugins in 0.001088300 seconds
+2026-10-29 00:21:03,258 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:21:03,260 DEBUG Generated plugins in 0.000902900 seconds
+2026-10-29 00:21:03,260 WARN No Loggers were configured, using default
+2026-10-29 00:21:03,260 DEBUG Shutting down FileManager target/test.log
+2026-10-29 00:21:03,260 DEBUG Reconfiguration completed
+Tests run: 9, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.533 sec <<< FAILURE!
+Running org.apache.logging.log4j.core.ThreadedPerfTest
+Timer DebugLogger stopped. Elapsed time: 0.001917900 seconds Average per iteration: 0.000000000 seconds
+Timer DebugDisabled stopped. Elapsed time: 0.001602900 seconds Average per iteration: 0.000000000 seconds
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.423 sec
+Running org.apache.logging.log4j.core.ThreadedTest
+2026-10-29 00:21:04,951 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:21:04,964 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:21:04,972 WARN Unable to instantiate WindowsAnsiOutputStream
+Counter = 100
+2026-10-29 00:21:05,275 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 00:21:05,276 WARN No Loggers were configured, using default
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.766 sec
+
+Results :
+
+Tests in error: 
+
+Tests run: 120, Failures: 0, Errors: 12, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] -----------< org.apache.logging.log4j.adapters:log4j12-api >------------
+[INFO] Building Apache Log4j 1.x Compatibility API 2.0-beta3-SNAPSHOT     [4/8]
+[INFO]   from log4j12-api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j12-api ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j12-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\log4j12-api\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j12-api ---
+[INFO] Compiling 24 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\log4j12-api\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j12-api ---
+[WARNING] Manifest org.apache.logging.log4j.adapters:log4j12-api:jar:2.0-beta3-SNAPSHOT : Superfluous export-package instructions: [org.apache.logging.log4j.*]
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j12-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 4 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j12-api ---
+[INFO] Compiling 6 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\log4j12-api\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.7.2:test (default-test) @ log4j12-api ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\log4j12-api\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.log4j.CategoryTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.368 sec
+Running org.apache.log4j.LevelTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.142 sec
+Running org.apache.log4j.LoggerTest
+Tests run: 11, Failures: 3, Errors: 1, Skipped: 0, Time elapsed: 0.39 sec <<< FAILURE!
+Running org.apache.log4j.PriorityTest
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 sec
+
+Results :
+
+Failed tests: 
+
+Tests in error: 
+
+Tests run: 62, Failures: 3, Errors: 1, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\log4j12-api\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ------------< org.apache.logging.log4j.adapters:slf4j-impl >------------
+[INFO] Building Apache Log4j SLF4J Binding 2.0-beta3-SNAPSHOT             [5/8]
+[INFO]   from slf4j-impl\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ slf4j-impl ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ slf4j-impl ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\slf4j-impl\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ slf4j-impl ---
+[INFO] Compiling 12 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\slf4j-impl\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ slf4j-impl ---
+[WARNING] Manifest org.apache.logging.log4j.adapters:slf4j-impl:jar:2.0-beta3-SNAPSHOT : Superfluous export-package instructions: [org.apache.logging.log4j.*]
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ slf4j-impl ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ slf4j-impl ---
+[INFO] Compiling 2 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\slf4j-impl\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.7.2:test (default-test) @ slf4j-impl ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\slf4j-impl\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.slf4j.LoggerTest
+2026-10-29 00:21:15,397 DEBUG Generated plugins in 0.007754300 seconds
+2026-10-29 00:21:15,407 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/test.log")
+2026-10-29 00:21:15,409 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/test.log})
+2026-10-29 00:21:15,411 DEBUG Generated plugins in 0.001223000 seconds
+2026-10-29 00:21:15,414 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="trace", onMatch="null", onMismatch="null")
+2026-10-29 00:21:15,416 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 00:21:15,418 DEBUG Generated plugins in 0.001261000 seconds
+2026-10-29 00:21:15,420 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="EventLogger", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m%n), null)
+2026-10-29 00:21:15,421 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 00:21:15,421 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1.} %m MDC%X%n), null, target="null", name="STDOUT", suppressExceptions="null")
+2026-10-29 00:21:15,422 DEBUG Jansi is not installed
+2026-10-29 00:21:15,423 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 00:21:15,424 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.FileAppender for element File with params(fileName="target/test.log", append="null", locking="null", name="File", immediateFlush="null", suppressExceptions="null", bufferedIO="null", PatternLayout(%d %p %C{1.} [%t] %m%n), null)
+2026-10-29 00:21:15,427 DEBUG Starting FileManager target/test.log
+2026-10-29 00:21:15,427 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 00:21:15,428 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m MDC%X%n), null)
+2026-10-29 00:21:15,428 ERROR appenders contains an invalid element or attribute "SLF4J"
+2026-10-29 00:21:15,428 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={EventLogger, STDOUT, File, List})
+2026-10-29 00:21:15,429 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="EventLogger", level="null", null)
+2026-10-29 00:21:15,430 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="info", name="EventLogger", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@1b9e1916}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 00:21:15,430 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="File", level="null", null)
+2026-10-29 00:21:15,431 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test2", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@ba8a1dc}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 00:21:15,431 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="List", level="null", null)
+2026-10-29 00:21:15,432 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="trace", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@504bae78}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 00:21:15,433 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={EventLogger, org.apache.logging.log4j.test2, root})
+2026-10-29 00:21:15,434 DEBUG Reconfiguration completed
+2026-10-29 00:21:15,550 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@3d4eac69
+2026-10-29 00:21:15,551 DEBUG Generated plugins in 0.001083300 seconds
+2026-10-29 00:21:15,552 DEBUG Missing dependencies for Json support
+2026-10-29 00:21:15,573 DEBUG Generated plugins in 0.001076800 seconds
+2026-10-29 00:21:15,573 DEBUG Jansi is not installed
+2026-10-29 00:21:15,575 DEBUG Generated plugins in 0.000921700 seconds
+2026-10-29 00:21:15,575 WARN No Loggers were configured, using default
+2026-10-29 00:21:15,575 DEBUG Shutting down FileManager target/test.log
+2026-10-29 00:21:15,576 DEBUG Reconfiguration completed
+Tests run: 11, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.521 sec <<< FAILURE!
+Running org.apache.logging.slf4j.MarkerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.075 sec
+
+Results :
+
+Tests in error: 
+
+Tests run: 12, Failures: 0, Errors: 2, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\slf4j-impl\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ------------< org.apache.logging.log4j.adapters:log4j-jcl >-------------
+[INFO] Building Apache Log4j Commons Logging Bridge 2.0-beta3-SNAPSHOT    [6/8]
+[INFO]   from jcl-bridge\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-jcl ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-jcl ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-jcl ---
+[INFO] Compiling 3 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\jcl-bridge\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-jcl ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-jcl ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-jcl ---
+[INFO] Compiling 1 source file to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\jcl-bridge\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.7.2:test (default-test) @ log4j-jcl ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\jcl-bridge\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.jcl.LoggerTest
+2026-10-29 00:21:17,983 DEBUG Generated plugins in 0.008857800 seconds
+2026-10-29 00:21:17,993 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/test.log")
+2026-10-29 00:21:17,995 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/test.log})
+2026-10-29 00:21:17,997 DEBUG Generated plugins in 0.001154900 seconds
+2026-10-29 00:21:18,001 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="trace", onMatch="null", onMismatch="null")
+2026-10-29 00:21:18,002 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 00:21:18,004 DEBUG Generated plugins in 0.001255000 seconds
+2026-10-29 00:21:18,007 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="EventLogger", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m%n), null)
+2026-10-29 00:21:18,007 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 00:21:18,008 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1.} %m MDC%X%n), null, target="null", name="STDOUT", suppressExceptions="null")
+2026-10-29 00:21:18,009 DEBUG Jansi is not installed
+2026-10-29 00:21:18,009 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 00:21:18,011 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.FileAppender for element File with params(fileName="target/test.log", append="null", locking="null", name="File", immediateFlush="null", suppressExceptions="null", bufferedIO="null", PatternLayout(%d %p %C{1.} [%t] %m%n), null)
+2026-10-29 00:21:18,014 DEBUG Starting FileManager target/test.log
+2026-10-29 00:21:18,015 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 00:21:18,015 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m MDC%X%n), null)
+2026-10-29 00:21:18,016 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={EventLogger, STDOUT, File, List})
+2026-10-29 00:21:18,016 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="EventLogger", level="null", null)
+2026-10-29 00:21:18,018 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="info", name="EventLogger", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@3d82c5f3}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 00:21:18,018 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="File", level="null", null)
+2026-10-29 00:21:18,019 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test2", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@2b05039f}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 00:21:18,019 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="List", level="null", null)
+2026-10-29 00:21:18,020 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="trace", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@66cd51c3}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 00:21:18,021 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={EventLogger, org.apache.logging.log4j.test2, root})
+2026-10-29 00:21:18,023 DEBUG Reconfiguration completed
+2026-10-29 00:21:18,141 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@3d4eac69
+2026-10-29 00:21:18,143 DEBUG Generated plugins in 0.001083500 seconds
+2026-10-29 00:21:18,143 DEBUG Missing dependencies for Json support
+2026-10-29 00:21:18,167 DEBUG Generated plugins in 0.001065400 seconds
+2026-10-29 00:21:18,168 DEBUG Jansi is not installed
+2026-10-29 00:21:18,169 DEBUG Generated plugins in 0.000923700 seconds
+2026-10-29 00:21:18,170 WARN No Loggers were configured, using default
+2026-10-29 00:21:18,170 DEBUG Shutting down FileManager target/test.log
+2026-10-29 00:21:18,170 DEBUG Reconfiguration completed
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.511 sec <<< FAILURE!
+
+Results :
+
+Tests in error: 
+  testLog(org.apache.logging.log4j.jcl.LoggerTest)
+
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\jcl-bridge\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ----------< org.apache.logging.log4j.adapters:log4j-flume-ng >----------
+[INFO] Building Apache Log4j Flume NG Bridge 2.0-beta3-SNAPSHOT           [7/8]
+[INFO]   from flume-ng\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-flume-ng ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-flume-ng ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\flume-ng\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-flume-ng ---
+[INFO] Compiling 11 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\flume-ng\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-flume-ng ---
+[INFO] 
+[INFO] >>> exec:1.2.1:java (default) > validate @ log4j-flume-ng >>>
+[INFO] 
+[INFO] <<< exec:1.2.1:java (default) < validate @ log4j-flume-ng <<<
+[INFO] 
+[INFO] 
+[INFO] --- exec:1.2.1:java (default) @ log4j-flume-ng ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-flume-ng ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-flume-ng ---
+[INFO] Compiling 3 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\flume-ng\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.7.2:test (default-test) @ log4j-flume-ng ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\flume-ng\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.flume.appender.FlumeAppenderTest
+Tests run: 9, Failures: 0, Errors: 8, Skipped: 0, Time elapsed: 8.209 sec <<< FAILURE!
+Running org.apache.logging.log4j.flume.appender.FlumeEmbeddedAgentTest
+2026-10-29 00:21:35,253 WARN No Loggers were configured, using default
+2026-10-29 00:21:37,833 WARN No Loggers were configured, using default
+Exception in thread "SinkRunner-PollingRunner-FailoverSinkProcessor" java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:106)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:78)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:350)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:279)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.error(SLF4JLogger.java:377)
+	at org.apache.flume.SinkRunner$PollingRunner.run(SinkRunner.java:160)
+	at java.lang.Thread.run(Thread.java:750)
+2026-10-29 00:21:43,612 WARN No Loggers were configured, using default
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 15.372 sec <<< FAILURE!
+Running org.apache.logging.log4j.flume.appender.FlumeEmbeddedAppenderTest
+Exception in thread "SinkRunner-PollingRunner-FailoverSinkProcessor" java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:106)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:78)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:350)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:279)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.error(SLF4JLogger.java:377)
+	at org.apache.flume.SinkRunner$PollingRunner.run(SinkRunner.java:160)
+	at java.lang.Thread.run(Thread.java:750)
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 16.416 sec <<< FAILURE!
+
+Results :
+
+Failed tests: 
+  testFailover(org.apache.logging.log4j.flume.appender.FlumeEmbeddedAppenderTest)
+
+Tests in error: 
+
+Tests run: 15, Failures: 2, Errors: 8, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\flume-ng\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ------------< org.apache.logging.log4j.adapters:log4j-web >-------------
+[INFO] Building Log4j Web Adapters 2.0-beta3-SNAPSHOT                     [8/8]
+[INFO]   from web\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-web ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-web ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\web\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-web ---
+[INFO] Compiling 3 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\web\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-web ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-web ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-web ---
+[INFO] Compiling 1 source file to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\web\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.7.2:test (default-test) @ log4j-web ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\web\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.core.web.Log4jContextListenerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.433 sec
+
+Results :
+
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Apache Log4j 2 2.0-beta3-SNAPSHOT:
+[INFO] 
+[INFO] Apache Log4j 2 ..................................... SUCCESS [  1.680 s]
+[INFO] Apache Log4j API ................................... SUCCESS [ 14.130 s]
+[INFO] Apache Log4J Core .................................. SUCCESS [01:45 min]
+[INFO] Apache Log4j 1.x Compatibility API ................. SUCCESS [  7.873 s]
+[INFO] Apache Log4j SLF4J Binding ......................... SUCCESS [  2.887 s]
+[INFO] Apache Log4j Commons Logging Bridge ................ SUCCESS [  2.147 s]
+[INFO] Apache Log4j Flume NG Bridge ....................... SUCCESS [ 46.621 s]
+[INFO] Log4j Web Adapters ................................. SUCCESS [  2.243 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  03:03 min
+[INFO] Finished at: 2026-10-29T00:22:07-03:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,6269 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/jackrabbit-oak/bugs-dot-jar_OAK-1024_e39b4d96",
+  "benchmark": "bugsjar",
+  "project": "jackrabbit-oak",
+  "bug_id": "bugs-dot-jar_OAK-1024_e39b4d96",
+  "status": "ok_testes_falhando",
+  "started": "2026-11-04T22:40:53",
+  "finished": "2026-11-04T22:45:15",
+  "seconds": 261.324,
+  "attempts": 2,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [
+    "tentativa 1 (JDK 11): plugin_incompativel"
+  ],
+  "tests": {
+    "total": 1275,
+    "passed": 202,
+    "failed": 0,
+    "error": 991,
+    "skipped": 82
+  },
+  "failures": [
+    {
+      "test": "org.apache.jackrabbit.oak.api.ContentSessionTest#throwOnClosedTree[0]",
+      "message": "Unexpected exception, expected<java.lang.IllegalStateException> but was<java.lang.NoClassDefFoundError>",
+      "type": "java.lang.Exception",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.ContentSessionTest#throwOnClosedRoot[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.ContentSessionTest#throwOnClosedTree[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.ContentSessionTest#throwOnClosedSession[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.ContentSessionTest#throwOnClosedTree[2]",
+      "message": "Unexpected exception, expected<java.lang.IllegalStateException> but was<java.lang.NoClassDefFoundError>",
+      "type": "java.lang.Exception",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.QueryTest#queryOnStableRevision",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.RootTest#copyOrderableNodes[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.RootTest#moveOrderableNodes[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.RootTest#copyOrderableNodes[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.RootTest#moveOrderableNodes[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.RootTest#copyOrderableNodes[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.RootTest#moveOrderableNodes[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeWithRemoveOtherSession[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeTargetRemoved[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#orderBefore[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeWithRemove[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeWithAdd[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentAddChildOrderable[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBefore[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeRemoved[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeAllRemoved[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentAddChild[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#removeWithConcurrentOrderBefore[0]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeWithRemoveOtherSession[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeTargetRemoved[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#orderBefore[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeWithRemove[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeWithAdd[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentAddChildOrderable[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBefore[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeRemoved[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeAllRemoved[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentAddChild[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#removeWithConcurrentOrderBefore[1]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.plugins.mongomk.Commit",
+        "method": "markChanged",
+        "file": "Commit.java",
+        "line": 422
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeWithRemoveOtherSession[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeTargetRemoved[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#orderBefore[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeWithRemove[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeWithAdd[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentAddChildOrderable[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBefore[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeRemoved[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentOrderBeforeAllRemoved[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#concurrentAddChild[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.TreeTest#removeWithConcurrentOrderBefore[2]",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.api.UniquePropertyTest#testUniqueness",
+      "message": "Could not initialize class org.apache.jackrabbit.oak.plugins.nodetype.write.InitialContent",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.api.UniquePropertyTest",
+        "method": "testUniqueness",
+        "file": "UniquePropertyTest.java",
+        "line": 39
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerOursTest#testAddExistingProperties",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerOursTest#testDeleteChangedProperty",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerOursTest#testAddExistingNode",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerOursTest#testChangeDeletedNode",
+      "message": "org/apache/jackrabbit/oak/commons/PathUtils",
+      "type": "java.lang.NoClassDefFoundError",
+      "frame": {
+        "cls": "org.apache.jackrabbit.oak.core.MutableTree",
+        "method": "getTree",
+        "file": "MutableTree.java",
+        "line": 414
+      }
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerOursTest#testChangeChangedProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerOursTest#testChangeDeletedProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerOursTest#testDeleteChangedNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerTheirsTest#testAddExistingNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerTheirsTest#testAddExistingProperties",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerTheirsTest#testChangeChangedProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerTheirsTest#testChangeDeletedNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerTheirsTest#testChangeDeletedProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerTheirsTest#testDeleteChangedNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.DefaultConflictHandlerTheirsTest#testDeleteChangedProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.IdentifierManagerTest#getIdentifierTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.IdentifierManagerTest#getPathFromPropertyTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.IdentifierManagerTest#getPathTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.IdentifierManagerTest#getTreeTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableRootTest#testHasPendingChanges[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableRootTest#testHasPendingChanges[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableRootTest#testHasPendingChanges[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableRootTest#testImmutable[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableRootTest#testImmutable[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableRootTest#testImmutable[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#orderBefore[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#orderBefore[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#orderBefore[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testGetNodeState[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testGetNodeState[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testGetNodeState[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testGetParent[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testGetParent[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testGetParent[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testGetPath[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testGetPath[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testGetPath[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testRoot[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testRoot[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.ImmutableTreeTest#testRoot[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#addAndRemoveProperty[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#addAndRemoveProperty[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#addAndRemoveProperty[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#addChild[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#addChild[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#addChild[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#addExistingChild[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#addExistingChild[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#addExistingChild[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getChild[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getChild[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getChild[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getChildrenCount[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getChildrenCount[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getChildrenCount[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getChildren[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getChildren[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getChildren[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getProperties[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getProperties[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getProperties[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getPropertyCount[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getPropertyCount[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getPropertyCount[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getProperty[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getProperty[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#getProperty[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#largeChildList[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#largeChildList[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#largeChildList[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#noTransitiveModifiedStatus[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#noTransitiveModifiedStatus[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#noTransitiveModifiedStatus[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#nodeStatus[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#nodeStatus[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#nodeStatus[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#propertyStatus[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#propertyStatus[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#propertyStatus[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#removeChild[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#removeChild[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#removeChild[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#removeNew[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#removeNew[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#removeNew[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#removeProperty[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#removeProperty[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#removeProperty[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#setProperty[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#setProperty[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#setProperty[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testDisconnectAfterRefresh[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testDisconnectAfterRefresh[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testDisconnectAfterRefresh[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testDisconnectAfterRemove[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testDisconnectAfterRemove[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testDisconnectAfterRemove[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testSetOrderableChildrenSetsProperty[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testSetOrderableChildrenSetsProperty[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testSetOrderableChildrenSetsProperty[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testSetOrderableChildren[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testSetOrderableChildren[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.MutableTreeTest#testSetOrderableChildren[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#copyToDescendant[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#copyToDescendant[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#copyToDescendant[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#copyToSelf[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#copyToSelf[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#copyToSelf[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#copy[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#copy[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#copy[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#deepCopy[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#deepCopy[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#deepCopy[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#getTree[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#getTree[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#getTree[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveExistingParent[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveExistingParent[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveExistingParent[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveNew[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveNew[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveNew[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveRemoveAdd[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveRemoveAdd[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveRemoveAdd[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveToDescendant[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveToDescendant[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveToDescendant[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveToSelf[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveToSelf[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#moveToSelf[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#move[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#move[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#move[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#oak962[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#oak962[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#oak962[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#purgePreservesStatus[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#purgePreservesStatus[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#purgePreservesStatus[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebasePreservesStatus[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebasePreservesStatus[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebasePreservesStatus[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithAddNode[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithAddNode[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithAddNode[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithAddProperty[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithAddProperty[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithAddProperty[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithCopy[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithCopy[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithCopy[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithMove[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithMove[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithMove[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithRemoveNode[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithRemoveNode[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithRemoveNode[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithRemoveProperty[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithRemoveProperty[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithRemoveProperty[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithSetProperty[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithSetProperty[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebaseWithSetProperty[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebase[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebase[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rebase[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#removeMoved[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#removeMoved[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#removeMoved[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rename[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rename[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.core.RootTest#rename[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.JsopDiffTest#testNodeChanges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.JsopDiffTest#testPropertyChanges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeBuilderTest#deletesKernelNodeStore",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStateTest#testGetChildNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStateTest#testGetChildNodeCount",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStateTest#testGetChildNodeEntries",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStateTest#testGetProperties",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStateTest#testGetProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStateTest#testGetPropertyCount",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStoreCacheTest#withDefaultFilter",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStoreCacheTest#withHashFilter",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStoreCacheTest#withIdFilter",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.KernelNodeStoreCacheTest#withSimpleFilter",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.LargeKernelNodeStateTest#testGetChildNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.LargeKernelNodeStateTest#testGetChildNodeCount",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.LargeKernelNodeStateTest#testGetChildNodeEntries",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#afterCommitHook[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#afterCommitHook[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#beforeCommitHook[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#beforeCommitHook[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#compareAgainstBaseState0[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#compareAgainstBaseState0[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#compareAgainstBaseState100[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#compareAgainstBaseState100[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#compareAgainstBaseState20[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#compareAgainstBaseState20[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#getRoot[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#getRoot[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#manyChildNodes[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#manyChildNodes[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#merge[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#merge[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#moveToSelf[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#moveToSelf[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#oak965[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#oak965[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#simpleMerge[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.kernel.NodeStoreTest#simpleMerge[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.namepath.NamePathMapperImplTest#testInvalidJcrPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.namepath.NamePathMapperImplTest#testInvalidOakPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.namepath.NamePathMapperImplTest#testJcrToOak",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.namepath.NamePathMapperImplTest#testJcrToOakKeepIndex",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.AsyncIndexUpdateTest#testAsync",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.AsyncIndexUpdateTest#testAsyncDouble",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.AsyncIndexUpdateTest#testAsyncDoubleSubtree",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.IndexUpdateTest#test",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.IndexUpdateTest#testIndexDefinitions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.IndexUpdateTest#testReindex",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.IndexUpdateTest#testReindex2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.aggregate.SimpleNodeAggregatorTest#testCascadingNodeName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.aggregate.SimpleNodeAggregatorTest#testCascadingStarName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.aggregate.SimpleNodeAggregatorTest#testNodeName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.aggregate.SimpleNodeAggregatorTest#testNodeNameWrongParentType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.aggregate.SimpleNodeAggregatorTest#testStarName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.aggregate.SimpleNodeAggregatorTest#testStarNameMoreLevels",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.aggregate.SimpleNodeAggregatorTest#testStarNameWrongParentType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.diffindex.DiffCollectorTest#testDeepChange",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.diffindex.DiffCollectorTest#testUUID",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.diffindex.DiffCollectorTest#testUUIDInner",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.nodetype.NodeTypeIndexTest#nodeType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.MultipleIndicesTest#emptyStringValue",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.MultipleIndicesTest#query",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexQueryTest#bindVariableTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexQueryTest#sql1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexQueryTest#sql2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexQueryTest#sql2Index",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexQueryTest#sql2Measure",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexQueryTest#xpath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest#costEstimation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest#testCustomConfigNodeType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest#testCustomConfigNodeTypeFallback",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest#testCustomConfigPropertyLookup",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest#testPropertyLookup",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest#testUnique",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest#testUniqueByTypeDelete",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest#testUniqueByTypeKO",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest#testUniqueByTypeOK",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.RelativePathTest#query",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.strategy.ContentMirrorStoreStrategyTest#testIndexPruning",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.index.property.strategy.ContentMirrorStoreStrategyTest#testUnique",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.BlobTest#addBlobs",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ClusterTest#clusterBranchInVisibility",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ClusterTest#clusterNodeId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ClusterTest#conflict",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ClusterTest#openCloseOpen",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ClusterTest#revisionVisibility",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ClusterTest#rollbackAfterConflict",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ClusterTest#threeNodes",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingNodeBranchLoses1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingNodeBranchLoses2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingNodeBranchWins",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingNodeTwoBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingPropertyBranchLoses1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingPropertyBranchLoses2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingPropertyBranchWins",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#addExistingPropertyTwoBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeChangedProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeChangedPropertyBranchLoses1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeChangedPropertyBranchLoses2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeChangedPropertyBranchWins",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeChangedPropertyTwoBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedNodeBranchLoses1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedNodeBranchLoses2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedNodeBranchWins",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedNodeTwoBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedPropertyBranchLoses1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedPropertyBranchLoses2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedPropertyBranchWins",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#changeRemovedPropertyTwoBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#nonConflictingAddProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#nonConflictingAddPropertyWithBranch1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#nonConflictingAddPropertyWithBranch2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#nonConflictingChangeProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#nonConflictingChangePropertyWithBranch1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#nonConflictingChangePropertyWithBranch2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#nonConflictingRemoveProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#nonConflictingRemovePropertyWithBranch1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#nonConflictingRemovePropertyWithBranch2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedNodeBranchLoses1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedNodeBranchLoses2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedNodeBranchWins",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedNodeTwoBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedPropertyBranchLoses1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedPropertyBranchLoses2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedPropertyBranchWins",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeChangedPropertyTwoBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedNodeBranchLoses1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedNodeBranchLoses2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedNodeBranchWins",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedNodeTwoBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedPropertyBranchLoses1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedPropertyBranchLoses2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedPropertyBranchWins",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.ConflictTest#removeRemovedPropertyTwoBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.DocumentSplitTest#cluster",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.DocumentSplitTest#splitCommitRoot",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.DocumentSplitTest#splitDeleted",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.DocumentSplitTest#splitPropertyRevisions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.DocumentSplitTest#splitRevisions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.IsolationTest#phantomReadOnBranch",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.IsolationTest#phantomReadOnTrunk",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoDocumentStoreTest#queryWithLimit",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#addExistingChildInBranch",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#addExistingRootInBranch",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#branchReadAfterMerge",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#concurrentNonConflictingMerges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchAddPropertyRoot",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchAddedChildren1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchAddedChildren2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchAddedChildren3",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchAddedChildrenAndAddedProperties",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchAddedSubChildren",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchChangedProperties",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchChangedPropertiesWithConflict",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchRemovedChildren",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#oneBranchRemovedRoot",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#propertyConflictWithMergedBranch",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#trunkMergeNotAllowed",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#twoBranchChangedPropertiesWithConflict",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchMergeTest#twoBranchesAddedChildren1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchTest#branchIsolation1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchTest#branchIsolation2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchTest#isolatedBranches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKBranchTest#movesInBranch",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#addDuplicateNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#addIntermediataryNodes",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#addNodeWithChildren",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#addNodeWithNestedChildren",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#addNodeWithNestedChildren2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#addNodeWithParanthesis",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#addSingleNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#existingNodesMerged",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#setMultipleProperties",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#setOverwritingProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#setPropertyIllegalKey",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#setPropertyWithoutAddingNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitAddTest#setSingleProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitCopyTest#addNodeAndCopy2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitCopyTest#copyFromNonExistentNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitCopyTest#copyNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitCopyTest#copyNodeWithChild",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitCopyTest#copyNodeWithChildren",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitCopyTest#copyNodeWithNestedChildren",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitCopyTest#copyToAnExistentNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitRemoveTest#removeAndAddNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitRemoveTest#removeNodeWithChildren",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitRemoveTest#removeNodeWithNestedChildren",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitRemoveTest#removeNonExistentNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKCommitRemoveTest#removeSingleNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKGetHeadRevisionTest#simple",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKGetNodesTest#afterDelete",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKGetNodesTest#depthZero",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKGetNodesTest#invalidRevision",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKGetNodesTest#nonExistingRevision",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKNodeExistsTest#existsInHeadRevision",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKNodeExistsTest#existsInOldRevNotInNewRev",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKNodeExistsTest#grandParentDelete",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKNodeExistsTest#parentDelete",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKNodeExistsTest#siblingDelete",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKNodeExistsTest#simple",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKNodeExistsTest#withInvalidRevisionId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKNodeExistsTest#withoutRevisionId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#fastForwardRebase",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#mergeRebased",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#rebaseAddNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#rebaseAddProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#rebaseChangeProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#rebaseChangePropertyWithSameValue",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#rebaseEmptyBranch",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#rebaseRemoveNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#rebaseRemoveProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.MongoMKRebaseTest#rebaseWithoutChanges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.RandomizedClusterTest#addRemoveSet",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.RandomizedTest#addRemoveSetMoveCopy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.RandomizedTest#addRemoveSetMoveCopyBranchMerge",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#addAndMove",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#addNodeGetNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#commit",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#commitRoot",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#conflict",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#copy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#delete",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#diff",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#escapePropertyName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#escapeUnescape",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#move",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#nodeAndPropertyNames",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#nodeIdentifier",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#reAddDeleted",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#reAddDeleted2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest#test",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.mongomk.util.UtilsTest#getPreviousIdFor",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.name.ReadWriteNamespaceRegistryTest#testMappings[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.name.ReadWriteNamespaceRegistryTest#testMappings[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.name.ReadWriteNamespaceRegistryTest#testMappings[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.plugins.nodetype.TypeEditorTest#ignoreHidden",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.SQL2ParserTest#testIgnoreSqlComment",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.SQL2ParserTest#testTransformAndParse",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.SQL2ParserTest#testUnfinishedSqlComment",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.SQL2ParserTest#testUnwrappedOr",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.index.FilterTest#pathRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.index.FilterTest#pathRestrictionsRandomized",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.index.TraversingIndexQueryTest#sql1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.index.TraversingIndexQueryTest#sql2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.index.TraversingIndexQueryTest#testFullTextTerm",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.index.TraversingIndexQueryTest#testFullTextTermName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.query.index.TraversingIndexTest#traverse",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.GuestDefaultLoginModuleTest#testGuestLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.GuestDefaultLoginModuleTest#testNullLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.Jackrabbit2ConfigurationTest#testGuestLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.Jackrabbit2ConfigurationTest#testInvalidSimpleCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.Jackrabbit2ConfigurationTest#testInvalidSimpleCredentialsWithAttribute",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.Jackrabbit2ConfigurationTest#testInvalidTokenCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.Jackrabbit2ConfigurationTest#testNullLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.Jackrabbit2ConfigurationTest#testSimpleCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.Jackrabbit2ConfigurationTest#testSimpleCredentialsWithAttribute",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.Jackrabbit2ConfigurationTest#testTokenCreationAndLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.Jackrabbit2ConfigurationTest#testValidTokenCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.TokenDefaultLoginModuleTest#testGuestLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.TokenDefaultLoginModuleTest#testInvalidSimpleCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.TokenDefaultLoginModuleTest#testInvalidSimpleCredentialsWithAttribute",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.TokenDefaultLoginModuleTest#testInvalidTokenCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.TokenDefaultLoginModuleTest#testNullLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.TokenDefaultLoginModuleTest#testSimpleCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.TokenDefaultLoginModuleTest#testSimpleCredentialsWithAttribute",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.TokenDefaultLoginModuleTest#testTokenCreationAndLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.TokenDefaultLoginModuleTest#testValidTokenCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenAuthenticationTest#testAuthenticate",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenAuthenticationTest#testAuthenticateWithInvalidCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenAuthenticationTest#testAuthenticateWithInvalidTokenCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenAuthenticationTest#testAuthenticateWithoutTokenProvider",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenAuthenticationTest#testGetTokenInfoAfterAuthenticate",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenAuthenticationTest#testGetTokenInfoBeforeAuthenticate",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenInfoTest#testGetAttributes",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenInfoTest#testGetToken",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenInfoTest#testGetUserId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenInfoTest#testIsExpired",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenInfoTest#testMatches",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenLoginModuleTest#testGuestLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenLoginModuleTest#testInvalidTokenCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenLoginModuleTest#testNullLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenLoginModuleTest#testSimpleCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenLoginModuleTest#testSimpleCredentialsWithAttribute",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenLoginModuleTest#testValidTokenCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testCreateTokenFromCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testCreateTokenFromInvalidCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testCreateTokenFromInvalidUserId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testCreateTokenFromUserId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testCreateTokenWithExpirationParam",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testCreateTokenWithInvalidExpirationParam",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testDoCreateToken",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testGetTokenInfo",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testGetTokenInfoFromInvalidToken",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testRemoveToken",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testRemoveToken2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testRemoveTokenInvalidInfo",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testRemoveTokenRemovesNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testResetTokenExpiration",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testResetTokenExpirationExpiredToken",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testResetTokenExpirationInvalidToken",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.token.TokenProviderImplTest#testTokenNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.LoginModuleImplTest#testAnonymousLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.LoginModuleImplTest#testGuestLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.LoginModuleImplTest#testInvalidImpersonation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.LoginModuleImplTest#testNullLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.LoginModuleImplTest#testSelfImpersonation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.LoginModuleImplTest#testUserLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.UserAuthenticationTest#testAuthenticateImpersonationCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.UserAuthenticationTest#testAuthenticateImpersonationCredentials2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.UserAuthenticationTest#testAuthenticateInvalidCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.UserAuthenticationTest#testAuthenticateInvalidImpersonationCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.UserAuthenticationTest#testAuthenticateInvalidSimpleCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.UserAuthenticationTest#testAuthenticateSimpleCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.UserAuthenticationTest#testAuthenticateWithoutUserId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authentication.user.UserAuthenticationTest#testAuthenticateWithoutUserManager",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testAddAccessControlEntry",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testAddEntry",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testAddEntry2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testAddEntryTwice",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testAddEntryWithInvalidPrivilege",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testAddEntryWithOakPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testAddEntryWithoutPrivilege",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testAddInvalidEntry",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testAllowWriteDenyRemoveGroupEntries",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testComplementaryEntry",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testComplementaryEntry1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testComplementaryEntry2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testComplementaryGroupEntry",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testDifferentPrivilegeImplementation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testEmptyAcl",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testGetEntries",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testGetOakPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testGetPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testGetRestrictionNames",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testGetRestrictionType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testGetRestrictionTypeForUnknownName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testInsertionOrder",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testInsertionOrder2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testInvalidRestrictionType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testIsEmpty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testMandatoryRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testMultipleEntries",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testMultipleEntries2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testMultiplePrincipals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testNewEntriesAppendedAtEnd",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testRemoveEntries",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testRemoveEntry",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testRemoveInvalidEntry",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testRemoveNonExisting",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testReorder",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testReorderInvalidEntries",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testReorderToTheEnd",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testSetEntryForGroupPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testSize",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testUnsupportedRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testUnsupportedRestrictions2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testUpdateAndComplementary",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ACLTest#testUpdateGroupEntry",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testApplicablePoliciesForPropertyPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesByPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesByPrincipal2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesForAcContentPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesForAccessControlled",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesInternalPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesInvalidPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesInvalidPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesNonExistingNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesNullPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesOnAccessControllable",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicablePoliciesWithCollidingNode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetApplicableRepoPolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectiveModifiedPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectivePolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectivePoliciesByPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectivePoliciesForAcContentPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectivePoliciesForPropertyPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectivePoliciesInvalidPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectivePoliciesInvalidPrincipals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectivePoliciesNewPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectivePoliciesNonExistingNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetEffectivePoliciesNullPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesAcContentPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesAfterRemove",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesAfterSet",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesByPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesByPrincipal2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesInternalPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesInvalidPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesInvalidPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesNodeNotAccessControlled",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesNonExistingNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesNullPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPoliciesPropertyPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPolicyWithInvalidPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPrivilegesAccessControlledNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPrivilegesForPrincipals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPrivilegesForPrincipalsAccessControlledNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPrivilegesForPropertyPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPrivilegesInvalidPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPrivilegesNonExistingNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetPrivilegesNotAccessiblePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetRepoPolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetRepoPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetSupportedForPrivilegesAcContent",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetSupportedPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetSupportedPrivilegesIncludingPathConversion",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetSupportedPrivilegesInvalidPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetSupportedPrivilegesNonExistingPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testGetSupportedPrivilegesPropertyPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testHasEmptyPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testHasNullPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testHasPrivilegesAccessControlledNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testHasPrivilegesForPropertyPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testHasPrivilegesInvalidPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testHasPrivilegesNonExistingNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testHasPrivilegesNotAccessiblePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testHasRepoPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testModifyExistingPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testPrivilegeFromExpandedName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testPrivilegeFromInvalidName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testPrivilegeFromName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testPrivilegeFromUnknownName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemoveInvalidPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemovePolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemovePolicyAcContent",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemovePolicyAtDifferentPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemovePolicyInvalidPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemovePolicyNonExistingNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemovePolicyPropertyPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemovePrincipalPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemovePrincipalPolicy2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testRemoveRepoPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetInvalidPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPolicyAcContent",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPolicyAtDifferentPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPolicyInvalidPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPolicyNonExistingNodePath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPolicyPropertyPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPolicyWritesAcContent",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPrincipalPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPrincipalPolicy2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetRepoPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetApplicablePolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetEffectivePolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetEffectivePolicies2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetEffectivePoliciesByPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetEffectivePoliciesByPrincipal2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetEffectivePoliciesByPrincipal3",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetEffectivePoliciesByPrincipals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetEffectivePoliciesByPrincipals2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetEffectivePoliciesWithoutPrivilege",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetPolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionGetPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionHasPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionHasPrivilegesForPrincipals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testTestSessionHasRepoPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testAbstractPrivilege",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testAddAceWithAcContent",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testAddInvalidRepoPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testAddIsolatedAce",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testAddIsolatedPolicy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testAddIsolatedRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testAddPolicyWithAcContent",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testAddRepoPolicyWithAcContent",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testAddRestrictionWithAcContent",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testDuplicateAce",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testInvalidPrivilege",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testInvalidRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testOnlyRootIsRepoAccessControllable",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testPolicyWithOutChildOrder",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlValidatorTest#testRestrictionWithInvalidType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ReadPolicyTest#testGetEffectivePolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.accesscontrol.ReadPolicyTest#testGetPolicies",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.ChildOrderPropertyTest#testGetProperties",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.ChildOrderPropertyTest#testGetProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.ChildOrderPropertyTest#testGetPropertyCount",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.ChildOrderPropertyTest#testGetPropertyStatus",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.ChildOrderPropertyTest#testHasProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.HiddenTreeTest#testGetHiddenChildren",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.HiddenTreeTest#testGetHiddenChildrenCount",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.HiddenTreeTest#testGetHiddenTree",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.HiddenTreeTest#testHasHiddenTree",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.HiddenTreeTest#testOrderBeforeOnHiddenTree",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.HiddenTreeTest#testSetOrderableChildNodesOnHiddenTree",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.JcrUUIDTest#testCreateBooleanJcrUuid",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.JcrUUIDTest#testCreateInvalidJcrUuid",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.JcrUUIDTest#testCreateJcrUuid",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.JcrUUIDTest#testCreateNonReferenceableJcrUuid",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.JcrUUIDTest#testModifyJcrUuid",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.JcrUUIDTest#testModifyNonReferenceableJcrUuid",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.JcrUUIDTest#testRemoveJcrUuid",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.Jr2CompatibilityTest#testRemoveNodeWithJr2Flag",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.Jr2CompatibilityTest#testRemoveNodeWithJr2Flag2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.Jr2CompatibilityTest#testUserManagementPermissionWithJr2Flag",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.RootTest#testGetNodeLocation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.RootTest#testGetNodeLocation2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.RootTest#testGetNodeLocation3",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.RootTest#testGetPropertyLocation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.RootTest#testGetPropertyLocation2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.RootTest#testGetPropertyLocation3",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.RootTest#testGetTree",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.RootTest#testGetTree2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.TreeTest#testGetChild",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.TreeTest#testGetChildrenCount",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.TreeTest#testGetProperties",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.TreeTest#testGetProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.TreeTest#testGetPropertyCount",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.TreeTest#testGetPropertyStatus",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.TreeTest#testHasChild",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.TreeTest#testHasProperty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.evaluation.TreeTest#testPolicyChild",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.AllPermissionsTest#testGetReadStatus",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.AllPermissionsTest#testIsGranted",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.AllPermissionsTest#testSame",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.CompiledPermissionImplTest#testGetPrivilegesForReadPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.CompiledPermissionImplTest#testGetReadStatusForReadPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.CompiledPermissionImplTest#testHasPrivilegesForReadPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.CompiledPermissionImplTest#testIsGrantedForReadPaths",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.FlatPermissionHookTest#testFlatStructure",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.FlatPermissionHookTest#testImplicitAceRemoval",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.FlatPermissionHookTest#testModifyRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.FlatPermissionHookTest#testReorderAce",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.FlatPermissionHookTest#testReorderAddAndRemoveAces",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.FlatPermissionHookTest#testReorderAddAndRemoveAces2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.FlatPermissionHookTest#testReorderAndAddAce",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.FlatPermissionHookTest#testReorderAndRemoveAces",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.PermissionProviderImplTest#testAdministatorConfig",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.permission.PermissionProviderImplTest#testReadPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.restriction.RestrictionProviderImplTest#testGetRestrictionPattern",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.authorization.restriction.RestrictionProviderImplTest#testGetSupportedDefinitions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.principal.PrincipalProviderImplTest#testEveryone",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.principal.PrincipalProviderImplTest#testEveryoneMembers",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.principal.PrincipalProviderImplTest#testFindEveryone",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.principal.PrincipalProviderImplTest#testFindEveryoneHint",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.principal.PrincipalProviderImplTest#testFindGroupPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.principal.PrincipalProviderImplTest#testFindUserPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.principal.PrincipalProviderImplTest#testFindWithoutHint",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.principal.PrincipalProviderImplTest#testGetPrincipals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeDefinitionReaderTest#testMissingPermissionRoot",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeDefinitionReaderTest#testReadDefinition",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeDefinitionReaderTest#testReadNonExisting",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeDefinitionWriterTest#testMissingPrivilegeRoot",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeDefinitionWriterTest#testNameCollision",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeDefinitionWriterTest#testWriteDefinition",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeValidatorTest#testBitsConflict",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeValidatorTest#testBitsConflictWithAggregation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeValidatorTest#testChangeNext",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeValidatorTest#testMissingPrivilegeBits",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeValidatorTest#testNextNotUpdated",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.privilege.PrivilegeValidatorTest#testSingularAggregation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.AuthorizableImplTest#testEqualAuthorizables",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.AuthorizableImplTest#testHashCode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.AuthorizableImplTest#testNotEqualAuthorizables",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testAddEveryoneAsMember",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testAddMember",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testDeclaredMemberOfIncludesEveryone",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testEveryoneDeclaredMemberOf",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testEveryoneIsDeclaredMember",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testEveryoneIsMember",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testEveryoneMemberOf",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testGetDeclaredMembers",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testGetMembers",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testGetPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testIsDeclaredMember",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testIsMember",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testMemberOfIncludesEveryone",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testRemoveEveryoneFromMembers",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.EveryoneGroupTest#testRemoveMember",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserInitializerTest#testAdminConfiguration",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserInitializerTest#testAdminUser",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserInitializerTest#testAnonymous",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserInitializerTest#testAnonymousConfiguration",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserInitializerTest#testBuildInUserExist",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserInitializerTest#testUserContent",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserInitializerTest#testUserIndexDefinitions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserManagerImplTest#setPasswordNull",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserManagerImplTest#testAutoSave",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserManagerImplTest#testEnforceAuthorizableFolderHierarchy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserManagerImplTest#testFindWithNullValue",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserManagerImplTest#testGetPasswordHash",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserManagerImplTest#testIsAutoSave",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserManagerImplTest#testSetPassword",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testCreateGroup",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testCreateGroupWithPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testCreateUser",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testCreateUserWithPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testCreateWithCollision",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testCreateWithCustomDepth",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testGetAuthorizable",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testGetAuthorizableByPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testGetAuthorizableId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testIllegalChars",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserProviderTest#testRemoveParentTree",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#changeAuthorizableId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#changePasswordToPlainText",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#changePrincipalName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#changeUUID",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#createWithInvalidUUID",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#createWithoutPrincipalName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#removeAuthorizableId",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#removePassword",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#removePrincipalName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#testDisableAdminUser",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#testEnforceHierarchy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.UserValidatorTest#testRemoveAdminUser",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.query.UserQueryManagerTest#testFindNodesExact",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.query.UserQueryManagerTest#testFindNodesExactWithApostrophe",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.query.UserQueryManagerTest#testFindNodesNonExact",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.security.user.query.UserQueryManagerTest#testFindNodesNonExactWithApostrophe",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.PreAuthTest#testNullLogin",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.PreAuthTest#testSubjectAndCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.PreAuthTest#testValidReadSubjectWithCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.PreAuthTest#testValidSubject",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.PreAuthTest#testValidSubjectWithAuthInfo",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.PreAuthTest#testValidSubjectWithCredentials",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.external.ExternalLoginModuleTest#testDefaultSync",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.external.ExternalLoginModuleTest#testLoginFailed",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.external.ExternalLoginModuleTest#testNoSync",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.external.ExternalLoginModuleTest#testSyncCreateGroup",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.external.ExternalLoginModuleTest#testSyncCreateUser",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.external.ExternalLoginModuleTest#testSyncCreateUserAndGroups",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.external.ExternalLoginModuleTest#testSyncUpdate",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authentication.external.ExternalLoginModuleTest#testSyncUpdateAndGroups",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testAggregatePrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testEmptyPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testEquals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testEquals2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetEmptyRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetNonExistingRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetNonExistingRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetPrivilegeBits",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetRestrictionForEmpty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetRestrictionForMultiValued",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetRestrictionForMultiValued2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetRestrictionForSingleValued",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetRestrictionNames",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetRestrictionsForMultiValued",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetRestrictionsForMultiValued2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testGetRestrictionsForSingleValue",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testHashCode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testHashCode2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testIsAllow",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testNotEquals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testNullPrincipal",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testNullPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testRedundantPrivileges",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ACETest#testUnknownPrivilege",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testEmptyAcl",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testEmptyIsImmutable",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testEquals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testEqualsForEmpty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testGetEntries",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testGetOakPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testGetPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testGetRestrictionNames",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testGetRestrictionType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testGetRestrictionTypeForUnknownName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testHashCode",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testImmutable",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testIsEmpty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.accesscontrol.ImmutableACLTest#testSize",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateEmptyMvRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateEmptyMvRestriction2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateForUnsupportedMultiValues",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateForUnsupportedName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateForUnsupportedPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateForUnsupportedType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateMvRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateMvRestriction2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateMvRestriction3",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testCreateRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testGetSupportedRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testGetSupportedRestrictionsForUnsupportedPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testReadRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testReadRestrictionsForUnsupportedPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testValidateRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testValidateRestrictionsMissingMandatory",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testValidateRestrictionsUnsupportedPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testValidateRestrictionsUnsupportedRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testValidateRestrictionsWrongType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testWriteInvalidRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.AbstractRestrictionProviderTest#testWriteRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testCreateInvalidMvRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testCreateInvalidRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testCreateMvRestrictionWithInvalidPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testCreateRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testCreateRestrictionWithInvalidPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testEmpty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testGetRestrictionPattern",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testGetSupportedRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testMvCreateRestriction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testNewInstance",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testReadRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testSingle",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testValidateRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testWriteRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.CompositeRestrictionProviderTest#testWriteUnsupportedRestrictions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest#testEquals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest#testGetName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest#testGetRequiredType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest#testInvalid",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest#testIsMandatory",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest#testNotEqual",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest#testEquals",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest#testGetName",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest#testGetRequiredType",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest#testInvalid",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest#testIsMandatory",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest#testNotEqual",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testAggregation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testAll",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testAllAggregation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testGetBits",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testGetBitsFromEmpty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testGetBitsFromInvalidPrivilege",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testGetPrivilegeNames",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testGetPrivilegesTree",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testRedundantAggregation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsProviderTest#testUnknownAggregation",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testAdd",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testAddDifference",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testCalculatePermissions",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testDiff",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testGetInstance",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testGetInstanceFromPropertyState",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testGetInstanceFromTree",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testIncludes",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testIncludesRead",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testIsEmpty",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testLongValue",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testNextBits",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.privilege.PrivilegeBitsTest#testUnmodifiable",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.AccessControlActionTest#testAccessControlAction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.AccessControlActionTest#testAccessControlActionForUser",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.PasswordChangeActionTest#testNullPassword",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.PasswordChangeActionTest#testPasswordChange",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.PasswordChangeActionTest#testSamePassword",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.PasswordChangeActionTest#testUserWithoutPassword",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.PasswordValidationActionTest#testActionIsCalled",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.PasswordValidationActionTest#testPasswordValidationAction",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.PasswordValidationActionTest#testPasswordValidationActionOnChange",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.spi.security.user.action.PasswordValidationActionTest#testPasswordValidationActionOnCreate",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#getDeepLocation[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#getDeepLocation[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#getDeepLocation[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testNodeLocation[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testNodeLocation[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testNodeLocation[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testNullLocation[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testNullLocation[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testNullLocation[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testParentOfRoot[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testParentOfRoot[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testParentOfRoot[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testPropertyLocation[0]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testPropertyLocation[1]",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.jackrabbit.oak.util.TreeLocationTest#testPropertyLocation[2]",
+      "message": null,
+      "type": null,
+      "frame": null
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "scr-jdk7",
+        "skip-rat"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.jackrabbit.oak.query.index.TraversingIndexQueryTest"
+  ],
+  "module": "oak-core",
+  "truth": [
+    {
+      "cls": "org.apache.jackrabbit.oak.query.fulltext.FullTextTerm",
+      "line": 70,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}

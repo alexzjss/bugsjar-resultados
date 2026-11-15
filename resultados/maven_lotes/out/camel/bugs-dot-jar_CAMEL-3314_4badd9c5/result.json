@@ -1,0 +1,45 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-3314_4badd9c5",
+ "sha": "c5277a3c10b2657f5cac07de3cc0ca9bd1f5f35d",
+ "modulos": [
+  "camel-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T12:32:58",
+ "slot": 3,
+ "seg_checkout": 82,
+ "rc": 1,
+ "segundos": 6,
+ "limite": 4628,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl camel-core -am -Dmvnlote.alvo=camel-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "dependencia",
+ "primeiro_erro": "[ERROR]     Non-resolvable parent POM for org.apache.camel:camel-flatpack:2.6-SNAPSHOT: The following artifacts could not be resolved: org.apache.camel:camel-parent:pom:2.6-SNAPSHOT (absent): Could not find artifact org.apache.camel:camel-parent:pom:2.6-SNAPSHOT and 'parent.relativePath' points at wrong local POM @ line 22, column 11 -> [Help 2]",
+ "status": "falha_build",
+ "ref": {
+  "testes": 2924,
+  "falhas": 0,
+  "erros": 2,
+  "pulados": 0,
+  "segundos": 1007.0,
+  "falhando": [
+   "org.apache.camel.component.properties.PropertiesComponentEIPChoiceConvertBodyToTest#testConvertToBytesCharset",
+   "org.apache.camel.component.properties.PropertiesComponentEIPChoiceConvertBodyToTest#testNullBody"
+  ],
+  "classes_falhando": [
+   "org.apache.camel.component.properties.PropertiesComponentEIPChoiceConvertBodyToTest"
+  ]
+ },
+ "fim": "2026-11-14T12:34:27"
+}

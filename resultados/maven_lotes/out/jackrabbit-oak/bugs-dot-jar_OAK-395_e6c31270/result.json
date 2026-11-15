@@ -1,0 +1,55 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-395_e6c31270",
+ "sha": "4029f07d7259e07c3fa4b033b46b931e0473f83b",
+ "modulos": [
+  "oak-jcr"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T13:21:01",
+ "slot": 6,
+ "seg_checkout": 1,
+ "rc": 0,
+ "segundos": 50,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-jcr -am -Dmvnlote.alvo=oak-jcr -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 330,
+  "falhas": 0,
+  "erros": 2,
+  "pulados": 4
+ },
+ "n_falhando": 2,
+ "falhando": [
+  "org.apache.jackrabbit.oak.jcr.CRUDTest#testRemoveMissingMVProperty",
+  "org.apache.jackrabbit.oak.jcr.CRUDTest#testRemoveMissingProperty"
+ ],
+ "reator": {
+  "SUCCESS": 7,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 330,
+  "falhas": 0,
+  "erros": 2,
+  "pulados": 4,
+  "segundos": 25.366,
+  "falhando": [
+   "org.apache.jackrabbit.oak.jcr.CRUDTest#testRemoveMissingMVProperty",
+   "org.apache.jackrabbit.oak.jcr.CRUDTest#testRemoveMissingProperty"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.jcr.CRUDTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 0,
+ "fim": "2026-11-14T13:21:52"
+}

@@ -1,0 +1,188 @@
+# mvn -B -ntp -V -Dstyle.color=never -s E:\Documentos\GitHub\bugs-dot-jar\maven_lotes\settings.xml -Dmaven.repo.local=E:\bjm\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-upgrade -am -Dmvnlote.alvo=oak-upgrade -Dmaven.ext.class.path=E:\bjm\ext\mvnlote-ext.jar test
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)
+Maven home: C:\apache-maven
+Java version: 1.8.0_504, vendor: Temurin, runtime: C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+[INFO] Scanning for projects...
+[INFO] mvnlote: testes so em [oak-upgrade]; execucao de testes pulada em 7 modulo(s) de dependencia
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Oak Parent POM                                                     [pom]
+[INFO] Oak Commons                                                     [bundle]
+[INFO] Oak Blob Store                                                  [bundle]
+[INFO] Oak MicroKernel API                                             [bundle]
+[INFO] Oak MicroKernel                                                 [bundle]
+[INFO] Oak Core                                                        [bundle]
+[INFO] Oak JCR Binding                                                 [bundle]
+[INFO] Oak upgrade                                                        [jar]
+[INFO] 
+[INFO] ------------------< org.apache.jackrabbit:oak-parent >------------------
+[INFO] Building Oak Parent POM 1.1-SNAPSHOT                               [1/8]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-parent ---
+[INFO] 
+[INFO] -----------------< org.apache.jackrabbit:oak-commons >------------------
+[INFO] Building Oak Commons 1.1-SNAPSHOT                                  [2/8]
+[INFO]   from E:\bjm\wt\6\jackrabbit-oak\oak-commons\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-commons ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-commons ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bjm\wt\6\jackrabbit-oak\oak-commons\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-commons ---
+[INFO] Compiling 17 source files to E:\bjm\wt\6\jackrabbit-oak\oak-commons\target\classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-commons ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-commons ---
+[INFO] Compiling 10 source files to E:\bjm\wt\6\jackrabbit-oak\oak-commons\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-commons ---
+[WARNING]  Parameter 'skipExec' (user property 'maven.test.skip.exec') is deprecated: Use skipTests instead.
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-blob >-------------------
+[INFO] Building Oak Blob Store 1.1-SNAPSHOT                               [3/8]
+[INFO]   from E:\bjm\wt\6\jackrabbit-oak\oak-blob\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-blob ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-blob ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bjm\wt\6\jackrabbit-oak\oak-blob\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-blob ---
+[INFO] Compiling 8 source files to E:\bjm\wt\6\jackrabbit-oak\oak-blob\target\classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-blob ---
+[INFO] Writing 1 Service Component Descriptors to E:\bjm\wt\6\jackrabbit-oak\oak-blob\target\classes\OSGI-INF\org.apache.jackrabbit.oak.spi.blob.osgi.FileBlobStoreService.xml
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-blob ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-blob ---
+[INFO] Compiling 4 source files to E:\bjm\wt\6\jackrabbit-oak\oak-blob\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-blob ---
+[WARNING]  Parameter 'skipExec' (user property 'maven.test.skip.exec') is deprecated: Use skipTests instead.
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] ------------------< org.apache.jackrabbit:oak-mk-api >------------------
+[INFO] Building Oak MicroKernel API 1.1-SNAPSHOT                          [4/8]
+[INFO]   from E:\bjm\wt\6\jackrabbit-oak\oak-mk-api\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-mk-api ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-mk-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bjm\wt\6\jackrabbit-oak\oak-mk-api\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-mk-api ---
+[INFO] Compiling 3 source files to E:\bjm\wt\6\jackrabbit-oak\oak-mk-api\target\classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-mk-api ---
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-mk-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bjm\wt\6\jackrabbit-oak\oak-mk-api\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-mk-api ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-mk-api ---
+[WARNING]  Parameter 'skipExec' (user property 'maven.test.skip.exec') is deprecated: Use skipTests instead.
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --------------------< org.apache.jackrabbit:oak-mk >--------------------
+[INFO] Building Oak MicroKernel 1.1-SNAPSHOT                              [5/8]
+[INFO]   from E:\bjm\wt\6\jackrabbit-oak\oak-mk\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-mk ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-mk ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bjm\wt\6\jackrabbit-oak\oak-mk\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-mk ---
+[INFO] Compiling 48 source files to E:\bjm\wt\6\jackrabbit-oak\oak-mk\target\classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-mk ---
+[INFO] Writing 1 Service Component Descriptors to E:\bjm\wt\6\jackrabbit-oak\oak-mk\target\classes\OSGI-INF\org.apache.jackrabbit.mk.osgi.MicroKernelService.xml
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-mk ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-mk ---
+[INFO] Compiling 9 source files to E:\bjm\wt\6\jackrabbit-oak\oak-mk\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-mk ---
+[WARNING]  Parameter 'skipExec' (user property 'maven.test.skip.exec') is deprecated: Use skipTests instead.
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-core >-------------------
+[INFO] Building Oak Core 1.1-SNAPSHOT                                     [6/8]
+[INFO]   from E:\bjm\wt\6\jackrabbit-oak\oak-core\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[WARNING] The POM for org.apache.jackrabbit:jackrabbit-aws-ext:jar:2.8-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.apache.jackrabbit:jackrabbit-api:jar:2.8-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.apache.jackrabbit:jackrabbit-jcr-commons:jar:2.8-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.apache.jackrabbit:jackrabbit-data:jar:2.8-SNAPSHOT is missing, no dependency information available
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Oak Parent POM 1.1-SNAPSHOT:
+[INFO] 
+[INFO] Oak Parent POM ..................................... SUCCESS [  5.657 s]
+[INFO] Oak Commons ........................................ SUCCESS [  7.735 s]
+[INFO] Oak Blob Store ..................................... SUCCESS [  2.830 s]
+[INFO] Oak MicroKernel API ................................ SUCCESS [  0.173 s]
+[INFO] Oak MicroKernel .................................... SUCCESS [  1.845 s]
+[INFO] Oak Core ........................................... FAILURE [  1.182 s]
+[INFO] Oak JCR Binding .................................... SKIPPED
+[INFO] Oak upgrade ........................................ SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  24.798 s
+[INFO] Finished at: 2026-11-14T17:11:05-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project oak-core: Could not resolve dependencies for project org.apache.jackrabbit:oak-core:bundle:1.1-SNAPSHOT
+[ERROR] dependency: org.apache.jackrabbit:jackrabbit-aws-ext:jar:2.8-SNAPSHOT (compile?)
+[ERROR] 	org.apache.jackrabbit:jackrabbit-aws-ext:jar:2.8-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] dependency: org.apache.jackrabbit:jackrabbit-api:jar:2.8-SNAPSHOT (compile)
+[ERROR] 	org.apache.jackrabbit:jackrabbit-api:jar:2.8-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] dependency: org.apache.jackrabbit:jackrabbit-jcr-commons:jar:2.8-SNAPSHOT (compile)
+[ERROR] 	org.apache.jackrabbit:jackrabbit-jcr-commons:jar:2.8-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] dependency: org.apache.jackrabbit:jackrabbit-data:jar:2.8-SNAPSHOT (compile?)
+[ERROR] 	org.apache.jackrabbit:jackrabbit-data:jar:2.8-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :oak-core

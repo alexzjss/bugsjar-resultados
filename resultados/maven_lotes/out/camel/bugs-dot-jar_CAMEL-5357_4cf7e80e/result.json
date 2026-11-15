@@ -1,0 +1,64 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-5357_4cf7e80e",
+ "sha": "f86d7045aeb1aa5955a8e3a6122d89cae23ce4b5",
+ "modulos": [
+  "camel-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T14:08:24",
+ "slot": 7,
+ "seg_checkout": 50,
+ "rc": 0,
+ "segundos": 3261,
+ "limite": 4848,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl camel-core -am -Dmvnlote.alvo=camel-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 1942,
+  "falhas": 4,
+  "erros": 0,
+  "pulados": 1
+ },
+ "n_falhando": 4,
+ "falhando": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest#testUnitOfWorkSync",
+  "org.apache.camel.component.file.FileConcurrentWriteAppendSameFileTest#testConcurrentAppend",
+  "org.apache.camel.component.file.FileProducerFileExistIgnoreTest#testIgnore",
+  "org.apache.camel.impl.DefaultConsumerTemplateTest#testConsumeReceiveBodyStringNoWait"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 4218,
+  "falhas": 2,
+  "erros": 1,
+  "pulados": 1,
+  "segundos": 1062.0,
+  "falhando": [
+   "org.apache.camel.component.file.FromFilePollThirdTimeOkTest#testPollFileAndShouldBeDeletedAtThirdPoll",
+   "org.apache.camel.processor.aggregator.AggregateTimeoutWithExecutorServiceTest#testThreadNotUsedForEveryAggregatorWithCustomExecutorService",
+   "org.apache.camel.util.UnsafeCharactersEncoderTest#testPercentEncode"
+  ],
+  "classes_falhando": [
+   "org.apache.camel.component.file.FromFilePollThirdTimeOkTest",
+   "org.apache.camel.processor.aggregator.AggregateTimeoutWithExecutorServiceTest",
+   "org.apache.camel.util.UnsafeCharactersEncoderTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.camel.component.file.FromFilePollThirdTimeOkTest#testPollFileAndShouldBeDeletedAtThirdPoll",
+  "org.apache.camel.processor.aggregator.AggregateTimeoutWithExecutorServiceTest#testThreadNotUsedForEveryAggregatorWithCustomExecutorService",
+  "org.apache.camel.util.UnsafeCharactersEncoderTest#testPercentEncode"
+ ],
+ "falhas_extras": 4,
+ "fim": "2026-11-14T15:04:13"
+}

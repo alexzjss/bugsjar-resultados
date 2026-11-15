@@ -1,0 +1,54 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1287_14849e22",
+ "sha": "d9b0947e5c1ec7b910853ec7c6fa547899a638c5",
+ "modulos": [
+  "oak-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T15:24:56",
+ "slot": 15,
+ "seg_checkout": 2,
+ "rc": 0,
+ "segundos": 233,
+ "limite": 984,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-core -am -Dmvnlote.alvo=oak-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 1497,
+  "falhas": 2,
+  "erros": 0,
+  "pulados": 63
+ },
+ "n_falhando": 2,
+ "falhando": [
+  "org.apache.jackrabbit.oak.plugins.segment.RecordTest#testListRecord",
+  "org.apache.jackrabbit.oak.security.authorization.accesscontrol.AccessControlManagerImplTest#testSetPolicyWritesAcContent"
+ ],
+ "reator": {
+  "SUCCESS": 6,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 1497,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 63,
+  "segundos": 96.0,
+  "falhando": [
+   "org.apache.jackrabbit.oak.plugins.segment.RecordTest#testListRecord"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.plugins.segment.RecordTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 1,
+ "fim": "2026-11-14T15:28:56"
+}

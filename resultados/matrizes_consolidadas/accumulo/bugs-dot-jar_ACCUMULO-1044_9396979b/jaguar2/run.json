@@ -1,0 +1,331 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/accumulo/bugs-dot-jar_ACCUMULO-1044_9396979b",
+  "benchmark": "bugsjar",
+  "project": "accumulo",
+  "bug_id": "bugs-dot-jar_ACCUMULO-1044_9396979b",
+  "status": "ok_testes_falhando",
+  "started": "2026-10-31T11:06:58",
+  "finished": "2026-10-31T11:10:07",
+  "seconds": 188.756,
+  "attempts": 1,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [],
+  "tests": {
+    "total": 64,
+    "passed": 62,
+    "failed": 2,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "test": "org.apache.accumulo.server.constraints.MetadataConstraintsTest#testCheck",
+      "message": "java.lang.AssertionError",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.accumulo.server.constraints.MetadataConstraintsTest",
+        "method": "testCheck",
+        "file": "MetadataConstraintsTest.java",
+        "line": 113
+      }
+    },
+    {
+      "test": "org.apache.accumulo.server.master.balancer.TableLoadBalancerTest#test",
+      "message": "expected:<15> but was:<0>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.accumulo.server.master.balancer.TableLoadBalancerTest",
+        "method": "test",
+        "file": "TableLoadBalancerTest.java",
+        "line": 158
+      }
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": null,
+  "module": "server",
+  "truth": [
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 36,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 37,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 74,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 75,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 99,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 100,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 101,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 102,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 109,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 110,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 111,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 112,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 116,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 117,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 118,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 119,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 125,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 126,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 127,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 128,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 134,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 135,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 136,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 144,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 145,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 146,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 152,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 153,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 154,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 162,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 163,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 164,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 167,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 168,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 169,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 171,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 172,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 173,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 176,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 177,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 179,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 180,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 181,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 191,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 192,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 193,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 214,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 215,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 216,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 224,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 245,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.server.constraints.MetadataConstraints",
+      "line": 246,
+      "kind": "anchor"
+    }
+  ],
+  "recipe": null
+}

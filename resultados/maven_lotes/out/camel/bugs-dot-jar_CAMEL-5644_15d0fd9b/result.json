@@ -1,0 +1,69 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-5644_15d0fd9b",
+ "sha": "c1eaac14ab1ea9be85aa95ef918c61c752f77952",
+ "modulos": [
+  "camel-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T14:52:30",
+ "slot": 12,
+ "seg_checkout": 91,
+ "rc": 0,
+ "segundos": 1857,
+ "limite": 4844,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl camel-core -am -Dmvnlote.alvo=camel-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 4300,
+  "falhas": 7,
+  "erros": 4,
+  "pulados": 1
+ },
+ "n_falhando": 11,
+ "falhando": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest#testUnitOfWorkSync",
+  "org.apache.camel.component.file.AntPathMatcherGenericFileFilterTest#testExclude",
+  "org.apache.camel.component.file.AntPathMatcherGenericFileFilterTest#testInclude",
+  "org.apache.camel.component.file.AntPathMatcherGenericFileFilterTest#testIncludesAndExcludes",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest#testConcurrent",
+  "org.apache.camel.language.simple.SimpleTest#testBodyOgnlReplace",
+  "org.apache.camel.language.simple.SimpleTest#testBodyOgnlReplaceEscapedBackslashChar",
+  "org.apache.camel.language.simple.SimpleTest#testBodyOgnlReplaceEscapedChar",
+  "org.apache.camel.management.EventNotifierExchangeSentParallelTest#testExchangeSentRecipient",
+  "org.apache.camel.processor.ThreadsCorePoolTest#testThreadsCorePoolBuilder",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest#testAggregateForceCompletion"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 4300,
+  "falhas": 1,
+  "erros": 3,
+  "pulados": 1,
+  "segundos": 1061.0,
+  "falhando": [
+   "org.apache.camel.language.simple.SimpleTest#testBodyOgnlReplace",
+   "org.apache.camel.language.simple.SimpleTest#testBodyOgnlReplaceEscapedBackslashChar",
+   "org.apache.camel.language.simple.SimpleTest#testBodyOgnlReplaceEscapedChar",
+   "org.apache.camel.processor.aggregator.AggregateTimeoutTest#testAggregateTimeout"
+  ],
+  "classes_falhando": [
+   "org.apache.camel.language.simple.SimpleTest",
+   "org.apache.camel.processor.aggregator.AggregateTimeoutTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.camel.processor.aggregator.AggregateTimeoutTest#testAggregateTimeout"
+ ],
+ "falhas_extras": 8,
+ "fim": "2026-11-14T15:25:52"
+}

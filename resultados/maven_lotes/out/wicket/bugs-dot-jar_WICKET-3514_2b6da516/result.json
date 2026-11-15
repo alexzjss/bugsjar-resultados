@@ -1,0 +1,61 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-3514_2b6da516",
+ "sha": "61af6add20dac215e93e33e0a5ff8071fabe9e7d",
+ "modulos": [
+  "wicket-core"
+ ],
+ "jdk": "7",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T16:21:24",
+ "slot": 7,
+ "seg_checkout": 14,
+ "erro_jdk8": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:2.3.2:compile (default-compile) on project wicket-util: Compilation failure",
+ "rc": 0,
+ "segundos": 291,
+ "limite": 944,
+ "tentativas": 2,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -Dmaven.compiler.fork=true -Dmaven.compiler.executable=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\javac.exe -Djvm=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\java.exe -pl wicket-core -am -Dmvnlote.alvo=wicket-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 1193,
+  "falhas": 6,
+  "erros": 1,
+  "pulados": 2
+ },
+ "n_falhando": 7,
+ "falhando": [
+  "org.apache.wicket.markup.html.image.AjaxUpdatedImageTest#wicket1382",
+  "org.apache.wicket.request.handler.PageIdPoliticTest#testPageGetsTouchedInAjaxRequest",
+  "org.apache.wicket.request.mapper.CryptoMapperTest#testCSSResource",
+  "org.apache.wicket.request.mapper.CryptoMapperTest#testHomePageWithParameters",
+  "org.apache.wicket.request.mapper.CustomHomePageTest#customHomePage",
+  "org.apache.wicket.util.tester.WicketTesterTest#testMultiValueParametersOnFormSubmit",
+  "org.apache.wicket.util.tester.WicketTesterTest#testParametersOnFormSubmit"
+ ],
+ "reator": {
+  "SUCCESS": 4,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 1142,
+  "falhas": 2,
+  "erros": 0,
+  "pulados": 2,
+  "segundos": 86.0,
+  "falhando": [
+   "org.apache.wicket.request.mapper.CryptoMapperTest#testCSSResource",
+   "org.apache.wicket.request.mapper.CryptoMapperTest#testHomePageWithParameters"
+  ],
+  "classes_falhando": [
+   "org.apache.wicket.request.mapper.CryptoMapperTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 5,
+ "fim": "2026-11-14T16:26:35"
+}

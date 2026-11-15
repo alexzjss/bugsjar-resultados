@@ -1,0 +1,44 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-7055_15e1077d",
+ "sha": "2cc68576bfc623b17964016cbbdb43e50c6f2ade",
+ "modulos": [
+  "camel-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T16:14:25",
+ "slot": 7,
+ "seg_checkout": 102,
+ "rc": 1,
+ "segundos": 14,
+ "limite": 5400,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl camel-core -am -Dmvnlote.alvo=camel-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "dependencia",
+ "primeiro_erro": "[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: org.optaplanner:optaplanner-bom:pom:6.0.0.Final (absent): Could not transfer artifact org.optaplanner:optaplanner-bom:pom:6.0.0.Final from/to central-https (https://repo.maven.apache.org/maven2): repo.maven.apache.org @ line 2099, column 19",
+ "status": "falha_build",
+ "ref": {
+  "testes": 4772,
+  "falhas": 0,
+  "erros": 1,
+  "pulados": 1,
+  "segundos": 1248.0,
+  "falhando": [
+   "org.apache.camel.processor.DataFormatStreamingTest#testMarshalThenUnmarshalBean"
+  ],
+  "classes_falhando": [
+   "org.apache.camel.processor.DataFormatStreamingTest"
+  ]
+ },
+ "fim": "2026-11-14T16:16:22"
+}

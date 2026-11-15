@@ -1,0 +1,50 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-3333_ddf7e8a2",
+ "sha": "06616b3e189b2d337da764c64ca565a13f5611ad",
+ "modulos": [
+  "wicket-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T15:54:12",
+ "slot": 9,
+ "seg_checkout": 1,
+ "rc": 1,
+ "segundos": 5,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl wicket-core -am -Dmvnlote.alvo=wicket-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "dependencia",
+ "primeiro_erro": "[ERROR] [ERROR] Some problems were encountered while processing the POMs:",
+ "status": "falha_build",
+ "ref": {
+  "testes": 1050,
+  "falhas": 5,
+  "erros": 0,
+  "pulados": 0,
+  "segundos": 56.612,
+  "falhando": [
+   "org.apache.wicket.markup.html.link.AutolinkTest#testRenderHomePage_1",
+   "org.apache.wicket.markup.html.link.AutolinkTest#testRenderHomePage_2",
+   "org.apache.wicket.markup.html.link.BookmarkableHomePageLinksTest#testTestLinks",
+   "org.apache.wicket.stateless.StatelessComponentTest#testStatelessComponentPageWithParams",
+   "org.apache.wicket.stateless.StatelessComponentTest#testStatelessComponentPageWithParamsWithMount"
+  ],
+  "classes_falhando": [
+   "org.apache.wicket.markup.html.link.AutolinkTest",
+   "org.apache.wicket.markup.html.link.BookmarkableHomePageLinksTest",
+   "org.apache.wicket.stateless.StatelessComponentTest"
+  ]
+ },
+ "fim": "2026-11-14T15:54:18"
+}

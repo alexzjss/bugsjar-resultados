@@ -1,0 +1,2224 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Apache Log4j 2                                                     [pom]
+[INFO] Apache Log4j API                                                   [jar]
+[INFO] Apache Log4J Core                                                  [jar]
+[INFO] Apache Log4j 1.x Compatibility API                                 [jar]
+[INFO] Apache Log4j SLF4J Binding                                         [jar]
+[INFO] Apache Log4j Commons Logging Bridge                                [jar]
+[INFO] Apache Log4j Flume NG Bridge                                       [jar]
+[INFO] Log4j Web Adapters                                                 [jar]
+[INFO] 
+[INFO] -------------------< org.apache.logging.log4j:log4j >-------------------
+[INFO] Building Apache Log4j 2 2.0-beta4-SNAPSHOT                         [1/8]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j ---
+[WARNING] Ignoring project type pom - supportedProjectTypes = [jar, bundle]
+[INFO] 
+[INFO] -----------------< org.apache.logging.log4j:log4j-api >-----------------
+[INFO] Building Apache Log4j API 2.0-beta4-SNAPSHOT                       [2/8]
+[INFO]   from api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-api ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-api ---
+[INFO] Compiling 5 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-api ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-api ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j-api ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.AbstractLoggerTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.079 sec
+Running org.apache.logging.log4j.EventLoggerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 sec
+Running org.apache.logging.log4j.LevelTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 sec
+Running org.apache.logging.log4j.LoggerTest
+Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.153 sec
+Running org.apache.logging.log4j.message.MapMessageTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.51 sec
+Running org.apache.logging.log4j.message.ObjectMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 sec
+Running org.apache.logging.log4j.message.ParameterizedMessageTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 sec
+Running org.apache.logging.log4j.message.StringFormattedMessageTest
+Timer Parameterized stopped. Elapsed time: 0.005443900 seconds Average per iteration: 0.000010887 seconds
+Timer StringFormat stopped. Elapsed time: 0.036529800 seconds Average per iteration: 0.000073059 seconds
+Parameterized is 6,71 times faster than StringFormat.
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.125 sec
+Running org.apache.logging.log4j.message.StructuredDataMessageTest
+Tests run: 2, Failures: 1, Errors: 1, Skipped: 0, Time elapsed: 0.085 sec <<< FAILURE!
+testMsg(org.apache.logging.log4j.message.StructuredDataMessageTest)  Time elapsed: 0.027 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Structured data values are limited to 32 characters. key: memo value: This is a very long test memo to prevent regression of LOG4J2-114
+	at org.apache.logging.log4j.message.StructuredDataMessage.validate(StructuredDataMessage.java:192)
+	at org.apache.logging.log4j.message.MapMessage.put(MapMessage.java:112)
+	at org.apache.logging.log4j.message.StructuredDataMessageTest.testMsg(StructuredDataMessageTest.java:34)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.internal.runners.TestMethodRunner.executeMethodBody(TestMethodRunner.java:99)
+	at org.junit.internal.runners.TestMethodRunner.runUnprotected(TestMethodRunner.java:81)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestMethodRunner.runMethod(TestMethodRunner.java:75)
+	at org.junit.internal.runners.TestMethodRunner.run(TestMethodRunner.java:45)
+	at org.junit.internal.runners.TestClassMethodsRunner.invokeTestMethod(TestClassMethodsRunner.java:66)
+	at org.junit.internal.runners.TestClassMethodsRunner.run(TestClassMethodsRunner.java:35)
+	at org.junit.internal.runners.TestClassRunner$1.runUnprotected(TestClassRunner.java:42)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestClassRunner.run(TestClassRunner.java:52)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+testMsgWithKeyTooLong(org.apache.logging.log4j.message.StructuredDataMessageTest)  Time elapsed: 0 sec  <<< FAILURE!
+java.lang.AssertionError: Expected exception: java.lang.IllegalArgumentException
+	at org.junit.internal.runners.TestMethodRunner.runUnprotected(TestMethodRunner.java:83)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestMethodRunner.runMethod(TestMethodRunner.java:75)
+	at org.junit.internal.runners.TestMethodRunner.run(TestMethodRunner.java:45)
+	at org.junit.internal.runners.TestClassMethodsRunner.invokeTestMethod(TestClassMethodsRunner.java:66)
+	at org.junit.internal.runners.TestClassMethodsRunner.run(TestClassMethodsRunner.java:35)
+	at org.junit.internal.runners.TestClassRunner$1.runUnprotected(TestClassRunner.java:42)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestClassRunner.run(TestClassRunner.java:52)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.message.ThreadDumpMessageTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.295 sec
+Running org.apache.logging.log4j.NoopThreadContextTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.8 sec
+Running org.apache.logging.log4j.ThreadContextTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 sec
+
+Results :
+
+Failed tests:   testMsgWithKeyTooLong(org.apache.logging.log4j.message.StructuredDataMessageTest): Expected exception: java.lang.IllegalArgumentException
+
+Tests in error: 
+  testMsg(org.apache.logging.log4j.message.StructuredDataMessageTest): Structured data values are limited to 32 characters. key: memo value: This is a very long test memo to prevent regression of LOG4J2-114
+
+Tests run: 47, Failures: 1, Errors: 1, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ----------------< org.apache.logging.log4j:log4j-core >-----------------
+[INFO] Building Apache Log4J Core 2.0-beta4-SNAPSHOT                      [3/8]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-core ---
+[INFO] Compiling 17 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-core ---
+[INFO] 
+[INFO] >>> exec:1.2.1:java (default) > validate @ log4j-core >>>
+[INFO] 
+[INFO] <<< exec:1.2.1:java (default) < validate @ log4j-core <<<
+[INFO] 
+[INFO] 
+[INFO] --- exec:1.2.1:java (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 50 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-core ---
+[INFO] Compiling 1 source file to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j-core ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.core.appender.AsynchAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.604 sec
+Running org.apache.logging.log4j.core.appender.FailoverAppenderTest
+2026-10-29 04:42:45,840 ERROR An exception occurred processing Appender Fail org.apache.logging.log4j.LoggingException: Always fail
+	at org.apache.logging.log4j.test.appender.AlwaysFailAppender.append(AlwaysFailAppender.java:37)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:98)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:99)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:98)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:335)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:316)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:281)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:987)
+	at org.apache.logging.log4j.core.appender.FailoverAppenderTest.testFailover(FailoverAppenderTest.java:70)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+2026-10-29 04:42:45,843 ERROR An exception occurred processing Appender Fail org.apache.logging.log4j.LoggingException: Always fail
+	at org.apache.logging.log4j.test.appender.AlwaysFailAppender.append(AlwaysFailAppender.java:37)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:98)
+	at org.apache.logging.log4j.core.appender.FailoverAppender.append(FailoverAppender.java:99)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:98)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:335)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:316)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:281)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:987)
+	at org.apache.logging.log4j.core.appender.FailoverAppenderTest.testFailover(FailoverAppenderTest.java:75)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.485 sec
+Running org.apache.logging.log4j.core.appender.FileAppenderTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.377 sec
+Running org.apache.logging.log4j.core.appender.OutputStreamAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.257 sec
+Running org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.108 sec <<< FAILURE!
+org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest  Time elapsed: 0.108 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest.setupClass(MapRewritePolicyTest.java:46)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.504 sec
+Running org.apache.logging.log4j.core.appender.rolling.OnStartupTriggeringPolicyTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.277 sec
+Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderSizeTest
+2026-10-29 04:42:52,975 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:42:53,000 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:42:53,010 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:42:53,296 WARN Unable to instantiate WindowsAnsiOutputStream
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.788 sec
+Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeAndSizeTest
+2026-10-29 04:42:54,101 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:42:54,127 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:42:54,137 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:04,459 WARN Unable to instantiate WindowsAnsiOutputStream
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.815 sec
+Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeTest
+2026-10-29 04:43:05,281 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:05,307 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:05,317 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:15,434 WARN Unable to instantiate WindowsAnsiOutputStream
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.609 sec
+Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderUncompressedTest
+2026-10-29 04:43:16,463 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:16,489 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:16,499 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:16,632 WARN Unable to instantiate WindowsAnsiOutputStream
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.847 sec
+Running org.apache.logging.log4j.core.appender.routing.JSONRoutingAppender2Test
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.626 sec
+Running org.apache.logging.log4j.core.appender.routing.JSONRoutingAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.625 sec
+Running org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest
+2026-10-29 04:43:19,496 DEBUG Generated plugins in 0.005189600 seconds
+2026-10-29 04:43:19,506 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/rolling1/rollingtest-${sd:type}.log")
+2026-10-29 04:43:19,508 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/rolling1/rollingtest-${sd:type}.log})
+2026-10-29 04:43:19,510 DEBUG Generated plugins in 0.001061600 seconds
+2026-10-29 04:43:19,513 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="debug", onMatch="null", onMismatch="null")
+2026-10-29 04:43:19,516 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%m%n", Configuration(RoutingTest), null, charset="null")
+2026-10-29 04:43:19,517 DEBUG Generated plugins in 0.001115600 seconds
+2026-10-29 04:43:19,519 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%m%n), null, target="null", name="STDOUT", suppressExceptions="null")
+2026-10-29 04:43:19,519 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:19,519 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="debug", onMatch="null", onMismatch="null")
+2026-10-29 04:43:19,520 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", null, ThresholdFilter(DEBUG))
+2026-10-29 04:43:19,522 DEBUG Calling createRoute on class org.apache.logging.log4j.core.appender.routing.Route for element Route with params(ref="null", key="null", Node=Route)
+2026-10-29 04:43:19,522 DEBUG Calling createRoute on class org.apache.logging.log4j.core.appender.routing.Route for element Route with params(ref="STDOUT", key="Audit", Node=Route)
+2026-10-29 04:43:19,523 DEBUG Calling createRoute on class org.apache.logging.log4j.core.appender.routing.Route for element Route with params(ref="List", key="Service", Node=Route)
+2026-10-29 04:43:19,523 DEBUG Calling createRoutes on class org.apache.logging.log4j.core.appender.routing.Routes for element Routes with params(pattern="${sd:type}", routes={Route(type=dynamic default), Route(type=static Reference=STDOUT key='Audit'), Route(type=static Reference=List key='Service')})
+2026-10-29 04:43:19,524 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.routing.RoutingAppender for element Routing with params(name="Routing", suppressExceptions="null", Routes({Route(type=dynamic default),Route(type=static Reference=STDOUT key='Audit'),Route(type=static Reference=List key='Service')}), Configuration(RoutingTest), null, null)
+2026-10-29 04:43:19,524 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={STDOUT, List, Routing})
+2026-10-29 04:43:19,525 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="Routing", level="null", null)
+2026-10-29 04:43:19,526 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="info", name="EventLogger", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@1c53fd30}, properties={}, Configuration(RoutingTest), null)
+2026-10-29 04:43:19,527 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="STDOUT", level="null", null)
+2026-10-29 04:43:19,527 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="error", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@282ba1e}, properties={}, Configuration(RoutingTest), null)
+2026-10-29 04:43:19,529 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={EventLogger, root})
+2026-10-29 04:43:19,529 DEBUG Reconfiguration completed
+2026-10-29 04:43:19,554 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(RoutingTest), null, charset="null")
+2026-10-29 04:43:19,555 DEBUG Calling createPolicy on class org.apache.logging.log4j.core.appender.rolling.SizeBasedTriggeringPolicy for element SizeBasedTriggeringPolicy with params(size="500")
+2026-10-29 04:43:19,557 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.RollingFileAppender for element RollingFile with params(fileName="target/rolling1/rollingtest-Unknown.log", filePattern="target/rolling1/test1-Unknown.%i.log.gz", append="null", name="Rolling-Unknown", bufferedIO="null", immediateFlush="null", SizeBasedTriggeringPolicy(SizeBasedTriggeringPolicy(size=500)), null, PatternLayout(%d %p %C{1.} [%t] %m%n), null, suppressExceptions="null", Configuration(RoutingTest))
+2026-10-29 04:43:19,561 DEBUG Starting RollingFileManager target/rolling1/rollingtest-Unknown.log
+2026-10-29 04:43:19,564 DEBUG Generated plugins in 0.001298800 seconds
+2026-10-29 04:43:19,568 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@3d4eac69
+2026-10-29 04:43:19,570 DEBUG Generated plugins in 0.001015300 seconds
+2026-10-29 04:43:19,593 DEBUG Generated plugins in 0.001023300 seconds
+2026-10-29 04:43:19,594 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:19,594 DEBUG Generated plugins in 0.000910100 seconds
+2026-10-29 04:43:19,596 DEBUG Shutting down RollingFileManager target/rolling1/rollingtest-Unknown.log
+2026-10-29 04:43:19,597 DEBUG Reconfiguration completed
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.526 sec
+Running org.apache.logging.log4j.core.appender.SocketAppenderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.503 sec
+Running org.apache.logging.log4j.core.appender.SyslogAppenderTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.487 sec
+Running org.apache.logging.log4j.core.AppenderRefLevelTest
+2026-10-29 04:43:23,028 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:23,081 WARN Unable to instantiate WindowsAnsiOutputStream
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.498 sec
+Running org.apache.logging.log4j.core.BasicLoggingTest
+04:43:24.668 [main] ERROR org.apache.logging.log4j.core.BasicLoggingTest - Test message
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.409 sec
+Running org.apache.logging.log4j.core.CollectionLoggingTest
+04:43:26.211 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - {java.runtime.name=OpenJDK Runtime Environment, sun.boot.library.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin, java.vm.version=25.504-b01, java.vm.vendor=Temurin, java.vendor.url=https://adoptium.net/, path.separator=;, java.vm.name=OpenJDK 64-Bit Server VM, file.encoding.pkg=sun.io, user.country=BR, user.script=, sun.java.launcher=SUN_STANDARD, sun.os.patch.level=, java.vm.specification.name=Java Virtual Machine Specification, user.dir=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core, checkstyle.skip=true, java.runtime.version=1.8.0_504-b01, basedir=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core, java.awt.graphicsenv=sun.awt.Win32GraphicsEnvironment, java.endorsed.dirs=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed, os.arch=amd64, surefire.real.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefirebooter4869881701946319925.jar, java.io.tmpdir=C:\Users\lex\AppData\Local\Temp\, line.separator=
+, java.vm.specification.vendor=Oracle Corporation, user.variant=, os.name=Windows 11, sun.jnu.encoding=Cp1252, java.library.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI\;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;E:\Apps\IBM Bob\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\Program Files\GitHub CLI;;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\;., surefire.test.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\test-classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\classes;C:\Users\lex\.m2\repository\org\osgi\core\4.3.0\core-4.3.0.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-core-asl\1.9.2\jackson-core-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-mapper-asl\1.9.2\jackson-mapper-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\fusesource\jansi\jansi\1.9\jansi-1.9.jar;C:\Users\lex\.m2\repository\oro\oro\2.0.8\oro-2.0.8.jar;C:\Users\lex\.m2\repository\log4j\log4j\1.2.16\log4j-1.2.16.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-api\1.7.1\slf4j-api-1.7.1.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-ext\1.7.1\slf4j-ext-1.7.1.jar;C:\Users\lex\.m2\repository\ch\qos\cal10n\cal10n-api\0.7.4\cal10n-api-0.7.4.jar;C:\Users\lex\.m2\repository\junit\junit\4.7\junit-4.7.jar;C:\Users\lex\.m2\repository\org\mockejb\mockejb\0.6-beta2\mockejb-0.6-beta2.jar;C:\Users\lex\.m2\repository\cglib\cglib-full\2.0.2\cglib-full-2.0.2.jar;C:\Users\lex\.m2\repository\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-core\1.0.7\logback-core-1.0.7.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-classic\1.0.7\logback-classic-1.0.7.jar;C:\Users\lex\.m2\repository\org\apache\geronimo\specs\geronimo-jms_1.1_spec\1.0\geronimo-jms_1.1_spec-1.0.jar;, java.specification.name=Java Platform API Specification, java.class.version=52.0, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, maven.test.failure.ignore=true, os.version=10.0, user.home=C:\Users\lex, user.timezone=America/Sao_Paulo, java.awt.printerjob=sun.awt.windows.WPrinterJob, file.encoding=Cp1252, java.specification.version=1.8, jacoco.skip=true, java.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\test-classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\classes;C:\Users\lex\.m2\repository\org\osgi\core\4.3.0\core-4.3.0.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-core-asl\1.9.2\jackson-core-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-mapper-asl\1.9.2\jackson-mapper-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\fusesource\jansi\jansi\1.9\jansi-1.9.jar;C:\Users\lex\.m2\repository\oro\oro\2.0.8\oro-2.0.8.jar;C:\Users\lex\.m2\repository\log4j\log4j\1.2.16\log4j-1.2.16.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-api\1.7.1\slf4j-api-1.7.1.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-ext\1.7.1\slf4j-ext-1.7.1.jar;C:\Users\lex\.m2\repository\ch\qos\cal10n\cal10n-api\0.7.4\cal10n-api-0.7.4.jar;C:\Users\lex\.m2\repository\junit\junit\4.7\junit-4.7.jar;C:\Users\lex\.m2\repository\org\mockejb\mockejb\0.6-beta2\mockejb-0.6-beta2.jar;C:\Users\lex\.m2\repository\cglib\cglib-full\2.0.2\cglib-full-2.0.2.jar;C:\Users\lex\.m2\repository\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-core\1.0.7\logback-core-1.0.7.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-classic\1.0.7\logback-classic-1.0.7.jar;C:\Users\lex\.m2\repository\org\apache\geronimo\specs\geronimo-jms_1.1_spec\1.0\geronimo-jms_1.1_spec-1.0.jar;, user.name=lex, java.vm.specification.version=1.8, sun.java.command=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefirebooter4869881701946319925.jar E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefire6420928880448626312tmp E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefire_302140622930335643570tmp, java.home=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre, sun.arch.data.model=64, user.language=pt, java.specification.vendor=Oracle Corporation, awt.toolkit=sun.awt.windows.WToolkit, java.vm.info=mixed mode, java.version=1.8.0_504, java.ext.dirs=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext, sun.boot.class.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes, rat.skip=true, java.vendor=Temurin, java.specification.maintenance.version=6, localRepository=C:\Users\lex\.m2\repository, file.separator=\, java.vendor.url.bug=https://github.com/adoptium/adoptium-support/issues, sun.io.unicode.encoding=UnicodeLittle, sun.cpu.endian=little, argLine=, sun.desktop=windows, sun.cpu.isalist=amd64}
+04:43:26.275 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - {Big5=Big5, Big5-HKSCS=Big5-HKSCS, CESU-8=CESU-8, EUC-JP=EUC-JP, EUC-KR=EUC-KR, GB18030=GB18030, GB2312=GB2312, GBK=GBK, IBM-Thai=IBM-Thai, IBM00858=IBM00858, IBM01140=IBM01140, IBM01141=IBM01141, IBM01142=IBM01142, IBM01143=IBM01143, IBM01144=IBM01144, IBM01145=IBM01145, IBM01146=IBM01146, IBM01147=IBM01147, IBM01148=IBM01148, IBM01149=IBM01149, IBM037=IBM037, IBM1026=IBM1026, IBM1047=IBM1047, IBM273=IBM273, IBM277=IBM277, IBM278=IBM278, IBM280=IBM280, IBM284=IBM284, IBM285=IBM285, IBM290=IBM290, IBM297=IBM297, IBM420=IBM420, IBM424=IBM424, IBM437=IBM437, IBM500=IBM500, IBM775=IBM775, IBM850=IBM850, IBM852=IBM852, IBM855=IBM855, IBM857=IBM857, IBM860=IBM860, IBM861=IBM861, IBM862=IBM862, IBM863=IBM863, IBM864=IBM864, IBM865=IBM865, IBM866=IBM866, IBM868=IBM868, IBM869=IBM869, IBM870=IBM870, IBM871=IBM871, IBM918=IBM918, ISO-2022-CN=ISO-2022-CN, ISO-2022-JP=ISO-2022-JP, ISO-2022-JP-2=ISO-2022-JP-2, ISO-2022-KR=ISO-2022-KR, ISO-8859-1=ISO-8859-1, ISO-8859-13=ISO-8859-13, ISO-8859-15=ISO-8859-15, ISO-8859-2=ISO-8859-2, ISO-8859-3=ISO-8859-3, ISO-8859-4=ISO-8859-4, ISO-8859-5=ISO-8859-5, ISO-8859-6=ISO-8859-6, ISO-8859-7=ISO-8859-7, ISO-8859-8=ISO-8859-8, ISO-8859-9=ISO-8859-9, JIS_X0201=JIS_X0201, JIS_X0212-1990=JIS_X0212-1990, KOI8-R=KOI8-R, KOI8-U=KOI8-U, Shift_JIS=Shift_JIS, TIS-620=TIS-620, US-ASCII=US-ASCII, UTF-16=UTF-16, UTF-16BE=UTF-16BE, UTF-16LE=UTF-16LE, UTF-32=UTF-32, UTF-32BE=UTF-32BE, UTF-32LE=UTF-32LE, UTF-8=UTF-8, windows-1250=windows-1250, windows-1251=windows-1251, windows-1252=windows-1252, windows-1253=windows-1253, windows-1254=windows-1254, windows-1255=windows-1255, windows-1256=windows-1256, windows-1257=windows-1257, windows-1258=windows-1258, windows-31j=windows-31j, x-Big5-HKSCS-2001=x-Big5-HKSCS-2001, x-Big5-Solaris=x-Big5-Solaris, x-euc-jp-linux=x-euc-jp-linux, x-EUC-TW=x-EUC-TW, x-eucJP-Open=x-eucJP-Open, x-IBM1006=x-IBM1006, x-IBM1025=x-IBM1025, x-IBM1046=x-IBM1046, x-IBM1097=x-IBM1097, x-IBM1098=x-IBM1098, x-IBM1112=x-IBM1112, x-IBM1122=x-IBM1122, x-IBM1123=x-IBM1123, x-IBM1124=x-IBM1124, x-IBM1166=x-IBM1166, x-IBM1364=x-IBM1364, x-IBM1381=x-IBM1381, x-IBM1383=x-IBM1383, x-IBM300=x-IBM300, x-IBM33722=x-IBM33722, x-IBM737=x-IBM737, x-IBM833=x-IBM833, x-IBM834=x-IBM834, x-IBM856=x-IBM856, x-IBM874=x-IBM874, x-IBM875=x-IBM875, x-IBM921=x-IBM921, x-IBM922=x-IBM922, x-IBM930=x-IBM930, x-IBM933=x-IBM933, x-IBM935=x-IBM935, x-IBM937=x-IBM937, x-IBM939=x-IBM939, x-IBM942=x-IBM942, x-IBM942C=x-IBM942C, x-IBM943=x-IBM943, x-IBM943C=x-IBM943C, x-IBM948=x-IBM948, x-IBM949=x-IBM949, x-IBM949C=x-IBM949C, x-IBM950=x-IBM950, x-IBM964=x-IBM964, x-IBM970=x-IBM970, x-ISCII91=x-ISCII91, x-ISO-2022-CN-CNS=x-ISO-2022-CN-CNS, x-ISO-2022-CN-GB=x-ISO-2022-CN-GB, x-iso-8859-11=x-iso-8859-11, x-JIS0208=x-JIS0208, x-JISAutoDetect=x-JISAutoDetect, x-Johab=x-Johab, x-MacArabic=x-MacArabic, x-MacCentralEurope=x-MacCentralEurope, x-MacCroatian=x-MacCroatian, x-MacCyrillic=x-MacCyrillic, x-MacDingbat=x-MacDingbat, x-MacGreek=x-MacGreek, x-MacHebrew=x-MacHebrew, x-MacIceland=x-MacIceland, x-MacRoman=x-MacRoman, x-MacRomania=x-MacRomania, x-MacSymbol=x-MacSymbol, x-MacThai=x-MacThai, x-MacTurkish=x-MacTurkish, x-MacUkraine=x-MacUkraine, x-MS932_0213=x-MS932_0213, x-MS950-HKSCS=x-MS950-HKSCS, x-MS950-HKSCS-XP=x-MS950-HKSCS-XP, x-mswin-936=x-mswin-936, x-PCK=x-PCK, x-SJIS_0213=x-SJIS_0213, x-UTF-16LE-BOM=x-UTF-16LE-BOM, X-UTF-32BE-BOM=X-UTF-32BE-BOM, X-UTF-32LE-BOM=X-UTF-32LE-BOM, x-windows-50220=x-windows-50220, x-windows-50221=x-windows-50221, x-windows-874=x-windows-874, x-windows-949=x-windows-949, x-windows-950=x-windows-950, x-windows-iso2022jp=x-windows-iso2022jp}
+04:43:26.674 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - java.net.NetworkInterface$2@5d3411d
+04:43:26.674 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - {java.runtime.name=OpenJDK Runtime Environment, sun.boot.library.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin, java.vm.version=25.504-b01, java.vm.vendor=Temurin, java.vendor.url=https://adoptium.net/, path.separator=;, java.vm.name=OpenJDK 64-Bit Server VM, file.encoding.pkg=sun.io, user.country=BR, user.script=, sun.java.launcher=SUN_STANDARD, sun.os.patch.level=, java.vm.specification.name=Java Virtual Machine Specification, user.dir=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core, checkstyle.skip=true, java.runtime.version=1.8.0_504-b01, basedir=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core, java.awt.graphicsenv=sun.awt.Win32GraphicsEnvironment, java.endorsed.dirs=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed, os.arch=amd64, surefire.real.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefirebooter4869881701946319925.jar, java.io.tmpdir=C:\Users\lex\AppData\Local\Temp\, line.separator=
+, java.vm.specification.vendor=Oracle Corporation, user.variant=, os.name=Windows 11, sun.jnu.encoding=Cp1252, java.library.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI\;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;E:\Apps\IBM Bob\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\Program Files\GitHub CLI;;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\;., surefire.test.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\test-classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\classes;C:\Users\lex\.m2\repository\org\osgi\core\4.3.0\core-4.3.0.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-core-asl\1.9.2\jackson-core-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-mapper-asl\1.9.2\jackson-mapper-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\fusesource\jansi\jansi\1.9\jansi-1.9.jar;C:\Users\lex\.m2\repository\oro\oro\2.0.8\oro-2.0.8.jar;C:\Users\lex\.m2\repository\log4j\log4j\1.2.16\log4j-1.2.16.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-api\1.7.1\slf4j-api-1.7.1.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-ext\1.7.1\slf4j-ext-1.7.1.jar;C:\Users\lex\.m2\repository\ch\qos\cal10n\cal10n-api\0.7.4\cal10n-api-0.7.4.jar;C:\Users\lex\.m2\repository\junit\junit\4.7\junit-4.7.jar;C:\Users\lex\.m2\repository\org\mockejb\mockejb\0.6-beta2\mockejb-0.6-beta2.jar;C:\Users\lex\.m2\repository\cglib\cglib-full\2.0.2\cglib-full-2.0.2.jar;C:\Users\lex\.m2\repository\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-core\1.0.7\logback-core-1.0.7.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-classic\1.0.7\logback-classic-1.0.7.jar;C:\Users\lex\.m2\repository\org\apache\geronimo\specs\geronimo-jms_1.1_spec\1.0\geronimo-jms_1.1_spec-1.0.jar;, java.specification.name=Java Platform API Specification, java.class.version=52.0, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, maven.test.failure.ignore=true, os.version=10.0, user.home=C:\Users\lex, user.timezone=America/Sao_Paulo, java.awt.printerjob=sun.awt.windows.WPrinterJob, file.encoding=Cp1252, java.specification.version=1.8, jacoco.skip=true, java.class.path=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\test-classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\classes;E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\api\target\classes;C:\Users\lex\.m2\repository\org\osgi\core\4.3.0\core-4.3.0.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-core-asl\1.9.2\jackson-core-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\codehaus\jackson\jackson-mapper-asl\1.9.2\jackson-mapper-asl-1.9.2.jar;C:\Users\lex\.m2\repository\org\fusesource\jansi\jansi\1.9\jansi-1.9.jar;C:\Users\lex\.m2\repository\oro\oro\2.0.8\oro-2.0.8.jar;C:\Users\lex\.m2\repository\log4j\log4j\1.2.16\log4j-1.2.16.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-api\1.7.1\slf4j-api-1.7.1.jar;C:\Users\lex\.m2\repository\org\slf4j\slf4j-ext\1.7.1\slf4j-ext-1.7.1.jar;C:\Users\lex\.m2\repository\ch\qos\cal10n\cal10n-api\0.7.4\cal10n-api-0.7.4.jar;C:\Users\lex\.m2\repository\junit\junit\4.7\junit-4.7.jar;C:\Users\lex\.m2\repository\org\mockejb\mockejb\0.6-beta2\mockejb-0.6-beta2.jar;C:\Users\lex\.m2\repository\cglib\cglib-full\2.0.2\cglib-full-2.0.2.jar;C:\Users\lex\.m2\repository\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-core\1.0.7\logback-core-1.0.7.jar;C:\Users\lex\.m2\repository\ch\qos\logback\logback-classic\1.0.7\logback-classic-1.0.7.jar;C:\Users\lex\.m2\repository\org\apache\geronimo\specs\geronimo-jms_1.1_spec\1.0\geronimo-jms_1.1_spec-1.0.jar;, user.name=lex, java.vm.specification.version=1.8, sun.java.command=E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefirebooter4869881701946319925.jar E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefire6420928880448626312tmp E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire\surefire_302140622930335643570tmp, java.home=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre, sun.arch.data.model=64, user.language=pt, java.specification.vendor=Oracle Corporation, awt.toolkit=sun.awt.windows.WToolkit, java.vm.info=mixed mode, java.version=1.8.0_504, java.ext.dirs=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext, sun.boot.class.path=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes, rat.skip=true, java.vendor=Temurin, java.specification.maintenance.version=6, localRepository=C:\Users\lex\.m2\repository, file.separator=\, java.vendor.url.bug=https://github.com/adoptium/adoptium-support/issues, sun.io.unicode.encoding=UnicodeLittle, sun.cpu.endian=little, argLine=, sun.desktop=windows, sun.cpu.isalist=amd64}
+04:43:26.677 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - MyKey1="MyValue1" MyKey2="MyValue2"
+04:43:26.677 [main] ERROR org.apache.logging.log4j.core.CollectionLoggingTest - {MyKey2=MyValue2, MyKey1=MyValue1}
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.075 sec
+Running org.apache.logging.log4j.core.config.FileOutputTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.492 sec
+Running org.apache.logging.log4j.core.config.TestConfigurator
+2026-10-29 04:43:29,875 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:29,882 ERROR KeyValuePair contains an invalid element or attribute "key1"
+2026-10-29 04:43:29,883 ERROR A null key is not valid in MapFilter
+2026-10-29 04:43:29,883 ERROR ThreadContextMapFilter is not configured with any valid key value pairs
+2026-10-29 04:43:29,936 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:29,939 ERROR Unknown object "logger" of type org.apache.logging.log4j.core.config.LoggerConfig is ignored
+2026-10-29 04:43:29,940 ERROR Unknown object "logger" of type org.apache.logging.log4j.core.config.LoggerConfig is ignored
+2026-10-29 04:43:29,940 ERROR Unknown object "root" of type org.apache.logging.log4j.core.config.LoggerConfig is ignored
+2026-10-29 04:43:29,941 WARN No Loggers were configured, using default. Is the Loggers element missing?
+2026-10-29 04:43:29,943 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:29,965 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:29,996 ERROR Console contains an invalid element or attribute "TypoLayout"
+2026-10-29 04:43:29,998 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:30,008 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:30,010 ERROR FileManager (1:/target/bad:file.log) java.io.FileNotFoundException: 1:\target\bad:file.log (O sistema não pode encontrar o caminho especificado)
+2026-10-29 04:43:30,010 ERROR Unable to invoke method createAppender in class org.apache.logging.log4j.core.appender.FileAppender for element File java.lang.reflect.InvocationTargetException
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.logging.log4j.core.config.BaseConfiguration.createPluginObject(BaseConfiguration.java:711)
+	at org.apache.logging.log4j.core.config.BaseConfiguration.createConfiguration(BaseConfiguration.java:477)
+	at org.apache.logging.log4j.core.config.BaseConfiguration.createConfiguration(BaseConfiguration.java:469)
+	at org.apache.logging.log4j.core.config.BaseConfiguration.doConfigure(BaseConfiguration.java:156)
+	at org.apache.logging.log4j.core.config.BaseConfiguration.start(BaseConfiguration.java:114)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:251)
+	at org.apache.logging.log4j.core.config.Configurator.initialize(Configurator.java:62)
+	at org.apache.logging.log4j.core.config.Configurator.initialize(Configurator.java:43)
+	at org.apache.logging.log4j.core.config.TestConfigurator.testBadFileName(TestConfigurator.java:229)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+Caused by: java.lang.IllegalStateException: Unable to create a manager
+	at org.apache.logging.log4j.core.appender.AbstractManager.getManager(AbstractManager.java:70)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.getManager(OutputStreamManager.java:47)
+	at org.apache.logging.log4j.core.appender.FileManager.getFileManager(FileManager.java:58)
+	at org.apache.logging.log4j.core.appender.FileAppender.createAppender(FileAppender.java:99)
+	... 41 more
+
+2026-10-29 04:43:30,013 ERROR Null object returned for File in appenders
+2026-10-29 04:43:30,016 ERROR Unable to locate appender File for logger org.apache.logging.log4j.test2
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.716 sec
+Running org.apache.logging.log4j.core.config.XMLConfigurationPropsTest
+2026-10-29 04:43:30,798 DEBUG Generated plugins in 0.000199000 seconds
+2026-10-29 04:43:30,811 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="[%-5level] %msg%n", Configuration(DSI), null, charset="null")
+2026-10-29 04:43:30,812 DEBUG Generated plugins in 0.000218700 seconds
+2026-10-29 04:43:30,812 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout([%-5level] %msg%n), null, target="SYSTEM_OUT", name="Console", suppressExceptions="null")
+2026-10-29 04:43:30,813 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:30,814 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={Console})
+2026-10-29 04:43:30,814 DEBUG Generated plugins in 0.000219100 seconds
+2026-10-29 04:43:30,815 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="Console", level="null", null)
+2026-10-29 04:43:30,816 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="${sys:log.level}", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@1ff8b8f}, properties={}, Configuration(DSI), null)
+2026-10-29 04:43:30,818 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={root})
+2026-10-29 04:43:30,819 DEBUG Reconfiguration completed
+2026-10-29 04:43:30,819 DEBUG Reconfiguration started for context Default
+2026-10-29 04:43:30,819 DEBUG Generated plugins in 0.000195100 seconds
+2026-10-29 04:43:30,822 DEBUG Generated plugins in 0.000144600 seconds
+2026-10-29 04:43:30,823 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="[%-5level] %msg%n", Configuration(DSI), null, charset="null")
+2026-10-29 04:43:30,823 DEBUG Generated plugins in 0.000146900 seconds
+2026-10-29 04:43:30,824 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout([%-5level] %msg%n), null, target="SYSTEM_OUT", name="Console", suppressExceptions="null")
+2026-10-29 04:43:30,824 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:30,825 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={Console})
+2026-10-29 04:43:30,825 DEBUG Generated plugins in 0.000170100 seconds
+2026-10-29 04:43:30,826 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="Console", level="null", null)
+2026-10-29 04:43:30,827 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="${sys:log.level}", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@71e7a66b}, properties={}, Configuration(DSI), null)
+2026-10-29 04:43:30,827 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={root})
+2026-10-29 04:43:30,828 DEBUG Reconfiguration completed
+2026-10-29 04:43:30,829 DEBUG Reconfiguration started for context Default
+2026-10-29 04:43:30,829 DEBUG Generated plugins in 0.000165800 seconds
+2026-10-29 04:43:30,838 DEBUG Generated plugins in 0.000141400 seconds
+2026-10-29 04:43:30,839 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="[%-5level] %msg%n", Configuration(DSI), null, charset="null")
+2026-10-29 04:43:30,839 DEBUG Generated plugins in 0.000134700 seconds
+2026-10-29 04:43:30,840 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout([%-5level] %msg%n), null, target="SYSTEM_OUT", name="Console", suppressExceptions="null")
+2026-10-29 04:43:30,840 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:30,840 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={Console})
+2026-10-29 04:43:30,841 DEBUG Generated plugins in 0.000142800 seconds
+2026-10-29 04:43:30,841 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="Console", level="null", null)
+2026-10-29 04:43:30,842 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="debug", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@50cbc42f}, properties={}, Configuration(DSI), null)
+2026-10-29 04:43:30,842 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={root})
+2026-10-29 04:43:30,842 DEBUG Reconfiguration completed
+2026-10-29 04:43:30,843 DEBUG Reconfiguration started for context Default
+2026-10-29 04:43:30,843 DEBUG Generated plugins in 0.000149200 seconds
+2026-10-29 04:43:30,883 DEBUG Generated plugins in 0.000145600 seconds
+2026-10-29 04:43:30,885 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:30,885 DEBUG Generated plugins in 0.000144700 seconds
+2026-10-29 04:43:30,885 DEBUG Reconfiguration completed
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.517 sec
+Running org.apache.logging.log4j.core.config.XMLConfigurationTest
+2026-10-29 04:43:31,692 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:31,713 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:31,723 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:43:31,783 WARN Unable to instantiate WindowsAnsiOutputStream
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.538 sec
+Running org.apache.logging.log4j.core.config.XMLLoggerPropsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.762 sec
+Running org.apache.logging.log4j.core.FileConfigTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.523 sec
+Running org.apache.logging.log4j.core.filter.BurstFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.375 sec
+Running org.apache.logging.log4j.core.filter.DynamicThresholdFilterTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.528 sec
+Running org.apache.logging.log4j.core.filter.MapFilterTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.533 sec
+Running org.apache.logging.log4j.core.filter.MarkerFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.109 sec
+Running org.apache.logging.log4j.core.filter.RegexFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.111 sec
+Running org.apache.logging.log4j.core.filter.StructuredDataFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.119 sec
+Running org.apache.logging.log4j.core.filter.ThreadContextMapFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.116 sec
+Running org.apache.logging.log4j.core.filter.ThresholdFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.107 sec
+Running org.apache.logging.log4j.core.filter.TimeFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.122 sec
+Running org.apache.logging.log4j.core.helpers.UUIDTest
+Elapsed for 2000 UUIDS = 9206889000 Average = 4603444 ns
+Elapsed for 200 UUIDS = 9200 Average = 46 ns
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.025 sec
+Running org.apache.logging.log4j.core.layout.HTMLLayoutTest
+04:43:54.427 [main] DEBUG  - starting mdc pattern test
+04:43:54.432 [main] DEBUG  - empty mdc
+04:43:54.432 [main] DEBUG  - First line
+Second line
+04:43:54.432 [main] DEBUG  - filled mdc
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.411 sec <<< FAILURE!
+testLayout(org.apache.logging.log4j.core.layout.HTMLLayoutTest)  Time elapsed: 0.03 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:1012)
+	at org.apache.logging.log4j.core.layout.HTMLLayoutTest.testLayout(HTMLLayoutTest.java:93)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.layout.PatternLayoutTest
+04:43:55.395 [main] DEBUG  - starting mdc pattern test
+04:43:55.397 [main] DEBUG  - empty mdc, no key specified in pattern
+04:43:55.398 [main] DEBUG  - empty mdc, key1 in pattern
+04:43:55.398 [main] DEBUG  - empty mdc, key2 in pattern
+04:43:55.399 [main] DEBUG  - empty mdc, key3 in pattern
+04:43:55.399 [main] DEBUG  - empty mdc, key1, key2, and key3 in pattern
+04:43:55.399 [main] DEBUG  - filled mdc, no key specified in pattern
+04:43:55.399 [main] DEBUG  - filled mdc, key1 in pattern
+04:43:55.400 [main] DEBUG  - filled mdc, key2 in pattern
+04:43:55.400 [main] DEBUG  - filled mdc, key3 in pattern
+04:43:55.400 [main] DEBUG  - filled mdc, key1, key2, and key3 in pattern
+04:43:55.400 [main] DEBUG  - finished mdc pattern test
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.424 sec
+Running org.apache.logging.log4j.core.layout.RFC5424LayoutTest
+04:43:56.683 [main] DEBUG  - starting mdc pattern test
+04:43:56.692 [main] DEBUG  - empty mdc
+04:43:56.692 [main] DEBUG  - filled mdc
+04:43:56.700 [main] INFO   - Audit [Transfer@18060 Amount="200.00" FromAccount="123457" ToAccount="123456"] Transfer Complete
+04:43:56.702 [main] DEBUG  - This is a test
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.448 sec
+Running org.apache.logging.log4j.core.layout.SerializedLayoutTest
+04:43:57.452 [main] DEBUG  - starting mdc pattern test
+04:43:57.465 [main] DEBUG  - empty mdc
+04:43:57.465 [main] DEBUG  - filled mdc
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.42 sec <<< FAILURE!
+testLayout(org.apache.logging.log4j.core.layout.SerializedLayoutTest)  Time elapsed: 0.034 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:1012)
+	at org.apache.logging.log4j.core.layout.SerializedLayoutTest.testLayout(SerializedLayoutTest.java:99)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.layout.SyslogLayoutTest
+04:43:58.286 [main] DEBUG  - starting mdc pattern test
+04:43:58.292 [main] DEBUG  - empty mdc
+04:43:58.292 [main] DEBUG  - filled mdc
+04:43:58.305 [main] INFO   - Audit [Transfer@18060 Amount="200.00" FromAccount="123457" ToAccount="123456"] Transfer Complete
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.485 sec
+Running org.apache.logging.log4j.core.layout.XMLLayoutTest
+04:44:00.151 [main] DEBUG  - starting mdc pattern test
+04:44:00.155 [main] DEBUG  - empty mdc
+04:44:00.155 [main] DEBUG  - filled mdc
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.862 sec <<< FAILURE!
+testLayout(org.apache.logging.log4j.core.layout.XMLLayoutTest)  Time elapsed: 0.474 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:1012)
+	at org.apache.logging.log4j.core.layout.XMLLayoutTest.testLayout(XMLLayoutTest.java:88)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.LoggerTest
+Tests run: 10, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 6.73 sec <<< FAILURE!
+throwing(org.apache.logging.log4j.core.LoggerTest)  Time elapsed: 0.006 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.throwing(AbstractLogger.java:135)
+	at org.apache.logging.log4j.core.LoggerTest.throwing(LoggerTest.java:100)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+catching(org.apache.logging.log4j.core.LoggerTest)  Time elapsed: 0 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.catching(AbstractLogger.java:163)
+	at org.apache.logging.log4j.core.LoggerTest.catching(LoggerTest.java:111)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.lookup.ContextMapLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 sec
+Running org.apache.logging.log4j.core.lookup.DateLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.118 sec
+Running org.apache.logging.log4j.core.lookup.EnvironmentLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.09 sec
+Running org.apache.logging.log4j.core.lookup.InterpolatorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.245 sec
+Running org.apache.logging.log4j.core.lookup.StrSubstitutorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.252 sec
+Running org.apache.logging.log4j.core.lookup.StructuredDataLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 sec
+Running org.apache.logging.log4j.core.lookup.SystemPropertiesLookupTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.09 sec
+Running org.apache.logging.log4j.core.net.JMSQueueTest
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.742 sec
+Running org.apache.logging.log4j.core.net.JMSTopicTest
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.748 sec
+Running org.apache.logging.log4j.core.net.PriorityTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.091 sec
+Running org.apache.logging.log4j.core.net.SocketServerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.588 sec
+Running org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.126 sec <<< FAILURE!
+testFiltering(org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest)  Time elapsed: 0.048 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:63)
+	at org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest.testFiltering(ExtendedThrowablePatternConverterTest.java:68)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+testFull(org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest)  Time elapsed: 0.001 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:63)
+	at org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest.testFull(ExtendedThrowablePatternConverterTest.java:48)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.pattern.ExtendedThrowableTest
+2026-10-29 04:44:18,369 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:44:18,418 WARN Unable to instantiate WindowsAnsiOutputStream
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.498 sec <<< FAILURE!
+testException(org.apache.logging.log4j.core.pattern.ExtendedThrowableTest)  Time elapsed: 0.018 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:1012)
+	at org.apache.logging.log4j.core.pattern.ExtendedThrowableTest.testException(ExtendedThrowableTest.java:69)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.pattern.LevelPatternConverterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.11 sec
+Running org.apache.logging.log4j.core.pattern.MapPatternConverterTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.111 sec
+Running org.apache.logging.log4j.core.pattern.MarkerPatternConverterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.111 sec
+Running org.apache.logging.log4j.core.pattern.NameAbbreviatorTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.094 sec
+Running org.apache.logging.log4j.core.pattern.PatternParserTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.403 sec
+Running org.apache.logging.log4j.core.pattern.RegexReplacementConverterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.396 sec
+Running org.apache.logging.log4j.core.pattern.RegexReplacementTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.486 sec
+Running org.apache.logging.log4j.core.pattern.RootThrowablePatternConverterTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.116 sec <<< FAILURE!
+testFull(org.apache.logging.log4j.core.pattern.RootThrowablePatternConverterTest)  Time elapsed: 0.04 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:63)
+	at org.apache.logging.log4j.core.pattern.RootThrowablePatternConverterTest.testFull(RootThrowablePatternConverterTest.java:45)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.pattern.RootThrowableTest
+2026-10-29 04:44:24,453 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:44:24,501 WARN Unable to instantiate WindowsAnsiOutputStream
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.497 sec <<< FAILURE!
+testException(org.apache.logging.log4j.core.pattern.RootThrowableTest)  Time elapsed: 0.017 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.error(AbstractLogger.java:1012)
+	at org.apache.logging.log4j.core.pattern.RootThrowableTest.testException(RootThrowableTest.java:70)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.pattern.StyleConverterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.481 sec
+Running org.apache.logging.log4j.core.SimplePerfTest
+Timer Setup stopped. Elapsed time: 0.054949500 seconds Average per iteration: 0.000000005 seconds
+Timer DebugDisabled stopped. Elapsed time: 0.030877800 seconds Average per iteration: 0.000000003 seconds
+Timer DebugLogger stopped. Elapsed time: 0.031463200 seconds Average per iteration: 0.000000003 seconds
+Timer DebugDisabled stopped. Elapsed time: 0.029625500 seconds Average per iteration: 0.000000002 seconds
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.611 sec
+Running org.apache.logging.log4j.core.StrictXMLConfigTest
+2026-10-29 04:44:27,101 DEBUG Generated plugins in 0.005266500 seconds
+2026-10-29 04:44:27,112 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/test.log")
+2026-10-29 04:44:27,114 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/test.log})
+2026-10-29 04:44:27,116 DEBUG Generated plugins in 0.001098900 seconds
+2026-10-29 04:44:27,119 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="trace", onMatch="null", onMismatch="null")
+2026-10-29 04:44:27,122 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%m MDC%X%n", Configuration(XMLConfigTest), null, charset="null")
+2026-10-29 04:44:27,123 DEBUG Generated plugins in 0.001094900 seconds
+2026-10-29 04:44:27,124 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="FLOW", onMatch="DENY", onMismatch="NEUTRAL")
+2026-10-29 04:44:27,125 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="EXCEPTION", onMatch="DENY", onMismatch="ACCEPT")
+2026-10-29 04:44:27,125 DEBUG Calling createFilters on class org.apache.logging.log4j.core.filter.CompositeFilter for element filters with params(filters={FLOW, EXCEPTION})
+2026-10-29 04:44:27,127 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%m MDC%X%n), filters({FLOW, EXCEPTION}), target="null", name="STDOUT", suppressExceptions="null")
+2026-10-29 04:44:27,127 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:44:27,128 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1}.%M %m %ex%n", Configuration(XMLConfigTest), null, charset="null")
+2026-10-29 04:44:27,128 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="FLOW", onMatch="ACCEPT", onMismatch="NEUTRAL")
+2026-10-29 04:44:27,129 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.MarkerFilter for element MarkerFilter with params(marker="EXCEPTION", onMatch="ACCEPT", onMismatch="DENY")
+2026-10-29 04:44:27,129 DEBUG Calling createFilters on class org.apache.logging.log4j.core.filter.CompositeFilter for element filters with params(filters={FLOW, EXCEPTION})
+2026-10-29 04:44:27,130 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1}.%M %m %ex%n), filters({FLOW, EXCEPTION}), target="null", name="FLOW", suppressExceptions="null")
+2026-10-29 04:44:27,130 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:44:27,130 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(XMLConfigTest), null, charset="null")
+2026-10-29 04:44:27,133 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.FileAppender for element File with params(fileName="target/test.log", append="null", locking="null", name="File", immediateFlush="null", suppressExceptions="null", bufferedIO="null", PatternLayout(%d %p %C{1.} [%t] %m%n), null)
+2026-10-29 04:44:27,135 DEBUG Starting FileManager target/test.log
+2026-10-29 04:44:27,136 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", null, null)
+2026-10-29 04:44:27,136 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={STDOUT, FLOW, File, List})
+2026-10-29 04:44:27,137 DEBUG Calling createPair on class org.apache.logging.log4j.core.helpers.KeyValuePair for element KeyValuePair with params(key="test", value="123")
+2026-10-29 04:44:27,137 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThreadContextMapFilter for element ThreadContextMapFilter with params(pairs={test=123}, operator="null", onmatch="null", onmismatch="null")
+2026-10-29 04:44:27,138 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="STDOUT", level="null", null)
+2026-10-29 04:44:27,140 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test1", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@3ecf72fd}, properties={}, Configuration(XMLConfigTest), ThreadContextMapFilter(isAnd=true, {test=[123]}))
+2026-10-29 04:44:27,140 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="File", level="null", null)
+2026-10-29 04:44:27,140 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test2", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@483bf400}, properties={}, Configuration(XMLConfigTest), null)
+2026-10-29 04:44:27,140 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="List", level="null", null)
+2026-10-29 04:44:27,142 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="trace", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@77f03bb1}, properties={}, Configuration(XMLConfigTest), null)
+2026-10-29 04:44:27,143 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={org.apache.logging.log4j.test1, org.apache.logging.log4j.test2, root})
+2026-10-29 04:44:27,145 DEBUG Reconfiguration completed
+2026-10-29 04:44:27,184 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@3d4eac69
+2026-10-29 04:44:27,186 DEBUG Generated plugins in 0.001373700 seconds
+2026-10-29 04:44:27,206 DEBUG Generated plugins in 0.001009000 seconds
+2026-10-29 04:44:27,207 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:44:27,208 DEBUG Generated plugins in 0.001046800 seconds
+2026-10-29 04:44:27,209 DEBUG Shutting down FileManager target/test.log
+2026-10-29 04:44:27,209 DEBUG Reconfiguration completed
+Tests run: 9, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.539 sec <<< FAILURE!
+catching(org.apache.logging.log4j.core.StrictXMLConfigTest)  Time elapsed: 0.007 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.catching(AbstractLogger.java:163)
+	at org.apache.logging.log4j.core.StrictXMLConfigTest.catching(StrictXMLConfigTest.java:101)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+throwing(org.apache.logging.log4j.core.StrictXMLConfigTest)  Time elapsed: 0.001 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLogger.throwing(AbstractLogger.java:135)
+	at org.apache.logging.log4j.core.StrictXMLConfigTest.throwing(StrictXMLConfigTest.java:90)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.core.ThreadedPerfTest
+Timer DebugLogger stopped. Elapsed time: 0.001909200 seconds Average per iteration: 0.000000000 seconds
+Timer DebugDisabled stopped. Elapsed time: 0.001432700 seconds Average per iteration: 0.000000000 seconds
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.41 sec
+Running org.apache.logging.log4j.core.ThreadedTest
+2026-10-29 04:44:29,558 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:44:29,576 WARN Unable to instantiate WindowsAnsiOutputStream
+2026-10-29 04:44:29,585 WARN Unable to instantiate WindowsAnsiOutputStream
+Counter = 100
+2026-10-29 04:44:29,882 WARN Unable to instantiate WindowsAnsiOutputStream
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.771 sec
+
+Results :
+
+Tests in error: 
+  org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest
+  testLayout(org.apache.logging.log4j.core.layout.HTMLLayoutTest)
+  testLayout(org.apache.logging.log4j.core.layout.SerializedLayoutTest)
+  testLayout(org.apache.logging.log4j.core.layout.XMLLayoutTest)
+  throwing(org.apache.logging.log4j.core.LoggerTest)
+  catching(org.apache.logging.log4j.core.LoggerTest)
+  testFiltering(org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest)
+  testFull(org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest)
+  testException(org.apache.logging.log4j.core.pattern.ExtendedThrowableTest)
+  testFull(org.apache.logging.log4j.core.pattern.RootThrowablePatternConverterTest)
+  testException(org.apache.logging.log4j.core.pattern.RootThrowableTest)
+  catching(org.apache.logging.log4j.core.StrictXMLConfigTest)
+  throwing(org.apache.logging.log4j.core.StrictXMLConfigTest)
+
+Tests run: 131, Failures: 0, Errors: 13, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\core\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] -----------< org.apache.logging.log4j.adapters:log4j12-api >------------
+[INFO] Building Apache Log4j 1.x Compatibility API 2.0-beta4-SNAPSHOT     [4/8]
+[INFO]   from log4j12-api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j12-api ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j12-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\log4j12-api\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j12-api ---
+[INFO] Compiling 1 source file to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\log4j12-api\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j12-api ---
+[WARNING] Manifest org.apache.logging.log4j.adapters:log4j12-api:jar:2.0-beta4-SNAPSHOT : Superfluous export-package instructions: [org.apache.logging.log4j.*]
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j12-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 4 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j12-api ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j12-api ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\log4j12-api\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.log4j.CategoryTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.35 sec
+Running org.apache.log4j.LevelTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.158 sec
+Running org.apache.log4j.LoggerTest
+Tests run: 11, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.366 sec <<< FAILURE!
+testTraceWithException(org.apache.log4j.LoggerTest)  Time elapsed: 0.01 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.log4j.Category.maybeLog(Category.java:428)
+	at org.apache.log4j.Category.trace(Category.java:256)
+	at org.apache.log4j.LoggerTest.testTraceWithException(LoggerTest.java:431)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.internal.runners.TestMethodRunner.executeMethodBody(TestMethodRunner.java:99)
+	at org.junit.internal.runners.TestMethodRunner.runUnprotected(TestMethodRunner.java:81)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestMethodRunner.runMethod(TestMethodRunner.java:75)
+	at org.junit.internal.runners.TestMethodRunner.run(TestMethodRunner.java:45)
+	at org.junit.internal.runners.TestClassMethodsRunner.invokeTestMethod(TestClassMethodsRunner.java:66)
+	at org.junit.internal.runners.TestClassMethodsRunner.run(TestClassMethodsRunner.java:35)
+	at org.junit.internal.runners.TestClassRunner$1.runUnprotected(TestClassRunner.java:42)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestClassRunner.run(TestClassRunner.java:52)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.log4j.PriorityTest
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 sec
+
+Results :
+
+Tests in error: 
+  testTraceWithException(org.apache.log4j.LoggerTest)
+
+Tests run: 62, Failures: 0, Errors: 1, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\log4j12-api\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ---------< org.apache.logging.log4j.adapters:log4j-slf4j-impl >---------
+[INFO] Building Apache Log4j SLF4J Binding 2.0-beta4-SNAPSHOT             [5/8]
+[INFO]   from slf4j-impl\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-slf4j-impl ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-slf4j-impl ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\slf4j-impl\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-slf4j-impl ---
+[INFO] Compiling 3 source files to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\slf4j-impl\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-slf4j-impl ---
+[WARNING] Manifest org.apache.logging.log4j.adapters:log4j-slf4j-impl:jar:2.0-beta4-SNAPSHOT : Superfluous export-package instructions: [org.apache.logging.log4j.*]
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-slf4j-impl ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-slf4j-impl ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j-slf4j-impl ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\slf4j-impl\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.slf4j.LoggerTest
+2026-10-29 04:44:36,798 DEBUG Generated plugins in 0.007484400 seconds
+2026-10-29 04:44:36,810 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/test.log")
+2026-10-29 04:44:36,812 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/test.log})
+2026-10-29 04:44:36,814 DEBUG Generated plugins in 0.001651000 seconds
+2026-10-29 04:44:36,818 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="trace", onMatch="null", onMismatch="null")
+2026-10-29 04:44:36,821 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 04:44:36,822 DEBUG Generated plugins in 0.001177400 seconds
+2026-10-29 04:44:36,825 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="EventLogger", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m%n), null)
+2026-10-29 04:44:36,826 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 04:44:36,827 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1.} %m MDC%X%n), null, target="null", name="STDOUT", suppressExceptions="null")
+2026-10-29 04:44:36,827 DEBUG Jansi is not installed
+2026-10-29 04:44:36,828 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 04:44:36,829 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.FileAppender for element File with params(fileName="target/test.log", append="null", locking="null", name="File", immediateFlush="null", suppressExceptions="null", bufferedIO="null", PatternLayout(%d %p %C{1.} [%t] %m%n), null)
+2026-10-29 04:44:36,832 DEBUG Starting FileManager target/test.log
+2026-10-29 04:44:36,833 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 04:44:36,833 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m MDC%X%n), null)
+2026-10-29 04:44:36,834 ERROR appenders contains an invalid element or attribute "SLF4J"
+2026-10-29 04:44:36,834 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={EventLogger, STDOUT, File, List})
+2026-10-29 04:44:36,835 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="EventLogger", level="null", null)
+2026-10-29 04:44:36,836 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="info", name="EventLogger", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@3d82c5f3}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 04:44:36,836 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="File", level="null", null)
+2026-10-29 04:44:36,837 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test2", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@2b05039f}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 04:44:36,837 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="List", level="null", null)
+2026-10-29 04:44:36,838 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="trace", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@66cd51c3}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 04:44:36,839 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={EventLogger, org.apache.logging.log4j.test2, root})
+2026-10-29 04:44:36,841 DEBUG Reconfiguration completed
+2026-10-29 04:44:36,962 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@3d4eac69
+2026-10-29 04:44:36,964 DEBUG Generated plugins in 0.001107100 seconds
+2026-10-29 04:44:36,964 DEBUG Missing dependencies for Json support
+2026-10-29 04:44:36,990 DEBUG Generated plugins in 0.001080000 seconds
+2026-10-29 04:44:36,991 DEBUG Jansi is not installed
+2026-10-29 04:44:36,992 DEBUG Generated plugins in 0.001035500 seconds
+2026-10-29 04:44:36,993 DEBUG Shutting down FileManager target/test.log
+2026-10-29 04:44:36,993 DEBUG Reconfiguration completed
+Tests run: 11, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.8 sec <<< FAILURE!
+catching(org.apache.logging.slf4j.LoggerTest)  Time elapsed: 0 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.log(SLF4JLogger.java:454)
+	at org.slf4j.ext.XLogger.catching(XLogger.java:193)
+	at org.apache.logging.slf4j.LoggerTest.catching(LoggerTest.java:103)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.internal.runners.TestMethodRunner.executeMethodBody(TestMethodRunner.java:99)
+	at org.junit.internal.runners.TestMethodRunner.runUnprotected(TestMethodRunner.java:81)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestMethodRunner.runMethod(TestMethodRunner.java:75)
+	at org.junit.internal.runners.TestMethodRunner.run(TestMethodRunner.java:45)
+	at org.junit.internal.runners.TestClassMethodsRunner.invokeTestMethod(TestClassMethodsRunner.java:66)
+	at org.junit.internal.runners.TestClassMethodsRunner.run(TestClassMethodsRunner.java:35)
+	at org.junit.internal.runners.TestClassRunner$1.runUnprotected(TestClassRunner.java:42)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestClassRunner.run(TestClassRunner.java:52)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+throwing(org.apache.logging.slf4j.LoggerTest)  Time elapsed: 0 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.log(SLF4JLogger.java:454)
+	at org.slf4j.ext.XLogger.throwing(XLogger.java:165)
+	at org.apache.logging.slf4j.LoggerTest.throwing(LoggerTest.java:94)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.internal.runners.TestMethodRunner.executeMethodBody(TestMethodRunner.java:99)
+	at org.junit.internal.runners.TestMethodRunner.runUnprotected(TestMethodRunner.java:81)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestMethodRunner.runMethod(TestMethodRunner.java:75)
+	at org.junit.internal.runners.TestMethodRunner.run(TestMethodRunner.java:45)
+	at org.junit.internal.runners.TestClassMethodsRunner.invokeTestMethod(TestClassMethodsRunner.java:66)
+	at org.junit.internal.runners.TestClassMethodsRunner.run(TestClassMethodsRunner.java:35)
+	at org.junit.internal.runners.TestClassRunner$1.runUnprotected(TestClassRunner.java:42)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestClassRunner.run(TestClassRunner.java:52)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.slf4j.MarkerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 sec
+
+Results :
+
+Tests in error: 
+  catching(org.apache.logging.slf4j.LoggerTest)
+  throwing(org.apache.logging.slf4j.LoggerTest)
+
+Tests run: 12, Failures: 0, Errors: 2, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\slf4j-impl\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ------------< org.apache.logging.log4j.adapters:log4j-jcl >-------------
+[INFO] Building Apache Log4j Commons Logging Bridge 2.0-beta4-SNAPSHOT    [6/8]
+[INFO]   from jcl-bridge\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-jcl ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-jcl ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-jcl ---
+[INFO] Compiling 1 source file to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\jcl-bridge\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-jcl ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-jcl ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-jcl ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j-jcl ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\jcl-bridge\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.jcl.LoggerTest
+2026-10-29 04:44:39,024 DEBUG Generated plugins in 0.007785700 seconds
+2026-10-29 04:44:39,035 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/test.log")
+2026-10-29 04:44:39,038 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/test.log})
+2026-10-29 04:44:39,039 DEBUG Generated plugins in 0.001141300 seconds
+2026-10-29 04:44:39,043 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="trace", onMatch="null", onMismatch="null")
+2026-10-29 04:44:39,046 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 04:44:39,050 DEBUG Generated plugins in 0.003533900 seconds
+2026-10-29 04:44:39,052 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="EventLogger", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m%n), null)
+2026-10-29 04:44:39,053 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 04:44:39,054 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1.} %m MDC%X%n), null, target="null", name="STDOUT", suppressExceptions="null")
+2026-10-29 04:44:39,054 DEBUG Jansi is not installed
+2026-10-29 04:44:39,055 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 04:44:39,056 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.FileAppender for element File with params(fileName="target/test.log", append="null", locking="null", name="File", immediateFlush="null", suppressExceptions="null", bufferedIO="null", PatternLayout(%d %p %C{1.} [%t] %m%n), null)
+2026-10-29 04:44:39,059 DEBUG Starting FileManager target/test.log
+2026-10-29 04:44:39,060 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 04:44:39,060 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m MDC%X%n), null)
+2026-10-29 04:44:39,061 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={EventLogger, STDOUT, File, List})
+2026-10-29 04:44:39,061 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="EventLogger", level="null", null)
+2026-10-29 04:44:39,062 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="info", name="EventLogger", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@73c6c3b2}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 04:44:39,063 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="File", level="null", null)
+2026-10-29 04:44:39,063 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test2", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@48533e64}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 04:44:39,064 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="List", level="null", null)
+2026-10-29 04:44:39,064 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="trace", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@7e0b37bc}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 04:44:39,066 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={EventLogger, org.apache.logging.log4j.test2, root})
+2026-10-29 04:44:39,067 DEBUG Reconfiguration completed
+2026-10-29 04:44:39,121 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@3d4eac69
+2026-10-29 04:44:39,122 DEBUG Generated plugins in 0.001098900 seconds
+2026-10-29 04:44:39,123 DEBUG Missing dependencies for Json support
+2026-10-29 04:44:39,147 DEBUG Generated plugins in 0.001090600 seconds
+2026-10-29 04:44:39,148 DEBUG Jansi is not installed
+2026-10-29 04:44:39,149 DEBUG Generated plugins in 0.000906400 seconds
+2026-10-29 04:44:39,149 DEBUG Shutting down FileManager target/test.log
+2026-10-29 04:44:39,150 DEBUG Reconfiguration completed
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.447 sec <<< FAILURE!
+testLog(org.apache.logging.log4j.jcl.LoggerTest)  Time elapsed: 0.022 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:473)
+	at org.apache.logging.log4j.jcl.LoggerTest.testLog(LoggerTest.java:69)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.internal.runners.TestMethodRunner.executeMethodBody(TestMethodRunner.java:99)
+	at org.junit.internal.runners.TestMethodRunner.runUnprotected(TestMethodRunner.java:81)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestMethodRunner.runMethod(TestMethodRunner.java:75)
+	at org.junit.internal.runners.TestMethodRunner.run(TestMethodRunner.java:45)
+	at org.junit.internal.runners.TestClassMethodsRunner.invokeTestMethod(TestClassMethodsRunner.java:66)
+	at org.junit.internal.runners.TestClassMethodsRunner.run(TestClassMethodsRunner.java:35)
+	at org.junit.internal.runners.TestClassRunner$1.runUnprotected(TestClassRunner.java:42)
+	at org.junit.internal.runners.BeforeAndAfterRunner.runProtected(BeforeAndAfterRunner.java:34)
+	at org.junit.internal.runners.TestClassRunner.run(TestClassRunner.java:52)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+
+Results :
+
+Tests in error: 
+  testLog(org.apache.logging.log4j.jcl.LoggerTest)
+
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\jcl-bridge\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ----------< org.apache.logging.log4j.adapters:log4j-flume-ng >----------
+[INFO] Building Apache Log4j Flume NG Bridge 2.0-beta4-SNAPSHOT           [7/8]
+[INFO]   from flume-ng\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-flume-ng ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-flume-ng ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\flume-ng\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-flume-ng ---
+[INFO] Compiling 1 source file to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\flume-ng\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-flume-ng ---
+[INFO] 
+[INFO] >>> exec:1.2.1:java (default) > validate @ log4j-flume-ng >>>
+[INFO] 
+[INFO] <<< exec:1.2.1:java (default) < validate @ log4j-flume-ng <<<
+[INFO] 
+[INFO] 
+[INFO] --- exec:1.2.1:java (default) @ log4j-flume-ng ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-flume-ng ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-flume-ng ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j-flume-ng ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\flume-ng\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.flume.appender.FlumeAppenderTest
+Tests run: 9, Failures: 0, Errors: 8, Skipped: 0, Time elapsed: 1.907 sec <<< FAILURE!
+testBatch(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)  Time elapsed: 0.006 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.error(SLF4JLogger.java:377)
+	at org.apache.flume.instrumentation.MonitoredCounterGroup.<init>(MonitoredCounterGroup.java:71)
+	at org.apache.flume.instrumentation.ChannelCounter.<init>(ChannelCounter.java:45)
+	at org.apache.flume.channel.MemoryChannel.configure(MemoryChannel.java:214)
+	at org.apache.flume.conf.Configurables.configure(Configurables.java:41)
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.setUp(FlumeAppenderTest.java:86)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:27)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+testBatch(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)  Time elapsed: 0.007 sec  <<< ERROR!
+java.lang.NullPointerException
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.removeAppenders(FlumeAppenderTest.java:290)
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.teardown(FlumeAppenderTest.java:117)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:37)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+testReconnect(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)  Time elapsed: 0 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.error(SLF4JLogger.java:377)
+	at org.apache.flume.instrumentation.MonitoredCounterGroup.<init>(MonitoredCounterGroup.java:71)
+	at org.apache.flume.instrumentation.ChannelCounter.<init>(ChannelCounter.java:45)
+	at org.apache.flume.channel.MemoryChannel.configure(MemoryChannel.java:214)
+	at org.apache.flume.conf.Configurables.configure(Configurables.java:41)
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.setUp(FlumeAppenderTest.java:86)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:27)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+testReconnect(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)  Time elapsed: 0.001 sec  <<< ERROR!
+java.lang.NullPointerException
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.removeAppenders(FlumeAppenderTest.java:290)
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.teardown(FlumeAppenderTest.java:117)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:37)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+testLog4jAvroAppender(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)  Time elapsed: 0.001 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.error(SLF4JLogger.java:377)
+	at org.apache.flume.instrumentation.MonitoredCounterGroup.<init>(MonitoredCounterGroup.java:71)
+	at org.apache.flume.instrumentation.ChannelCounter.<init>(ChannelCounter.java:45)
+	at org.apache.flume.channel.MemoryChannel.configure(MemoryChannel.java:214)
+	at org.apache.flume.conf.Configurables.configure(Configurables.java:41)
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.setUp(FlumeAppenderTest.java:86)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:27)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+testLog4jAvroAppender(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)  Time elapsed: 0.002 sec  <<< ERROR!
+java.lang.NullPointerException
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.removeAppenders(FlumeAppenderTest.java:290)
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.teardown(FlumeAppenderTest.java:117)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:37)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+testConnectionRefused(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)  Time elapsed: 0.001 sec  <<< ERROR!
+java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.error(SLF4JLogger.java:377)
+	at org.apache.flume.instrumentation.MonitoredCounterGroup.<init>(MonitoredCounterGroup.java:71)
+	at org.apache.flume.instrumentation.ChannelCounter.<init>(ChannelCounter.java:45)
+	at org.apache.flume.channel.MemoryChannel.configure(MemoryChannel.java:214)
+	at org.apache.flume.conf.Configurables.configure(Configurables.java:41)
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.setUp(FlumeAppenderTest.java:86)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:27)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+testConnectionRefused(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)  Time elapsed: 0.001 sec  <<< ERROR!
+java.lang.NullPointerException
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.removeAppenders(FlumeAppenderTest.java:290)
+	at org.apache.logging.log4j.flume.appender.FlumeAppenderTest.teardown(FlumeAppenderTest.java:117)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:37)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.flume.appender.FlumeEmbeddedAgentTest
+Exception in thread "SinkRunner-PollingRunner-FailoverSinkProcessor" java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.error(SLF4JLogger.java:377)
+	at org.apache.flume.SinkRunner$PollingRunner.run(SinkRunner.java:160)
+	at java.lang.Thread.run(Thread.java:750)
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 17.158 sec <<< FAILURE!
+testFailover(org.apache.logging.log4j.flume.appender.FlumeEmbeddedAgentTest)  Time elapsed: 9.378 sec  <<< FAILURE!
+java.lang.AssertionError: 
+	at org.junit.Assert.fail(Assert.java:91)
+	at org.junit.Assert.assertTrue(Assert.java:43)
+	at org.junit.Assert.assertNotNull(Assert.java:524)
+	at org.junit.Assert.assertNotNull(Assert.java:535)
+	at org.apache.logging.log4j.flume.appender.FlumeEmbeddedAgentTest.testFailover(FlumeEmbeddedAgentTest.java:247)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.flume.appender.FlumeEmbeddedAppenderTest
+Exception in thread "SinkRunner-PollingRunner-FailoverSinkProcessor" java.util.EmptyStackException
+	at java.util.Stack.peek(Stack.java:102)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.resolvePackageData(ThrowableProxy.java:352)
+	at org.apache.logging.log4j.core.impl.ThrowableProxy.<init>(ThrowableProxy.java:70)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:105)
+	at org.apache.logging.log4j.core.impl.Log4jLogEvent.<init>(Log4jLogEvent.java:77)
+	at org.apache.logging.log4j.core.config.LoggerConfig.createEvent(LoggerConfig.java:351)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:280)
+	at org.apache.logging.log4j.core.Logger.log(Logger.java:106)
+	at org.apache.logging.log4j.spi.AbstractLoggerWrapper.log(AbstractLoggerWrapper.java:53)
+	at org.slf4j.impl.SLF4JLogger.error(SLF4JLogger.java:377)
+	at org.apache.flume.SinkRunner$PollingRunner.run(SinkRunner.java:160)
+	at java.lang.Thread.run(Thread.java:750)
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 17.224 sec <<< FAILURE!
+testFailover(org.apache.logging.log4j.flume.appender.FlumeEmbeddedAppenderTest)  Time elapsed: 9.252 sec  <<< FAILURE!
+java.lang.AssertionError: 
+	at org.junit.Assert.fail(Assert.java:91)
+	at org.junit.Assert.assertTrue(Assert.java:43)
+	at org.junit.Assert.assertNotNull(Assert.java:524)
+	at org.junit.Assert.assertNotNull(Assert.java:535)
+	at org.apache.logging.log4j.flume.appender.FlumeEmbeddedAppenderTest.testFailover(FlumeEmbeddedAppenderTest.java:248)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+
+Results :
+
+Failed tests:   testFailover(org.apache.logging.log4j.flume.appender.FlumeEmbeddedAgentTest)
+  testFailover(org.apache.logging.log4j.flume.appender.FlumeEmbeddedAppenderTest)
+
+Tests in error: 
+  testBatch(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testBatch(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testReconnect(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testReconnect(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testLog4jAvroAppender(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testLog4jAvroAppender(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testConnectionRefused(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testConnectionRefused(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+
+Tests run: 15, Failures: 2, Errors: 8, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\flume-ng\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ------------< org.apache.logging.log4j.adapters:log4j-web >-------------
+[INFO] Building Log4j Web Adapters 2.0-beta4-SNAPSHOT                     [8/8]
+[INFO]   from web\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-web ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-web ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\web\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-web ---
+[INFO] Compiling 1 source file to E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\web\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-web ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-web ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-web ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j-web ---
+[INFO] Surefire report directory: E:\Documentos\GitHub\bugs-dot-jar\logging-log4j2\web\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.core.web.Log4jContextListenerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.441 sec
+
+Results :
+
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Apache Log4j 2 2.0-beta4-SNAPSHOT:
+[INFO] 
+[INFO] Apache Log4j 2 ..................................... SUCCESS [  1.636 s]
+[INFO] Apache Log4j API ................................... SUCCESS [ 10.391 s]
+[INFO] Apache Log4J Core .................................. SUCCESS [01:50 min]
+[INFO] Apache Log4j 1.x Compatibility API ................. SUCCESS [  4.576 s]
+[INFO] Apache Log4j SLF4J Binding ......................... SUCCESS [  2.135 s]
+[INFO] Apache Log4j Commons Logging Bridge ................ SUCCESS [  1.515 s]
+[INFO] Apache Log4j Flume NG Bridge ....................... SUCCESS [ 41.541 s]
+[INFO] Log4j Web Adapters ................................. SUCCESS [  1.290 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:54 min
+[INFO] Finished at: 2026-10-29T04:45:22-03:00
+[INFO] ------------------------------------------------------------------------

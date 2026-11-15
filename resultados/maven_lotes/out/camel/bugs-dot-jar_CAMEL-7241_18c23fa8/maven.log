@@ -1,0 +1,189 @@
+# mvn -B -ntp -V -Dstyle.color=never -s E:\Documentos\GitHub\bugs-dot-jar\maven_lotes\settings.xml -Dmaven.repo.local=E:\bjm\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl camel-core -am -Dmvnlote.alvo=camel-core -Dmaven.ext.class.path=E:\bjm\ext\mvnlote-ext.jar test
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)
+Maven home: C:\apache-maven
+Java version: 1.8.0_504, vendor: Temurin, runtime: C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+[INFO] Scanning for projects...
+[INFO] mvnlote: testes so em [camel-core]; execucao de testes pulada em 7 modulo(s) de dependencia
+[WARNING] The project org.apache.camel:camel:pom:2.13-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Camel                                                              [pom]
+[INFO] Camel :: Parent                                                    [pom]
+[INFO] Camel :: Tooling                                                   [pom]
+[INFO] Camel :: SPI Annotations                                           [jar]
+[INFO] Camel :: Annotation Processor                                      [jar]
+[INFO] Camel :: Maven Plugins                                             [pom]
+[INFO] Camel :: Maven Plugins :: Camel Package                   [maven-plugin]
+[INFO] Camel :: Core                                                   [bundle]
+[INFO] 
+[INFO] -----------------------< org.apache.camel:camel >-----------------------
+[INFO] Building Camel 2.13-SNAPSHOT                                       [1/8]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel ---
+[INFO] 
+[INFO] -------------------< org.apache.camel:camel-parent >--------------------
+[INFO] Building Camel :: Parent 2.13-SNAPSHOT                             [2/8]
+[INFO]   from parent\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-parent ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel-parent ---
+[INFO] 
+[INFO] ----------------------< org.apache.camel:tooling >----------------------
+[INFO] Building Camel :: Tooling 2.13-SNAPSHOT                            [3/8]
+[INFO]   from tooling\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ tooling ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ tooling ---
+[INFO] 
+[INFO] ------------------< org.apache.camel:spi-annotations >------------------
+[INFO] Building Camel :: SPI Annotations 2.13-SNAPSHOT                    [4/8]
+[INFO]   from tooling\spi-annotations\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ spi-annotations ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ spi-annotations ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ spi-annotations ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bjm\wt\1\camel\tooling\spi-annotations\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ spi-annotations ---
+[INFO] Compiling 4 source files to E:\bjm\wt\1\camel\tooling\spi-annotations\target\classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ spi-annotations ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bjm\wt\1\camel\tooling\spi-annotations\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ spi-annotations ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.16:test (default-test) @ spi-annotations ---
+[WARNING]  Parameter 'skipExec' (user property 'maven.test.skip.exec') is deprecated: Use skipTests instead.
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] ------------------------< org.apache.camel:apt >------------------------
+[INFO] Building Camel :: Annotation Processor 2.13-SNAPSHOT               [5/8]
+[INFO]   from tooling\apt\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ apt ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ apt ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ apt ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ apt ---
+[INFO] Compiling 3 source files to E:\bjm\wt\1\camel\tooling\apt\target\classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ apt ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bjm\wt\1\camel\tooling\apt\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ apt ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.16:test (default-test) @ apt ---
+[WARNING]  Parameter 'skipExec' (user property 'maven.test.skip.exec') is deprecated: Use skipTests instead.
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] -------------------< org.apache.camel:maven-plugins >-------------------
+[INFO] Building Camel :: Maven Plugins 2.13-SNAPSHOT                      [6/8]
+[INFO]   from tooling\maven\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ maven-plugins ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ maven-plugins ---
+[INFO] 
+[INFO] ------------< org.apache.camel:camel-package-maven-plugin >-------------
+[INFO] Building Camel :: Maven Plugins :: Camel Package 2.13-SNAPSHOT     [7/8]
+[INFO]   from tooling\maven\camel-package-maven-plugin\pom.xml
+[INFO] ----------------------------[ maven-plugin ]----------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-package-maven-plugin ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel-package-maven-plugin ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ camel-package-maven-plugin ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 4 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ camel-package-maven-plugin ---
+[INFO] Compiling 2 source files to E:\bjm\wt\1\camel\tooling\maven\camel-package-maven-plugin\target\classes
+[INFO] 
+[INFO] --- plugin:3.2:descriptor (default-descriptor) @ camel-package-maven-plugin ---
+[INFO] Using 'UTF-8' encoding to read mojo metadata.
+[INFO] Applying mojo extractor for language: java
+[INFO] Mojo extractor for language: java found 2 mojo descriptors.
+[INFO] Applying mojo extractor for language: bsh
+[INFO] Mojo extractor for language: bsh found 0 mojo descriptors.
+[INFO] Applying mojo extractor for language: java-annotations
+[INFO] Mojo extractor for language: java-annotations found 0 mojo descriptors.
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ camel-package-maven-plugin ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bjm\wt\1\camel\tooling\maven\camel-package-maven-plugin\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ camel-package-maven-plugin ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.16:test (default-test) @ camel-package-maven-plugin ---
+[WARNING]  Parameter 'skipExec' (user property 'maven.test.skip.exec') is deprecated: Use skipTests instead.
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --------------------< org.apache.camel:camel-core >---------------------
+[INFO] Building Camel :: Core 2.13-SNAPSHOT                               [8/8]
+[INFO]   from camel-core\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-core ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel-core ---
+[INFO] 
+[INFO] >>> camel-package:2.13-SNAPSHOT:generate-components-list (default) > generate-resources @ camel-core >>>
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-core ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel-core ---
+[INFO] 
+[INFO] <<< camel-package:2.13-SNAPSHOT:generate-components-list (default) < generate-resources @ camel-core <<<
+[INFO] 
+[INFO] 
+[INFO] --- camel-package:2.13-SNAPSHOT:generate-components-list (default) @ camel-core ---
+[INFO] Generated E:\bjm\wt\1\camel\camel-core\target\generated\camel\components\META-INF\services\org\apache\camel\component.properties containing the Camel components bean binding browse class controlbus dataformat dataset direct direct-vm file language log mock properties ref seda stub test timer validator vm xslt
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ camel-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 44 resources
+[INFO] Copying 3 resources
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ camel-core ---
+[INFO] Compiling 1131 source files to E:\bjm\wt\1\camel\camel-core\target\classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ camel-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 112 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ camel-core ---
+[INFO] Compiling 2115 source files to E:\bjm\wt\1\camel\camel-core\target\test-classes

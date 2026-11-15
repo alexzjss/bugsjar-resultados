@@ -1,0 +1,61 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-43_668f08f2",
+ "sha": "eb3ac177963c3cf7871d87bad15e3f27f5407e6a",
+ "modulos": [
+  "oak-core",
+  "oak-mk"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T12:33:38",
+ "slot": 6,
+ "seg_checkout": 32,
+ "rc": 0,
+ "segundos": 287,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-core,oak-mk -am -Dmvnlote.alvo=oak-core,oak-mk -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 473,
+  "falhas": 3,
+  "erros": 3,
+  "pulados": 1
+ },
+ "n_falhando": 6,
+ "falhando": [
+  "org.apache.jackrabbit.mk.api.MicroKernelTest#addItemsIncrementally[1]",
+  "org.apache.jackrabbit.mk.api.MicroKernelTest#addItemsIncrementally[2]",
+  "org.apache.jackrabbit.mk.fs.FileSystemTest#testAbsoluteRelative",
+  "org.apache.jackrabbit.mk.wrapper.VirtualRepositoryWrapperTest#binary[2]",
+  "org.apache.jackrabbit.mk.wrapper.VirtualRepositoryWrapperTest#commit[1]",
+  "org.apache.jackrabbit.mk.wrapper.VirtualRepositoryWrapperTest#commit[2]"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 93,
+  "falhas": 0,
+  "erros": 1,
+  "pulados": 1,
+  "segundos": 5.59,
+  "falhando": [
+   "org.apache.jackrabbit.mk.ConcurrentWriteTest#testConcurrentWriting"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.mk.ConcurrentWriteTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.jackrabbit.mk.ConcurrentWriteTest#testConcurrentWriting"
+ ],
+ "falhas_extras": 4,
+ "fim": "2026-11-14T12:38:58"
+}

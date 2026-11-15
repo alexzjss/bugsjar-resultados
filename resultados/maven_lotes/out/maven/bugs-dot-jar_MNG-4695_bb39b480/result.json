@@ -1,0 +1,57 @@
+{
+ "projeto": "maven",
+ "bug": "bugs-dot-jar_MNG-4695_bb39b480",
+ "sha": "24e80aab093c8f2a6c9bd5ed702ea204284f9358",
+ "modulos": [
+  "maven-model-builder"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-15T02:15:54",
+ "slot": 2,
+ "seg_checkout": 8,
+ "ram_pico_mb": 704,
+ "cpu_s": 22,
+ "rc": 0,
+ "segundos": 25,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl maven-model-builder -am -Dmvnlote.alvo=maven-model-builder -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 83,
+  "falhas": 2,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 2,
+ "falhando": [
+  "org.apache.maven.model.validation.DefaultModelValidatorTest#testDuplicatePlugin",
+  "org.apache.maven.model.validation.DefaultModelValidatorTest#testDuplicatePluginExecution"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 83,
+  "falhas": 2,
+  "erros": 0,
+  "pulados": 0,
+  "segundos": 2.657,
+  "falhando": [
+   "org.apache.maven.model.validation.DefaultModelValidatorTest#testDuplicatePlugin",
+   "org.apache.maven.model.validation.DefaultModelValidatorTest#testDuplicatePluginExecution"
+  ],
+  "classes_falhando": [
+   "org.apache.maven.model.validation.DefaultModelValidatorTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 0,
+ "fim": "2026-11-15T02:16:28"
+}

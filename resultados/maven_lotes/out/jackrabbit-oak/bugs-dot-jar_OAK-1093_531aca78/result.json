@@ -1,0 +1,55 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1093_531aca78",
+ "sha": "8d00fca5d6671c8da11dc21935b143c047545e1b",
+ "modulos": [
+  "oak-jcr",
+  "oak-lucene"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T14:11:03",
+ "slot": 15,
+ "seg_checkout": 7,
+ "rc": 0,
+ "segundos": 638,
+ "limite": 1028,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-jcr,oak-lucene -am -Dmvnlote.alvo=oak-jcr,oak-lucene -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 1840,
+  "falhas": 0,
+  "erros": 3,
+  "pulados": 35
+ },
+ "n_falhando": 1,
+ "falhando": [
+  "org.apache.jackrabbit.core.query.SelectClauseTest#testPropertyCountSQL"
+ ],
+ "reator": {
+  "SUCCESS": 8,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 1596,
+  "falhas": 0,
+  "erros": 2,
+  "pulados": 34,
+  "segundos": 107.0,
+  "falhando": [
+   "org.apache.jackrabbit.core.query.SelectClauseTest#testPropertyCountSQL"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.core.query.SelectClauseTest",
+   "org.apache.jackrabbit.oak.jcr.query.QueryJcrTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 0,
+ "fim": "2026-11-14T14:21:50"
+}

@@ -1,0 +1,96 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/commons-math/bugs-dot-jar_MATH-1045_c979a6f0",
+  "benchmark": "bugsjar",
+  "project": "commons-math",
+  "bug_id": "bugs-dot-jar_MATH-1045_c979a6f0",
+  "status": "ok_testes_falhando",
+  "started": "2026-10-31T11:37:44",
+  "finished": "2026-10-31T11:55:19",
+  "seconds": 1054.932,
+  "attempts": 2,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [
+    "tentativa 1 (JDK 11): desconhecido"
+  ],
+  "tests": {
+    "total": 5393,
+    "passed": 5342,
+    "failed": 2,
+    "error": 0,
+    "skipped": 49
+  },
+  "failures": [
+    {
+      "test": "org.apache.commons.math3.linear.EigenSolverTest#testIsNonSingularTinyOutOfOrderEigenvalue",
+      "message": "Singular matrix not detected",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.commons.math3.linear.EigenSolverTest",
+        "method": "testIsNonSingularTinyOutOfOrderEigenvalue",
+        "file": "EigenSolverTest.java",
+        "line": 117
+      }
+    },
+    {
+      "test": "org.apache.commons.math3.util.FastMathTest#checkMissingFastMathClasses",
+      "message": "FastMath should implement all StrictMath methods",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.commons.math3.util.FastMathTest",
+        "method": "checkMissingFastMathClasses",
+        "file": "FastMathTest.java",
+        "line": 1109
+      }
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.commons.math3.linear.EigenSolverTest"
+  ],
+  "module": ".",
+  "truth": [
+    {
+      "cls": "org.apache.commons.math3.linear.EigenDecomposition",
+      "line": 516,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.commons.math3.linear.EigenDecomposition",
+      "line": 517,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}

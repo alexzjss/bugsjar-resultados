@@ -1,0 +1,60 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-71_2afe3dff",
+ "sha": "dc8cfaea4cabecde156452c555862fb626632f50",
+ "modulos": [
+  "core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T14:20:23",
+ "slot": 16,
+ "seg_checkout": 15,
+ "rc": 0,
+ "segundos": 184,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl core -am -Dmvnlote.alvo=core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 95,
+  "falhas": 1,
+  "erros": 9,
+  "pulados": 0
+ },
+ "n_falhando": 10,
+ "falhando": [
+  "org.apache.logging.log4j.core.LoggerTest#catching",
+  "org.apache.logging.log4j.core.LoggerTest#throwing",
+  "org.apache.logging.log4j.core.StrictXMLConfigTest#catching",
+  "org.apache.logging.log4j.core.StrictXMLConfigTest#throwing",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeAndSizeTest#testAppender",
+  "org.apache.logging.log4j.core.layout.HTMLLayoutTest#testLayout",
+  "org.apache.logging.log4j.core.layout.SerializedLayoutTest#testLayout",
+  "org.apache.logging.log4j.core.layout.XMLLayoutTest#testLayout",
+  "org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest#testFull",
+  "org.apache.logging.log4j.core.pattern.RootThrowablePatternConverterTest#testFull"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 72,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 0,
+  "segundos": 50.769,
+  "falhando": [],
+  "classes_falhando": [
+   "org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeAndSizeTest"
+  ]
+ },
+ "ref_nivel": "classe",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 7,
+ "fim": "2026-11-14T14:23:43"
+}

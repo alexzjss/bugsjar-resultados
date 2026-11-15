@@ -1,0 +1,70 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-4354_96e40c3c",
+ "sha": "ba87a79bd4090377991efbe419666c57466256b1",
+ "modulos": [
+  "camel-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T12:56:01",
+ "slot": 2,
+ "seg_checkout": 64,
+ "rc": 0,
+ "segundos": 1487,
+ "limite": 5400,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl camel-core -am -Dmvnlote.alvo=camel-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 3725,
+  "falhas": 9,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 9,
+ "falhando": [
+  "org.apache.camel.builder.SimpleBuilderTest#testResultType",
+  "org.apache.camel.component.file.FileConcurrentWriteAppendSameFileTest#testConcurrentAppend",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest#testConcurrent",
+  "org.apache.camel.management.EventNotifierFailureHandledEventsTest#testExchangeDeadLetterChannel",
+  "org.apache.camel.management.EventNotifierFailureHandledEventsTest#testExchangeOnException",
+  "org.apache.camel.management.EventNotifierRedeliveryEventsTest#testExchangeRedeliverySync",
+  "org.apache.camel.processor.ThrottlingInflightRoutePolicyContextScopeTest#testThrottlingRoutePolicy",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest#testAggregateForceCompletion",
+  "org.apache.camel.processor.async.AsyncEndpointEventNotifierTest#testAsyncEndpointEventNotifer"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 3733,
+  "falhas": 4,
+  "erros": 1,
+  "pulados": 0,
+  "segundos": 1219.0,
+  "falhando": [
+   "org.apache.camel.management.EventNotifierFailureHandledEventsTest#testExchangeDeadLetterChannel",
+   "org.apache.camel.management.EventNotifierFailureHandledEventsTest#testExchangeOnException",
+   "org.apache.camel.management.EventNotifierRedeliveryEventsTest#testExchangeRedeliverySync",
+   "org.apache.camel.management.JmxInstrumentationWithConnectorTest#testCounters",
+   "org.apache.camel.processor.async.AsyncEndpointEventNotifierTest#testAsyncEndpointEventNotifer"
+  ],
+  "classes_falhando": [
+   "org.apache.camel.management.EventNotifierFailureHandledEventsTest",
+   "org.apache.camel.management.EventNotifierRedeliveryEventsTest",
+   "org.apache.camel.management.JmxInstrumentationWithConnectorTest",
+   "org.apache.camel.processor.async.AsyncEndpointEventNotifierTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.camel.management.JmxInstrumentationWithConnectorTest#testCounters"
+ ],
+ "falhas_extras": 5,
+ "fim": "2026-11-14T13:22:25"
+}

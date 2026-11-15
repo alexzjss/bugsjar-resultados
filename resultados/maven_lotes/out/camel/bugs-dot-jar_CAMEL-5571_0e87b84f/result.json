@@ -1,0 +1,59 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-5571_0e87b84f",
+ "sha": "ba1adecf6bdbd235d1a4106de973adbe54d4008b",
+ "modulos": [
+  "camel-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T14:09:59",
+ "slot": 14,
+ "seg_checkout": 82,
+ "rc": 0,
+ "segundos": 2257,
+ "limite": 4972,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl camel-core -am -Dmvnlote.alvo=camel-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 4309,
+  "falhas": 5,
+  "erros": 2,
+  "pulados": 1
+ },
+ "n_falhando": 7,
+ "falhando": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest#testUnitOfWorkSync",
+  "org.apache.camel.builder.ProxyBuilderSkipJavaLangObjectMethodsTest#testSayFoo",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest#testConcurrent",
+  "org.apache.camel.processor.MulticastParallelMiddleTimeoutTest#testMulticastParallelMiddleTimeout",
+  "org.apache.camel.processor.SplitterStreamCacheTest#testSendStreamSource",
+  "org.apache.camel.processor.ThreadsCorePoolTest#testThreadsCorePoolBuilder",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest#testAggregateForceCompletion"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 4307,
+  "falhas": 0,
+  "erros": 1,
+  "pulados": 1,
+  "segundos": 1093.0,
+  "falhando": [
+   "org.apache.camel.builder.ProxyBuilderSkipJavaLangObjectMethodsTest#testSayFoo"
+  ],
+  "classes_falhando": [
+   "org.apache.camel.builder.ProxyBuilderSkipJavaLangObjectMethodsTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 6,
+ "fim": "2026-11-14T14:49:57"
+}

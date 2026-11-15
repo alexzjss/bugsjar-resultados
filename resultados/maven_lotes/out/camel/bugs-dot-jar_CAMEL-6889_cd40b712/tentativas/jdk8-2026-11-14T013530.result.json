@@ -1,0 +1,46 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-6889_cd40b712",
+ "sha": "0fdad0763b38b837885b344ec59b8960ab26cb30",
+ "modulos": [
+  "camel-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T01:34:45",
+ "slot": 1,
+ "seg_checkout": 30,
+ "rc": 1,
+ "segundos": 15,
+ "limite": 5400,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl camel-core -am test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "outra",
+ "primeiro_erro": "[ERROR] Internal error: java.lang.IllegalStateException: Could not open file channel for 'E:\\bjm\\repo\\.locks\\artifact~classworlds~classworlds~1.1.lock' after 5 attempts; giving up -> [Help 1]",
+ "status": "falha_build",
+ "ref": {
+  "testes": 4735,
+  "falhas": 2,
+  "erros": 0,
+  "pulados": 1,
+  "segundos": 1267.0,
+  "falhando": [
+   "org.apache.camel.component.vm.VmMultipleConsumersRemoteRouteTest#testVmMultipleConsumersRemoteRoute",
+   "org.apache.camel.processor.CBRPredicateBeanThrowExceptionTest#testCBRKaboom"
+  ],
+  "classes_falhando": [
+   "org.apache.camel.component.vm.VmMultipleConsumersRemoteRouteTest",
+   "org.apache.camel.processor.CBRPredicateBeanThrowExceptionTest"
+  ]
+ },
+ "fim": "2026-11-14T01:35:30"
+}

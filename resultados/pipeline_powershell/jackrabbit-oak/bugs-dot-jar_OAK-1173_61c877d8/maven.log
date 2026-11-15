@@ -1,0 +1,715 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Oak Parent POM                                                     [pom]
+[INFO] Oak Documentation                                                  [jar]
+[INFO] Oak Commons                                                     [bundle]
+[INFO] Oak MicroKernel API                                             [bundle]
+[INFO] Oak MicroKernel                                                 [bundle]
+[INFO] Oak MicroKernel Remoting                                        [bundle]
+[INFO] Oak Core                                                        [bundle]
+[INFO] Oak JCR Binding                                                 [bundle]
+[INFO] Oak upgrade                                                        [jar]
+[INFO] Oak support for Apache Sling                                    [bundle]
+[INFO] Oak HTTP Binding                                                [bundle]
+[INFO] Oak Lucene                                                      [bundle]
+[INFO] Oak Solr core                                                   [bundle]
+[INFO] Oak Solr remote                                                 [bundle]
+[INFO] Oak Solr embedded                                               [bundle]
+[INFO] Oak Runnable Jar                                                   [jar]
+[INFO] Oak Integration Tests for MicroKernel implementations              [jar]
+[INFO] Oak Integration Tests for OSGi deployments                         [jar]
+[INFO] Oak Integration Tests                                              [pom]
+[INFO] Jackrabbit Oak                                                     [pom]
+[INFO] 
+[INFO] ------------------< org.apache.jackrabbit:oak-parent >------------------
+[INFO] Building Oak Parent POM 0.11-SNAPSHOT                             [1/20]
+[INFO]   from oak-parent\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] Artifact org.apache.maven.plugins:maven-site-plugin:pom:3.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.plugins:maven-site-plugin:pom:3.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-site-plugin/3.3/maven-site-plugin-3.3.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-site-plugin/3.3/maven-site-plugin-3.3.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.plugins:maven-site-plugin:jar:3.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.plugins:maven-site-plugin:jar:3.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-site-plugin/3.3/maven-site-plugin-3.3.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-site-plugin/3.3/maven-site-plugin-3.3.jar (0 B at 0 B/s)
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-parent ---
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-doc >--------------------
+[INFO] Building Oak Documentation 0.11-SNAPSHOT                          [2/20]
+[INFO]   from oak-doc\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Artifact org.apache.maven.plugins:maven-surefire-plugin:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.plugins:maven-surefire-plugin:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/2.9/maven-surefire-plugin-2.9.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/2.9/maven-surefire-plugin-2.9.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.surefire:surefire:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.surefire:surefire:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/2.9/surefire-2.9.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/2.9/surefire-2.9.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.plugins:maven-surefire-plugin:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.plugins:maven-surefire-plugin:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/2.9/maven-surefire-plugin-2.9.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/2.9/maven-surefire-plugin-2.9.jar (0 B at 0 B/s)
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-doc ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-doc ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-doc ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-doc ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w1\jackrabbit-oak\oak-doc\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-doc ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-doc ---
+[INFO] Artifact org.apache.maven.surefire:surefire-booter:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.maven.surefire:surefire-booter:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/2.9/surefire-booter-2.9.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/2.9/surefire-booter-2.9.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.surefire:surefire-api:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.maven.surefire:surefire-api:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/2.9/surefire-api-2.9.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/2.9/surefire-api-2.9.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.surefire:maven-surefire-common:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.maven.surefire:maven-surefire-common:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/2.9/maven-surefire-common-2.9.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/2.9/maven-surefire-common-2.9.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.surefire:surefire-booter:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.maven.surefire:surefire-api:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.maven.surefire:maven-surefire-common:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.maven.surefire:surefire-booter:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.maven.surefire:surefire-api:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.maven.surefire:maven-surefire-common:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/2.9/surefire-booter-2.9.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/2.9/surefire-booter-2.9.jar (0 B at 0 B/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/2.9/surefire-api-2.9.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/2.9/maven-surefire-common-2.9.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/2.9/maven-surefire-common-2.9.jar (0 B at 0 B/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/2.9/surefire-api-2.9.jar (0 B at 0 B/s)
+[INFO] No tests to run.
+[INFO] Surefire report directory: E:\work\w1\jackrabbit-oak\oak-doc\target\surefire-reports
+[INFO] Artifact org.apache.maven.surefire:surefire-junit3:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.surefire:surefire-junit3:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit3/2.9/surefire-junit3-2.9.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit3/2.9/surefire-junit3-2.9.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.surefire:surefire-providers:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.surefire:surefire-providers:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/2.9/surefire-providers-2.9.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/2.9/surefire-providers-2.9.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.surefire:surefire-junit3:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.surefire:surefire-junit3:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit3/2.9/surefire-junit3-2.9.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit3/2.9/surefire-junit3-2.9.jar (0 B at 0 B/s)
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+OpenJDK 64-Bit Server VM warning: ignoring option MaxPermSize=48m; support was removed in 8.0
+
+Results :
+
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -----------------< org.apache.jackrabbit:oak-commons >------------------
+[INFO] Building Oak Commons 0.11-SNAPSHOT                                [3/20]
+[INFO]   from oak-commons\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/2.0.0/jsr305-2.0.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/2.0.0/jsr305-2.0.0.pom (965 B at 8.0 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.0.11/logback-classic-1.0.11.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.0.11/logback-classic-1.0.11.pom (12 kB at 50 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-parent/1.0.11/logback-parent-1.0.11.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-parent/1.0.11/logback-parent-1.0.11.pom (15 kB at 237 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.0.11/logback-core-1.0.11.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.0.11/logback-core-1.0.11.pom (5.6 kB at 82 kB/s)
+[INFO] Artifact junit:junit:jar:4.10 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.hamcrest:hamcrest-core:jar:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact junit:junit:jar:4.10 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.hamcrest:hamcrest-core:jar:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/2.0.0/jsr305-2.0.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/2.0.0/jsr305-2.0.0.jar (32 kB at 514 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/junit/junit/4.10/junit-4.10.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.1/hamcrest-core-1.1.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.0.11/logback-core-1.0.11.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.0.11/logback-classic-1.0.11.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/junit/junit/4.10/junit-4.10.jar (0 B at 0 B/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.1/hamcrest-core-1.1.jar (0 B at 0 B/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.0.11/logback-classic-1.0.11.jar (256 kB at 1.6 MB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.0.11/logback-core-1.0.11.jar (370 kB at 599 kB/s)
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-commons ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-commons ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w1\jackrabbit-oak\oak-commons\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-commons ---
+[INFO] Compiling 1 source file to E:\work\w1\jackrabbit-oak\oak-commons\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-commons ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w1\jackrabbit-oak\oak-commons\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-commons ---
+[INFO] Compiling 1 source file to E:\work\w1\jackrabbit-oak\oak-commons\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-commons ---
+[INFO] Surefire report directory: E:\work\w1\jackrabbit-oak\oak-commons\target\surefire-reports
+[INFO] Artifact org.apache.maven.surefire:surefire-junit4:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.surefire:surefire-junit4:pom:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/2.9/surefire-junit4-2.9.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/2.9/surefire-junit4-2.9.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.surefire:surefire-junit4:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.surefire:surefire-junit4:jar:2.9 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/2.9/surefire-junit4-2.9.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/2.9/surefire-junit4-2.9.jar (0 B at 0 B/s)
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+OpenJDK 64-Bit Server VM warning: ignoring option MaxPermSize=48m; support was removed in 8.0
+Running org.apache.jackrabbit.oak.commons.PathUtilsTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.372 sec
+
+Results :
+
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] ------------------< org.apache.jackrabbit:oak-mk-api >------------------
+[INFO] Building Oak MicroKernel API 0.11-SNAPSHOT                        [4/20]
+[INFO]   from oak-mk-api\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/maven-scr-plugin/1.9.0/maven-scr-plugin-1.9.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/maven-scr-plugin/1.9.0/maven-scr-plugin-1.9.0.pom (4.5 kB at 11 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/maven-scr-plugin/1.9.0/maven-scr-plugin-1.9.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/maven-scr-plugin/1.9.0/maven-scr-plugin-1.9.0.jar (27 kB at 114 kB/s)
+[INFO] Artifact org.osgi:org.osgi.core:pom:4.2.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.osgi:org.osgi.core:pom:4.2.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/osgi/org.osgi.core/4.2.0/org.osgi.core-4.2.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/osgi/org.osgi.core/4.2.0/org.osgi.core-4.2.0.pom (0 B at 0 B/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.annotations/1.7.0/org.apache.felix.scr.annotations-1.7.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.annotations/1.7.0/org.apache.felix.scr.annotations-1.7.0.pom (2.7 kB at 4.0 kB/s)
+[INFO] Artifact org.osgi:org.osgi.core:jar:4.2.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.osgi:org.osgi.core:jar:4.2.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/osgi/org.osgi.core/4.2.0/org.osgi.core-4.2.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/osgi/org.osgi.core/4.2.0/org.osgi.core-4.2.0.jar (0 B at 0 B/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.annotations/1.7.0/org.apache.felix.scr.annotations-1.7.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.annotations/1.7.0/org.apache.felix.scr.annotations-1.7.0.jar (32 kB at 119 kB/s)
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mk-api ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mk-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w1\jackrabbit-oak\oak-mk-api\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mk-api ---
+[INFO] Compiling 3 source files to E:\work\w1\jackrabbit-oak\oak-mk-api\target\classes
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mk-api ---
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.generator/1.3.0/org.apache.felix.scr.generator-1.3.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.generator/1.3.0/org.apache.felix.scr.generator-1.3.0.pom (3.1 kB at 13 kB/s)
+[INFO] Artifact org.ow2.asm:asm-all:pom:4.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.ow2.asm:asm-all:pom:4.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-all/4.0/asm-all-4.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-all/4.0/asm-all-4.0.pom (0 B at 0 B/s)
+[INFO] Artifact org.ow2.asm:asm-parent:pom:4.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.ow2.asm:asm-parent:pom:4.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-parent/4.0/asm-parent-4.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-parent/4.0/asm-parent-4.0.pom (0 B at 0 B/s)
+[INFO] Artifact org.ow2:ow2:pom:1.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.ow2:ow2:pom:1.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.3/ow2-1.3.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.3/ow2-1.3.pom (0 B at 0 B/s)
+[INFO] Artifact org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-8 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.ow2.asm:asm-all:jar:4.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-8 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.ow2.asm:asm-all:jar:4.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-8/plexus-container-default-1.0-alpha-8.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-8/plexus-container-default-1.0-alpha-8.jar (0 B at 0 B/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.generator/1.3.0/org.apache.felix.scr.generator-1.3.0.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-all/4.0/asm-all-4.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-all/4.0/asm-all-4.0.jar (0 B at 0 B/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.generator/1.3.0/org.apache.felix.scr.generator-1.3.0.jar (97 kB at 361 kB/s)
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mk-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w1\jackrabbit-oak\oak-mk-api\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mk-api ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-mk-api ---
+[INFO] Surefire report directory: E:\work\w1\jackrabbit-oak\oak-mk-api\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+OpenJDK 64-Bit Server VM warning: ignoring option MaxPermSize=48m; support was removed in 8.0
+
+Results :
+
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --------------------< org.apache.jackrabbit:oak-mk >--------------------
+[INFO] Building Oak MicroKernel 0.11-SNAPSHOT                            [5/20]
+[INFO]   from oak-mk\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/google/guava/guava/15.0/guava-15.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/google/guava/guava/15.0/guava-15.0.pom (6.3 kB at 152 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/15.0/guava-parent-15.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/15.0/guava-parent-15.0.pom (7.3 kB at 183 kB/s)
+[INFO] Artifact com.h2database:h2:pom:1.3.158 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact com.h2database:h2:pom:1.3.158 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/h2database/h2/1.3.158/h2-1.3.158.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/h2database/h2/1.3.158/h2-1.3.158.pom (0 B at 0 B/s)
+[INFO] Artifact com.googlecode.json-simple:json-simple:pom:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact com.googlecode.json-simple:json-simple:pom:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/googlecode/json-simple/json-simple/1.1/json-simple-1.1.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/googlecode/json-simple/json-simple/1.1/json-simple-1.1.pom (0 B at 0 B/s)
+[INFO] Artifact com.h2database:h2:jar:1.3.158 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact com.googlecode.json-simple:json-simple:jar:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact com.h2database:h2:jar:1.3.158 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact com.googlecode.json-simple:json-simple:jar:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/google/guava/guava/15.0/guava-15.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/google/guava/guava/15.0/guava-15.0.jar (2.2 MB at 7.7 MB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/h2database/h2/1.3.158/h2-1.3.158.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/googlecode/json-simple/json-simple/1.1/json-simple-1.1.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/googlecode/json-simple/json-simple/1.1/json-simple-1.1.jar (0 B at 0 B/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/h2database/h2/1.3.158/h2-1.3.158.jar (0 B at 0 B/s)
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mk ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mk ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w1\jackrabbit-oak\oak-mk\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mk ---
+[INFO] Compiling 64 source files to E:\work\w1\jackrabbit-oak\oak-mk\target\classes
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mk ---
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-simple/1.6.6/slf4j-simple-1.6.6.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-simple/1.6.6/slf4j-simple-1.6.6.pom (1.5 kB at 11 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-simple/1.6.6/slf4j-simple-1.6.6.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-simple/1.6.6/slf4j-simple-1.6.6.jar (10 kB at 172 kB/s)
+[INFO] Writing 1 Service Component Descriptors to E:\work\w1\jackrabbit-oak\oak-mk\target\scr-plugin-generated\OSGI-INF\org.apache.jackrabbit.mk.osgi.MicroKernelService.xml
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mk ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mk ---
+[INFO] Compiling 21 source files to E:\work\w1\jackrabbit-oak\oak-mk\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-mk ---
+[INFO] Surefire report directory: E:\work\w1\jackrabbit-oak\oak-mk\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+OpenJDK 64-Bit Server VM warning: ignoring option MaxPermSize=48m; support was removed in 8.0
+Running org.apache.jackrabbit.mk.blobs.DbBlobStoreTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.427 sec
+Running org.apache.jackrabbit.mk.blobs.FileBlobStoreTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 38.071 sec
+Running org.apache.jackrabbit.mk.blobs.MemoryBlobStoreTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.161 sec
+Running org.apache.jackrabbit.mk.concurrent.ConcurrentBlobTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.74 sec
+Running org.apache.jackrabbit.mk.concurrent.ConcurrentCacheTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.43 sec
+Running org.apache.jackrabbit.mk.concurrent.ConcurrentTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 4.324 sec
+Running org.apache.jackrabbit.mk.json.JsopStreamTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.mk.json.JsopTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.mk.MicroKernelImplTest
+Tests run: 23, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 5.456 sec <<< FAILURE!
+Running org.apache.jackrabbit.mk.model.IdTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.mk.persistence.GCPersistenceTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.038 sec
+Running org.apache.jackrabbit.mk.store.DefaultRevisionStoreTest
+Tests run: 5, Failures: 1, Errors: 0, Skipped: 2, Time elapsed: 0.442 sec <<< FAILURE!
+Running org.apache.jackrabbit.mk.util.IOUtilsTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.352 sec
+Running org.apache.jackrabbit.mk.util.MicroKernelInputStreamTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.034 sec
+Running org.apache.jackrabbit.mk.util.NameFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.jackrabbit.mk.util.StringUtilsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+
+Results :
+
+Failed tests:   rebaseAddExistingProperties(org.apache.jackrabbit.mk.MicroKernelImplTest): expected:<...ExistingProperty":{"[q":42,"p]":42,":childNodeCoun...> but was:<...ExistingProperty":{"[p":42,"q]":42,":childNodeCoun...>
+  testRevisionHistory(org.apache.jackrabbit.mk.store.DefaultRevisionStoreTest): expected:<...:childNodeCount":2,"[d":{},"c]":{}},"b":{":childNo...> but was:<...:childNodeCount":2,"[c":{},"d]":{}},"b":{":childNo...>
+
+Tests run: 100, Failures: 2, Errors: 0, Skipped: 3
+
+[ERROR] There are test failures.
+
+Please refer to E:\work\w1\jackrabbit-oak\oak-mk\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ----------------< org.apache.jackrabbit:oak-mk-remote >-----------------
+[INFO] Building Oak MicroKernel Remoting 0.11-SNAPSHOT                   [6/20]
+[INFO]   from oak-mk-remote\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mk-remote ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mk-remote ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 20 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mk-remote ---
+[INFO] Compiling 15 source files to E:\work\w1\jackrabbit-oak\oak-mk-remote\target\classes
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mk-remote ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mk-remote ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w1\jackrabbit-oak\oak-mk-remote\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mk-remote ---
+[INFO] Compiling 1 source file to E:\work\w1\jackrabbit-oak\oak-mk-remote\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-mk-remote ---
+[INFO] Surefire report directory: E:\work\w1\jackrabbit-oak\oak-mk-remote\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+OpenJDK 64-Bit Server VM warning: ignoring option MaxPermSize=48m; support was removed in 8.0
+Running org.apache.jackrabbit.mk.server.BoundaryInputStreamTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.245 sec
+
+Results :
+
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-core >-------------------
+[INFO] Building Oak Core 0.11-SNAPSHOT                                   [7/20]
+[INFO]   from oak-core\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.commons.osgi/2.1.0/org.apache.sling.commons.osgi-2.1.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.commons.osgi/2.1.0/org.apache.sling.commons.osgi-2.1.0.pom (5.2 kB at 20 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/sling/sling/11/sling-11.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/sling/sling/11/sling-11.pom (35 kB at 148 kB/s)
+[INFO] Artifact commons-codec:commons-codec:pom:1.5 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact commons-codec:commons-codec:pom:1.5 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.5/commons-codec-1.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.5/commons-codec-1.5.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.commons:commons-parent:pom:20 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.commons:commons-parent:pom:20 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/20/commons-parent-20.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/20/commons-parent-20.pom (0 B at 0 B/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.9.1/mongo-java-driver-2.9.1.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.9.1/mongo-java-driver-2.9.1.pom (868 B at 3.8 kB/s)
+[INFO] Artifact javax.jcr:jcr:pom:2.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact javax.jcr:jcr:pom:2.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/javax/jcr/jcr/2.0/jcr-2.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/javax/jcr/jcr/2.0/jcr-2.0.pom (0 B at 0 B/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.7.2/jackrabbit-api-2.7.2.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.7.2/jackrabbit-api-2.7.2.pom (3.4 kB at 15 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-parent/2.7.2/jackrabbit-parent-2.7.2.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-parent/2.7.2/jackrabbit-parent-2.7.2.pom (30 kB at 109 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.7.2/jackrabbit-jcr-commons-2.7.2.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.7.2/jackrabbit-jcr-commons-2.7.2.pom (4.6 kB at 20 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-server-unit/1.5.5/apacheds-server-unit-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-server-unit/1.5.5/apacheds-server-unit-1.5.5.pom (6.3 kB at 27 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-parent/1.5.5/apacheds-parent-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-parent/1.5.5/apacheds-parent-1.5.5.pom (14 kB at 282 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/project/project/15/project-15.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/project/project/15/project-15.pom (24 kB at 415 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-server-jndi/1.5.5/apacheds-server-jndi-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-server-jndi/1.5.5/apacheds-server-jndi-1.5.5.pom (3.6 kB at 81 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-protocol-ldap/1.5.5/apacheds-protocol-ldap-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-protocol-ldap/1.5.5/apacheds-protocol-ldap-1.5.5.pom (2.9 kB at 67 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-asn1-codec/0.9.15/shared-asn1-codec-0.9.15.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-asn1-codec/0.9.15/shared-asn1-codec-0.9.15.pom (1.7 kB at 18 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-parent/0.9.15/shared-parent-0.9.15.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-parent/0.9.15/shared-parent-0.9.15.pom (8.0 kB at 173 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/project/project/16/project-16.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/project/project/16/project-16.pom (25 kB at 404 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-asn1/0.9.15/shared-asn1-0.9.15.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-asn1/0.9.15/shared-asn1-0.9.15.pom (1.3 kB at 28 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/mina/mina-core/2.0.0-M6/mina-core-2.0.0-M6.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/mina/mina-core/2.0.0-M6/mina-core-2.0.0-M6.pom (1.7 kB at 2.8 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/mina/mina-parent/2.0.0-M6/mina-parent-2.0.0-M6.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/mina/mina-parent/2.0.0-M6/mina-parent-2.0.0-M6.pom (10 kB at 248 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/mina/build/2.0.0-M6/build-2.0.0-M6.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/mina/build/2.0.0-M6/build-2.0.0-M6.pom (8.1 kB at 181 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-ldap/0.9.15/shared-ldap-0.9.15.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-ldap/0.9.15/shared-ldap-0.9.15.pom (3.5 kB at 69 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-ldap-constants/0.9.15/shared-ldap-constants-0.9.15.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-ldap-constants/0.9.15/shared-ldap-constants-0.9.15.pom (1.6 kB at 30 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-kerberos-shared/1.5.5/apacheds-kerberos-shared-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-kerberos-shared/1.5.5/apacheds-kerberos-shared-1.5.5.pom (2.0 kB at 40 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-jndi/1.5.5/apacheds-core-jndi-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-jndi/1.5.5/apacheds-core-jndi-1.5.5.pom (3.2 kB at 67 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core/1.5.5/apacheds-core-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core/1.5.5/apacheds-core-1.5.5.pom (5.3 kB at 117 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-search/1.5.5/apacheds-xdbm-search-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-search/1.5.5/apacheds-xdbm-search-1.5.5.pom (2.7 kB at 28 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-base/1.5.5/apacheds-xdbm-base-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-base/1.5.5/apacheds-xdbm-base-1.5.5.pom (2.2 kB at 31 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-registries/1.5.5/apacheds-schema-registries-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-registries/1.5.5/apacheds-schema-registries-1.5.5.pom (1.7 kB at 34 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-shared/1.5.5/apacheds-core-shared-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-shared/1.5.5/apacheds-core-shared-1.5.5.pom (1.7 kB at 36 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-constants/1.5.5/apacheds-core-constants-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-constants/1.5.5/apacheds-core-constants-1.5.5.pom (1.5 kB at 34 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-cursor/0.9.15/shared-cursor-0.9.15.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-cursor/0.9.15/shared-cursor-0.9.15.pom (1.4 kB at 30 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-entry/1.5.5/apacheds-core-entry-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-entry/1.5.5/apacheds-core-entry-1.5.5.pom (2.2 kB at 41 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-jdbm/1.5.5/apacheds-jdbm-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-jdbm/1.5.5/apacheds-jdbm-1.5.5.pom (1.4 kB at 2.6 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-extras/1.5.5/apacheds-schema-extras-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-extras/1.5.5/apacheds-schema-extras-1.5.5.pom (5.4 kB at 27 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-bootstrap/1.5.5/apacheds-schema-bootstrap-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-bootstrap/1.5.5/apacheds-schema-bootstrap-1.5.5.pom (3.5 kB at 25 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-tools/1.5.5/apacheds-xdbm-tools-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-tools/1.5.5/apacheds-xdbm-tools-1.5.5.pom (2.3 kB at 28 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-utils/1.5.5/apacheds-utils-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-utils/1.5.5/apacheds-utils-1.5.5.pom (2.0 kB at 36 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-jdbm-store/1.5.5/apacheds-jdbm-store-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-jdbm-store/1.5.5/apacheds-jdbm-store-1.5.5.pom (3.9 kB at 51 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-avl/1.5.5/apacheds-core-avl-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-avl/1.5.5/apacheds-core-avl-1.5.5.pom (1.7 kB at 23 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-bootstrap-extract/1.5.5/apacheds-bootstrap-extract-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-bootstrap-extract/1.5.5/apacheds-bootstrap-extract-1.5.5.pom (2.5 kB at 41 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/bouncycastle/bcprov-jdk15/140/bcprov-jdk15-140.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/bouncycastle/bcprov-jdk15/140/bcprov-jdk15-140.pom (1.0 kB at 22 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-protocol-shared/1.5.5/apacheds-protocol-shared-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-protocol-shared/1.5.5/apacheds-protocol-shared-1.5.5.pom (2.3 kB at 36 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-bootstrap-partition/1.5.5/apacheds-bootstrap-partition-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-bootstrap-partition/1.5.5/apacheds-bootstrap-partition-1.5.5.pom (5.7 kB at 109 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-interceptor-kerberos/1.5.5/apacheds-interceptor-kerberos-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-interceptor-kerberos/1.5.5/apacheds-interceptor-kerberos-1.5.5.pom (3.3 kB at 14 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-unit/1.5.5/apacheds-core-unit-1.5.5.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-unit/1.5.5/apacheds-core-unit-1.5.5.pom (2.6 kB at 11 kB/s)
+[INFO] Artifact commons-codec:commons-codec:jar:1.5 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact javax.jcr:jcr:jar:2.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact commons-codec:commons-codec:jar:1.5 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact javax.jcr:jcr:jar:2.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.commons.osgi/2.1.0/org.apache.sling.commons.osgi-2.1.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.commons.osgi/2.1.0/org.apache.sling.commons.osgi-2.1.0.jar (24 kB at 59 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/javax/jcr/jcr/2.0/jcr-2.0.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.7.2/jackrabbit-api-2.7.2.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.5/commons-codec-1.5.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.9.1/mongo-java-driver-2.9.1.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.7.2/jackrabbit-jcr-commons-2.7.2.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-server-unit/1.5.5/apacheds-server-unit-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.5/commons-codec-1.5.jar (0 B at 0 B/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-server-jndi/1.5.5/apacheds-server-jndi-1.5.5.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-protocol-ldap/1.5.5/apacheds-protocol-ldap-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-server-jndi/1.5.5/apacheds-server-jndi-1.5.5.jar (14 kB at 113 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-asn1-codec/0.9.15/shared-asn1-codec-0.9.15.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-asn1-codec/0.9.15/shared-asn1-codec-0.9.15.jar (13 kB at 71 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-bootstrap-partition/1.5.5/apacheds-bootstrap-partition-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-protocol-ldap/1.5.5/apacheds-protocol-ldap-1.5.5.jar (175 kB at 935 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-extras/1.5.5/apacheds-schema-extras-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-bootstrap-partition/1.5.5/apacheds-bootstrap-partition-1.5.5.jar (424 kB at 1.6 MB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-protocol-shared/1.5.5/apacheds-protocol-shared-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-extras/1.5.5/apacheds-schema-extras-1.5.5.jar (161 kB at 712 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-jndi/1.5.5/apacheds-core-jndi-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.7.2/jackrabbit-api-2.7.2.jar (38 kB at 137 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-interceptor-kerberos/1.5.5/apacheds-interceptor-kerberos-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-protocol-shared/1.5.5/apacheds-protocol-shared-1.5.5.jar (27 kB at 102 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core/1.5.5/apacheds-core-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-jndi/1.5.5/apacheds-core-jndi-1.5.5.jar (47 kB at 166 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-search/1.5.5/apacheds-xdbm-search-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-search/1.5.5/apacheds-xdbm-search-1.5.5.jar (79 kB at 221 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-tools/1.5.5/apacheds-xdbm-tools-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core/1.5.5/apacheds-core-1.5.5.jar (611 kB at 1.5 MB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-bootstrap/1.5.5/apacheds-schema-bootstrap-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-tools/1.5.5/apacheds-xdbm-tools-1.5.5.jar (22 kB at 54 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-jdbm/1.5.5/apacheds-jdbm-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-jdbm/1.5.5/apacheds-jdbm-1.5.5.jar (88 kB at 191 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-entry/1.5.5/apacheds-core-entry-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-bootstrap/1.5.5/apacheds-schema-bootstrap-1.5.5.jar (134 kB at 283 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-registries/1.5.5/apacheds-schema-registries-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-interceptor-kerberos/1.5.5/apacheds-interceptor-kerberos-1.5.5.jar (21 kB at 44 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-shared/1.5.5/apacheds-core-shared-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-server-unit/1.5.5/apacheds-server-unit-1.5.5.jar (15 kB at 27 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-constants/1.5.5/apacheds-core-constants-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-entry/1.5.5/apacheds-core-entry-1.5.5.jar (68 kB at 134 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-utils/1.5.5/apacheds-utils-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-schema-registries/1.5.5/apacheds-schema-registries-1.5.5.jar (64 kB at 121 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-jdbm-store/1.5.5/apacheds-jdbm-store-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-shared/1.5.5/apacheds-core-shared-1.5.5.jar (13 kB at 25 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-avl/1.5.5/apacheds-core-avl-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-constants/1.5.5/apacheds-core-constants-1.5.5.jar (13 kB at 24 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-base/1.5.5/apacheds-xdbm-base-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.7.2/jackrabbit-jcr-commons-2.7.2.jar (375 kB at 621 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-bootstrap-extract/1.5.5/apacheds-bootstrap-extract-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-utils/1.5.5/apacheds-utils-1.5.5.jar (12 kB at 21 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-cursor/0.9.15/shared-cursor-0.9.15.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-jdbm-store/1.5.5/apacheds-jdbm-store-1.5.5.jar (63 kB at 110 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/bouncycastle/bcprov-jdk15/140/bcprov-jdk15-140.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-avl/1.5.5/apacheds-core-avl-1.5.5.jar (30 kB at 51 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-kerberos-shared/1.5.5/apacheds-kerberos-shared-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-bootstrap-extract/1.5.5/apacheds-bootstrap-extract-1.5.5.jar (15 kB at 25 kB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-xdbm-base/1.5.5/apacheds-xdbm-base-1.5.5.jar (39 kB at 65 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/mina/mina-core/2.0.0-M6/mina-core-2.0.0-M6.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-unit/1.5.5/apacheds-core-unit-1.5.5.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-cursor/0.9.15/shared-cursor-0.9.15.jar (19 kB at 31 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-ldap/0.9.15/shared-ldap-0.9.15.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-kerberos-shared/1.5.5/apacheds-kerberos-shared-1.5.5.jar (267 kB at 392 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-asn1/0.9.15/shared-asn1-0.9.15.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-asn1/0.9.15/shared-asn1-0.9.15.jar (97 kB at 127 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-ldap-constants/0.9.15/shared-ldap-constants-0.9.15.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/bouncycastle/bcprov-jdk15/140/bcprov-jdk15-140.jar (1.6 MB at 2.1 MB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/mina/mina-core/2.0.0-M6/mina-core-2.0.0-M6.jar (638 kB at 800 kB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-ldap/0.9.15/shared-ldap-0.9.15.jar (1.3 MB at 1.6 MB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/shared/shared-ldap-constants/0.9.15/shared-ldap-constants-0.9.15.jar (20 kB at 24 kB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/directory/server/apacheds-core-unit/1.5.5/apacheds-core-unit-1.5.5.jar (16 kB at 19 kB/s)
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak JCR Binding
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak upgrade
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak support for Apache Sling
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak HTTP Binding
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak Lucene
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak Solr core
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak Solr remote
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak Solr embedded
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak Runnable Jar
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak Integration Tests for MicroKernel implementations
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Oak Integration Tests for OSGi deployments
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --------------------< org.apache.jackrabbit:oak-it >--------------------
+[INFO] Building Oak Integration Tests 0.11-SNAPSHOT                      [8/20]
+[INFO]   from oak-it\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-it ---
+[INFO] 
+[INFO] ----------------< org.apache.jackrabbit:jackrabbit-oak >----------------
+[INFO] Building Jackrabbit Oak 0.11-SNAPSHOT                             [9/20]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ jackrabbit-oak ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Jackrabbit Oak 0.11-SNAPSHOT:
+[INFO] 
+[INFO] Oak Parent POM ..................................... SUCCESS [  4.804 s]
+[INFO] Oak Documentation .................................. SUCCESS [  5.098 s]
+[INFO] Oak Commons ........................................ SUCCESS [ 12.272 s]
+[INFO] Oak MicroKernel API ................................ SUCCESS [  6.904 s]
+[INFO] Oak MicroKernel .................................... SUCCESS [01:22 min]
+[INFO] Oak MicroKernel Remoting ........................... SUCCESS [ 14.991 s]
+[INFO] Oak Core ........................................... FAILURE [ 10.209 s]
+[INFO] Oak JCR Binding .................................... SKIPPED
+[INFO] Oak upgrade ........................................ SKIPPED
+[INFO] Oak support for Apache Sling ....................... SKIPPED
+[INFO] Oak HTTP Binding ................................... SKIPPED
+[INFO] Oak Lucene ......................................... SKIPPED
+[INFO] Oak Solr core ...................................... SKIPPED
+[INFO] Oak Solr remote .................................... SKIPPED
+[INFO] Oak Solr embedded .................................. SKIPPED
+[INFO] Oak Runnable Jar ................................... SKIPPED
+[INFO] Oak Integration Tests for MicroKernel implementations SKIPPED
+[INFO] Oak Integration Tests for OSGi deployments ......... SKIPPED
+[INFO] Oak Integration Tests .............................. SUCCESS [  0.033 s]
+[INFO] Jackrabbit Oak ..................................... SUCCESS [  0.028 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:20 min
+[INFO] Finished at: 2026-10-29T17:35:13-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project oak-core: Could not resolve dependencies for project org.apache.jackrabbit:oak-core:bundle:0.11-SNAPSHOT
+[ERROR] dependency: org.mongodb:mongo-java-driver:jar:2.9.1 (compile?)
+[ERROR] 	Could not transfer artifact org.mongodb:mongo-java-driver:jar:2.9.1 from/to central-https (https://repo.maven.apache.org/maven2): Connection reset
+[ERROR] dependency: javax.jcr:jcr:jar:2.0 (compile)
+[ERROR] 	Could not transfer artifact javax.jcr:jcr:jar:2.0 from/to central-https (https://repo.maven.apache.org/maven2): Connection reset
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :oak-core

@@ -1,0 +1,69 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-3166_4d7f7359",
+ "sha": "446ae5d8a83c5497936e8fd146013cc9ec9bd03d",
+ "modulos": [
+  "wicket"
+ ],
+ "jdk": "6",
+ "maven": "3.9.16",
+ "inicio": "2026-11-15T02:20:50",
+ "slot": 9,
+ "seg_checkout": 41,
+ "erro_jdk7": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:2.3.2:compile (default-compile) on project wicket: Compilation failure",
+ "ram_pico_mb": 903,
+ "cpu_s": 181,
+ "rc": 0,
+ "segundos": 292,
+ "limite": 900,
+ "tentativas": 2,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -Dmaven.compiler.fork=true -Dmaven.compiler.executable=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu6.22.0.3-jdk6.0.119-win_x64\\bin\\javac.exe -Djvm=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\java.exe -pl wicket -am -Dmvnlote.alvo=wicket -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 992,
+  "falhas": 0,
+  "erros": 6,
+  "pulados": 0
+ },
+ "n_falhando": 6,
+ "falhando": [
+  "org.apache.wicket.ComponentConfigurationTest#testConfiguration",
+  "org.apache.wicket.markup.html.border.ComponentBorderTest#testHideableBorder",
+  "org.apache.wicket.markup.html.internal.EnclosureTest#testRender9",
+  "org.apache.wicket.markup.html.internal.EnclosureTest#testRender9a",
+  "org.apache.wicket.markup.html.internal.EnclosureTest#testVisibilityOfChildren",
+  "org.apache.wicket.versioning.PageVersioningTest#versionPage"
+ ],
+ "reator": {
+  "SUCCESS": 4,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 992,
+  "falhas": 0,
+  "erros": 6,
+  "pulados": 0,
+  "segundos": 53.759,
+  "falhando": [
+   "org.apache.wicket.ComponentConfigurationTest#testConfiguration",
+   "org.apache.wicket.markup.html.border.ComponentBorderTest#testHideableBorder",
+   "org.apache.wicket.markup.html.internal.EnclosureTest#testRender9",
+   "org.apache.wicket.markup.html.internal.EnclosureTest#testRender9a",
+   "org.apache.wicket.markup.html.internal.EnclosureTest#testVisibilityOfChildren",
+   "org.apache.wicket.versioning.PageVersioningTest#versionPage"
+  ],
+  "classes_falhando": [
+   "org.apache.wicket.ComponentConfigurationTest",
+   "org.apache.wicket.markup.html.border.ComponentBorderTest",
+   "org.apache.wicket.markup.html.internal.EnclosureTest",
+   "org.apache.wicket.versioning.PageVersioningTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 0,
+ "fim": "2026-11-15T02:26:27"
+}

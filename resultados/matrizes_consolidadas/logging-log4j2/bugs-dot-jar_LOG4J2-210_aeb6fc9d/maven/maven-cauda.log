@@ -1,0 +1,400 @@
+No Event returned
+Time to log 10000 events 6994ms
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 71.078 sec <<< FAILURE!
+testFailover(org.apache.logging.log4j.flume.appender.FlumeEmbeddedAppenderTest)  Time elapsed: 44.047 sec  <<< FAILURE!
+java.lang.AssertionError: 
+	at org.junit.Assert.fail(Assert.java:91)
+	at org.junit.Assert.assertTrue(Assert.java:43)
+	at org.junit.Assert.assertNotNull(Assert.java:524)
+	at org.junit.Assert.assertNotNull(Assert.java:535)
+	at org.apache.logging.log4j.flume.appender.FlumeEmbeddedAppenderTest.testFailover(FlumeEmbeddedAppenderTest.java:185)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:44)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:15)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:41)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:20)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:76)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:193)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:52)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:191)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:42)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:184)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:28)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:31)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.logging.log4j.flume.appender.FlumePersistentAppenderTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.083 sec
+
+Results :
+
+Failed tests:   testFailover(org.apache.logging.log4j.flume.appender.FlumeEmbeddedAppenderTest)
+
+Tests in error: 
+  testConnectionRefused(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testMultiple(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testReconnect(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testBatch(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testNotConnected(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+  testStructured(org.apache.logging.log4j.flume.appender.FlumeAppenderTest)
+
+Tests run: 17, Failures: 1, Errors: 6, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\work\w3\logging-log4j2\flume-ng\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ log4j-flume-ng ---
+[INFO] Wrote classpath file 'E:\work\w3\logging-log4j2\flume-ng\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -----------------< org.apache.logging.log4j:log4j-web >-----------------
+[INFO] Building Apache Log4j Web Adapters 2.0-beta5-SNAPSHOT             [9/15]
+[INFO]   from web\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-web ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-web ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w3\logging-log4j2\web\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-web ---
+[INFO] Compiling 3 source files to E:\work\w3\logging-log4j2\web\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-web ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-web ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-web ---
+[INFO] Compiling 1 source file to E:\work\w3\logging-log4j2\web\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j-web ---
+[INFO] Surefire report directory: E:\work\w3\logging-log4j2\web\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.core.web.Log4jContextListenerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.628 sec
+
+Results :
+
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ log4j-web ---
+[INFO] Wrote classpath file 'E:\work\w3\logging-log4j2\web\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ---------------< org.apache.logging.log4j:log4j-taglib >----------------
+[INFO] Building Apache Log4j Tag Library 2.0-beta5-SNAPSHOT             [10/15]
+[INFO]   from taglib\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-taglib ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-taglib ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-taglib ---
+[INFO] Compiling 20 source files to E:\work\w3\logging-log4j2\taglib\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-taglib ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-taglib ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w3\logging-log4j2\taglib\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-taglib ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j-taglib ---
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ log4j-taglib ---
+[INFO] Wrote classpath file 'E:\work\w3\logging-log4j2\taglib\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -----------< org.apache.logging.log4j.samples:log4j-samples >-----------
+[INFO] Building log4j-samples 2.0-beta5-SNAPSHOT                        [11/15]
+[INFO]   from samples\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-samples ---
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-samples ---
+[WARNING] Ignoring project type pom - supportedProjectTypes = [jar, bundle]
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ log4j-samples ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w3\logging-log4j2\samples\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -----------< org.apache.logging.log4j.samples:flume-common >------------
+[INFO] Building flume-common 2.0-beta5-SNAPSHOT                         [12/15]
+[INFO]   from samples\flume-common\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-beans/3.1.2.RELEASE/spring-beans-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-beans/3.1.2.RELEASE/spring-beans-3.1.2.RELEASE.pom (2.6 kB at 38 kB/s)
+[INFO] Artifact org.springframework:spring-parent:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-parent:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-parent/3.1.2.RELEASE/spring-parent-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-parent/3.1.2.RELEASE/spring-parent-3.1.2.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-core:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-core:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.1.2.RELEASE/spring-core-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.1.2.RELEASE/spring-core-3.1.2.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-asm:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-asm:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-asm/3.1.2.RELEASE/spring-asm-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-asm/3.1.2.RELEASE/spring-asm-3.1.2.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-webmvc:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-webmvc:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/3.1.2.RELEASE/spring-webmvc-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/3.1.2.RELEASE/spring-webmvc-3.1.2.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-context:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-context:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context/3.1.2.RELEASE/spring-context-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context/3.1.2.RELEASE/spring-context-3.1.2.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-aop:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-aop:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-aop/3.1.2.RELEASE/spring-aop-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-aop/3.1.2.RELEASE/spring-aop-3.1.2.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-expression:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-expression:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-expression/3.1.2.RELEASE/spring-expression-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-expression/3.1.2.RELEASE/spring-expression-3.1.2.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-context-support:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-context-support:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/3.1.2.RELEASE/spring-context-support-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/3.1.2.RELEASE/spring-context-support-3.1.2.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-web:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-web:pom:3.1.2.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-web/3.1.2.RELEASE/spring-web-3.1.2.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-web/3.1.2.RELEASE/spring-web-3.1.2.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework.ws:spring-ws-core:pom:2.1.0.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework.ws:spring-ws-core:pom:2.1.0.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-ws-core/2.1.0.RELEASE/spring-ws-core-2.1.0.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-ws-core/2.1.0.RELEASE/spring-ws-core-2.1.0.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework.ws:spring-ws-parent:pom:2.1.0.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework.ws:spring-ws-parent:pom:2.1.0.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-ws-parent/2.1.0.RELEASE/spring-ws-parent-2.1.0.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-ws-parent/2.1.0.RELEASE/spring-ws-parent-2.1.0.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework.ws:spring-xml:pom:2.1.0.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework.ws:spring-xml:pom:2.1.0.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-xml/2.1.0.RELEASE/spring-xml-2.1.0.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-xml/2.1.0.RELEASE/spring-xml-2.1.0.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-context:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-context:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context/3.1.1.RELEASE/spring-context-3.1.1.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context/3.1.1.RELEASE/spring-context-3.1.1.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-parent:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-parent:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-parent/3.1.1.RELEASE/spring-parent-3.1.1.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-parent/3.1.1.RELEASE/spring-parent-3.1.1.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-aop:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-aop:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-aop/3.1.1.RELEASE/spring-aop-3.1.1.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-aop/3.1.1.RELEASE/spring-aop-3.1.1.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-asm:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-asm:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-asm/3.1.1.RELEASE/spring-asm-3.1.1.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-asm/3.1.1.RELEASE/spring-asm-3.1.1.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-expression:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-expression:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-expression/3.1.1.RELEASE/spring-expression-3.1.1.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-expression/3.1.1.RELEASE/spring-expression-3.1.1.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-oxm:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-oxm:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-oxm/3.1.1.RELEASE/spring-oxm-3.1.1.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-oxm/3.1.1.RELEASE/spring-oxm-3.1.1.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact org.springframework:spring-web:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.springframework:spring-web:pom:3.1.1.RELEASE is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-web/3.1.1.RELEASE/spring-web-3.1.1.RELEASE.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-web/3.1.1.RELEASE/spring-web-3.1.1.RELEASE.pom (0 B at 0 B/s)
+[INFO] Artifact wsdl4j:wsdl4j:jar:1.6.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact wsdl4j:wsdl4j:jar:1.6.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-beans/3.1.2.RELEASE/spring-beans-3.1.2.RELEASE.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-beans/3.1.2.RELEASE/spring-beans-3.1.2.RELEASE.jar (592 kB at 8.5 MB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.1.2.RELEASE/spring-core-3.1.2.RELEASE.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-asm/3.1.2.RELEASE/spring-asm-3.1.2.RELEASE.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/3.1.2.RELEASE/spring-webmvc-3.1.2.RELEASE.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context/3.1.2.RELEASE/spring-context-3.1.2.RELEASE.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/3.1.2.RELEASE/spring-context-support-3.1.2.RELEASE.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-expression/3.1.2.RELEASE/spring-expression-3.1.2.RELEASE.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-asm/3.1.2.RELEASE/spring-asm-3.1.2.RELEASE.jar (53 kB at 1.2 MB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-web/3.1.2.RELEASE/spring-web-3.1.2.RELEASE.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/3.1.2.RELEASE/spring-context-support-3.1.2.RELEASE.jar (107 kB at 1.6 MB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-ws-core/2.1.0.RELEASE/spring-ws-core-2.1.0.RELEASE.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-context/3.1.2.RELEASE/spring-context-3.1.2.RELEASE.jar (832 kB at 7.8 MB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-xml/2.1.0.RELEASE/spring-xml-2.1.0.RELEASE.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/3.1.2.RELEASE/spring-webmvc-3.1.2.RELEASE.jar (578 kB at 4.8 MB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-aop/3.1.1.RELEASE/spring-aop-3.1.1.RELEASE.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-web/3.1.2.RELEASE/spring-web-3.1.2.RELEASE.jar (549 kB at 4.4 MB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-oxm/3.1.1.RELEASE/spring-oxm-3.1.1.RELEASE.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-aop/3.1.1.RELEASE/spring-aop-3.1.1.RELEASE.jar (331 kB at 1.7 MB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-oxm/3.1.1.RELEASE/spring-oxm-3.1.1.RELEASE.jar (73 kB at 178 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/wsdl4j/wsdl4j/1.6.1/wsdl4j-1.6.1.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-ws-core/2.1.0.RELEASE/spring-ws-core-2.1.0.RELEASE.jar (499 kB at 1.4 MB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/ws/spring-xml/2.1.0.RELEASE/spring-xml-2.1.0.RELEASE.jar (63 kB at 187 kB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/springframework/spring-expression/3.1.2.RELEASE/spring-expression-3.1.2.RELEASE.jar (176 kB at 885 kB/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/wsdl4j/wsdl4j/1.6.1/wsdl4j-1.6.1.jar (0 B at 0 B/s)
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping flume-remote
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping flume-embedded
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ----------------< org.apache.logging.log4j:log4j-async >----------------
+[INFO] Building Apache Log4j Async 2.0-beta5-SNAPSHOT                   [13/15]
+[INFO]   from log4j-async\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/lmax/disruptor/3.0.0.beta3/disruptor-3.0.0.beta3.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/lmax/disruptor/3.0.0.beta3/disruptor-3.0.0.beta3.pom (1.7 kB at 7.7 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/com/lmax/disruptor/3.0.0.beta3/disruptor-3.0.0.beta3.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/com/lmax/disruptor/3.0.0.beta3/disruptor-3.0.0.beta3.jar (66 kB at 153 kB/s)
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-async ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-async ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w3\logging-log4j2\log4j-async\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ log4j-async ---
+[INFO] Compiling 16 source files to E:\work\w3\logging-log4j2\log4j-async\target\classes
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-async ---
+[INFO] 
+[INFO] >>> exec:1.2.1:java (default) > validate @ log4j-async >>>
+[INFO] 
+[INFO] <<< exec:1.2.1:java (default) < validate @ log4j-async <<<
+[INFO] 
+[INFO] 
+[INFO] --- exec:1.2.1:java (default) @ log4j-async ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-async ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 22 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ log4j-async ---
+[INFO] Compiling 21 source files to E:\work\w3\logging-log4j2\log4j-async\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ log4j-async ---
+[INFO] Surefire report directory: E:\work\w3\logging-log4j2\log4j-async\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.logging.log4j.async.appender.FastFileAppenderLocationTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.629 sec
+Running org.apache.logging.log4j.async.appender.FastFileAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.618 sec
+Running org.apache.logging.log4j.async.appender.FastRollingFileAppenderLocationTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.728 sec
+Running org.apache.logging.log4j.async.appender.FastRollingFileAppenderRolloverTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.901 sec
+Running org.apache.logging.log4j.async.appender.FastRollingFileAppenderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.645 sec
+Running org.apache.logging.log4j.async.AsyncLoggerContextSelectorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.467 sec
+Running org.apache.logging.log4j.async.AsyncLoggerContextTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.593 sec
+Running org.apache.logging.log4j.async.AsyncLoggerLocationTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.875 sec
+Running org.apache.logging.log4j.async.AsyncLoggerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.631 sec
+Running org.apache.logging.log4j.async.CachedClockTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.218 sec
+Running org.apache.logging.log4j.async.ClockFactoryTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.14 sec
+Running org.apache.logging.log4j.async.config.AsyncLoggerConfigTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.626 sec
+Running org.apache.logging.log4j.async.SystemClockTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.226 sec
+
+Results :
+
+Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ log4j-async ---
+[INFO] Wrote classpath file 'E:\work\w3\logging-log4j2\log4j-async\target\jaguar-cp.txt'.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Apache Log4j 2 2.0-beta5-SNAPSHOT:
+[INFO] 
+[INFO] Apache Log4j 2 ..................................... SUCCESS [  6.208 s]
+[INFO] Apache Log4j API ................................... SUCCESS [ 25.833 s]
+[INFO] Apache Log4J Core .................................. SUCCESS [06:21 min]
+[INFO] Apache Log4j 1.x Compatibility API ................. SUCCESS [  5.432 s]
+[INFO] Apache Log4j SLF4J Binding ......................... SUCCESS [  3.637 s]
+[INFO] Apache Log4j to SLF4J Adapter ...................... SUCCESS [  3.186 s]
+[INFO] Apache Log4j Commons Logging Bridge ................ SUCCESS [  2.964 s]
+[INFO] Apache Log4j Flume NG Bridge ....................... SUCCESS [02:01 min]
+[INFO] Apache Log4j Web Adapters .......................... SUCCESS [  3.164 s]
+[INFO] Apache Log4j Tag Library ........................... SUCCESS [  1.836 s]
+[INFO] log4j-samples ...................................... SUCCESS [  0.019 s]
+[INFO] flume-common ....................................... FAILURE [  2.367 s]
+[INFO] flume-remote ....................................... SKIPPED
+[INFO] flume-embedded ..................................... SKIPPED
+[INFO] Apache Log4j Async ................................. SUCCESS [ 23.364 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  09:41 min
+[INFO] Finished at: 2026-10-29T18:10:10-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project flume-common: Could not resolve dependencies for project org.apache.logging.log4j.samples:flume-common:jar:2.0-beta5-SNAPSHOT
+[ERROR] dependency: org.springframework:spring-core:jar:3.1.2.RELEASE (compile)
+[ERROR] 	Could not transfer artifact org.springframework:spring-core:jar:3.1.2.RELEASE from/to central-https (https://repo.maven.apache.org/maven2): Connection reset
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :flume-common

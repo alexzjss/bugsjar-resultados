@@ -1,0 +1,61 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-47_b62f1c26",
+ "sha": "bd7abd46928638a2960de2f87e401124c249ff12",
+ "modulos": [
+  "oak-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T12:39:43",
+ "slot": 6,
+ "seg_checkout": 2,
+ "rc": 0,
+ "segundos": 247,
+ "limite": 928,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-core -am -Dmvnlote.alvo=oak-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 379,
+  "falhas": 5,
+  "erros": 3,
+  "pulados": 0
+ },
+ "n_falhando": 8,
+ "falhando": [
+  "org.apache.jackrabbit.mk.api.MicroKernelTest#addItemsIncrementally[1]",
+  "org.apache.jackrabbit.mk.api.MicroKernelTest#addItemsIncrementally[2]",
+  "org.apache.jackrabbit.mk.fs.FileSystemTest#testAbsoluteRelative",
+  "org.apache.jackrabbit.mk.index.IndexTest#copy[0]",
+  "org.apache.jackrabbit.mk.index.IndexTest#copy[3]",
+  "org.apache.jackrabbit.mk.wrapper.VirtualRepositoryWrapperTest#binary[2]",
+  "org.apache.jackrabbit.mk.wrapper.VirtualRepositoryWrapperTest#commit[1]",
+  "org.apache.jackrabbit.mk.wrapper.VirtualRepositoryWrapperTest#commit[2]"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 379,
+  "falhas": 2,
+  "erros": 0,
+  "pulados": 0,
+  "segundos": 82.0,
+  "falhando": [
+   "org.apache.jackrabbit.mk.index.IndexTest#copy[0]",
+   "org.apache.jackrabbit.mk.index.IndexTest#copy[3]"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.mk.index.IndexTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 4,
+ "fim": "2026-11-14T12:43:54"
+}

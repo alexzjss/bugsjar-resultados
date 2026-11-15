@@ -1,0 +1,219 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.apache.accumulo:accumulo-core:jar:1.4.5-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.apache.accumulo:cloudtrace:jar -> duplicate declaration of version (?) @ line 153, column 17
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.apache.accumulo:accumulo-server:jar:1.4.5-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.mortbay.jetty:jetty:jar -> duplicate declaration of version (?) @ line 107, column 17
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.apache.accumulo:accumulo:pom:1.4.5-SNAPSHOT
+[WARNING] The expression ${artifactId} is deprecated. Please use ${project.artifactId} instead.
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] accumulo                                                           [pom]
+[INFO] cloudtrace                                                         [jar]
+[INFO] accumulo-start                                                     [jar]
+[INFO] accumulo-core                                                      [jar]
+[INFO] accumulo-server                                                    [jar]
+[INFO] accumulo-examples                                                  [pom]
+[INFO] examples-simple                                                    [jar]
+[INFO] accumulo-minicluster                                               [jar]
+[INFO] Proxy                                                              [jar]
+[INFO] 
+[INFO] --------------------< org.apache.accumulo:accumulo >--------------------
+[INFO] Building accumulo 1.4.5-SNAPSHOT                                   [1/9]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] Artifact org.apache.maven.plugins:maven-site-plugin:pom:3.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.plugins:maven-site-plugin:pom:3.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-site-plugin/3.0/maven-site-plugin-3.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-site-plugin/3.0/maven-site-plugin-3.0.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.maven.plugins:maven-site-plugin:jar:3.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.plugins:maven-site-plugin:jar:3.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-site-plugin/3.0/maven-site-plugin-3.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-site-plugin/3.0/maven-site-plugin-3.0.jar (0 B at 0 B/s)
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo ---
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ accumulo ---
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ accumulo ---
+[INFO] Wrote classpath file 'E:\work\w1\accumulo\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -------------------< org.apache.accumulo:cloudtrace >-------------------
+[INFO] Building cloudtrace 1.4.5-SNAPSHOT                                 [2/9]
+[INFO]   from src\trace\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/codehaus/mojo/exec-maven-plugin/1.2/exec-maven-plugin-1.2.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/codehaus/mojo/exec-maven-plugin/1.2/exec-maven-plugin-1.2.pom (6.9 kB at 36 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/codehaus/mojo/exec-maven-plugin/1.2/exec-maven-plugin-1.2.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/codehaus/mojo/exec-maven-plugin/1.2/exec-maven-plugin-1.2.jar (37 kB at 130 kB/s)
+[INFO] Artifact javax.servlet:servlet-api:jar:2.4 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact javax.servlet:servlet-api:jar:2.4 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/javax/servlet/servlet-api/2.4/servlet-api-2.4.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/javax/servlet/servlet-api/2.4/servlet-api-2.4.jar (0 B at 0 B/s)
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ cloudtrace ---
+[INFO] 
+[INFO] --- exec:1.2:exec (generate-thrift) @ cloudtrace ---
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-exec/1.0.1/commons-exec-1.0.1.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-exec/1.0.1/commons-exec-1.0.1.pom (7.2 kB at 195 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-exec/1.0.1/commons-exec-1.0.1.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-exec/1.0.1/commons-exec-1.0.1.jar (49 kB at 714 kB/s)
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-start >-----------------
+[INFO] Building accumulo-start 1.4.5-SNAPSHOT                             [3/9]
+[INFO]   from src\start\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci-core/1.0/commons-jci-core-1.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci-core/1.0/commons-jci-core-1.0.pom (3.1 kB at 47 kB/s)
+[INFO] Artifact org.apache.commons:commons-jci:pom:1.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.commons:commons-jci:pom:1.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci/1.0/commons-jci-1.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci/1.0/commons-jci-1.0.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.commons:commons-parent:pom:2 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.commons:commons-parent:pom:2 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/2/commons-parent-2.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/2/commons-parent-2.pom (0 B at 0 B/s)
+[INFO] Artifact org.apache.commons:commons-jci-fam:pom:1.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.commons:commons-jci-fam:pom:1.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci-fam/1.0/commons-jci-fam-1.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci-fam/1.0/commons-jci-fam-1.0.pom (0 B at 0 B/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-core/0.20.203.0/hadoop-core-0.20.203.0.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-core/0.20.203.0/hadoop-core-0.20.203.0.pom (4.2 kB at 16 kB/s)
+[INFO] Artifact org.apache.commons:commons-jci-fam:jar:1.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.apache.commons:commons-jci-fam:jar:1.0 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci-core/1.0/commons-jci-core-1.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci-core/1.0/commons-jci-core-1.0.jar (32 kB at 698 kB/s)
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci-fam/1.0/commons-jci-fam-1.0.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-core/0.20.203.0/hadoop-core-0.20.203.0.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/commons/commons-jci-fam/1.0/commons-jci-fam-1.0.jar (0 B at 0 B/s)
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-core/0.20.203.0/hadoop-core-0.20.203.0.jar (3.5 MB at 3.2 MB/s)
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-start ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-start ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\w1\accumulo\src\start\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ accumulo-start ---
+[INFO] Copying artifact 'commons-io:commons-io:jar:2.1:compile' (C:\Users\lex\.m2\repository\commons-io\commons-io\2.1\commons-io-2.1.jar) to E:\work\w1\accumulo\lib\commons-io-2.1.jar
+[INFO] Copying artifact 'log4j:log4j:jar:1.2.16:compile' (C:\Users\lex\.m2\repository\log4j\log4j\1.2.16\log4j-1.2.16.jar) to E:\work\w1\accumulo\lib\log4j-1.2.16.jar
+[INFO] Copying artifact 'org.apache.commons:commons-jci-core:jar:1.0:compile' (C:\Users\lex\.m2\repository\org\apache\commons\commons-jci-core\1.0\commons-jci-core-1.0.jar) to E:\work\w1\accumulo\lib\commons-jci-core-1.0.jar
+[INFO] Copying artifact 'org.apache.commons:commons-jci-fam:jar:1.0:compile' (C:\Users\lex\.m2\repository\org\apache\commons\commons-jci-fam\1.0\commons-jci-fam-1.0.jar) to E:\work\w1\accumulo\lib\commons-jci-fam-1.0.jar
+[INFO] Copying artifact 'commons-logging:commons-logging:jar:1.0.4:compile' (C:\Users\lex\.m2\repository\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar) to E:\work\w1\accumulo\lib\commons-logging-1.0.4.jar
+[INFO] Copying artifact 'commons-logging:commons-logging-api:jar:1.0.4:compile' (C:\Users\lex\.m2\repository\commons-logging\commons-logging-api\1.0.4\commons-logging-api-1.0.4.jar) to E:\work\w1\accumulo\lib\commons-logging-api-1.0.4.jar
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-start ---
+[INFO] Compiling 5 source files to E:\work\w1\accumulo\src\start\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-start ---
+[INFO] Compiling 2 source files to E:\work\w1\accumulo\src\start\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ accumulo-start ---
+[INFO] Surefire report directory: E:\work\w1\accumulo\src\start\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.start.Test
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 17.231 sec <<< FAILURE!
+
+Results :
+
+Failed tests:   testReloadingClassLoader(org.apache.accumulo.start.Test)
+  testChangingDirectory(org.apache.accumulo.start.Test)
+
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\work\w1\accumulo\src\start\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ accumulo-start ---
+[INFO] Wrote classpath file 'E:\work\w1\accumulo\src\start\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-core
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-server
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ---------------< org.apache.accumulo:accumulo-examples >----------------
+[INFO] Building accumulo-examples 1.4.5-SNAPSHOT                          [4/9]
+[INFO]   from src\examples\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-examples ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-examples ---
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ accumulo-examples ---
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ accumulo-examples ---
+[INFO] Wrote classpath file 'E:\work\w1\accumulo\src\examples\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping examples-simple
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-minicluster
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Proxy
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for accumulo 1.4.5-SNAPSHOT:
+[INFO] 
+[INFO] accumulo ........................................... SUCCESS [  7.917 s]
+[INFO] cloudtrace ......................................... FAILURE [  1.583 s]
+[INFO] accumulo-start ..................................... SUCCESS [ 26.189 s]
+[INFO] accumulo-core ...................................... SKIPPED
+[INFO] accumulo-server .................................... SKIPPED
+[INFO] accumulo-examples .................................. SUCCESS [  0.054 s]
+[INFO] examples-simple .................................... SKIPPED
+[INFO] accumulo-minicluster ............................... SKIPPED
+[INFO] Proxy .............................................. SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  37.278 s
+[INFO] Finished at: 2026-10-29T17:53:22-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.codehaus.mojo:exec-maven-plugin:1.2:exec (generate-thrift) on project cloudtrace: Command execution failed. Cannot run program "E:\work\w1\accumulo\src\trace\src\main\scripts\generate-thrift.sh" (in directory "E:\work\w1\accumulo\src\trace"): CreateProcess error=193, %1 n�o � um aplicativo Win32 v�lido -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :cloudtrace

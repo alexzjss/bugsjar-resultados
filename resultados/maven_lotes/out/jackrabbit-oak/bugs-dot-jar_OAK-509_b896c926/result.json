@@ -1,0 +1,74 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-509_b896c926",
+ "sha": "10b2c54530bd920614deef048b9097c1809feea3",
+ "modulos": [
+  "oak-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T13:30:17",
+ "slot": 6,
+ "seg_checkout": 2,
+ "rc": 1,
+ "segundos": 104,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-core -am -Dmvnlote.alvo=oak-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "dependencia",
+ "primeiro_erro": "[ERROR] Failed to execute goal on project oak-core: Could not resolve dependencies for project org.apache.jackrabbit:oak-core:bundle:0.7-SNAPSHOT",
+ "reator": {
+  "SUCCESS": 6,
+  "FAILURE": 1,
+  "SKIPPED": 0
+ },
+ "status": "falha_build",
+ "ref": {
+  "testes": 705,
+  "falhas": 0,
+  "erros": 23,
+  "pulados": 13,
+  "segundos": 51.227,
+  "falhando": [
+   "org.apache.jackrabbit.oak.namepath.NamePathMapperImplTest#testEmptyName",
+   "org.apache.jackrabbit.oak.namepath.NamePathMapperImplTest#testOakToJcr",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetApplicablePolicies",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetApplicablePoliciesForAcContentPaths",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetApplicablePoliciesForAccessControlled",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetApplicableRepoPolicies",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetEffectivePoliciesForAcContentPaths",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetPolicies",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetPoliciesAcContentPaths",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetPoliciesAfterRemove",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetPoliciesAfterSet",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetPolicyWithInvalidPrincipal",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testGetRepoPolicies",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testModifyExistingPolicy",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testPrivilegeFromName",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testRemovePolicyAcContent",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testSetPolicy",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testSetPolicyAcContent",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest#testSetPolicyWritesAcContent",
+   "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest#testEquals",
+   "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest#testGetJcrName",
+   "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest#testEquals",
+   "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest#testGetJcrName"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.namepath.NamePathMapperImplTest",
+   "org.apache.jackrabbit.oak.security.authorization.AccessControlManagerImplTest",
+   "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionDefinitionImplTest",
+   "org.apache.jackrabbit.oak.spi.security.authorization.restriction.RestrictionImplTest"
+  ]
+ },
+ "fim": "2026-11-14T13:32:03"
+}

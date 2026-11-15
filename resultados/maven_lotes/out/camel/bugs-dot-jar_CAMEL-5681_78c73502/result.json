@@ -1,0 +1,68 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-5681_78c73502",
+ "sha": "de1bbc95fa62f27e9d1bca4585e955187f2b99cd",
+ "modulos": [
+  "camel-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T14:57:17",
+ "slot": 14,
+ "seg_checkout": 69,
+ "rc": 0,
+ "segundos": 1783,
+ "limite": 4772,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl camel-core -am -Dmvnlote.alvo=camel-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 4318,
+  "falhas": 9,
+  "erros": 1,
+  "pulados": 1
+ },
+ "n_falhando": 10,
+ "falhando": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest#testUnitOfWorkSync",
+  "org.apache.camel.component.file.FileConsumerDirectoryFilterTest#testFilterFilesWithARegularFile",
+  "org.apache.camel.component.file.FileRouteOnDosWithNoVolTest#testRouteFileToFile",
+  "org.apache.camel.component.file.FromFileMoveFileIfProcessFailsTest#testPollFileAndShouldNotBeMoved",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest#testConcurrent",
+  "org.apache.camel.processor.MulticastParallelStopOnExceptionTest#testMulticastParalllelStopOnExceptionStop",
+  "org.apache.camel.processor.RecipientListParallelFineGrainedErrorHandlingTest#testRecipientListAsBeanError",
+  "org.apache.camel.processor.SplitterParallelStopOnExceptionTest#testSplitParallelStopOnExceptionStop",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest#testAggregateForceCompletion",
+  "org.apache.camel.processor.onexception.DoCatchDirectRecipientListTest#testDoCatchDirectRoute"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 4318,
+  "falhas": 3,
+  "erros": 1,
+  "pulados": 1,
+  "segundos": 1043.0,
+  "falhando": [
+   "org.apache.camel.processor.MulticastParallelStopOnExceptionTest#testMulticastParalllelStopOnExceptionStop",
+   "org.apache.camel.processor.RecipientListParallelFineGrainedErrorHandlingTest#testRecipientListAsBeanError",
+   "org.apache.camel.processor.SplitterParallelStopOnExceptionTest#testSplitParallelStopOnExceptionStop",
+   "org.apache.camel.processor.onexception.DoCatchDirectRecipientListTest#testDoCatchDirectRoute"
+  ],
+  "classes_falhando": [
+   "org.apache.camel.processor.MulticastParallelStopOnExceptionTest",
+   "org.apache.camel.processor.RecipientListParallelFineGrainedErrorHandlingTest",
+   "org.apache.camel.processor.SplitterParallelStopOnExceptionTest",
+   "org.apache.camel.processor.onexception.DoCatchDirectRecipientListTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 6,
+ "fim": "2026-11-14T15:29:44"
+}

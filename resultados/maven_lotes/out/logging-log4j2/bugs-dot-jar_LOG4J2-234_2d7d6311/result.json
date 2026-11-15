@@ -1,0 +1,54 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-234_2d7d6311",
+ "sha": "8918e8dc3dceea4e93d3fc64edd45407638d59c2",
+ "modulos": [
+  "core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T16:35:21",
+ "slot": 16,
+ "seg_checkout": 78,
+ "rc": null,
+ "segundos": 1055,
+ "limite": 1044,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl core -am -Dmvnlote.alvo=core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 55,
+  "falhas": 1,
+  "erros": 4,
+  "pulados": 0
+ },
+ "n_falhando": 5,
+ "falhando": [
+  "org.apache.logging.log4j.core.appender.AsyncAppenderTest#rewriteTest",
+  "org.apache.logging.log4j.core.appender.AsyncAppenderTest#testException",
+  "org.apache.logging.log4j.core.appender.SMTPAppenderTest#testDelivery",
+  "org.apache.logging.log4j.core.appender.SocketAppenderTest#testTCPAppender",
+  "org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest#org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest"
+ ],
+ "status": "timeout",
+ "ref": {
+  "testes": 183,
+  "falhas": 0,
+  "erros": 1,
+  "pulados": 0,
+  "segundos": 111.0,
+  "falhando": [
+   "org.apache.logging.log4j.core.filter.RegexFilterTest#TestNoMsg"
+  ],
+  "classes_falhando": [
+   "org.apache.logging.log4j.core.filter.RegexFilterTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": null,
+ "ref_ausentes": [
+  "org.apache.logging.log4j.core.filter.RegexFilterTest#TestNoMsg"
+ ],
+ "falhas_extras": 5,
+ "fim": "2026-11-14T16:54:19"
+}

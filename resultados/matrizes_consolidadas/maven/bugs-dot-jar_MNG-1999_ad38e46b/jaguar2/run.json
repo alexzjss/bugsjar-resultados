@@ -1,0 +1,248 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/maven/bugs-dot-jar_MNG-1999_ad38e46b",
+  "benchmark": "bugsjar",
+  "project": "maven",
+  "bug_id": "bugs-dot-jar_MNG-1999_ad38e46b",
+  "status": "ok_testes_falhando",
+  "started": "2026-10-31T15:04:42",
+  "finished": "2026-10-31T15:06:50",
+  "seconds": 127.815,
+  "attempts": 1,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [],
+  "tests": {
+    "total": 79,
+    "passed": 77,
+    "failed": 2,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "test": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssemblerTest#testReportingExcludeDefaultsInheritance",
+      "message": "Check excludeDefaults is inherited",
+      "type": "junit.framework.AssertionFailedError",
+      "frame": {
+        "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssemblerTest",
+        "method": "testReportingExcludeDefaultsInheritance",
+        "file": "DefaultModelInheritanceAssemblerTest.java",
+        "line": 449
+      }
+    },
+    {
+      "test": "org.apache.maven.project.ModelUtilsTest#testShouldKeepOriginalPluginOrdering",
+      "message": "expected same:<org.apache.maven.model.Plugin@7cd1ec54> was not:<org.apache.maven.model.Plugin@77ab5214>",
+      "type": "junit.framework.AssertionFailedError",
+      "frame": {
+        "cls": "org.apache.maven.project.ModelUtilsTest",
+        "method": "testShouldKeepOriginalPluginOrdering",
+        "file": "ModelUtilsTest.java",
+        "line": 161
+      }
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.maven.project.inheritance.DefaultModelInheritanceAssemblerTest"
+  ],
+  "module": "maven-project",
+  "truth": [
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 19,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 20,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 21,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 22,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 23,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 24,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 25,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 26,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 27,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 40,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 41,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 277,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 278,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 425,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 432,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 433,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 438,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 443,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 474,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 520,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 525,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 531,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 533,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 540,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 543,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 545,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 550,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 555,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 558,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 562,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 564,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 565,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 569,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 582,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.project.inheritance.DefaultModelInheritanceAssembler",
+      "line": 587,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}

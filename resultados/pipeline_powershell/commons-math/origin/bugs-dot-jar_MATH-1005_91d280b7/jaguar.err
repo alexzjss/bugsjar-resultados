@@ -1,0 +1,24 @@
+javax.xml.bind.DataBindingException: javax.xml.bind.MarshalException
+ - with linked exception:
+[java.io.FileNotFoundException: E:\Documentos\GitHub\bugs-dot-jar\commons-math\.jaguar\E:\Documentos\GitHub\bugs-dot-jar\relatorios_cobertura\commons-math\origin\bugs-dot-jar_MATH-1005_91d280b7\control-flow.xml.xml (A sintaxe do nome do arquivo, do nome do diretório ou do rótulo do volume está incorreta)]
+	at javax.xml.bind.JAXB._marshal(JAXB.java:574)
+	at javax.xml.bind.JAXB.marshal(JAXB.java:332)
+	at br.usp.each.saeg.jaguar.core.output.xml.flat.FlatXmlWriter.write(FlatXmlWriter.java:45)
+	at br.usp.each.saeg.jaguar.core.output.xml.flat.FlatXmlWriter.generateXML(FlatXmlWriter.java:34)
+	at br.usp.each.saeg.jaguar.core.Jaguar.generateFlatXML(Jaguar.java:250)
+	at br.usp.each.saeg.jaguar.core.cli.JaguarRunner.run(JaguarRunner.java:61)
+	at br.usp.each.saeg.jaguar.core.cli.JaguarRunner.main(JaguarRunner.java:86)
+Caused by: javax.xml.bind.MarshalException
+ - with linked exception:
+[java.io.FileNotFoundException: E:\Documentos\GitHub\bugs-dot-jar\commons-math\.jaguar\E:\Documentos\GitHub\bugs-dot-jar\relatorios_cobertura\commons-math\origin\bugs-dot-jar_MATH-1005_91d280b7\control-flow.xml.xml (A sintaxe do nome do arquivo, do nome do diretório ou do rótulo do volume está incorreta)]
+	at com.sun.xml.bind.v2.runtime.MarshallerImpl.createXmlOutput(MarshallerImpl.java:205)
+	at com.sun.xml.bind.v2.runtime.MarshallerImpl.marshal(MarshallerImpl.java:226)
+	at javax.xml.bind.JAXB._marshal(JAXB.java:572)
+	... 6 more
+Caused by: java.io.FileNotFoundException: E:\Documentos\GitHub\bugs-dot-jar\commons-math\.jaguar\E:\Documentos\GitHub\bugs-dot-jar\relatorios_cobertura\commons-math\origin\bugs-dot-jar_MATH-1005_91d280b7\control-flow.xml.xml (A sintaxe do nome do arquivo, do nome do diretório ou do rótulo do volume está incorreta)
+	at java.io.FileOutputStream.open0(Native Method)
+	at java.io.FileOutputStream.open(FileOutputStream.java:270)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:213)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:101)
+	at com.sun.xml.bind.v2.runtime.MarshallerImpl.createXmlOutput(MarshallerImpl.java:200)
+	... 8 more

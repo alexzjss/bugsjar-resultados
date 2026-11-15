@@ -1,0 +1,46 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-16_6c5083b4",
+ "sha": "041ac14f4bb6bf810213b0e2b34129f64402072a",
+ "modulos": [
+  "wicket"
+ ],
+ "jdk": "7",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T13:29:06",
+ "slot": 9,
+ "seg_checkout": 12,
+ "erro_jdk8": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project wicket: Compilation failure",
+ "rc": 1,
+ "segundos": 33,
+ "limite": 900,
+ "tentativas": 3,
+ "modo": "modulo_isolado",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -Dmaven.compiler.fork=true -Dmaven.compiler.executable=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\javac.exe -Djvm=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\java.exe -f E:\\bjm\\wt\\9\\wicket\\wicket\\pom.xml -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "jdk_incompativel",
+ "goal_falhou": "org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile",
+ "primeiro_erro": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project wicket: Compilation failure",
+ "status": "falha_build",
+ "ref": {
+  "testes": 362,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 0,
+  "segundos": 8.015,
+  "falhando": [
+   "wicket.protocol.http.request.WebRequestCodingStrategyTest#testEncode__bookmarkablePage_nonAsciiClassNames"
+  ],
+  "classes_falhando": [
+   "wicket.protocol.http.request.WebRequestCodingStrategyTest"
+  ]
+ },
+ "fim": "2026-11-14T13:29:51"
+}

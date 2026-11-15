@@ -1,0 +1,51 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-238_24ce6788",
+ "sha": "c9055cd67ed5996310627c94d857f2d019c6a699",
+ "modulos": [
+  "oak-jcr"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T13:16:18",
+ "slot": 6,
+ "seg_checkout": 1,
+ "rc": 1,
+ "segundos": 10,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-jcr -am -Dmvnlote.alvo=oak-jcr -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "plugin_incompativel",
+ "goal_falhou": "org.apache.felix:maven-scr-plugin:1.7.4:scr",
+ "primeiro_erro": "[ERROR] Failed to execute goal org.apache.felix:maven-scr-plugin:1.7.4:scr (generate-scr-scrdescriptor) on project oak-mk: Execution generate-scr-scrdescriptor of goal org.apache.felix:maven-scr-plugin:1.7.4:scr failed: Comparison method violates its general contract! -> [Help 1]",
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 1,
+  "SKIPPED": 3
+ },
+ "status": "falha_build",
+ "ref": {
+  "testes": 197,
+  "falhas": 2,
+  "erros": 0,
+  "pulados": 2,
+  "segundos": 12.534,
+  "falhando": [
+   "org.apache.jackrabbit.oak.jcr.ValueFactoryTest#testReferenceValue",
+   "org.apache.jackrabbit.oak.jcr.ValueFactoryTest#testWeakReferenceValue"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.jcr.ValueFactoryTest"
+  ]
+ },
+ "fim": "2026-11-14T13:16:29"
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/commons-math/bugs-dot-jar_MATH-1058_4ebd967c",
+  "benchmark": "bugsjar",
+  "project": "commons-math",
+  "bug_id": "bugs-dot-jar_MATH-1058_4ebd967c",
+  "status": "ok_testes_falhando",
+  "started": "2026-10-31T13:58:17",
+  "finished": "2026-10-31T14:10:33",
+  "seconds": 735.813,
+  "attempts": 1,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [],
+  "tests": {
+    "total": 5428,
+    "passed": 5374,
+    "failed": 5,
+    "error": 0,
+    "skipped": 49
+  },
+  "failures": [
+    {
+      "test": "org.apache.commons.math3.distribution.LogNormalDistributionTest#testTinyVariance",
+      "message": "expected:<1.0E-18> but was:<0.0>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.commons.math3.distribution.LogNormalDistributionTest",
+        "method": "testTinyVariance",
+        "file": "LogNormalDistributionTest.java",
+        "line": 251
+      }
+    },
+    {
+      "test": "org.apache.commons.math3.distribution.WeibullDistributionTest#testInverseCumulativeProbabilitySmallPAccuracy",
+      "message": "expected:<9.48683298050514E-9> but was:<0.0>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.commons.math3.distribution.WeibullDistributionTest",
+        "method": "testInverseCumulativeProbabilitySmallPAccuracy",
+        "file": "WeibullDistributionTest.java",
+        "line": 73
+      }
+    },
+    {
+      "test": "org.apache.commons.math3.optimization.direct.CMAESOptimizerTest#testAckley",
+      "message": "expected:<0.0> but was:<1.0058472717737637>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.commons.math3.RetryRunner$1",
+        "method": "evaluate",
+        "file": "RetryRunner.java",
+        "line": 60
+      }
+    },
+    {
+      "test": "org.apache.commons.math3.special.BetaTest#testRegularizedBetaTinyArgument",
+      "message": "expected:<9.999950000166648E-6> but was:<1.0000050000166648E-5>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.commons.math3.TestUtils",
+        "method": "assertEquals",
+        "file": "TestUtils.java",
+        "line": 55
+      }
+    },
+    {
+      "test": "org.apache.commons.math3.util.FastMathTest#checkMissingFastMathClasses",
+      "message": "FastMath should implement all StrictMath methods",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.commons.math3.util.FastMathTest",
+        "method": "checkMissingFastMathClasses",
+        "file": "FastMathTest.java",
+        "line": 1109
+      }
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.commons.math3.distribution.LogNormalDistributionTest",
+    "org.apache.commons.math3.distribution.WeibullDistributionTest",
+    "org.apache.commons.math3.special.BetaTest"
+  ],
+  "module": ".",
+  "truth": [
+    {
+      "cls": "org.apache.commons.math3.distribution.LogNormalDistribution",
+      "line": 292,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.commons.math3.distribution.WeibullDistribution",
+      "line": 224,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.commons.math3.special.Beta",
+      "line": 221,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}

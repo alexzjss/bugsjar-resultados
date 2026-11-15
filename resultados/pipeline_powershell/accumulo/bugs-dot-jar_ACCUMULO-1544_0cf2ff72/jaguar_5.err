@@ -1,0 +1,24 @@
+Exception in thread "main" java.lang.ExceptionInInitializerError
+	at java.lang.Class.forName0(Native Method)
+	at java.lang.Class.forName(Class.java:264)
+	at br.usp.each.saeg.jaguar.core.utils.FileUtils.convertToClasses(FileUtils.java:101)
+	at br.usp.each.saeg.jaguar.core.utils.FileUtils.findTestClasses(FileUtils.java:84)
+	at br.usp.each.saeg.jaguar.core.cli.JaguarRunner.run(JaguarRunner.java:48)
+	at br.usp.each.saeg.jaguar.core.cli.JaguarRunner.main(JaguarRunner.java:86)
+Caused by: java.lang.RuntimeException: Error getting umask from O/S
+	at org.apache.accumulo.start.classloader.vfs.MiniDFSUtil.computeDatanodeDirectoryPermission(MiniDFSUtil.java:42)
+	at org.apache.accumulo.test.AccumuloDFSBase.<clinit>(AccumuloDFSBase.java:66)
+	... 6 more
+Caused by: java.io.IOException: Cannot run program "/bin/sh": CreateProcess error=2, O sistema não pode encontrar o arquivo especificado
+	at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+	at java.lang.Runtime.exec(Runtime.java:593)
+	at java.lang.Runtime.exec(Runtime.java:423)
+	at java.lang.Runtime.exec(Runtime.java:320)
+	at org.apache.accumulo.start.classloader.vfs.MiniDFSUtil.computeDatanodeDirectoryPermission(MiniDFSUtil.java:30)
+	... 7 more
+Caused by: java.io.IOException: CreateProcess error=2, O sistema não pode encontrar o arquivo especificado
+	at java.lang.ProcessImpl.create(Native Method)
+	at java.lang.ProcessImpl.<init>(ProcessImpl.java:459)
+	at java.lang.ProcessImpl.start(ProcessImpl.java:139)
+	at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+	... 11 more

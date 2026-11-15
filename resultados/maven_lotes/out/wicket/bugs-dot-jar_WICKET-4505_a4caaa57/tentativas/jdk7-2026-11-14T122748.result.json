@@ -1,0 +1,51 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-4505_a4caaa57",
+ "sha": "dcb97d4e3e95dc4ac224ebe59fa7348cf0a36426",
+ "modulos": [
+  "wicket-core"
+ ],
+ "jdk": "7",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T12:26:56",
+ "slot": 4,
+ "seg_checkout": 1,
+ "erro_jdk8": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:2.3.2:compile (default-compile) on project wicket-util: Compilation failure",
+ "rc": 1,
+ "segundos": 51,
+ "limite": 968,
+ "tentativas": 2,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -Dmaven.compiler.fork=true -Dmaven.compiler.executable=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\javac.exe -Djvm=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\java.exe -pl wicket-core -am -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar -Dmvnlote.alvo=wicket-core test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "plugin_incompativel",
+ "goal_falhou": "net.alchim31.maven:yuicompressor-maven-plugin:1.3.0:compress",
+ "primeiro_erro": "[ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.3.0:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.3.0:compress failed: A required class was missing while executing net.alchim31.maven:yuicompressor-maven-plugin:1.3.0:compress: org/codehaus/plexus/util/DirectoryScanner",
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 1,
+  "SKIPPED": 0
+ },
+ "status": "falha_build",
+ "ref": {
+  "testes": 1328,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 8,
+  "segundos": 92.0,
+  "falhando": [
+   "org.apache.wicket.markup.ComponentTagAttributeEscapingTest#componentAttributesNotDoubleEscaped"
+  ],
+  "classes_falhando": [
+   "org.apache.wicket.markup.ComponentTagAttributeEscapingTest"
+  ]
+ },
+ "fim": "2026-11-14T12:27:48"
+}

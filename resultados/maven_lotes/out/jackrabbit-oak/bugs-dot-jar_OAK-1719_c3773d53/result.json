@@ -1,0 +1,79 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1719_c3773d53",
+ "sha": "afe063c647aa5d54c1e12473ff6a4ddbebd7948b",
+ "modulos": [
+  "oak-upgrade"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T16:17:37",
+ "slot": 10,
+ "seg_checkout": 3,
+ "rc": 0,
+ "segundos": 552,
+ "limite": 1836,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-upgrade -am -Dmvnlote.alvo=oak-upgrade -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 13,
+  "falhas": 0,
+  "erros": 13,
+  "pulados": 0
+ },
+ "n_falhando": 13,
+ "falhando": [
+  "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberSplitUpgradeTest#verifyGroupNodeTypes",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberSplitUpgradeTest#verifyMemberOf",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberSplitUpgradeTest#verifyMembers",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberUpgradeTest#verifyGroupNodeTypes",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberUpgradeTest#verifyMemberOf",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberUpgradeTest#verifyMembers",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyCustomNodeTypes",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyCustomPrivileges",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyGenericProperties",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyNameSpaces",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyNewBuiltinNodeTypes",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyReferencePropertiesContent",
+  "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyReplacedBuiltinNodeTypes"
+ ],
+ "reator": {
+  "SUCCESS": 8,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 13,
+  "falhas": 0,
+  "erros": 13,
+  "pulados": 0,
+  "segundos": 309.0,
+  "falhando": [
+   "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberSplitUpgradeTest#verifyGroupNodeTypes",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberSplitUpgradeTest#verifyMemberOf",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberSplitUpgradeTest#verifyMembers",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberUpgradeTest#verifyGroupNodeTypes",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberUpgradeTest#verifyMemberOf",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberUpgradeTest#verifyMembers",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyCustomNodeTypes",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyCustomPrivileges",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyGenericProperties",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyNameSpaces",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyNewBuiltinNodeTypes",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyReferencePropertiesContent",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest#verifyReplacedBuiltinNodeTypes"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberSplitUpgradeTest",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryGroupMemberUpgradeTest",
+   "org.apache.jackrabbit.oak.upgrade.RepositoryUpgradeTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 0,
+ "fim": "2026-11-14T16:26:52"
+}

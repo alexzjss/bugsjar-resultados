@@ -1,0 +1,54 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-606_f0fbacab",
+ "sha": "162dd203148ff4b694c80e3b802f09e69999ceee",
+ "modulos": [
+  "oak-jcr"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T13:41:56",
+ "slot": 10,
+ "seg_checkout": 1,
+ "rc": 1,
+ "segundos": 67,
+ "limite": 900,
+ "tentativas": 2,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-jcr -am -Dmvnlote.alvo=oak-jcr -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "dependencia",
+ "primeiro_erro": "[ERROR] Failed to execute goal on project oak-core: Could not resolve dependencies for project org.apache.jackrabbit:oak-core:bundle:0.7-SNAPSHOT",
+ "reator": {
+  "SUCCESS": 6,
+  "FAILURE": 1,
+  "SKIPPED": 1
+ },
+ "status": "falha_build",
+ "ref": {
+  "testes": 509,
+  "falhas": 0,
+  "erros": 5,
+  "pulados": 14,
+  "segundos": 49.544,
+  "falhando": [
+   "org.apache.jackrabbit.oak.jcr.MoveRemoveTest#moveExistingNodeRefresh",
+   "org.apache.jackrabbit.oak.jcr.MoveRemoveTest#moveExistingNodeRefreshParent",
+   "org.apache.jackrabbit.oak.jcr.MoveRemoveTest#removeExistingNodeRefresh",
+   "org.apache.jackrabbit.oak.jcr.MoveRemoveTest#removeExistingNodeRefreshParent",
+   "org.apache.jackrabbit.oak.jcr.RepositoryTest#invalidItemStateExceptionOnRemovedNode"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.jcr.MoveRemoveTest",
+   "org.apache.jackrabbit.oak.jcr.RepositoryTest"
+  ]
+ },
+ "fim": "2026-11-14T13:43:19"
+}

@@ -1,0 +1,66 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-113_fc3e9d2d",
+ "sha": "3123c47b88902bd5ba04e324c68b040b42979421",
+ "modulos": [
+  "core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T15:19:58",
+ "slot": 16,
+ "seg_checkout": 4,
+ "rc": 0,
+ "segundos": 206,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl core -am -Dmvnlote.alvo=core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 132,
+  "falhas": 1,
+  "erros": 13,
+  "pulados": 0
+ },
+ "n_falhando": 14,
+ "falhando": [
+  "org.apache.logging.log4j.core.LoggerTest#catching",
+  "org.apache.logging.log4j.core.LoggerTest#throwing",
+  "org.apache.logging.log4j.core.StrictXMLConfigTest#catching",
+  "org.apache.logging.log4j.core.StrictXMLConfigTest#throwing",
+  "org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest#org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest",
+  "org.apache.logging.log4j.core.filter.StructuredDataFilterTest#testConfig",
+  "org.apache.logging.log4j.core.layout.HTMLLayoutTest#testLayout",
+  "org.apache.logging.log4j.core.layout.SerializedLayoutTest#testLayout",
+  "org.apache.logging.log4j.core.layout.XMLLayoutTest#testLayout",
+  "org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest#testFiltering",
+  "org.apache.logging.log4j.core.pattern.ExtendedThrowablePatternConverterTest#testFull",
+  "org.apache.logging.log4j.core.pattern.ExtendedThrowableTest#testException",
+  "org.apache.logging.log4j.core.pattern.RootThrowablePatternConverterTest#testFull",
+  "org.apache.logging.log4j.core.pattern.RootThrowableTest#testException"
+ ],
+ "reator": {
+  "SUCCESS": 3,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 104,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 0,
+  "segundos": 63.0,
+  "falhando": [
+   "org.apache.logging.log4j.core.filter.StructuredDataFilterTest#testConfig"
+  ],
+  "classes_falhando": [
+   "org.apache.logging.log4j.core.filter.StructuredDataFilterTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 13,
+ "fim": "2026-11-14T15:23:31"
+}

@@ -1,0 +1,53 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-596_9b268da0",
+ "sha": "65b5d7a810392e6d1b6654ea71fba09e49a7e009",
+ "modulos": [
+  "oak-mongomk"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T13:41:36",
+ "slot": 6,
+ "seg_checkout": 1,
+ "rc": 0,
+ "segundos": 21,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-mongomk -am -Dmvnlote.alvo=oak-mongomk -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 57,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 30
+ },
+ "n_falhando": 1,
+ "falhando": [
+  "org.apache.jackrabbit.mongomk.impl.model.MongoNodeTest#copyOriginalNotChanged"
+ ],
+ "reator": {
+  "SUCCESS": 5,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 57,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 30,
+  "segundos": 2.589,
+  "falhando": [
+   "org.apache.jackrabbit.mongomk.impl.model.MongoNodeTest#copyOriginalNotChanged"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.mongomk.impl.model.MongoNodeTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 0,
+ "fim": "2026-11-14T13:41:58"
+}

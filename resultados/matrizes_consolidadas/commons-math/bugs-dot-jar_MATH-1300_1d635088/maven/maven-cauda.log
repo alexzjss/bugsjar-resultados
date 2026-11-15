@@ -1,0 +1,400 @@
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:283)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:173)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:128)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:203)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+Running org.apache.commons.math4.random.Well19937aTest
+Tests run: 64, Failures: 1, Errors: 0, Skipped: 1, Time elapsed: 0.951 sec <<< FAILURE! - in org.apache.commons.math4.random.Well19937aTest
+testNextBytesChunks(org.apache.commons.math4.random.Well19937aTest)  Time elapsed: 0.001 sec  <<< FAILURE!
+org.junit.internal.ArrayComparisonFailure: chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<21> but was:<94>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:50)
+	at org.junit.Assert.internalArrayEquals(Assert.java:473)
+	at org.junit.Assert.assertArrayEquals(Assert.java:294)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.checkNextBytesChunks(RandomGeneratorAbstractTest.java:483)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.testNextBytesChunks(RandomGeneratorAbstractTest.java:372)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.apache.commons.math4.RetryRunner$1.evaluate(RetryRunner.java:59)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:283)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:173)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:128)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:203)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+Running org.apache.commons.math4.random.Well19937cTest
+Tests run: 64, Failures: 1, Errors: 0, Skipped: 1, Time elapsed: 0.869 sec <<< FAILURE! - in org.apache.commons.math4.random.Well19937cTest
+testNextBytesChunks(org.apache.commons.math4.random.Well19937cTest)  Time elapsed: 0.001 sec  <<< FAILURE!
+org.junit.internal.ArrayComparisonFailure: chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<21> but was:<94>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:50)
+	at org.junit.Assert.internalArrayEquals(Assert.java:473)
+	at org.junit.Assert.assertArrayEquals(Assert.java:294)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.checkNextBytesChunks(RandomGeneratorAbstractTest.java:483)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.testNextBytesChunks(RandomGeneratorAbstractTest.java:372)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.apache.commons.math4.RetryRunner$1.evaluate(RetryRunner.java:59)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:283)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:173)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:128)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:203)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+Running org.apache.commons.math4.random.Well44497aTest
+Tests run: 64, Failures: 1, Errors: 0, Skipped: 1, Time elapsed: 0.987 sec <<< FAILURE! - in org.apache.commons.math4.random.Well44497aTest
+testNextBytesChunks(org.apache.commons.math4.random.Well44497aTest)  Time elapsed: 0 sec  <<< FAILURE!
+org.junit.internal.ArrayComparisonFailure: chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<-108> but was:<-95>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:50)
+	at org.junit.Assert.internalArrayEquals(Assert.java:473)
+	at org.junit.Assert.assertArrayEquals(Assert.java:294)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.checkNextBytesChunks(RandomGeneratorAbstractTest.java:483)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.testNextBytesChunks(RandomGeneratorAbstractTest.java:372)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.apache.commons.math4.RetryRunner$1.evaluate(RetryRunner.java:59)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:283)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:173)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:128)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:203)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+Running org.apache.commons.math4.random.Well44497bTest
+Tests run: 64, Failures: 1, Errors: 0, Skipped: 1, Time elapsed: 1.065 sec <<< FAILURE! - in org.apache.commons.math4.random.Well44497bTest
+testNextBytesChunks(org.apache.commons.math4.random.Well44497bTest)  Time elapsed: 0 sec  <<< FAILURE!
+org.junit.internal.ArrayComparisonFailure: chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<-108> but was:<-95>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:50)
+	at org.junit.Assert.internalArrayEquals(Assert.java:473)
+	at org.junit.Assert.assertArrayEquals(Assert.java:294)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.checkNextBytesChunks(RandomGeneratorAbstractTest.java:483)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.testNextBytesChunks(RandomGeneratorAbstractTest.java:372)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.apache.commons.math4.RetryRunner$1.evaluate(RetryRunner.java:59)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:283)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:173)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:128)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:203)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+Running org.apache.commons.math4.random.Well512aTest
+Tests run: 64, Failures: 1, Errors: 0, Skipped: 1, Time elapsed: 0.904 sec <<< FAILURE! - in org.apache.commons.math4.random.Well512aTest
+testNextBytesChunks(org.apache.commons.math4.random.Well512aTest)  Time elapsed: 0.001 sec  <<< FAILURE!
+org.junit.internal.ArrayComparisonFailure: chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<-14> but was:<37>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:50)
+	at org.junit.Assert.internalArrayEquals(Assert.java:473)
+	at org.junit.Assert.assertArrayEquals(Assert.java:294)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.checkNextBytesChunks(RandomGeneratorAbstractTest.java:483)
+	at org.apache.commons.math4.random.RandomGeneratorAbstractTest.testNextBytesChunks(RandomGeneratorAbstractTest.java:372)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.apache.commons.math4.RetryRunner$1.evaluate(RetryRunner.java:59)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:283)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:173)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:153)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:128)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:203)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
+Running org.apache.commons.math4.RetryRunnerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.RetryRunnerTest
+Running org.apache.commons.math4.special.BesselJTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.commons.math4.special.BesselJTest
+Running org.apache.commons.math4.special.BetaTest
+Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.commons.math4.special.BetaTest
+Running org.apache.commons.math4.special.ErfTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.special.ErfTest
+Running org.apache.commons.math4.special.GammaTest
+Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.commons.math4.special.GammaTest
+Running org.apache.commons.math4.stat.CertifiedDataTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.commons.math4.stat.CertifiedDataTest
+Running org.apache.commons.math4.stat.correlation.CovarianceTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.correlation.CovarianceTest
+Running org.apache.commons.math4.stat.correlation.KendallsCorrelationTest
+Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.277 sec - in org.apache.commons.math4.stat.correlation.KendallsCorrelationTest
+Running org.apache.commons.math4.stat.correlation.PearsonsCorrelationTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.correlation.PearsonsCorrelationTest
+Running org.apache.commons.math4.stat.correlation.SpearmansRankCorrelationTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec - in org.apache.commons.math4.stat.correlation.SpearmansRankCorrelationTest
+Running org.apache.commons.math4.stat.correlation.StorelessCovarianceTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.correlation.StorelessCovarianceTest
+Running org.apache.commons.math4.stat.data.LewTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.data.LewTest
+Running org.apache.commons.math4.stat.data.LotteryTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.data.LotteryTest
+Running org.apache.commons.math4.stat.descriptive.AggregateSummaryStatisticsTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.commons.math4.stat.descriptive.AggregateSummaryStatisticsTest
+Running org.apache.commons.math4.stat.descriptive.DescriptiveStatisticsTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec - in org.apache.commons.math4.stat.descriptive.DescriptiveStatisticsTest
+Running org.apache.commons.math4.stat.descriptive.ListUnivariateImplTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec - in org.apache.commons.math4.stat.descriptive.ListUnivariateImplTest
+Running org.apache.commons.math4.stat.descriptive.MixedListUnivariateImplTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.commons.math4.stat.descriptive.MixedListUnivariateImplTest
+Running org.apache.commons.math4.stat.descriptive.moment.FirstMomentTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.descriptive.moment.FirstMomentTest
+Running org.apache.commons.math4.stat.descriptive.moment.FourthMomentTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.moment.FourthMomentTest
+Running org.apache.commons.math4.stat.descriptive.moment.GeometricMeanTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.stat.descriptive.moment.GeometricMeanTest
+Running org.apache.commons.math4.stat.descriptive.moment.InteractionTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.descriptive.moment.InteractionTest
+Running org.apache.commons.math4.stat.descriptive.moment.KurtosisTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.moment.KurtosisTest
+Running org.apache.commons.math4.stat.descriptive.moment.MeanTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.moment.MeanTest
+Running org.apache.commons.math4.stat.descriptive.moment.SecondMomentTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.descriptive.moment.SecondMomentTest
+Running org.apache.commons.math4.stat.descriptive.moment.SemiVarianceTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.stat.descriptive.moment.SemiVarianceTest
+Running org.apache.commons.math4.stat.descriptive.moment.SkewnessTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.moment.SkewnessTest
+Running org.apache.commons.math4.stat.descriptive.moment.StandardDeviationTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.moment.StandardDeviationTest
+Running org.apache.commons.math4.stat.descriptive.moment.ThirdMomentTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.moment.ThirdMomentTest
+Running org.apache.commons.math4.stat.descriptive.moment.VarianceTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.stat.descriptive.moment.VarianceTest
+Running org.apache.commons.math4.stat.descriptive.moment.VectorialCovarianceTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.descriptive.moment.VectorialCovarianceTest
+Running org.apache.commons.math4.stat.descriptive.moment.VectorialMeanTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.descriptive.moment.VectorialMeanTest
+Running org.apache.commons.math4.stat.descriptive.MultivariateSummaryStatisticsTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.commons.math4.stat.descriptive.MultivariateSummaryStatisticsTest
+Running org.apache.commons.math4.stat.descriptive.rank.MaxTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.descriptive.rank.MaxTest
+Running org.apache.commons.math4.stat.descriptive.rank.MedianTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.rank.MedianTest
+Running org.apache.commons.math4.stat.descriptive.rank.MinTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.rank.MinTest
+Running org.apache.commons.math4.stat.descriptive.rank.PercentileTest
+Tests run: 45, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 sec - in org.apache.commons.math4.stat.descriptive.rank.PercentileTest
+Running org.apache.commons.math4.stat.descriptive.rank.PSquarePercentileTest
+Tests run: 54, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.627 sec - in org.apache.commons.math4.stat.descriptive.rank.PSquarePercentileTest
+Running org.apache.commons.math4.stat.descriptive.StatisticalSummaryValuesTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.descriptive.StatisticalSummaryValuesTest
+Running org.apache.commons.math4.stat.descriptive.summary.ProductTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.stat.descriptive.summary.ProductTest
+Running org.apache.commons.math4.stat.descriptive.summary.SumLogTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.descriptive.summary.SumLogTest
+Running org.apache.commons.math4.stat.descriptive.summary.SumSqTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.commons.math4.stat.descriptive.summary.SumSqTest
+Running org.apache.commons.math4.stat.descriptive.summary.SumTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.descriptive.summary.SumTest
+Running org.apache.commons.math4.stat.descriptive.SummaryStatisticsTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.SummaryStatisticsTest
+Running org.apache.commons.math4.stat.descriptive.SynchronizedDescriptiveStatisticsTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.descriptive.SynchronizedDescriptiveStatisticsTest
+Running org.apache.commons.math4.stat.descriptive.SynchronizedMultivariateSummaryStatisticsTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.stat.descriptive.SynchronizedMultivariateSummaryStatisticsTest
+Running org.apache.commons.math4.stat.descriptive.SynchronizedSummaryStatisticsTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.stat.descriptive.SynchronizedSummaryStatisticsTest
+Running org.apache.commons.math4.stat.FrequencyTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.commons.math4.stat.FrequencyTest
+Running org.apache.commons.math4.stat.inference.BinomialTestTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.stat.inference.BinomialTestTest
+Running org.apache.commons.math4.stat.inference.ChiSquareTestTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.inference.ChiSquareTestTest
+Running org.apache.commons.math4.stat.inference.GTestTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.inference.GTestTest
+Running org.apache.commons.math4.stat.inference.KolmogorovSmirnovTestTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.236 sec - in org.apache.commons.math4.stat.inference.KolmogorovSmirnovTestTest
+Running org.apache.commons.math4.stat.inference.MannWhitneyUTestTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.063 sec - in org.apache.commons.math4.stat.inference.MannWhitneyUTestTest
+Running org.apache.commons.math4.stat.inference.OneWayAnovaTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.stat.inference.OneWayAnovaTest
+Running org.apache.commons.math4.stat.inference.TestUtilsTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.074 sec - in org.apache.commons.math4.stat.inference.TestUtilsTest
+Running org.apache.commons.math4.stat.inference.TTestTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.inference.TTestTest
+Running org.apache.commons.math4.stat.inference.WilcoxonSignedRankTestTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.inference.WilcoxonSignedRankTestTest
+Running org.apache.commons.math4.stat.interval.AgrestiCoullIntervalTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.commons.math4.stat.interval.AgrestiCoullIntervalTest
+Running org.apache.commons.math4.stat.interval.ClopperPearsonIntervalTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.interval.ClopperPearsonIntervalTest
+Running org.apache.commons.math4.stat.interval.IntervalUtilsTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.interval.IntervalUtilsTest
+Running org.apache.commons.math4.stat.interval.NormalApproximationIntervalTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.interval.NormalApproximationIntervalTest
+Running org.apache.commons.math4.stat.interval.WilsonScoreIntervalTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.interval.WilsonScoreIntervalTest
+Running org.apache.commons.math4.stat.ranking.NaturalRankingTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.stat.ranking.NaturalRankingTest
+Running org.apache.commons.math4.stat.regression.GLSMultipleLinearRegressionTest
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.798 sec - in org.apache.commons.math4.stat.regression.GLSMultipleLinearRegressionTest
+Running org.apache.commons.math4.stat.regression.MillerUpdatingRegressionTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.commons.math4.stat.regression.MillerUpdatingRegressionTest
+Running org.apache.commons.math4.stat.regression.OLSMultipleLinearRegressionTest
+Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.commons.math4.stat.regression.OLSMultipleLinearRegressionTest
+Running org.apache.commons.math4.stat.regression.SimpleRegressionTest
+Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.commons.math4.stat.regression.SimpleRegressionTest
+Running org.apache.commons.math4.stat.StatUtilsTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.stat.StatUtilsTest
+Running org.apache.commons.math4.transform.FastCosineTransformerTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec - in org.apache.commons.math4.transform.FastCosineTransformerTest
+Running org.apache.commons.math4.transform.FastFourierTransformerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec - in org.apache.commons.math4.transform.FastFourierTransformerTest
+Running org.apache.commons.math4.transform.FastHadamardTransformerTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.transform.FastHadamardTransformerTest
+Running org.apache.commons.math4.transform.FastSineTransformerTest
+Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.commons.math4.transform.FastSineTransformerTest
+Running org.apache.commons.math4.util.ArithmeticUtilsTest
+Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 sec - in org.apache.commons.math4.util.ArithmeticUtilsTest
+Running org.apache.commons.math4.util.BigRealFieldTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.commons.math4.util.BigRealFieldTest
+Running org.apache.commons.math4.util.BigRealTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.commons.math4.util.BigRealTest
+Running org.apache.commons.math4.util.CombinationsTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.commons.math4.util.CombinationsTest
+Running org.apache.commons.math4.util.CombinatoricsUtilsTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.305 sec - in org.apache.commons.math4.util.CombinatoricsUtilsTest
+Running org.apache.commons.math4.util.ContinuedFractionTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.util.ContinuedFractionTest
+Running org.apache.commons.math4.util.Decimal64Test
+Tests run: 63, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec - in org.apache.commons.math4.util.Decimal64Test
+Running org.apache.commons.math4.util.DefaultTransformerTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.util.DefaultTransformerTest
+Running org.apache.commons.math4.util.FactorialLogTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.commons.math4.util.FactorialLogTest
+Running org.apache.commons.math4.util.FastMathStrictComparisonTest
+Tests run: 66, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec - in org.apache.commons.math4.util.FastMathStrictComparisonTest
+Running org.apache.commons.math4.util.FastMathTest
+Tests run: 71, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 5.824 sec - in org.apache.commons.math4.util.FastMathTest
+Running org.apache.commons.math4.util.IncrementorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.commons.math4.util.IncrementorTest
+Running org.apache.commons.math4.util.IntegerSequenceTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.commons.math4.util.IntegerSequenceTest
+Running org.apache.commons.math4.util.MathArraysTest
+Tests run: 64, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.commons.math4.util.MathArraysTest
+Running org.apache.commons.math4.util.MathUtilsTest
+Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec - in org.apache.commons.math4.util.MathUtilsTest
+Running org.apache.commons.math4.util.MultidimensionalCounterTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.util.MultidimensionalCounterTest
+Running org.apache.commons.math4.util.OpenIntToDoubleHashMapTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 sec - in org.apache.commons.math4.util.OpenIntToDoubleHashMapTest
+Running org.apache.commons.math4.util.OpenIntToFieldTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.commons.math4.util.OpenIntToFieldTest
+Running org.apache.commons.math4.util.PairTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.util.PairTest
+Running org.apache.commons.math4.util.PrecisionTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.commons.math4.util.PrecisionTest
+Running org.apache.commons.math4.util.ResizableDoubleArrayTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.commons.math4.util.ResizableDoubleArrayTest
+Running org.apache.commons.math4.util.TransformerMapTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.commons.math4.util.TransformerMapTest
+
+Results :
+
+Failed tests: 
+  AbstractRandomGeneratorTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<-109> but was:<70>
+  BitsStreamGeneratorTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<-98> but was:<25>
+  ISAACTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<-80> but was:<32>
+  MersenneTwisterTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<82> but was:<69>
+  Well1024aTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<110> but was:<-24>
+  Well19937aTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<21> but was:<94>
+  Well19937cTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<21> but was:<94>
+  Well44497aTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<-108> but was:<-95>
+  Well44497bTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<-108> but was:<-95>
+  Well512aTest>RandomGeneratorAbstractTest.testNextBytesChunks:372->RandomGeneratorAbstractTest.checkNextBytesChunks:483 chunkSize=4 numChunks=2: arrays first differed at element [0]; expected:<-14> but was:<37>
+
+Tests run: 5920, Failures: 10, Errors: 0, Skipped: 42
+
+[ERROR] There are test failures.
+
+Please refer to E:\Documentos\GitHub\bugs-dot-jar\commons-math\target\surefire-reports for the individual test results.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:47 min
+[INFO] Finished at: 2026-10-29T13:22:30-03:00
+[INFO] ------------------------------------------------------------------------

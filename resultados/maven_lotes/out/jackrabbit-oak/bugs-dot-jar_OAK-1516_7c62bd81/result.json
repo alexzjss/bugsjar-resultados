@@ -1,0 +1,49 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1516_7c62bd81",
+ "sha": "f2c980229f4e87daf6bc4d762bd335dab50554a2",
+ "modulos": [
+  "oak-lucene"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T15:47:08",
+ "slot": 6,
+ "seg_checkout": 1,
+ "rc": 1,
+ "segundos": 35,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-lucene -am -Dmvnlote.alvo=oak-lucene -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "dependencia",
+ "primeiro_erro": "[ERROR] Failed to execute goal on project oak-core: Could not collect dependencies for project org.apache.jackrabbit:oak-core:bundle:0.19-SNAPSHOT",
+ "reator": {
+  "SUCCESS": 5,
+  "FAILURE": 1,
+  "SKIPPED": 2
+ },
+ "status": "falha_build",
+ "ref": {
+  "testes": 249,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 1,
+  "segundos": 40.478,
+  "falhando": [
+   "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexQueryTest#multiPhraseQuery"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexQueryTest"
+  ]
+ },
+ "fim": "2026-11-14T15:47:45"
+}

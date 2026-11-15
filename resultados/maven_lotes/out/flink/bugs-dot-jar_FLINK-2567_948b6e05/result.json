@@ -1,0 +1,64 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-2567_948b6e05",
+ "sha": "e02fcfcd6246bab93d991eb1739b4674423ee5f0",
+ "modulos": [
+  "flink-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T01:48:39",
+ "slot": 5,
+ "seg_checkout": 8,
+ "rc": 0,
+ "segundos": 55,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl flink-core -am -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar -Dmvnlote.alvo=flink-core test",
+ "testes": {
+  "total": 956,
+  "falhas": 6,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 6,
+ "falhando": [
+  "org.apache.flink.api.common.io.GenericCsvInputFormatTest#readWithParseQuotedStrings",
+  "org.apache.flink.types.parser.QuotedStringParserTest#testConcatenated",
+  "org.apache.flink.types.parser.QuotedStringParserTest#testConcatenatedMultiCharDelimiter",
+  "org.apache.flink.types.parser.QuotedStringParserTest#testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.QuotedStringParserTest#testValidStringInIsolation",
+  "org.apache.flink.types.parser.QuotedStringParserTest#testValidStringInIsolationWithEndDelimiter"
+ ],
+ "reator": {
+  "SUCCESS": 4,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 956,
+  "falhas": 6,
+  "erros": 0,
+  "pulados": 0,
+  "segundos": 19.389,
+  "falhando": [
+   "org.apache.flink.api.common.io.GenericCsvInputFormatTest#readWithParseQuotedStrings",
+   "org.apache.flink.types.parser.QuotedStringParserTest#testConcatenated",
+   "org.apache.flink.types.parser.QuotedStringParserTest#testConcatenatedMultiCharDelimiter",
+   "org.apache.flink.types.parser.QuotedStringParserTest#testInValidStringsMixedIn",
+   "org.apache.flink.types.parser.QuotedStringParserTest#testValidStringInIsolation",
+   "org.apache.flink.types.parser.QuotedStringParserTest#testValidStringInIsolationWithEndDelimiter"
+  ],
+  "classes_falhando": [
+   "org.apache.flink.api.common.io.GenericCsvInputFormatTest",
+   "org.apache.flink.types.parser.QuotedStringParserTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 0,
+ "fim": "2026-11-14T01:49:45"
+}

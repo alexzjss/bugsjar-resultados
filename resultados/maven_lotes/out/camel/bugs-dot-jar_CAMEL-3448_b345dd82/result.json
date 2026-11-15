@@ -1,0 +1,51 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-3448_b345dd82",
+ "sha": "bf5ae3e706b6e6d8702cbbec2c678abdc71816b9",
+ "modulos": [
+  "camel-core"
+ ],
+ "jdk": "7",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T12:35:00",
+ "slot": 3,
+ "seg_checkout": 19,
+ "erro_jdk8": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:2.3.2:compile (default-compile) on project camel-core: Compilation failure",
+ "rc": 1,
+ "segundos": 50,
+ "limite": 5400,
+ "tentativas": 2,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -Dmaven.compiler.fork=true -Dmaven.compiler.executable=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\javac.exe -Djvm=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\java.exe -pl camel-core -am -Dmvnlote.alvo=camel-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "compilacao",
+ "goal_falhou": "org.apache.maven.plugins:maven-compiler-plugin:2.3.2:compile",
+ "primeiro_erro": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:2.3.2:compile (default-compile) on project camel-core: Compilation failure",
+ "reator": {
+  "SUCCESS": 2,
+  "FAILURE": 1,
+  "SKIPPED": 0
+ },
+ "status": "falha_build",
+ "ref": {
+  "testes": 3043,
+  "falhas": 0,
+  "erros": 1,
+  "pulados": 0,
+  "segundos": 1207.0,
+  "falhando": [
+   "org.apache.camel.issues.TwoRouteScopedOnExceptionWithInterceptSendToEndpointIssueWithPredicateTest#testIssue"
+  ],
+  "classes_falhando": [
+   "org.apache.camel.issues.TwoRouteScopedOnExceptionWithInterceptSendToEndpointIssueWithPredicateTest"
+  ]
+ },
+ "fim": "2026-11-14T12:36:12"
+}

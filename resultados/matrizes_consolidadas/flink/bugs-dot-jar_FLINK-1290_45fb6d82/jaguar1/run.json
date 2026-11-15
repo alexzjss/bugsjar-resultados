@@ -1,0 +1,73 @@
+{
+  "kind": "jaguar1",
+  "bug": "bugsjar/flink/bugs-dot-jar_FLINK-1290_45fb6d82",
+  "benchmark": "bugsjar",
+  "project": "flink",
+  "bug_id": "bugs-dot-jar_FLINK-1290_45fb6d82",
+  "status": "ok_testes_falhando",
+  "started": "2026-10-31T10:37:38",
+  "finished": "2026-10-31T10:37:38",
+  "seconds": 0.005,
+  "attempts": 0,
+  "parent": null,
+  "tests": {
+    "total": 2390,
+    "passed": 2380,
+    "failed": 6,
+    "error": 0,
+    "skipped": 4
+  },
+  "failures": [
+    {
+      "test": "org.apache.flink.compiler.custompartition.CoGroupCustomPartitioningTest#testIncompatibleHashAndCustomPartitioning",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.flink.compiler.custompartition.JoinCustomPartitioningTest#testIncompatibleHashAndCustomPartitioning",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.flink.runtime.operators.DataSinkTaskTest#testFailingDataSinkTask",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.flink.runtime.operators.DataSinkTaskTest#testFailingSortingDataSinkTask",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.flink.runtime.operators.MatchTaskTest#testHashCancelMatchTaskWhileBuildSecond",
+      "message": null,
+      "type": null,
+      "frame": null
+    }
+  ],
+  "warnings": [
+    "Havia mais de um XML do Jaguar 1 (módulos); importado control-flow-1.xml. Não importados: control-flow-2.xml (5057 linhas)."
+  ],
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": [
+      "Havia mais de um XML do Jaguar 1 (módulos); importado control-flow-1.xml. Não importados: control-flow-2.xml (5057 linhas)."
+    ]
+  },
+  "origem": "importado",
+  "test_scope": "all",
+  "truth": [],
+  "relevant_tests": [],
+  "attempt_configs": [],
+  "importado_de": {
+    "branch": "origin/bugs-dot-jar_FLINK-1290_45fb6d82",
+    "profile": "modern"
+  }
+}

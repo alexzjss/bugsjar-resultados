@@ -1,0 +1,81 @@
+Executing latest Jacoco+Badua (no empty probes): dataflow Coverage -> false
+18:10:27.223 [main] INFO  JaguarLogger - Command:[--outputType, F, --output, control-flow-2, --logLevel, INFO, --projectDir, E:\work\w3\logging-log4j2\jcl-bridge, --classesDir, E:\work\w3\logging-log4j2\jcl-bridge\target\classes, --testsDir, E:\work\w3\logging-log4j2\jcl-bridge\target\test-classes, --testsListFile, E:\Documentos\GitHub\bugs-dot-jar\relatorios_cobertura\logging-log4j2\bugs-dot-jar_LOG4J2-210_aeb6fc9d\testListFile_2.txt]
+18:10:27.483 [main] INFO  JaguarLogger - JaguarRunnerOptions 
+help = false
+heuristic = br.usp.each.saeg.jaguar.core.heuristic.TarantulaHeuristic
+projectPath = E:\work\w3\logging-log4j2\jcl-bridge
+sourcePath = E:\work\w3\logging-log4j2\jcl-bridge\target\classes
+testPath = E:\work\w3\logging-log4j2\jcl-bridge\target\test-classes
+testListFile = E:\Documentos\GitHub\bugs-dot-jar\relatorios_cobertura\logging-log4j2\bugs-dot-jar_LOG4J2-210_aeb6fc9d\testListFile_2.txt
+output = control-flow-2
+outputType = F
+logLevel = INFO
+dataflow = false
+18:10:27.560 [main] DEBUG JaguarLogger - Added org/apache/logging/log4j/jcl/Log4JLog to classFilesCache
+18:10:27.580 [main] DEBUG JaguarLogger - Added org/apache/logging/log4j/jcl/LogFactoryImpl$PrivateManager to classFilesCache
+18:10:27.581 [main] DEBUG JaguarLogger - Added org/apache/logging/log4j/jcl/LogFactoryImpl to classFilesCache
+18:10:27.590 [main] DEBUG JaguarLogger - ClassFilesCache size = 3
+2026-10-29 18:10:29,053 DEBUG Found Plugin Map at file:/E:/work/w3/logging-log4j2/core/target/classes/org/apache/logging/log4j/core/config/plugins/Log4j2Plugins.dat
+2026-10-29 18:10:29,097 DEBUG Generated plugins in 0.054779700 seconds
+2026-10-29 18:10:29,109 DEBUG Generated plugins in 0.004055400 seconds
+2026-10-29 18:10:29,114 DEBUG Generated plugins in 0.003756000 seconds
+2026-10-29 18:10:29,119 DEBUG Generated plugins in 0.004254600 seconds
+2026-10-29 18:10:29,134 DEBUG Generated plugins in 0.003183200 seconds
+2026-10-29 18:10:29,146 DEBUG Generated plugins in 0.008086800 seconds
+2026-10-29 18:10:29,151 DEBUG Generated plugins in 0.002913900 seconds
+2026-10-29 18:10:29,157 DEBUG Generated plugins in 0.002563700 seconds
+2026-10-29 18:10:29,163 DEBUG Generated plugins in 0.003204900 seconds
+2026-10-29 18:10:29,172 DEBUG Generated plugins in 0.003670800 seconds
+2026-10-29 18:10:29,179 DEBUG Generated plugins in 0.003876500 seconds
+2026-10-29 18:10:29,185 DEBUG Generated plugins in 0.002916500 seconds
+2026-10-29 18:10:29,197 DEBUG Generated plugins in 0.009800400 seconds
+2026-10-29 18:10:29,229 DEBUG Generated plugins in 0.002519900 seconds
+2026-10-29 18:10:29,240 DEBUG Generated plugins in 0.008482600 seconds
+2026-10-29 18:10:29,244 DEBUG Generated plugins in 0.003061300 seconds
+2026-10-29 18:10:29,252 DEBUG Generated plugins in 0.002467800 seconds
+2026-10-29 18:10:29,256 DEBUG Generated plugins in 0.002524700 seconds
+2026-10-29 18:10:29,262 DEBUG Generated plugins in 0.002648900 seconds
+2026-10-29 18:10:29,266 DEBUG Generated plugins in 0.002390400 seconds
+2026-10-29 18:10:29,280 DEBUG Calling createProperty on class org.apache.logging.log4j.core.config.Property for element property with params(name="filename", value="target/test.log")
+2026-10-29 18:10:29,285 DEBUG Calling configureSubstitutor on class org.apache.logging.log4j.core.config.plugins.PropertiesPlugin for element properties with params(properties={filename=target/test.log}, Configuration(LoggerTest))
+2026-10-29 18:10:29,289 DEBUG Generated plugins in 0.002475500 seconds
+2026-10-29 18:10:29,299 DEBUG Calling createFilter on class org.apache.logging.log4j.core.filter.ThresholdFilter for element ThresholdFilter with params(level="trace", onMatch="null", onMismatch="null")
+2026-10-29 18:10:29,307 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 18:10:29,311 DEBUG Generated plugins in 0.002721200 seconds
+2026-10-29 18:10:29,316 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="EventLogger", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m%n), null)
+2026-10-29 18:10:29,318 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 18:10:29,320 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.ConsoleAppender for element Console with params(PatternLayout(%C{1.} %m MDC%X%n), null, target="null", name="STDOUT", follow="null", suppressExceptions="null")
+2026-10-29 18:10:29,322 DEBUG Jansi is not installed
+2026-10-29 18:10:29,324 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%d %p %C{1.} [%t] %m%n", Configuration(LoggerTest), null, charset="null")
+2026-10-29 18:10:29,327 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.FileAppender for element File with params(fileName="target/test.log", append="null", locking="null", name="File", immediateFlush="null", suppressExceptions="null", bufferedIO="null", PatternLayout(%d %p %C{1.} [%t] %m%n), null, advertise="null", advertiseURI="null", Configuration(LoggerTest))
+2026-10-29 18:10:29,335 DEBUG Starting FileManager target/test.log
+2026-10-29 18:10:29,337 DEBUG Calling createLayout on class org.apache.logging.log4j.core.layout.PatternLayout for element PatternLayout with params(pattern="%C{1.} %m MDC%X%n%ex{0}", Configuration(LoggerTest), null, charset="null")
+2026-10-29 18:10:29,346 DEBUG Calling createAppender on class org.apache.logging.log4j.test.appender.ListAppender for element List with params(name="List", entryPerNewLine="null", raw="null", PatternLayout(%C{1.} %m MDC%X%n%ex{0}), null)
+2026-10-29 18:10:29,347 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.plugins.AppendersPlugin for element appenders with params(appenders={EventLogger, STDOUT, File, List})
+2026-10-29 18:10:29,350 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="EventLogger", level="null", null)
+2026-10-29 18:10:29,357 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="info", name="EventLogger", includeLocation="null", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@6be25526}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 18:10:29,360 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="File", level="null", null)
+2026-10-29 18:10:29,361 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig for element logger with params(additivity="false", level="debug", name="org.apache.logging.log4j.test2", includeLocation="null", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@42435b98}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 18:10:29,364 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element appender-ref with params(ref="List", level="null", null)
+2026-10-29 18:10:29,365 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element root with params(additivity="null", level="trace", includeLocation="null", appender-ref={org.apache.logging.log4j.core.config.AppenderRef@70e02081}, properties={}, Configuration(LoggerTest), null)
+2026-10-29 18:10:29,369 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.plugins.LoggersPlugin for element loggers with params(loggers={EventLogger, org.apache.logging.log4j.test2, root})
+2026-10-29 18:10:29,372 DEBUG Reconfiguration completed
+18:10:29.450 [main] INFO  JaguarLogger - Test testLog(org.apache.logging.log4j.jcl.LoggerTest) : Failed
+18:10:29.681 [main] DEBUG JaguarLogger - Time to receive data: 231
+18:10:29.682 [main] DEBUG JaguarLogger - Test # 1
+18:10:29.977 [main] DEBUG JaguarLogger - Time to analyze CF data: 294
+18:10:30.538 [main] DEBUG JaguarLogger - #lines = 83, #coveredlines = 22
+18:10:30.577 [main] DEBUG JaguarLogger - Time to read and store data: 176 , from 3 classes
+18:10:30.596 [main] DEBUG JaguarLogger - Time to collect data: 914
+2026-10-29 18:10:30,603 DEBUG Reconfiguration started for context sun.misc.Launcher$AppClassLoader@18b4aac2
+2026-10-29 18:10:30,669 DEBUG Generated plugins in 0.002602500 seconds
+2026-10-29 18:10:30,671 DEBUG Jansi is not installed
+2026-10-29 18:10:30,673 DEBUG Shutting down FileManager target/test.log
+2026-10-29 18:10:30,674 DEBUG Reconfiguration completed
+18:10:30.677 [main] DEBUG JaguarLogger - Rank calculation started...
+18:10:30.680 [main] DEBUG JaguarLogger - testRequirements list size 22 
+18:10:30.681 [main] DEBUG JaguarLogger - maxSus = 1.0
+18:10:30.684 [main] DEBUG JaguarLogger - minSusp = 1.0
+18:10:30.685 [main] DEBUG JaguarLogger - Rank calculation finished.
+18:10:31.832 [main] INFO  JaguarLogger - Output xml created at: E:\work\w3\logging-log4j2\jcl-bridge\.jaguar\control-flow-2.xml
+18:10:31.832 [main] INFO  JaguarLogger - Jaguar has finished!

@@ -1,0 +1,49 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-185_7fe28a0e",
+ "sha": "5d74bf38c992f2e09c5d4a3a46968bb7ec266cbc",
+ "modulos": [
+  "oak-jcr"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T12:59:56",
+ "slot": 6,
+ "seg_checkout": 1,
+ "rc": 1,
+ "segundos": 88,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-jcr -am -Dmvnlote.alvo=oak-jcr -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "dependencia",
+ "primeiro_erro": "[ERROR] Failed to execute goal on project oak-core: Could not resolve dependencies for project org.apache.jackrabbit:oak-core:bundle:0.4-SNAPSHOT",
+ "reator": {
+  "SUCCESS": 5,
+  "FAILURE": 1,
+  "SKIPPED": 1
+ },
+ "status": "falha_build",
+ "ref": {
+  "testes": 195,
+  "falhas": 0,
+  "erros": 1,
+  "pulados": 9,
+  "segundos": 8.58,
+  "falhando": [
+   "org.apache.jackrabbit.oak.jcr.CRUDTest#testRemoveMissingProperty"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.jcr.CRUDTest"
+  ]
+ },
+ "fim": "2026-11-14T13:01:25"
+}

@@ -1,0 +1,60 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1225_3535afe2",
+ "sha": "35e2707f98e9f4eed86bad082d2e6de6b6a8afac",
+ "modulos": [
+  "oak-jcr"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T15:10:44",
+ "slot": 15,
+ "seg_checkout": 3,
+ "rc": 0,
+ "segundos": 454,
+ "limite": 1068,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-jcr -am -Dmvnlote.alvo=oak-jcr -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 1963,
+  "falhas": 1,
+  "erros": 4,
+  "pulados": 54
+ },
+ "n_falhando": 5,
+ "falhando": [
+  "org.apache.jackrabbit.oak.jcr.RepositoryTest#getNodeSNS[0]",
+  "org.apache.jackrabbit.oak.jcr.RepositoryTest#getNodeSNS[1]",
+  "org.apache.jackrabbit.oak.jcr.RepositoryTest#getNodeSNS[2]",
+  "org.apache.jackrabbit.oak.jcr.RepositoryTest#getNodeSNS[3]",
+  "org.apache.jackrabbit.oak.jcr.nodetype.MixinTest#testRemoveAddMixVersionable"
+ ],
+ "reator": {
+  "SUCCESS": 7,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 1963,
+  "falhas": 0,
+  "erros": 4,
+  "pulados": 54,
+  "segundos": 117.0,
+  "falhando": [
+   "org.apache.jackrabbit.oak.jcr.RepositoryTest#getNodeSNS[0]",
+   "org.apache.jackrabbit.oak.jcr.RepositoryTest#getNodeSNS[1]",
+   "org.apache.jackrabbit.oak.jcr.RepositoryTest#getNodeSNS[2]",
+   "org.apache.jackrabbit.oak.jcr.RepositoryTest#getNodeSNS[3]"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.jcr.RepositoryTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 1,
+ "fim": "2026-11-14T15:18:22"
+}

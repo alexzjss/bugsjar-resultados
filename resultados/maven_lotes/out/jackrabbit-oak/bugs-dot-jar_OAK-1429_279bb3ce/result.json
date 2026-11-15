@@ -1,0 +1,49 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1429_279bb3ce",
+ "sha": "cee2863c165b25cde3f3d62d1679fe29191ca983",
+ "modulos": [
+  "oak-core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T15:42:57",
+ "slot": 6,
+ "seg_checkout": 27,
+ "rc": 1,
+ "segundos": 115,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl oak-core -am -Dmvnlote.alvo=oak-core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "dependencia",
+ "primeiro_erro": "[ERROR] Failed to execute goal on project oak-core: Could not collect dependencies for project org.apache.jackrabbit:oak-core:bundle:0.19-SNAPSHOT",
+ "reator": {
+  "SUCCESS": 5,
+  "FAILURE": 1,
+  "SKIPPED": 0
+ },
+ "status": "falha_build",
+ "ref": {
+  "testes": 1625,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 70,
+  "segundos": 62.0,
+  "falhando": [
+   "org.apache.jackrabbit.oak.plugins.document.DocumentSplitTest#commitRootInPrevious"
+  ],
+  "classes_falhando": [
+   "org.apache.jackrabbit.oak.plugins.document.DocumentSplitTest"
+  ]
+ },
+ "fim": "2026-11-14T15:45:19"
+}

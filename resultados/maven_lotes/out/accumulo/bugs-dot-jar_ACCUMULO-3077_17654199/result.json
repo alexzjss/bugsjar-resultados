@@ -1,0 +1,88 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-3077_17654199",
+ "sha": "b14160e6dca672232c3534e3bad55b7532038fa7",
+ "modulos": [
+  "server/base",
+  "server/tserver"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T01:47:59",
+ "slot": 2,
+ "seg_checkout": 1,
+ "rc": 0,
+ "segundos": 237,
+ "limite": 3600,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl server/base,server/tserver -am -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar -Dmvnlote.alvo=server/base,server/tserver test",
+ "testes": {
+  "total": 280,
+  "falhas": 1,
+  "erros": 32,
+  "pulados": 3
+ },
+ "n_falhando": 33,
+ "falhando": [
+  "org.apache.accumulo.server.ServerConstantsTest#testCheckBaseDirs",
+  "org.apache.accumulo.server.client.BulkImporterTest#testFindOverlappingTablets",
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest#tabletDirWithTableId",
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest#tabletFileWithTableId",
+  "org.apache.accumulo.server.fs.VolumeUtilTest#testSame",
+  "org.apache.accumulo.server.master.balancer.TableLoadBalancerTest#test",
+  "org.apache.accumulo.tserver.InMemoryMapTest#test4",
+  "org.apache.accumulo.tserver.InMemoryMapTest#test5",
+  "org.apache.accumulo.tserver.InMemoryMapTest#test6",
+  "org.apache.accumulo.tserver.InMemoryMapTest#testBug1",
+  "org.apache.accumulo.tserver.InMemoryMapTest#testLocalityGroups",
+  "org.apache.accumulo.tserver.log.LocalWALRecoveryTest#testRecoverLocalWriteAheadLogs",
+  "org.apache.accumulo.tserver.log.MultiReaderTest#testMultiReader",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testBug1",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testBug2",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testCompactionCrossesLogs",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testCompactionCrossesLogs2",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testCompactionCrossesLogs4",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testCompactionCrossesLogs5",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testCompactionCrossesLogs6",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testDoubleFinish",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testEmpty",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testGetMutationsAfterCompactionStart",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testLookingForBug3",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testMultipleTabletDefinition",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testNoFinish0",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testNoFinish1",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testPaths",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testSimple",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testSkipSuccessfulCompaction",
+  "org.apache.accumulo.tserver.log.SortedLogRecoveryTest#testSkipSuccessfulCompactionAcrossFiles",
+  "org.apache.accumulo.tserver.log.TestUpgradePathForWALogs#testBasic16WALogRead",
+  "org.apache.accumulo.tserver.log.TestUpgradePathForWALogs#testUpgradeOf15WALog"
+ ],
+ "reator": {
+  "SUCCESS": 7,
+  "FAILURE": 0,
+  "SKIPPED": 0
+ },
+ "status": "ok",
+ "ref": {
+  "testes": 1247,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 5,
+  "segundos": 750.0,
+  "falhando": [
+   "org.apache.accumulo.test.replication.StatusCombinerMacTest#testCombinerSetOnMetadata"
+  ],
+  "classes_falhando": [
+   "org.apache.accumulo.test.replication.StatusCombinerMacTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.accumulo.test.replication.StatusCombinerMacTest#testCombinerSetOnMetadata"
+ ],
+ "falhas_extras": 33,
+ "fim": "2026-11-14T01:51:57"
+}

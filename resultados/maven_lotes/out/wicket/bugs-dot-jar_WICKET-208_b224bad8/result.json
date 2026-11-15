@@ -1,0 +1,47 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-208_b224bad8",
+ "sha": "e3c314366370f4e99a4e354d4053ef7e150d4a3c",
+ "modulos": [
+  "wicket"
+ ],
+ "jdk": "7",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T13:36:48",
+ "slot": 9,
+ "seg_checkout": 4,
+ "erro_jdk8": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project wicket: Compilation failure",
+ "rc": 1,
+ "segundos": 60,
+ "limite": 900,
+ "tentativas": 3,
+ "modo": "modulo_isolado",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -Dmaven.compiler.fork=true -Dmaven.compiler.executable=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\javac.exe -Djvm=E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\java.exe -f E:\\bjm\\wt\\9\\wicket\\wicket\\pom.xml -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "fork_teste",
+ "goal_falhou": "org.apache.maven.plugins:maven-surefire-plugin:3.5.4:test",
+ "primeiro_erro": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.4:test (default-test) on project wicket: ",
+ "status": "falha_build",
+ "ref": {
+  "testes": 377,
+  "falhas": 2,
+  "erros": 0,
+  "pulados": 0,
+  "segundos": 10.943,
+  "falhando": [
+   "wicket.ajax.AjaxTimerBehaviorTest#testAddToAjaxUpdate",
+   "wicket.ajax.AjaxTimerBehaviorTest#testAddToWebPage"
+  ],
+  "classes_falhando": [
+   "wicket.ajax.AjaxTimerBehaviorTest"
+  ]
+ },
+ "fim": "2026-11-14T13:37:52"
+}

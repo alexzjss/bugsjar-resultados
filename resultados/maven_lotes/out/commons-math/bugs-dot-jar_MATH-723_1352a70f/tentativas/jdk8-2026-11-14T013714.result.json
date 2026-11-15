@@ -1,0 +1,49 @@
+{
+ "projeto": "commons-math",
+ "bug": "bugs-dot-jar_MATH-723_1352a70f",
+ "sha": "d981df9c1b8fb529375ae7260142437e840b2ba7",
+ "modulos": [
+  "."
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T01:35:31",
+ "slot": 1,
+ "seg_checkout": 2,
+ "rc": 0,
+ "segundos": 96,
+ "limite": 900,
+ "tentativas": 1,
+ "modo": "raiz",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true test",
+ "testes": {
+  "total": 3197,
+  "falhas": 2,
+  "erros": 0,
+  "pulados": 1
+ },
+ "n_falhando": 2,
+ "falhando": [
+  "org.apache.commons.math.random.ISAACTest#testSeeding",
+  "org.apache.commons.math.util.FastMathTest#checkMissingFastMathClasses"
+ ],
+ "status": "ok",
+ "ref": {
+  "testes": 3197,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 1,
+  "segundos": 37.433,
+  "falhando": [
+   "org.apache.commons.math.random.ISAACTest#testSeeding"
+  ],
+  "classes_falhando": [
+   "org.apache.commons.math.random.ISAACTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": 1,
+ "fim": "2026-11-14T01:37:14"
+}

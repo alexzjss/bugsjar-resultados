@@ -1,0 +1,65 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-177_f91ce934",
+ "sha": "6cc70a2711419b1efe214ef4bc67177c9198065b",
+ "modulos": [
+  "core"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T16:06:32",
+ "slot": 16,
+ "seg_checkout": 22,
+ "rc": null,
+ "segundos": 945,
+ "limite": 944,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl core -am -Dmvnlote.alvo=core -Dmaven.ext.class.path=E:\\bjm\\ext\\mvnlote-ext.jar test",
+ "testes": {
+  "total": 124,
+  "falhas": 3,
+  "erros": 13,
+  "pulados": 0
+ },
+ "n_falhando": 16,
+ "falhando": [
+  "org.apache.logging.log4j.core.LogEventTest#testSerialization",
+  "org.apache.logging.log4j.core.LoggerTest#catching",
+  "org.apache.logging.log4j.core.LoggerTest#testImpliedThrowable",
+  "org.apache.logging.log4j.core.LoggerTest#testSuppressedThrowable",
+  "org.apache.logging.log4j.core.LoggerTest#throwing",
+  "org.apache.logging.log4j.core.appender.AsynchAppenderTest#testException",
+  "org.apache.logging.log4j.core.appender.SMTPAppenderTest#testDelivery",
+  "org.apache.logging.log4j.core.appender.SocketAppenderTest#testTCPAppender",
+  "org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest#org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest",
+  "org.apache.logging.log4j.core.config.AdvertiserTest#testAdvertisementsAddedOnReconfigAfterStop",
+  "org.apache.logging.log4j.core.config.AdvertiserTest#testAdvertisementsFound",
+  "org.apache.logging.log4j.core.config.AdvertiserTest#testAdvertisementsRemovedOnConfigStop",
+  "org.apache.logging.log4j.core.layout.HTMLLayoutTest#testLayout",
+  "org.apache.logging.log4j.core.layout.RFC5424LayoutTest#testException",
+  "org.apache.logging.log4j.core.layout.SerializedLayoutTest#testLayout",
+  "org.apache.logging.log4j.core.layout.XMLLayoutTest#testLayout"
+ ],
+ "status": "timeout",
+ "ref": {
+  "testes": 119,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 0,
+  "segundos": 86.0,
+  "falhando": [
+   "org.apache.logging.log4j.core.net.SocketReconnectTest#testReconnect"
+  ],
+  "classes_falhando": [
+   "org.apache.logging.log4j.core.net.SocketReconnectTest"
+  ]
+ },
+ "ref_nivel": "metodo",
+ "ref_reproduzida": null,
+ "ref_ausentes": [
+  "org.apache.logging.log4j.core.net.SocketReconnectTest#testReconnect"
+ ],
+ "falhas_extras": 16,
+ "fim": "2026-11-14T16:22:41"
+}

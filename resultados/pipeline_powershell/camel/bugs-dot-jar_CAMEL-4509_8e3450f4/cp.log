@@ -1,0 +1,1408 @@
+[INFO] Scanning for projects...
+[WARNING] The project org.apache.camel:camel:pom:2.9-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Camel                                                              [pom]
+[INFO] Camel :: Parent                                                    [pom]
+[INFO] Apache :: Camel Buildtools                                         [jar]
+[INFO] Camel :: Core                                                   [bundle]
+[INFO] Camel :: Core XML                                                  [jar]
+[INFO] Camel :: Core OSGi                                              [bundle]
+[INFO] Camel :: Spring                                                 [bundle]
+[INFO] Camel :: Test                                                   [bundle]
+[INFO] Camel :: TestNG                                                 [bundle]
+[INFO] Camel :: Blueprint                                              [bundle]
+[INFO] Camel :: JUEL                                                   [bundle]
+[INFO] Camel :: BAM                                                    [bundle]
+[INFO] Camel :: Groovy                                                 [bundle]
+[INFO] Camel :: JXPath                                                 [bundle]
+[INFO] Camel :: Velocity                                               [bundle]
+[INFO] Camel :: Scala                                                  [bundle]
+[INFO] Camel :: HTTP                                                   [bundle]
+[INFO] Camel :: HTTP4 (HttpClient 4.x)                                 [bundle]
+[INFO] Camel :: Jetty                                                  [bundle]
+[INFO] Camel :: CXF :: Transport                                       [bundle]
+[INFO] Camel :: CXF                                                    [bundle]
+[INFO] Camel :: Components                                                [pom]
+[INFO] Camel :: Web                                                       [war]
+[INFO] Camel :: Web :: Standalone                                         [jar]
+[INFO] Camel :: JMS                                                    [bundle]
+[INFO] Camel :: AHC                                                    [bundle]
+[INFO] Camel :: AMQP                                                   [bundle]
+[INFO] Camel :: APNS                                                   [bundle]
+[INFO] Camel :: Atom                                                   [bundle]
+[INFO] Camel :: AWS                                                    [bundle]
+[INFO] Camel :: Bean validator                                         [bundle]
+[INFO] Camel :: Bindy                                                  [bundle]
+[INFO] Camel :: Cache                                                  [bundle]
+[INFO] Camel :: Castor                                                 [bundle]
+[INFO] Camel :: Stream                                                 [bundle]
+[INFO] Camel :: Cometd                                                 [bundle]
+[INFO] Camel :: Context                                                [bundle]
+[INFO] Camel :: Crypto                                                 [bundle]
+[INFO] Camel :: CSV                                                    [bundle]
+[INFO] Camel :: DNS                                                    [bundle]
+[INFO] Camel :: Dozer                                                  [bundle]
+[INFO] Camel :: Eclipse                                                [bundle]
+[INFO] Camel :: EJB                                                    [bundle]
+[INFO] Camel :: Event Admin                                            [bundle]
+[INFO] Camel :: Exec                                                   [bundle]
+[INFO] Camel :: FlatPack                                               [bundle]
+[INFO] Camel :: Freemarker                                             [bundle]
+[INFO] Camel :: FTP                                                    [bundle]
+[INFO] Camel :: Servlet                                                [bundle]
+[INFO] Camel :: GAE                                                    [bundle]
+[INFO] Camel :: Guice                                                  [bundle]
+[INFO] Camel :: HawtDB                                                 [bundle]
+[INFO] Camel :: HazelCast                                              [bundle]
+[INFO] Camel :: HDFS                                                   [bundle]
+[INFO] Camel :: MINA                                                   [bundle]
+[INFO] Camel :: HL7                                                    [bundle]
+[INFO] Camel :: iBatis                                                 [bundle]
+[INFO] Camel :: IRC                                                    [bundle]
+[INFO] Camel :: Jackson                                                [bundle]
+[INFO] Camel :: Javaspace                                              [bundle]
+[INFO] Camel :: Spring JavaConfig                                      [bundle]
+[INFO] Camel :: JAXB                                                   [bundle]
+[INFO] Camel :: Jasypt                                                    [jar]
+[INFO] Camel :: JClouds                                                [bundle]
+[INFO] Camel :: JCR                                                    [bundle]
+[INFO] Camel :: JDBC                                                   [bundle]
+[INFO] Camel :: Jibx                                                   [bundle]
+[INFO] Camel :: Jing                                                   [bundle]
+[INFO] Camel :: JMX                                                    [bundle]
+[INFO] Camel :: JoSQL                                                  [bundle]
+[INFO] Camel :: JPA                                                    [bundle]
+[INFO] Camel :: Java Toolbox for AS/400                                [bundle]
+[INFO] Camel :: Kestrel                                                [bundle]
+[INFO] Camel :: LDAP                                                   [bundle]
+[INFO] Camel :: Lucene                                                 [bundle]
+[INFO] Camel :: Mail                                                   [bundle]
+[INFO] Camel :: MSV                                                    [bundle]
+[INFO] Camel :: MVEL                                                   [bundle]
+[INFO] Camel :: MyBatis                                                [bundle]
+[INFO] Camel :: Nagios                                                 [bundle]
+[INFO] Camel :: Netty                                                  [bundle]
+[INFO] Camel :: OGNL                                                   [bundle]
+[INFO] Camel :: Pax Logging                                            [bundle]
+[INFO] Camel :: Printer                                                [bundle]
+[INFO] Camel :: Protobuf                                               [bundle]
+[INFO] Camel :: Quartz                                                 [bundle]
+[INFO] Camel :: QuickFIX/J                                             [bundle]
+[INFO] Camel :: Restlet                                                [bundle]
+[INFO] Camel :: RMI                                                    [bundle]
+[INFO] Camel :: Routebox                                               [bundle]
+[INFO] Camel :: Ruby                                                   [bundle]
+[INFO] Camel :: RSS                                                    [bundle]
+[INFO] Camel :: SAXON                                                  [bundle]
+[INFO] Camel :: Script                                                 [bundle]
+[INFO] Camel :: Shiro                                                  [bundle]
+[INFO] Camel :: SIP                                                    [bundle]
+[INFO] Camel :: SMPP                                                   [bundle]
+[INFO] Camel :: SNMP                                                   [bundle]
+[INFO] Camel :: SOAP                                                   [bundle]
+[INFO] Camel :: Spring Integration                                     [bundle]
+[INFO] Camel :: Spring Security                                        [bundle]
+[INFO] Camel :: Spring Web Services                                    [bundle]
+[INFO] Camel :: SQL                                                    [bundle]
+[INFO] Camel :: StringTemplate                                         [bundle]
+[INFO] Camel :: Syslog                                                 [bundle]
+[INFO] Camel :: TagSoup                                                [bundle]
+[INFO] Camel :: XMLBeans                                               [bundle]
+[INFO] Camel :: XML Security                                           [bundle]
+[INFO] Camel :: XMPP                                                   [bundle]
+[INFO] Camel :: XStream                                                [bundle]
+[INFO] Camel :: Zookeeper                                              [bundle]
+[INFO] Camel :: Platforms                                                 [pom]
+[INFO] Camel :: Platforms :: Apache Karaf                                 [pom]
+[INFO] Camel :: Platforms :: Apache Karaf :: Commands                  [bundle]
+[INFO] Camel :: Platforms :: Apache Karaf :: Features                     [pom]
+[INFO] Camel :: Maven Plugins                                             [pom]
+[INFO] Camel :: Maven Camel Plugin                               [maven-plugin]
+[INFO] Camel :: Maven Guice Plugin                               [maven-plugin]
+[INFO] Camel :: Html to Pdf Plugin                               [maven-plugin]
+[INFO] Camel :: Archetypes                                                [pom]
+[INFO] Camel :: Archetypes :: Camel Router with ActiveMQ      [maven-archetype]
+[INFO] Camel :: Archetypes :: Blueprint (OSGi) Based Router   [maven-archetype]
+[INFO] Camel :: Archetypes :: Component                       [maven-archetype]
+[INFO] Camel :: Archetypes :: Router                          [maven-archetype]
+[INFO] Camel :: Archetypes :: Scala Router                    [maven-archetype]
+[INFO] Camel :: Archetypes :: Spring XML Based Router         [maven-archetype]
+[INFO] Camel :: Archetypes :: Spring DM (OSGi) Based Router   [maven-archetype]
+[INFO] Camel :: Archetypes :: Camel Routes WAR                [maven-archetype]
+[INFO] Camel :: Archetypes :: Camel Router with web console   [maven-archetype]
+[INFO] Camel :: Manual                                                    [pom]
+[INFO] Camel :: Tooling                                                   [pom]
+[INFO] Camel :: Tests Bundles                                             [pom]
+[INFO] Camel :: Test Bundles: mock-javamail-1.7                        [bundle]
+[INFO] Camel :: Integration Tests :: Standalone                           [jar]
+[INFO] Camel :: Integration Tests                                         [jar]
+[INFO] Camel :: Partial Classpath Tests                                   [jar]
+[INFO] Camel :: TypeConverter Scan Tests                                  [jar]
+[INFO] Camel :: OSGi Integration Tests                                    [jar]
+[INFO] Camel :: Tests                                                     [pom]
+[INFO] Camel :: Examples                                                  [pom]
+[INFO] Camel :: Example :: Aggregate                                   [bundle]
+[INFO] Camel :: Example :: BAM                                         [bundle]
+[INFO] Camel :: Example :: Cafe                                        [bundle]
+[INFO] Camel :: Example :: CXF                                         [bundle]
+[INFO] Camel :: Example :: CXF :: Blueprint                            [bundle]
+[INFO] Camel :: Example :: CXF :: OSGI                                 [bundle]
+[INFO] Camel :: Example :: CXF Proxy                                   [bundle]
+[INFO] Camel :: Example :: CXF Tomcat                                     [war]
+[INFO] Camel :: Example :: Docs                                           [jar]
+[INFO] Camel :: Example :: ETL                                         [bundle]
+[INFO] Camel :: Example :: GAE                                            [war]
+[INFO] Camel :: Example :: GAuth                                          [war]
+[INFO] Camel :: Example :: Guice :: JMS                                [bundle]
+[INFO] Camel :: Example :: JMX                                         [bundle]
+[INFO] Camel :: Example :: JMS-File                                    [bundle]
+[INFO] Camel :: Example :: Loadbalancer camel-mina                        [jar]
+[INFO] Camel :: Example :: Loan-Broker                                 [bundle]
+[INFO] Camel :: Example :: Management                                  [bundle]
+[INFO] Camel :: Example :: OSGi                                        [bundle]
+[INFO] Camel :: Example :: OSGi RMI                                    [bundle]
+[INFO] Camel :: Example :: POJO Messaging                              [bundle]
+[INFO] Camel :: Example :: Report Incident                                [war]
+[INFO] Camel :: Example :: Report Incident :: WS-Security              [bundle]
+[INFO] Camel :: Example :: Route :: Throttling                         [bundle]
+[INFO] Camel :: Example :: Servlet Tomcat                                 [war]
+[INFO] Camel :: Example :: Simple Jira Bot                                [pom]
+[INFO] Camel :: Example :: Simple Jira Bot :: Java DSL                 [bundle]
+[INFO] Camel :: Example :: Simple Jira Bot :: XML Configuration           [jar]
+[INFO] Camel :: Example :: Spring                                      [bundle]
+[INFO] Camel :: Example :: Spring :: JavaConfig                        [bundle]
+[INFO] Camel :: Example :: Spring :: JMS                               [bundle]
+[INFO] Camel :: Example :: Spring Web Services                            [war]
+[INFO] Camel :: Example :: Spring :: XQuery                            [bundle]
+[INFO] Camel :: Example :: Spring Security                                [war]
+[INFO] Camel :: Example :: Tracer                                      [bundle]
+[INFO] Camel :: Assembly                                                  [pom]
+[INFO] 
+[INFO] -----------------------< org.apache.camel:camel >-----------------------
+[INFO] Building Camel 2.9-SNAPSHOT                                      [1/176]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -------------------< org.apache.camel:camel-parent >--------------------
+[INFO] Building Camel :: Parent 2.9-SNAPSHOT                            [2/176]
+[INFO]   from parent\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-parent ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\parent\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -----------------< org.apache.camel:camel-buildtools >------------------
+[INFO] Building Apache :: Camel Buildtools 2.9-SNAPSHOT                 [3/176]
+[INFO]   from buildingtools\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-buildtools ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\buildingtools\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] --------------------< org.apache.camel:camel-core >---------------------
+[INFO] Building Camel :: Core 2.9-SNAPSHOT                              [4/176]
+[INFO]   from camel-core\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-core ---
+[INFO] Wrote classpath file 'E:\work\w0\camel\camel-core\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ------------------< org.apache.camel:camel-core-xml >-------------------
+[INFO] Building Camel :: Core XML 2.9-SNAPSHOT                          [5/176]
+[INFO]   from components\camel-core-xml\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/camel/camel-core/2.9-SNAPSHOT/maven-metadata.xml
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/camel/camel-core/2.9-SNAPSHOT/camel-core-2.9-SNAPSHOT.jar
+[INFO] 
+[INFO] ------------------< org.apache.camel:camel-core-osgi >------------------
+[INFO] Building Camel :: Core OSGi 2.9-SNAPSHOT                         [6/176]
+[INFO]   from components\camel-core-osgi\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Spring
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Test
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: TestNG
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Blueprint
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: JUEL
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: BAM
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Groovy
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: JXPath
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Velocity
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Scala
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: HTTP
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: HTTP4 (HttpClient 4.x)
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Jetty
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: CXF :: Transport
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: CXF
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --------------------< org.apache.camel:components >---------------------
+[INFO] Building Camel :: Components 2.9-SNAPSHOT                        [7/176]
+[INFO]   from components\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ components ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\components\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Web
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Web :: Standalone
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: JMS
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: AHC
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: AMQP
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: APNS
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Atom
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: AWS
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Bean validator
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Bindy
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Cache
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Castor
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Stream
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Cometd
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Context
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Crypto
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: CSV
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: DNS
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Dozer
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Eclipse
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: EJB
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Event Admin
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Exec
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: FlatPack
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Freemarker
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: FTP
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Servlet
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: GAE
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --------------------< org.apache.camel:camel-guice >--------------------
+[INFO] Building Camel :: Guice 2.9-SNAPSHOT                             [8/176]
+[INFO]   from components\camel-guice\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[WARNING] The POM for org.guiceyfruit:guiceyfruit-core:jar:2.0 is missing, no dependency information available
+[WARNING] The POM for org.guiceyfruit:guiceyfruit-junit4:jar:2.0 is missing, no dependency information available
+[INFO] Artifact org.hamcrest:hamcrest-all:pom:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.hamcrest:hamcrest-all:pom:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-all/1.1/hamcrest-all-1.1.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-all/1.1/hamcrest-all-1.1.pom (0 B at 0 B/s)
+[INFO] Artifact org.hamcrest:hamcrest-all:jar:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact org.hamcrest:hamcrest-all:jar:1.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-all/1.1/hamcrest-all-1.1.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-all/1.1/hamcrest-all-1.1.jar (0 B at 0 B/s)
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: HawtDB
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: HazelCast
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: HDFS
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: MINA
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: HL7
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: iBatis
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: IRC
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Jackson
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Javaspace
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Spring JavaConfig
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: JAXB
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Jasypt
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: JClouds
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: JCR
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: JDBC
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Jibx
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Jing
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ---------------------< org.apache.camel:camel-jmx >---------------------
+[INFO] Building Camel :: JMX 2.9-SNAPSHOT                               [9/176]
+[INFO]   from components\camel-jmx\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Artifact xmlunit:xmlunit:pom:1.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact xmlunit:xmlunit:pom:1.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/xmlunit/xmlunit/1.3/xmlunit-1.3.pom
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/xmlunit/xmlunit/1.3/xmlunit-1.3.pom (0 B at 0 B/s)
+[INFO] Artifact xmlunit:xmlunit:jar:1.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Artifact xmlunit:xmlunit:jar:1.3 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central-https (https://repo.maven.apache.org/maven2, default, releases+snapshots)]
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/xmlunit/xmlunit/1.3/xmlunit-1.3.jar
+[INFO] Downloaded from central-https: https://repo.maven.apache.org/maven2/xmlunit/xmlunit/1.3/xmlunit-1.3.jar (0 B at 0 B/s)
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: JoSQL
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: JPA
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Java Toolbox for AS/400
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Kestrel
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: LDAP
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Lucene
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Mail
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: MSV
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: MVEL
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: MyBatis
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Nagios
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Netty
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: OGNL
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Pax Logging
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Printer
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Protobuf
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Quartz
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: QuickFIX/J
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Restlet
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: RMI
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Routebox
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Ruby
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: RSS
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: SAXON
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Script
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Shiro
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: SIP
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: SMPP
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: SNMP
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: SOAP
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Spring Integration
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Spring Security
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Spring Web Services
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: SQL
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: StringTemplate
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Syslog
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: TagSoup
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: XMLBeans
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: XML Security
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: XMPP
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: XStream
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Zookeeper
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ---------------------< org.apache.camel:platforms >---------------------
+[INFO] Building Camel :: Platforms 2.9-SNAPSHOT                        [10/176]
+[INFO]   from platforms\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ platforms ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\platforms\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -----------------------< org.apache.camel:karaf >-----------------------
+[INFO] Building Camel :: Platforms :: Apache Karaf 2.9-SNAPSHOT        [11/176]
+[INFO]   from platforms\karaf\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ karaf ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\platforms\karaf\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ------------< org.apache.camel.karaf:camel-karaf-commands >-------------
+[INFO] Building Camel :: Platforms :: Apache Karaf :: Commands 2.9-SNAPSHOT [12/176]
+[INFO]   from platforms\karaf\commands\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/karaf/shell/org.apache.karaf.shell.console/2.2.4-SNAPSHOT/maven-metadata.xml
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/karaf/shell/org.apache.karaf.shell.console/2.2.4-SNAPSHOT/org.apache.karaf.shell.console-2.2.4-SNAPSHOT.pom
+[WARNING] The POM for org.apache.karaf.shell:org.apache.karaf.shell.console:jar:2.2.4-SNAPSHOT is missing, no dependency information available
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/karaf/org.apache.karaf.util/2.2.4-SNAPSHOT/maven-metadata.xml
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/karaf/org.apache.karaf.util/2.2.4-SNAPSHOT/org.apache.karaf.util-2.2.4-SNAPSHOT.pom
+[WARNING] The POM for org.apache.karaf:org.apache.karaf.util:jar:2.2.4-SNAPSHOT is missing, no dependency information available
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/karaf/shell/org.apache.karaf.shell.console/2.2.4-SNAPSHOT/org.apache.karaf.shell.console-2.2.4-SNAPSHOT.jar
+[INFO] Downloading from central-https: https://repo.maven.apache.org/maven2/org/apache/karaf/org.apache.karaf.util/2.2.4-SNAPSHOT/org.apache.karaf.util-2.2.4-SNAPSHOT.jar
+[INFO] 
+[INFO] ----------------< org.apache.camel.karaf:apache-camel >-----------------
+[INFO] Building Camel :: Platforms :: Apache Karaf :: Features 2.9-SNAPSHOT [13/176]
+[INFO]   from platforms\karaf\features\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] -------------------< org.apache.camel:maven-plugins >-------------------
+[INFO] Building Camel :: Maven Plugins 2.9-SNAPSHOT                    [14/176]
+[INFO]   from tooling\maven\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ maven-plugins ---
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\maven\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Maven Camel Plugin
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Maven Guice Plugin
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Html to Pdf Plugin
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --------------------< org.apache.camel:archetypes >---------------------
+[INFO] Building Camel :: Archetypes 2.9-SNAPSHOT                       [15/176]
+[INFO]   from tooling\archetypes\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ archetypes ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] --------< org.apache.camel.archetypes:camel-archetype-activemq >--------
+[INFO] Building Camel :: Archetypes :: Camel Router with ActiveMQ 2.9-SNAPSHOT [16/176]
+[INFO]   from tooling\archetypes\camel-archetype-activemq\pom.xml
+[INFO] --------------------------[ maven-archetype ]---------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-archetype-activemq ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\camel-archetype-activemq\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -------< org.apache.camel.archetypes:camel-archetype-blueprint >--------
+[INFO] Building Camel :: Archetypes :: Blueprint (OSGi) Based Router 2.9-SNAPSHOT [17/176]
+[INFO]   from tooling\archetypes\camel-archetype-blueprint\pom.xml
+[INFO] --------------------------[ maven-archetype ]---------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-archetype-blueprint ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\camel-archetype-blueprint\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -------< org.apache.camel.archetypes:camel-archetype-component >--------
+[INFO] Building Camel :: Archetypes :: Component 2.9-SNAPSHOT          [18/176]
+[INFO]   from tooling\archetypes\camel-archetype-component\pom.xml
+[INFO] --------------------------[ maven-archetype ]---------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-archetype-component ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\camel-archetype-component\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ----------< org.apache.camel.archetypes:camel-archetype-java >----------
+[INFO] Building Camel :: Archetypes :: Router 2.9-SNAPSHOT             [19/176]
+[INFO]   from tooling\archetypes\camel-archetype-java\pom.xml
+[INFO] --------------------------[ maven-archetype ]---------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-archetype-java ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\camel-archetype-java\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ---------< org.apache.camel.archetypes:camel-archetype-scala >----------
+[INFO] Building Camel :: Archetypes :: Scala Router 2.9-SNAPSHOT       [20/176]
+[INFO]   from tooling\archetypes\camel-archetype-scala\pom.xml
+[INFO] --------------------------[ maven-archetype ]---------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-archetype-scala ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\camel-archetype-scala\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ---------< org.apache.camel.archetypes:camel-archetype-spring >---------
+[INFO] Building Camel :: Archetypes :: Spring XML Based Router 2.9-SNAPSHOT [21/176]
+[INFO]   from tooling\archetypes\camel-archetype-spring\pom.xml
+[INFO] --------------------------[ maven-archetype ]---------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-archetype-spring ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\camel-archetype-spring\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -------< org.apache.camel.archetypes:camel-archetype-spring-dm >--------
+[INFO] Building Camel :: Archetypes :: Spring DM (OSGi) Based Router 2.9-SNAPSHOT [22/176]
+[INFO]   from tooling\archetypes\camel-archetype-spring-dm\pom.xml
+[INFO] --------------------------[ maven-archetype ]---------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-archetype-spring-dm ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\camel-archetype-spring-dm\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ----------< org.apache.camel.archetypes:camel-archetype-web >-----------
+[INFO] Building Camel :: Archetypes :: Camel Routes WAR 2.9-SNAPSHOT   [23/176]
+[INFO]   from tooling\archetypes\camel-archetype-web\pom.xml
+[INFO] --------------------------[ maven-archetype ]---------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-archetype-web ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\camel-archetype-web\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -------< org.apache.camel.archetypes:camel-archetype-webconsole >-------
+[INFO] Building Camel :: Archetypes :: Camel Router with web console 2.9-SNAPSHOT [24/176]
+[INFO]   from tooling\archetypes\camel-archetype-webconsole\pom.xml
+[INFO] --------------------------[ maven-archetype ]---------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ camel-archetype-webconsole ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\archetypes\camel-archetype-webconsole\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Manual
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ----------------------< org.apache.camel:tooling >----------------------
+[INFO] Building Camel :: Tooling 2.9-SNAPSHOT                          [25/176]
+[INFO]   from tooling\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ tooling ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tooling\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -------------< org.apache.camel.tests.bundles:bundles-pom >-------------
+[INFO] Building Camel :: Tests Bundles 2.9-SNAPSHOT                    [26/176]
+[INFO]   from tests\test-bundles\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ bundles-pom ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tests\test-bundles\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] --< org.apache.camel.tests:org.apache.camel.tests.mock-javamail_1.7 >---
+[INFO] Building Camel :: Test Bundles: mock-javamail-1.7 2.9-SNAPSHOT  [27/176]
+[INFO]   from tests\test-bundles\mock-javamail_1.7\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ org.apache.camel.tests.mock-javamail_1.7 ---
+[INFO] Wrote classpath file 'E:\work\w0\camel\tests\test-bundles\mock-javamail_1.7\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] --------------< org.apache.camel:camel-itest-standalone >---------------
+[INFO] Building Camel :: Integration Tests :: Standalone 2.9-SNAPSHOT  [28/176]
+[INFO]   from tests\camel-itest-standalone\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Integration Tests
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Partial Classpath Tests
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: TypeConverter Scan Tests
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: OSGi Integration Tests
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] -----------------------< org.apache.camel:tests >-----------------------
+[INFO] Building Camel :: Tests 2.9-SNAPSHOT                            [29/176]
+[INFO]   from tests\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ tests ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\tests\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ---------------------< org.apache.camel:examples >----------------------
+[INFO] Building Camel :: Examples 2.9-SNAPSHOT                         [30/176]
+[INFO]   from examples\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- dependency:2.1:build-classpath (default-cli) @ examples ---
+[INFO] No dependencies found.
+[INFO] Wrote classpath file 'E:\work\w0\camel\examples\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Aggregate
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: BAM
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Cafe
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: CXF
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: CXF :: Blueprint
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: CXF :: OSGI
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: CXF Proxy
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: CXF Tomcat
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Docs
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: ETL
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: GAE
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: GAuth
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Guice :: JMS
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: JMX
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: JMS-File
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Loadbalancer camel-mina
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Loan-Broker
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Management
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: OSGi
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: OSGi RMI
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: POJO Messaging
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Report Incident
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Report Incident :: WS-Security
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Route :: Throttling
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Servlet Tomcat
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Simple Jira Bot
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Simple Jira Bot :: Java DSL
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Simple Jira Bot :: XML Configuration
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Spring
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Spring :: JavaConfig
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Spring :: JMS
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Spring Web Services
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Spring :: XQuery
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Spring Security
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Example :: Tracer
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Camel :: Assembly
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Camel 2.9-SNAPSHOT:
+[INFO] 
+[INFO] Camel .............................................. SUCCESS [  1.444 s]
+[INFO] Camel :: Parent .................................... SUCCESS [  0.011 s]
+[INFO] Apache :: Camel Buildtools ......................... SUCCESS [  0.007 s]
+[INFO] Camel :: Core ...................................... SUCCESS [  0.124 s]
+[INFO] Camel :: Core XML .................................. FAILURE [  2.149 s]
+[INFO] Camel :: Core OSGi ................................. FAILURE [  0.102 s]
+[INFO] Camel :: Spring .................................... SKIPPED
+[INFO] Camel :: Test ...................................... SKIPPED
+[INFO] Camel :: TestNG .................................... SKIPPED
+[INFO] Camel :: Blueprint ................................. SKIPPED
+[INFO] Camel :: JUEL ...................................... SKIPPED
+[INFO] Camel :: BAM ....................................... SKIPPED
+[INFO] Camel :: Groovy .................................... SKIPPED
+[INFO] Camel :: JXPath .................................... SKIPPED
+[INFO] Camel :: Velocity .................................. SKIPPED
+[INFO] Camel :: Scala ..................................... SKIPPED
+[INFO] Camel :: HTTP ...................................... SKIPPED
+[INFO] Camel :: HTTP4 (HttpClient 4.x) .................... SKIPPED
+[INFO] Camel :: Jetty ..................................... SKIPPED
+[INFO] Camel :: CXF :: Transport .......................... SKIPPED
+[INFO] Camel :: CXF ....................................... SKIPPED
+[INFO] Camel :: Components ................................ SUCCESS [  0.011 s]
+[INFO] Camel :: Web ....................................... SKIPPED
+[INFO] Camel :: Web :: Standalone ......................... SKIPPED
+[INFO] Camel :: JMS ....................................... SKIPPED
+[INFO] Camel :: AHC ....................................... SKIPPED
+[INFO] Camel :: AMQP ...................................... SKIPPED
+[INFO] Camel :: APNS ...................................... SKIPPED
+[INFO] Camel :: Atom ...................................... SKIPPED
+[INFO] Camel :: AWS ....................................... SKIPPED
+[INFO] Camel :: Bean validator ............................ SKIPPED
+[INFO] Camel :: Bindy ..................................... SKIPPED
+[INFO] Camel :: Cache ..................................... SKIPPED
+[INFO] Camel :: Castor .................................... SKIPPED
+[INFO] Camel :: Stream .................................... SKIPPED
+[INFO] Camel :: Cometd .................................... SKIPPED
+[INFO] Camel :: Context ................................... SKIPPED
+[INFO] Camel :: Crypto .................................... SKIPPED
+[INFO] Camel :: CSV ....................................... SKIPPED
+[INFO] Camel :: DNS ....................................... SKIPPED
+[INFO] Camel :: Dozer ..................................... SKIPPED
+[INFO] Camel :: Eclipse ................................... SKIPPED
+[INFO] Camel :: EJB ....................................... SKIPPED
+[INFO] Camel :: Event Admin ............................... SKIPPED
+[INFO] Camel :: Exec ...................................... SKIPPED
+[INFO] Camel :: FlatPack .................................. SKIPPED
+[INFO] Camel :: Freemarker ................................ SKIPPED
+[INFO] Camel :: FTP ....................................... SKIPPED
+[INFO] Camel :: Servlet ................................... SKIPPED
+[INFO] Camel :: GAE ....................................... SKIPPED
+[INFO] Camel :: Guice ..................................... FAILURE [  0.727 s]
+[INFO] Camel :: HawtDB .................................... SKIPPED
+[INFO] Camel :: HazelCast ................................. SKIPPED
+[INFO] Camel :: HDFS ...................................... SKIPPED
+[INFO] Camel :: MINA ...................................... SKIPPED
+[INFO] Camel :: HL7 ....................................... SKIPPED
+[INFO] Camel :: iBatis .................................... SKIPPED
+[INFO] Camel :: IRC ....................................... SKIPPED
+[INFO] Camel :: Jackson ................................... SKIPPED
+[INFO] Camel :: Javaspace ................................. SKIPPED
+[INFO] Camel :: Spring JavaConfig ......................... SKIPPED
+[INFO] Camel :: JAXB ...................................... SKIPPED
+[INFO] Camel :: Jasypt .................................... SKIPPED
+[INFO] Camel :: JClouds ................................... SKIPPED
+[INFO] Camel :: JCR ....................................... SKIPPED
+[INFO] Camel :: JDBC ...................................... SKIPPED
+[INFO] Camel :: Jibx ...................................... SKIPPED
+[INFO] Camel :: Jing ...................................... SKIPPED
+[INFO] Camel :: JMX ....................................... FAILURE [  0.152 s]
+[INFO] Camel :: JoSQL ..................................... SKIPPED
+[INFO] Camel :: JPA ....................................... SKIPPED
+[INFO] Camel :: Java Toolbox for AS/400 ................... SKIPPED
+[INFO] Camel :: Kestrel ................................... SKIPPED
+[INFO] Camel :: LDAP ...................................... SKIPPED
+[INFO] Camel :: Lucene .................................... SKIPPED
+[INFO] Camel :: Mail ...................................... SKIPPED
+[INFO] Camel :: MSV ....................................... SKIPPED
+[INFO] Camel :: MVEL ...................................... SKIPPED
+[INFO] Camel :: MyBatis ................................... SKIPPED
+[INFO] Camel :: Nagios .................................... SKIPPED
+[INFO] Camel :: Netty ..................................... SKIPPED
+[INFO] Camel :: OGNL ...................................... SKIPPED
+[INFO] Camel :: Pax Logging ............................... SKIPPED
+[INFO] Camel :: Printer ................................... SKIPPED
+[INFO] Camel :: Protobuf .................................. SKIPPED
+[INFO] Camel :: Quartz .................................... SKIPPED
+[INFO] Camel :: QuickFIX/J ................................ SKIPPED
+[INFO] Camel :: Restlet ................................... SKIPPED
+[INFO] Camel :: RMI ....................................... SKIPPED
+[INFO] Camel :: Routebox .................................. SKIPPED
+[INFO] Camel :: Ruby ...................................... SKIPPED
+[INFO] Camel :: RSS ....................................... SKIPPED
+[INFO] Camel :: SAXON ..................................... SKIPPED
+[INFO] Camel :: Script .................................... SKIPPED
+[INFO] Camel :: Shiro ..................................... SKIPPED
+[INFO] Camel :: SIP ....................................... SKIPPED
+[INFO] Camel :: SMPP ...................................... SKIPPED
+[INFO] Camel :: SNMP ...................................... SKIPPED
+[INFO] Camel :: SOAP ...................................... SKIPPED
+[INFO] Camel :: Spring Integration ........................ SKIPPED
+[INFO] Camel :: Spring Security ........................... SKIPPED
+[INFO] Camel :: Spring Web Services ....................... SKIPPED
+[INFO] Camel :: SQL ....................................... SKIPPED
+[INFO] Camel :: StringTemplate ............................ SKIPPED
+[INFO] Camel :: Syslog .................................... SKIPPED
+[INFO] Camel :: TagSoup ................................... SKIPPED
+[INFO] Camel :: XMLBeans .................................. SKIPPED
+[INFO] Camel :: XML Security .............................. SKIPPED
+[INFO] Camel :: XMPP ...................................... SKIPPED
+[INFO] Camel :: XStream ................................... SKIPPED
+[INFO] Camel :: Zookeeper ................................. SKIPPED
+[INFO] Camel :: Platforms ................................. SUCCESS [  0.004 s]
+[INFO] Camel :: Platforms :: Apache Karaf ................. SUCCESS [  0.005 s]
+[INFO] Camel :: Platforms :: Apache Karaf :: Commands ..... FAILURE [  3.110 s]
+[INFO] Camel :: Platforms :: Apache Karaf :: Features ..... FAILURE [  0.322 s]
+[INFO] Camel :: Maven Plugins ............................. SUCCESS [  0.558 s]
+[INFO] Camel :: Maven Camel Plugin ........................ SKIPPED
+[INFO] Camel :: Maven Guice Plugin ........................ SKIPPED
+[INFO] Camel :: Html to Pdf Plugin ........................ SKIPPED
+[INFO] Camel :: Archetypes ................................ SUCCESS [  0.414 s]
+[INFO] Camel :: Archetypes :: Camel Router with ActiveMQ .. SUCCESS [  0.839 s]
+[INFO] Camel :: Archetypes :: Blueprint (OSGi) Based Router SUCCESS [  0.080 s]
+[INFO] Camel :: Archetypes :: Component ................... SUCCESS [  0.005 s]
+[INFO] Camel :: Archetypes :: Router ...................... SUCCESS [  0.071 s]
+[INFO] Camel :: Archetypes :: Scala Router ................ SUCCESS [  0.005 s]
+[INFO] Camel :: Archetypes :: Spring XML Based Router ..... SUCCESS [  0.070 s]
+[INFO] Camel :: Archetypes :: Spring DM (OSGi) Based Router SUCCESS [  0.005 s]
+[INFO] Camel :: Archetypes :: Camel Routes WAR ............ SUCCESS [  0.072 s]
+[INFO] Camel :: Archetypes :: Camel Router with web console SUCCESS [  0.159 s]
+[INFO] Camel :: Manual .................................... SKIPPED
+[INFO] Camel :: Tooling ................................... SUCCESS [  0.139 s]
+[INFO] Camel :: Tests Bundles ............................. SUCCESS [  0.444 s]
+[INFO] Camel :: Test Bundles: mock-javamail-1.7 ........... SUCCESS [  0.210 s]
+[INFO] Camel :: Integration Tests :: Standalone ........... FAILURE [  0.040 s]
+[INFO] Camel :: Integration Tests ......................... SKIPPED
+[INFO] Camel :: Partial Classpath Tests ................... SKIPPED
+[INFO] Camel :: TypeConverter Scan Tests .................. SKIPPED
+[INFO] Camel :: OSGi Integration Tests .................... SKIPPED
+[INFO] Camel :: Tests ..................................... SUCCESS [  0.103 s]
+[INFO] Camel :: Examples .................................. SUCCESS [  0.003 s]
+[INFO] Camel :: Example :: Aggregate ...................... SKIPPED
+[INFO] Camel :: Example :: BAM ............................ SKIPPED
+[INFO] Camel :: Example :: Cafe ........................... SKIPPED
+[INFO] Camel :: Example :: CXF ............................ SKIPPED
+[INFO] Camel :: Example :: CXF :: Blueprint ............... SKIPPED
+[INFO] Camel :: Example :: CXF :: OSGI .................... SKIPPED
+[INFO] Camel :: Example :: CXF Proxy ...................... SKIPPED
+[INFO] Camel :: Example :: CXF Tomcat ..................... SKIPPED
+[INFO] Camel :: Example :: Docs ........................... SKIPPED
+[INFO] Camel :: Example :: ETL ............................ SKIPPED
+[INFO] Camel :: Example :: GAE ............................ SKIPPED
+[INFO] Camel :: Example :: GAuth .......................... SKIPPED
+[INFO] Camel :: Example :: Guice :: JMS ................... SKIPPED
+[INFO] Camel :: Example :: JMX ............................ SKIPPED
+[INFO] Camel :: Example :: JMS-File ....................... SKIPPED
+[INFO] Camel :: Example :: Loadbalancer camel-mina ........ SKIPPED
+[INFO] Camel :: Example :: Loan-Broker .................... SKIPPED
+[INFO] Camel :: Example :: Management ..................... SKIPPED
+[INFO] Camel :: Example :: OSGi ........................... SKIPPED
+[INFO] Camel :: Example :: OSGi RMI ....................... SKIPPED
+[INFO] Camel :: Example :: POJO Messaging ................. SKIPPED
+[INFO] Camel :: Example :: Report Incident ................ SKIPPED
+[INFO] Camel :: Example :: Report Incident :: WS-Security . SKIPPED
+[INFO] Camel :: Example :: Route :: Throttling ............ SKIPPED
+[INFO] Camel :: Example :: Servlet Tomcat ................. SKIPPED
+[INFO] Camel :: Example :: Simple Jira Bot ................ SKIPPED
+[INFO] Camel :: Example :: Simple Jira Bot :: Java DSL .... SKIPPED
+[INFO] Camel :: Example :: Simple Jira Bot :: XML Configuration SKIPPED
+[INFO] Camel :: Example :: Spring ......................... SKIPPED
+[INFO] Camel :: Example :: Spring :: JavaConfig ........... SKIPPED
+[INFO] Camel :: Example :: Spring :: JMS .................. SKIPPED
+[INFO] Camel :: Example :: Spring Web Services ............ SKIPPED
+[INFO] Camel :: Example :: Spring :: XQuery ............... SKIPPED
+[INFO] Camel :: Example :: Spring Security ................ SKIPPED
+[INFO] Camel :: Example :: Tracer ......................... SKIPPED
+[INFO] Camel :: Assembly .................................. SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  17.571 s
+[INFO] Finished at: 2026-10-29T17:58:37-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project camel-core-xml: Could not resolve dependencies for project org.apache.camel:camel-core-xml:jar:2.9-SNAPSHOT
+[ERROR] dependency: org.apache.camel:camel-core:jar:2.9-SNAPSHOT (compile)
+[ERROR] 	Could not find artifact org.apache.camel:camel-core:jar:2.9-SNAPSHOT in central-https (https://repo.maven.apache.org/maven2)
+[ERROR] -> [Help 1]
+[ERROR] Failed to execute goal on project camel-core-osgi: Could not resolve dependencies for project org.apache.camel:camel-core-osgi:bundle:2.9-SNAPSHOT
+[ERROR] dependency: org.apache.camel:camel-core:jar:2.9-SNAPSHOT (compile)
+[ERROR] 	org.apache.camel:camel-core:jar:2.9-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] -> [Help 1]
+[ERROR] Failed to execute goal on project camel-guice: Could not resolve dependencies for project org.apache.camel:camel-guice:bundle:2.9-SNAPSHOT
+[ERROR] dependency: org.apache.camel:camel-core:jar:2.9-SNAPSHOT (compile)
+[ERROR] 	org.apache.camel:camel-core:jar:2.9-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] dependency: org.guiceyfruit:guiceyfruit-core:jar:2.0 (compile)
+[ERROR] 	org.guiceyfruit:guiceyfruit-core:jar:2.0 was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] dependency: org.guiceyfruit:guiceyfruit-junit4:jar:2.0 (test)
+[ERROR] 	org.guiceyfruit:guiceyfruit-junit4:jar:2.0 was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] -> [Help 1]
+[ERROR] Failed to execute goal on project camel-jmx: Could not resolve dependencies for project org.apache.camel:camel-jmx:bundle:2.9-SNAPSHOT
+[ERROR] dependency: org.apache.camel:camel-core:jar:2.9-SNAPSHOT (compile)
+[ERROR] 	org.apache.camel:camel-core:jar:2.9-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] -> [Help 1]
+[ERROR] Failed to execute goal on project camel-karaf-commands: Could not resolve dependencies for project org.apache.camel.karaf:camel-karaf-commands:bundle:2.9-SNAPSHOT
+[ERROR] dependency: org.apache.camel:camel-core:jar:2.9-SNAPSHOT (compile)
+[ERROR] 	org.apache.camel:camel-core:jar:2.9-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] dependency: org.apache.karaf.shell:org.apache.karaf.shell.console:jar:2.2.4-SNAPSHOT (compile)
+[ERROR] 	Could not find artifact org.apache.karaf.shell:org.apache.karaf.shell.console:jar:2.2.4-SNAPSHOT in central-https (https://repo.maven.apache.org/maven2)
+[ERROR] dependency: org.apache.karaf:org.apache.karaf.util:jar:2.2.4-SNAPSHOT (compile)
+[ERROR] 	Could not find artifact org.apache.karaf:org.apache.karaf.util:jar:2.2.4-SNAPSHOT in central-https (https://repo.maven.apache.org/maven2)
+[ERROR] -> [Help 1]
+[ERROR] Failed to execute goal on project apache-camel: Could not resolve dependencies for project org.apache.camel.karaf:apache-camel:pom:2.9-SNAPSHOT
+[ERROR] dependency: org.apache.karaf.shell:org.apache.karaf.shell.console:jar:2.2.4-SNAPSHOT (provided)
+[ERROR] 	org.apache.karaf.shell:org.apache.karaf.shell.console:jar:2.2.4-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] -> [Help 1]
+[ERROR] Failed to execute goal on project camel-itest-standalone: Could not resolve dependencies for project org.apache.camel:camel-itest-standalone:jar:2.9-SNAPSHOT
+[ERROR] dependency: org.apache.camel:camel-core:jar:2.9-SNAPSHOT (test)
+[ERROR] 	org.apache.camel:camel-core:jar:2.9-SNAPSHOT was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central-https has elapsed or updates are forced
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :camel-core-xml

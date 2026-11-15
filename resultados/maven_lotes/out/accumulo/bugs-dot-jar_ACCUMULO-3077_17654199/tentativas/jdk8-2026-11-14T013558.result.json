@@ -1,0 +1,51 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-3077_17654199",
+ "sha": "b14160e6dca672232c3534e3bad55b7532038fa7",
+ "modulos": [
+  "server/base",
+  "server/tserver"
+ ],
+ "jdk": "8",
+ "maven": "3.9.16",
+ "inicio": "2026-11-14T01:34:45",
+ "slot": 2,
+ "seg_checkout": 14,
+ "rc": 1,
+ "segundos": 59,
+ "limite": 3600,
+ "tentativas": 1,
+ "modo": "reator",
+ "cmd": "mvn -B -ntp -V -Dstyle.color=never -s E:\\Documentos\\GitHub\\bugs-dot-jar\\maven_lotes\\settings.xml -Dmaven.repo.local=E:\\bjm\\repo -Daether.syncContext.named.factory=file-lock -Daether.syncContext.named.nameMapper=file-gav -Daether.syncContext.named.time=900 -Dmaven.test.failure.ignore=true -Drat.skip=true -Dcheckstyle.skip=true -Denforcer.skip=true -Dlicense.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dcpd.skip=true -Dmaven.javadoc.skip=true -pl server/base,server/tserver -am test",
+ "testes": {
+  "total": 0,
+  "falhas": 0,
+  "erros": 0,
+  "pulados": 0
+ },
+ "n_falhando": 0,
+ "falhando": [],
+ "causa": "outra",
+ "goal_falhou": "org.apache.rat:apache-rat-plugin:0.10:check",
+ "primeiro_erro": "[ERROR] Failed to execute goal org.apache.rat:apache-rat-plugin:0.10:check (check-licenses) on project accumulo-project: Too many files with unapproved license: 4 See RAT report in: E:\\bjm\\wt\\2\\accumulo\\target\\rat.txt -> [Help 1]",
+ "reator": {
+  "SUCCESS": 0,
+  "FAILURE": 1,
+  "SKIPPED": 6
+ },
+ "status": "falha_build",
+ "ref": {
+  "testes": 1247,
+  "falhas": 1,
+  "erros": 0,
+  "pulados": 5,
+  "segundos": 750.0,
+  "falhando": [
+   "org.apache.accumulo.test.replication.StatusCombinerMacTest#testCombinerSetOnMetadata"
+  ],
+  "classes_falhando": [
+   "org.apache.accumulo.test.replication.StatusCombinerMacTest"
+  ]
+ },
+ "fim": "2026-11-14T01:35:58"
+}
