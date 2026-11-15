@@ -311,3 +311,457 @@ Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
 [INFO] 
 [INFO] --- compiler:2.3.2:compile (default-compile) @ wicket ---
 [INFO] Compiling 651 source files to /tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/target/classes
+[WARNING] |169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+/tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/src/main/java/org/apache/wicket/util/io/WicketObjectInputStream.java:[40,73] Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/src/main/java/org/apache/wicket/util/io/WicketObjectInputStream.java:[41,23] ReflectionFactory is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/src/main/java/org/apache/wicket/util/io/ClassStreamHandler.java:[52,16] Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/src/main/java/org/apache/wicket/util/io/ClassStreamHandler.java:[66,15] Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/src/main/java/org/apache/wicket/util/io/ClassStreamHandler.java:[78,22] ReflectionFactory is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/src/main/java/org/apache/wicket/util/io/ClassStreamHandler.java:[78,55] ReflectionFactory is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/src/main/java/org/apache/wicket/util/io/ClassStreamHandler.java:[78,107] ReflectionFactory is internal proprietary API and may be removed in a future release
+[INFO] 
+[INFO] --- bundle:1.4.3:manifest (bundle-manifest) @ wicket ---
+[WARNING] Warning in manifest for org.apache.wicket:wicket:jar:1.5-SNAPSHOT : Superfluous export-package instructions: [org, org.apache, org.apache.wicket.ajax.markup, org.apache.wicket.ajax.markup.html.navigation, org.apache.wicket.markup.html.navigation, org.apache.wicket.protocol, org.apache.wicket.util]
+[INFO] 
+[INFO] --- resources:2.4.3:testResources (default-testResources) @ wicket ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 802 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ wicket ---
+[INFO] Compiling 713 source files to /tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.6:test (default-test) @ wicket ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/target/surefire-reports
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40837 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.wicket.util.tester.TagTesterTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.137 sec
+Running org.apache.wicket.versioning.PageVersioningTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.439 sec
+Running org.apache.wicket.util.tester.apps_4.FormTesterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.108 sec
+Running org.apache.wicket.DisabledComponentTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec
+Running org.apache.wicket.ExceptionMapperTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.wicket.markup.html.navigation.paging.PagingNavigationIncrementLinkTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec
+Running org.apache.wicket.protocol.http.StoredResponsesMapTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.054 sec
+Running org.apache.wicket.markup.html.SecurePackageResourceGuardTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec
+Running org.apache.wicket.markup.html.form.encryption.CryptTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 sec
+Running org.apache.wicket.markup.parser.MergedMarkupTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running org.apache.wicket.markupFragments.MarkupFragmentTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 sec
+Running org.apache.wicket.markup.html.panel.PanelTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.121 sec
+Running org.apache.wicket.markup.html.basic.SimpleResponsePageClassTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.wicket.markup.html.list.PagedTableNavigatorWithMarginTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.117 sec
+Running org.apache.wicket.validation.validator.MinimumValidatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.wicket.markup.html.form.imagebutton.InvalidImageButtonTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.wicket.BehaviorUrlTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running org.apache.wicket.model.InheritedModelTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.wicket.util.resource.UrlResourceStreamTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.wicket.protocol.http.request.CryptedUrlWebRequestCodingStrategyTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.045 sec
+Running org.apache.wicket.markup.html.image.AjaxUpdatedImageTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.wicket.request.handler.PageProviderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 sec
+Running org.apache.wicket.ResourceTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.wicket.util.resource.ResourceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec
+Running org.apache.wicket.FormDispatchEventTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 sec
+Running org.apache.wicket.ajax.form.OnChangeAjaxBehaviorTest
+ERROR - DiffUtil                   - File name: OnChangeAjaxBehaviorTestPage_expected.html
+ERROR - DiffUtil                   - ===================
+ERROR - DiffUtil                   - <html>
+	<head><script type="text/javascript" src="../resource/org.apache.wicket.markup.html.WicketEventReference/wicket-event.js"></script>
+<script type="text/javascript" src="../resource/org.apache.wicket.ajax.WicketAjaxReference/wicket-ajax.js"></script>
+<script type="text/javascript" src="../resource/org.apache.wicket.ajax.AbstractDefaultAjaxBehavior/wicket-ajax-debug.js"></script>
+<script type="text/javascript" id="wicket-ajax-debug-enable"><!--/*--><![CDATA[/*><!--*/
+wicketAjaxDebugEnable=true;
+/*-->]]>*/</script>
+<script type="text/javascript" id="wicket-ajax-base-url"><!--/*--><![CDATA[/*><!--*/
+Wicket.Ajax.baseUrl="wicket/bookmarkable/org.apache.wicket.ajax.form.OnChangeAjaxBehaviorTestPage?0";
+/*-->]]>*/</script>
+</head><body>
+		<form wicket:id="form" id="form1" method="post" action="../page?0-1.IFormSubmitListener-form"><div style="width:0px;height:0px;position:absolute;left:-100px;top:-100px;overflow:hidden"><input type="hidden" name="form1_hf_0" id="form1_hf_0" /></div>
+			<input type="text" wicket:id="field" value="" name="field" id="field2" onchange="var wcall=wicketAjaxPost('../page?0-1.IBehaviorListener.0-form-field', wicketSerialize(Wicket.$('field2')),function() { }.bind(this),function() { }.bind(this), function() {return Wicket.$('field2') != null;}.bind(this));"/><script type="text/javascript"><!--/*--><![CDATA[/*><!--*/
+new Wicket.ChangeHandler('field2');
+/*-->]]>*/</script>
+
+	
+			<select wicket:id="dropDown" name="dropDown" id="dropDown3" onchange="var wcall=wicketAjaxPost('../page?0-1.IBehaviorListener.0-form-dropDown', wicketSerialize(Wicket.$('dropDown3')),function() { }.bind(this),function() { }.bind(this), function() {return Wicket.$('dropDown3') != null;}.bind(this));">
+<option selected="selected" value="-1">Choose One</option>
+</select>
+		</form>			
+	</body>
+</html>
+ERROR - DiffUtil                   - ===================
+ERROR - DiffUtil                   - <html>
+	<head><script type="text/javascript" src="../resource/org.apache.wicket.markup.html.WicketEventReference/wicket-event.js"></script>
+<script type="text/javascript" src="../resource/org.apache.wicket.ajax.WicketAjaxReference/wicket-ajax.js"></script>
+<script type="text/javascript" src="../resource/org.apache.wicket.ajax.AbstractDefaultAjaxBehavior/wicket-ajax-debug.js"></script>
+<script type="text/javascript" id="wicket-ajax-debug-enable"><!--/*--><![CDATA[/*><!--*/
+wicketAjaxDebugEnable=true;
+/*-->]]>*/</script>
+<script type="text/javascript" id="wicket-ajax-base-url"><!--/*--><![CDATA[/*><!--*/
+Wicket.Ajax.baseUrl="wicket/bookmarkable/org.apache.wicket.ajax.form.OnChangeAjaxBehaviorTestPage?0";
+/*-->]]>*/</script>
+</head><body>
+		<form wicket:id="form" id="form1" method="post" action="../page?0-1.IFormSubmitListener-form"><div style="width:0px;height:0px;position:absolute;left:-100px;top:-100px;overflow:hidden"><input type="hidden" name="form1_hf_0" id="form1_hf_0" /></div>
+			<input type="text" wicket:id="field" value="" name="field" id="field2" onchange="var wcall=wicketAjaxPost('../page?0-1.IBehaviorListener.0-form-field', wicketSerialize(Wicket.$('field2')),function() { }.bind(this),function() { }.bind(this), function() {return Wicket.$('field2') != null;}.bind(this));"/><script type="text/javascript"><!--/*--><![CDATA[/*><!--*/
+new Wicket.ChangeHandler('field2');
+/*-->]]>*/</script>
+
+	
+			<select wicket:id="dropDown" name="dropDown" id="dropDown3" onchange="var wcall=wicketAjaxPost('../page?0-1.IBehaviorListener.0-form-dropDown', wicketSerialize(Wicket.$('dropDown3')),function() { }.bind(this),function() { }.bind(this), function() {return Wicket.$('dropDown3') != null;}.bind(this));">
+<option selected="selected" value="">Choose One</option>
+</select>
+		</form>			
+	</body>
+</html>
+ERROR - DiffUtil                   - ===================
+18c18
+< <option selected="selected" value="-1">Choose One</option>
+---
+> <option selected="selected" value="">Choose One</option>
+
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.051 sec <<< FAILURE!
+Running org.apache.wicket.util.lang.PrimitivesTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.wicket.resource.loader.PackageStringResourceLoaderTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.086 sec
+Running org.apache.wicket.resource.ApplicationStringResourceLoaderTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 sec
+Running org.apache.wicket.ajax.AjaxBehaviorAndMetaDataTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+Running org.apache.wicket.stateless.ImageStatelessTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec
+Running org.apache.wicket.markup.html.link.DownloadLinkTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.034 sec
+Running org.apache.wicket.request.cycle.UrlRendererTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.162 sec
+Running org.apache.wicket.ajax.AjaxTimerBehaviorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec
+Running org.apache.wicket.markup.html.header.testing.HeaderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec
+Running org.apache.wicket.util.string.PrependingStringBufferTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running org.apache.wicket.ApplicationSettingsTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.properties.PropertiesTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.102 sec
+Running org.apache.wicket.stateless.StatelessComponentTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 sec
+Running org.apache.wicket.markup.parser.filter.DoubleHeaderPartPageTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 sec
+Running org.apache.wicket.markup.outputTransformer.OutputTransformerContainerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.253 sec
+Running org.apache.wicket.markup.html.form.ValidatorPropertiesTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.199 sec
+Running org.apache.wicket.markup.html.link.HrefTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec
+Running org.apache.wicket.util.collections.MicroMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.ajax.AjaxBehaviorEnabledTest
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Insert title here</title>
+<script type="text/javascript" src="../resource/org.apache.wicket.markup.html.WicketEventReference/wicket-event.js"></script>
+<script type="text/javascript" src="../resource/org.apache.wicket.ajax.WicketAjaxReference/wicket-ajax.js"></script>
+<script type="text/javascript" src="../resource/org.apache.wicket.ajax.AbstractDefaultAjaxBehavior/wicket-ajax-debug.js"></script>
+<script type="text/javascript" id="wicket-ajax-debug-enable"><!--/*--><![CDATA[/*><!--*/
+wicketAjaxDebugEnable=true;
+/*-->]]>*/</script>
+<script type="text/javascript" id="wicket-ajax-base-url"><!--/*--><![CDATA[/*><!--*/
+Wicket.Ajax.baseUrl="wicket/bookmarkable/org.apache.wicket.ajax.AjaxBehaviorEnabledPage?0";
+/*-->]]>*/</script>
+</head>
+<body>
+	<span wicket:id="enabled" id="enabled1" onclick="var wcall=wicketAjaxGet('../page?0-1.IBehaviorListener.0-enabled',function() { }.bind(this),function() { }.bind(this), function() {return Wicket.$('enabled1') != null;}.bind(this));">this label is ajax enabled</span>
+	<span wicket:id="disabled" id="disabled2">this label is not ajax enabled</span>
+</body>
+</html>
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec
+Running org.apache.wicket.util.tester.apps_3.FormTesterTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.156 sec
+Running org.apache.wicket.util.tester.WicketTesterTest
+Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.273 sec
+Running org.apache.wicket.request.mapper.PackageMapperTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running org.apache.wicket.protocol.http.servlet.SecuredRemoteAddressRequestWrapperFactoryTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.ajax.AjaxComponentVisibilityTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running org.apache.wicket.resource.InvalidResourceSpecificationExceptionTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.behavior.AttributeAppenderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.resource.loader.ClassStringResourceLoaderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.wicket.util.license.ApacheLicenceHeaderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.67 sec
+Running org.apache.wicket.ajax.markup.html.ajaxLink.AjaxLinkTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.092 sec
+Running org.apache.wicket.util.time.TimeFrameTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.ajax.AjaxRequestTargetTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 sec
+Running org.apache.wicket.markup.html.header.HeaderScopingTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec
+Running org.apache.wicket.protocol.http.WebExternalResourceTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.ComponentConfigurationTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.wicket.markup.MarkupInheritanceTest
+=== org.apache.wicket.markup.MarkupInheritanceExtension_4 ===
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.147 sec
+Running org.apache.wicket.markup.MarkupParserTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 sec
+Running org.apache.wicket.markup.html.PackageResourceTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec
+Running org.apache.wicket.model.AbstractPropertyModelObjectClassTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec
+Running org.apache.wicket.request.mapper.BookmarkableMapperTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.wicket.markup.html.form.DropDownChoiceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 sec
+Running org.apache.wicket.TesterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running org.apache.wicket.stateless.StatelessFormTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec
+Running org.apache.wicket.markup.html.header.testing2.HeaderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+Running org.apache.wicket.protocol.https.HttpsRequestCheckerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.wicket.markup.html.list.PagedTableNavigatorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 sec
+Running org.apache.wicket.AuthorizationTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.wicket.request.mapper.MountedMapperTest
+Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.wicket.markup.html.form.CheckGroupTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec
+Running org.apache.wicket.PageMarkupLoadingTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec
+Running org.apache.wicket.markup.html.form.FormParentDisabledRawInputTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+Running org.apache.wicket.pageStore.memory.HttpSessionDataStoreTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.wicket.markup.html.image.InvalidImageTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.wicket.util.string.StringListTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.wicket.util.convert.converters.ConvertersTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.wicket.util.string.interpolator.VariableInterpolatorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.markup.html.image.ImageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.079 sec
+Running org.apache.wicket.ParentResourceEscapePathTest
+<html><head><wicket:link><script type="text/javascript" src="../resource/org.apache.wicket.ParentResourceEscapePathTestPage/-updir-/-updir-/-updir-/ParentResourceTest.js"></script></wicket:link></head></html>
+<html><head><wicket:link><script type="text/javascript" src="../resource/org.apache.wicket.ParentResourceEscapePathTestPage/$up$/$up$/$up$/ParentResourceTest.js"></script></wicket:link></head></html>
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 sec
+Running org.apache.wicket.markup.html.header.threelayers2.InheritanceHeadTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.wicket.request.cycle.RequestHandlerStackTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.wicket.markup.html.basic.HomePageRedirectTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.wicket.markup.html.form.FormTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.wicket.markup.html.basic.SimplePageTest
+ERROR - WebPage                    - ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ERROR - WebPage                    - You probably forgot to add a <body> or <head> tag to your markup since no Header Container was 
+found but components were found which want to write to the <head> section.
+<script type="text/javascript" src="../resource/org.apache.wicket.markup.html.WicketEventReference/wicket-event.js"></script>
+<script type="text/javascript" src="../resource/org.apache.wicket.ajax.WicketAjaxReference/wicket-ajax.js"></script>
+<script type="text/javascript" src="../resource/org.apache.wicket.ajax.AbstractDefaultAjaxBehavior/wicket-ajax-debug.js"></script>
+<script type="text/javascript" id="wicket-ajax-debug-enable"><!--/*--><![CDATA[/*><!--*/
+wicketAjaxDebugEnable=true;
+/*-->]]>*/</script>
+<script type="text/javascript" id="wicket-ajax-base-url"><!--/*--><![CDATA[/*><!--*/
+Wicket.Ajax.baseUrl="wicket/bookmarkable/org.apache.wicket.markup.html.basic.SimplePage_13?0";
+/*-->]]>*/</script>
+<link rel="stylesheet" type="text/css" href="../../BasePage.css" />
+
+ERROR - WebPage                    - ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.205 sec
+Running org.apache.wicket.util.time.TimeTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.protocol.http.WicketFilterTest
+********************************************************************
+*** WARNING: Wicket is running in DEVELOPMENT mode.              ***
+***                               ^^^^^^^^^^^                    ***
+*** Do NOT deploy to your live server(s) without changing this.  ***
+*** See Application#getConfigurationType() for more information. ***
+********************************************************************
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.152 sec
+Running org.apache.wicket.PageFactoryTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running org.apache.wicket.model.ModelToStringTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec
+Running org.apache.wicket.markup.html.DecoratingHeaderResponseTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 sec
+Running org.apache.wicket.markup.html.header.threelayers.InheritanceHeadTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+Running org.apache.wicket.markup.html.form.LocalizedErrorMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 sec
+Running org.apache.wicket.ComponentWithLazyModelCreationTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.wicket.markup.html.basic.XmlPageTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 sec
+Running org.apache.wicket.markup.html.link.BookmarkablePageLinkTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec
+Running org.apache.wicket.util.collections.MiniMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.markup.html.tags.InputTagNotClosedTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+Running org.apache.wicket.BehaviorRequestTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.wicket.pageStore.memory.PageTableTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.wicket.redirect.abort.AbortExceptionTest
+ERROR - Component                  - Error while getting default model object for Component: [ [Component id = test, page = org.apache.wicket.redirect.abort.AbortExceptionPage, path = 0:test.AbortExceptionPage$2, isVisible = true, isVersioned = true], markup = [markup = file:/tmp/w/bugs-dot-jar_WICKET-3278_60d07288/wicket/target/test-classes/org/apache/wicket/redirect/abort/AbortExceptionPage.html
+<span wicket:id="test">test</span>, index = 0, current =  '<span wicket:id="test">' (line 10, column 3)]]
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.wicket.SharedResourceUrlTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.wicket.ajax.AjaxPostprocessingCallDecoratorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.SetResponsePageTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.wicket.util.tester.apps_5.AjaxSubmitLinkClickTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec
+Running org.apache.wicket.request.mapper.HomePageMapperTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.protocol.http.ClientPropertiesTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.util.string.AppendingStringBufferTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.markup.html.list.TableTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.wicket.request.mapper.ResourceMapperTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running org.apache.wicket.markup.html.border.ComponentBorderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.wicket.markup.html.autolink.AutolinkTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 sec
+Running org.apache.wicket.markup.html.basic.LabelTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec
+Running org.apache.wicket.validation.validator.MaximumValidatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.markup.html.form.upload.FileUploadFieldTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.051 sec
+Running org.apache.wicket.markup.html.border.BoxBorderTest
+=== org.apache.wicket.markup.html.border.BorderTestHierarchyPage_4 ===
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.084 sec
+Running org.apache.wicket.MetaDataTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.markup.html.form.RadioGroupTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 sec
+Running org.apache.wicket.request.UrlTest
+Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.wicket.markup.html.list.ListViewTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.util.tester.FormTesterTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.112 sec
+Running org.apache.wicket.markup.html.debug.WicketComponentTreeTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec
+Running org.apache.wicket.util.size.BytesTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.wicket.LocalizerTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.164 sec
+Running org.apache.wicket.markup.html.list.PagedTableNavigatorWithLabelProviderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.119 sec
+Running org.apache.wicket.model.ResourceModelTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec
+Running org.apache.wicket.util.time.DurationTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.503 sec
+Running org.apache.wicket.FeedbackMessagesTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.wicket.protocol.http.servlet.XForwardedRequestWrapperTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.wicket.util.lang.ObjectsTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.wicket.ajax.form.AjaxFormSubmitBehaviorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.wicket.markup.html.form.upload.FileUploadTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.AttributeModifierTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.markup.html.form.login.InterceptTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.wicket.ComponentInitializationTest
+[Page class = org.apache.wicket.ComponentInitializationTest$1, id = 0, render count = 0]
+[Page class = org.apache.wicket.ComponentInitializationTest$1, id = 0, render count = 0]
+[TestComponent [Component id = t1]]
+[TestComponent [Component id = t1]]
+[TestComponent [Component id = t2]]
+[TestComponent [Component id = t2]]
+[Page class = org.apache.wicket.ComponentInitializationTest$2, id = 0, render count = 0]
+[TestComponent [Component id = t1]]
+[TestComponent [Component id = t2]]
+[TestComponent [Component id = t3]]
+[TestComponent [Component id = t4]]
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+Running org.apache.wicket.MarkupContainerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.wicket.protocol.http.WicketTagPanelTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec
+Running org.apache.wicket.redirect.encodingtest.RequestEncodingTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.wicket.markup.html.link.AutolinkTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec
+Running org.apache.wicket.model.ModelDetachTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.wicket.request.mapper.BasicResourceReferenceMapperTest
+Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec
+Running org.apache.wicket.markup.WicketNamespaceTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec
+Running org.apache.wicket.ajax.markup.html.form.AjaxButtonTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.wicket.util.string.interpolator.PropertyVariableInterpolatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.wicket.ComponentTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec
+Running org.apache.wicket.markup.html.navigation.paging.PagingNavigationLinkTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.wicket.markup.html.form.FormWithMultipleButtonsTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec
+Running org.apache.wicket.request.mapper.info.ComponentInfoTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running org.apache.wicket.markup.html.form.FormComponentPanelProcessingTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec
+Running org.apache.wicket.util.lang.PropertyResolverTest
+Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec
+Running org.apache.wicket.page.persistent.disk.DiskDataStoreTest
+Starting...
+Took: 7201 ms
+Save: 1000 files, 256177362 bytes
+Read: 20 files, 5021180 bytes
+Average save time (ns): 1093.636
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.255 sec
+Running org.apache.wicket.pageStore.memory.MemorySizeEvictionStrategyTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec
+Running org.apache.wicket.pageStore.PageAccessSynchronizerTest
