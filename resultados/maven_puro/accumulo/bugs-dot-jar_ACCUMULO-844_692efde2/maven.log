@@ -1,0 +1,354 @@
+[INFO] Scanning for projects...
+[WARNING] The project org.apache.accumulo:accumulo:pom:1.5.0-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] accumulo                                                           [pom]
+[INFO] cloudtrace                                                         [jar]
+[INFO] accumulo-start                                                     [jar]
+[INFO] accumulo-fate                                                      [jar]
+[INFO] accumulo-core                                                      [jar]
+[INFO] accumulo-server                                                    [jar]
+[INFO] accumulo-examples                                                  [pom]
+[INFO] examples-simple                                                    [jar]
+[INFO] accumulo-test                                                      [jar]
+[INFO] instamo                                                            [jar]
+[INFO] accumulo-assemble                                                  [pom]
+[INFO] 
+[INFO] --------------------< org.apache.accumulo:accumulo >--------------------
+[INFO] Building accumulo 1.5.0-SNAPSHOT                                  [1/11]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2
+[INFO] Storing buildNumber: null at timestamp: 1794447076818
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo ---
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo ---
+[INFO] 
+[INFO] -------------------< org.apache.accumulo:cloudtrace >-------------------
+[INFO] Building cloudtrace 1.5.0-SNAPSHOT                                [2/11]
+[INFO]   from trace\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ cloudtrace ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\trace
+[INFO] Storing buildNumber: null at timestamp: 1794447080457
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\trace
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ cloudtrace ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ cloudtrace ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ cloudtrace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\trace\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ cloudtrace ---
+[INFO] Copying log4j-1.2.16.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\lib\log4j-1.2.16.jar
+[INFO] Copying libthrift-0.9.0.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\lib\libthrift-0.9.0.jar
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ cloudtrace ---
+[INFO] Compiling 22 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\trace\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ cloudtrace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\trace\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ cloudtrace ---
+[INFO] Compiling 3 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\trace\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ cloudtrace ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\trace\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.cloudtrace.instrument.CountSamplerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.122 sec
+Running org.apache.accumulo.cloudtrace.instrument.PerformanceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.cloudtrace.instrument.TracerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.324 sec
+
+Results :
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-start >-----------------
+[INFO] Building accumulo-start 1.5.0-SNAPSHOT                            [3/11]
+[INFO]   from start\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-start ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\start
+[INFO] Storing buildNumber: null at timestamp: 1794447093131
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\start
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-start ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-start ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\start\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-start ---
+[INFO] Copying commons-io-1.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\lib\commons-io-1.4.jar
+[INFO] Copying commons-vfs2-2.0.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\lib\commons-vfs2-2.0.jar
+[INFO] Copying commons-jci-fam-1.0.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\lib\commons-jci-fam-1.0.jar
+[INFO] Copying commons-logging-1.0.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\lib\commons-logging-1.0.4.jar
+[INFO] log4j-1.2.16.jar already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-start ---
+[INFO] Compiling 14 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\start\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 7 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-start ---
+[INFO] Compiling 8 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\start\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-start ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\start\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoaderTest
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.54 sec <<< FAILURE!
+Running org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoaderTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 1.292 sec <<< FAILURE!
+Running org.apache.accumulo.start.classloader.vfs.ContextManagerTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.422 sec <<< FAILURE!
+Running org.apache.accumulo.start.Test
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 16.108 sec <<< FAILURE!
+Running org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+Tests run: 15, Failures: 0, Errors: 15, Skipped: 0, Time elapsed: 0.362 sec <<< FAILURE!
+Running org.apache.commons.vfs2.provider.VfsClassLoaderTest
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.368 sec <<< FAILURE!
+
+Results :
+
+Failed tests:   testReloadingClassLoader(org.apache.accumulo.start.Test)
+  testChangingDirectory(org.apache.accumulo.start.Test)
+
+Tests in error: 
+  testReloading(org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoaderTest)
+  testConstructor(org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoaderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoaderTest
+  initializationError(org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoaderTest): Failed to transform class with name org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader. Reason: java.io.IOException: invalid constant type: 18 at 1
+  differentContexts(org.apache.accumulo.start.classloader.vfs.ContextManagerTest)
+  testCanRenameTo(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest)
+  testInit(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testRandomAccessContent(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testDoListChildren(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testIsHidden(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testIsWritable(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testRandomAccessContent2(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testEquals(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testLastModificationTime(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testExistsFails(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testIsReadable(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testGetAttributes(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testGetContentSize(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testGetInputStream(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testExistsSucceeds(org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.commons.vfs2.provider.ReadOnlyHdfsFileProviderTest
+  testFileMonitor(org.apache.commons.vfs2.provider.VfsClassLoaderTest)
+  testGetClass(org.apache.commons.vfs2.provider.VfsClassLoaderTest): Could not initialize class org.apache.commons.vfs2.provider.VfsClassLoaderTest
+
+Tests run: 23, Failures: 2, Errors: 21, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\start\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-fate >------------------
+[INFO] Building accumulo-fate 1.5.0-SNAPSHOT                             [4/11]
+[INFO]   from fate\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-fate ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\fate
+[INFO] Storing buildNumber: null at timestamp: 1794447122815
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\fate
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-fate ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-fate ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-fate ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\fate\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-fate ---
+[INFO] Copying commons-lang-2.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\lib\commons-lang-2.4.jar
+[INFO] log4j-1.2.16.jar already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-fate ---
+[INFO] Compiling 21 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\fate\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-fate ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\fate\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-fate ---
+[INFO] Compiling 2 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\fate\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-fate ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\fate\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.fate.zookeeper.DistributedReadWriteLockTest
+log4j:WARN No appenders could be found for logger (org.apache.accumulo.fate.zookeeper.DistributedReadWriteLock).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.242 sec
+Running org.apache.accumulo.fate.zookeeper.TransactionWatcherTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec
+
+Results :
+
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-core >------------------
+[INFO] Building accumulo-core 1.5.0-SNAPSHOT                             [5/11]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-core ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\core
+[INFO] Storing buildNumber: null at timestamp: 1794447126643
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\core
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-core ---
+[INFO] 
+[INFO] --- exec:1.2.1:exec (generate-core-thrift) @ accumulo-core ---
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-server
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ---------------< org.apache.accumulo:accumulo-examples >----------------
+[INFO] Building accumulo-examples 1.5.0-SNAPSHOT                         [6/11]
+[INFO]   from examples\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-examples ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\examples
+[INFO] Storing buildNumber: null at timestamp: 1794447126979
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\examples
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-examples ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-examples ---
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-examples ---
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping examples-simple
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-test
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping instamo
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-assemble
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for accumulo 1.5.0-SNAPSHOT:
+[INFO] 
+[INFO] accumulo ........................................... SUCCESS [  4.638 s]
+[INFO] cloudtrace ......................................... SUCCESS [ 11.015 s]
+[INFO] accumulo-start ..................................... SUCCESS [ 31.602 s]
+[INFO] accumulo-fate ...................................... SUCCESS [  3.672 s]
+[INFO] accumulo-core ...................................... FAILURE [  0.513 s]
+[INFO] accumulo-server .................................... SKIPPED
+[INFO] accumulo-examples .................................. SUCCESS [  0.233 s]
+[INFO] examples-simple .................................... SKIPPED
+[INFO] accumulo-test ...................................... SKIPPED
+[INFO] instamo ............................................ SKIPPED
+[INFO] accumulo-assemble .................................. SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  52.500 s
+[INFO] Finished at: 2026-11-11T22:32:07-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.codehaus.mojo:exec-maven-plugin:1.2.1:exec (generate-core-thrift) on project accumulo-core: Command execution failed. Cannot run program "E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\core\src\main\thrift\thrift.sh" (in directory "E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-844_692efde2\core"): CreateProcess error=193, %1 não é um aplicativo Win32 válido -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :accumulo-core

@@ -1,0 +1,733 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.apache.accumulo:accumulo:pom:1.4.0-incubating-SNAPSHOT
+[WARNING] The expression ${artifactId} is deprecated. Please use ${project.artifactId} instead.
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] accumulo                                                           [pom]
+[INFO] cloudtrace                                                         [jar]
+[INFO] accumulo-start                                                     [jar]
+[INFO] accumulo-core                                                      [jar]
+[INFO] accumulo-server                                                    [jar]
+[INFO] accumulo-examples                                                  [pom]
+[INFO] examples-simple                                                    [jar]
+[INFO] accumulo-wikisearch                                                [pom]
+[INFO] wikisearch-ingest                                                  [jar]
+[INFO] wikisearch-query                                                   [ejb]
+[INFO] wikisearch-query-war                                               [war]
+[INFO] 
+[INFO] --------------------< org.apache.accumulo:accumulo >--------------------
+[INFO] Building accumulo 1.4.0-incubating-SNAPSHOT                       [1/11]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo ---
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ accumulo ---
+[INFO] 
+[INFO] -------------------< org.apache.accumulo:cloudtrace >-------------------
+[INFO] Building cloudtrace 1.4.0-incubating-SNAPSHOT                     [2/11]
+[INFO]   from src\trace\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ cloudtrace ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ cloudtrace ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ cloudtrace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\trace\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ cloudtrace ---
+[INFO] Copying artifact 'log4j:log4j:jar:1.2.16:compile' (C:\Users\lex\.m2\repository\log4j\log4j\1.2.16\log4j-1.2.16.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\log4j-1.2.16.jar
+[INFO] Copying artifact 'org.apache.thrift:libthrift:jar:0.6.1:compile' (C:\Users\lex\.m2\repository\org\apache\thrift\libthrift\0.6.1\libthrift-0.6.1.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\libthrift-0.6.1.jar
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ cloudtrace ---
+[INFO] Compiling 22 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\trace\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ cloudtrace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\trace\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ cloudtrace ---
+[INFO] Compiling 3 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\trace\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ cloudtrace ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\trace\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running cloudtrace.instrument.CountSamplerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.098 sec
+Running cloudtrace.instrument.PerformanceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running cloudtrace.instrument.TracerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.177 sec
+
+Results :
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-start >-----------------
+[INFO] Building accumulo-start 1.4.0-incubating-SNAPSHOT                 [3/11]
+[INFO]   from src\start\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-start ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-start ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\start\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ accumulo-start ---
+[INFO] Copying artifact 'commons-io:commons-io:jar:1.4:compile' (C:\Users\lex\.m2\repository\commons-io\commons-io\1.4\commons-io-1.4.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\commons-io-1.4.jar
+[INFO] Copying artifact 'org.apache.commons:commons-jci-core:jar:1.0:compile' (C:\Users\lex\.m2\repository\org\apache\commons\commons-jci-core\1.0\commons-jci-core-1.0.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\commons-jci-core-1.0.jar
+[INFO] Copying artifact 'org.apache.commons:commons-jci-fam:jar:1.0:compile' (C:\Users\lex\.m2\repository\org\apache\commons\commons-jci-fam\1.0\commons-jci-fam-1.0.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\commons-jci-fam-1.0.jar
+[INFO] Copying artifact 'commons-logging:commons-logging:jar:1.0.4:compile' (C:\Users\lex\.m2\repository\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\commons-logging-1.0.4.jar
+[INFO] Copying artifact 'commons-logging:commons-logging-api:jar:1.0.4:compile' (C:\Users\lex\.m2\repository\commons-logging\commons-logging-api\1.0.4\commons-logging-api-1.0.4.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\commons-logging-api-1.0.4.jar
+[INFO] log4j:log4j:jar:1.2.16 already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-start ---
+[INFO] Compiling 5 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\start\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-start ---
+[INFO] Compiling 2 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\start\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ accumulo-start ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\start\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.start.Test
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 16.276 sec <<< FAILURE!
+
+Results :
+
+Failed tests:   testReloadingClassLoader(org.apache.accumulo.start.Test)
+  testChangingDirectory(org.apache.accumulo.start.Test)
+
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\start\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-core >------------------
+[INFO] Building accumulo-core 1.4.0-incubating-SNAPSHOT                  [4/11]
+[INFO]   from src\core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-core ---
+[INFO] 
+[INFO] --- exec:1.1.1:exec (generate-core-thrift) @ accumulo-core ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-core ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\core\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ accumulo-core ---
+[INFO] Copying artifact 'commons-collections:commons-collections:jar:3.2:compile' (C:\Users\lex\.m2\repository\commons-collections\commons-collections\3.2\commons-collections-3.2.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\commons-collections-3.2.jar
+[INFO] Copying artifact 'commons-lang:commons-lang:jar:2.4:compile' (C:\Users\lex\.m2\repository\commons-lang\commons-lang\2.4\commons-lang-2.4.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\commons-lang-2.4.jar
+[INFO] Copying artifact 'jline:jline:jar:0.9.94:compile' (C:\Users\lex\.m2\repository\jline\jline\0.9.94\jline-0.9.94.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\jline-0.9.94.jar
+[INFO] log4j:log4j:jar:1.2.16 already exists in destination.
+[INFO] org.apache.thrift:libthrift:jar:0.6.1 already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-core ---
+[INFO] Compiling 435 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\core\target\classes
+[INFO] 
+[INFO] --- exec:1.1.1:exec (generate-documentation) @ accumulo-core ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-core ---
+[INFO] Compiling 61 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\core\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ accumulo-core ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\core\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.core.client.admin.FindMaxTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.823 sec
+Running org.apache.accumulo.core.client.admin.TableOperationsHelperTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.client.ClientSideIteratorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.client.impl.ScannerOptionsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.client.impl.TabletLocatorImplTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest
+26/11/11 22:30:15 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/11 22:30:15 INFO compress.CodecPool: Got brand-new compressor
+file:/E:/bugsjar-maven-puro/_wt/accumulo/bugs-dot-jar_ACCUMULO-414_ebf22df0/target/_temporary/_attempt__0000_r_000000_0/part-r-00000.rf
+file:/E:/bugsjar-maven-puro/_wt/accumulo/bugs-dot-jar_ACCUMULO-414_ebf22df0/target/_temporary/_attempt__0000_r_000000_0/part-r-00000.rf
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.206 sec
+Running org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest
+26/11/11 22:30:15 INFO jvm.JvmMetrics: Initializing JVM Metrics with processName=JobTracker, sessionId=
+26/11/11 22:30:15 INFO jvm.JvmMetrics: Cannot initialize JVM Metrics with processName=JobTracker, sessionId= - already initialized
+Tests run: 12, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.158 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mapreduce.AccumuloOutputFormatTest
+26/11/11 22:30:15 INFO jvm.JvmMetrics: Cannot initialize JVM Metrics with processName=JobTracker, sessionId= - already initialized
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.accumulo.core.client.mapreduce.AccumuloRowInputFormatTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.accumulo.core.client.mapreduce.lib.partition.RangePartitionerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.61 sec
+Running org.apache.accumulo.core.client.mock.MockConnectorTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.client.mock.MockTableOperationsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.client.RowIteratorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.conf.PropertyTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.data.ColumnTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.data.KeyExtentTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.data.KeyTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.data.MapFileTest
+26/11/11 22:30:17 INFO compress.CodecPool: Got brand-new compressor
+26/11/11 22:30:17 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:17 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:17 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:17 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:17 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:17 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:17 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:17 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:18 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:18 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:18 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:18 INFO compress.CodecPool: Got brand-new decompressor
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.949 sec
+Running org.apache.accumulo.core.data.MutationTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 sec
+Running org.apache.accumulo.core.data.RangeTest
+Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec
+Running org.apache.accumulo.core.file.blockfile.cache.TestCachedBlockQueue
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.164 sec
+Running org.apache.accumulo.core.file.blockfile.cache.TestLruBlockCache
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.913 sec
+Running org.apache.accumulo.core.file.rfile.MultiLevelIndexTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.721 sec
+Running org.apache.accumulo.core.file.rfile.RFileTest
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.637 sec
+Running org.apache.accumulo.core.iterators.AggregatingIteratorTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+Running org.apache.accumulo.core.iterators.aggregation.conf.AggregatorConfigurationTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.core.iterators.aggregation.NumSummationTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.core.iterators.filter.ColumnFilterTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.core.iterators.FilteringIteratorTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 sec
+Running org.apache.accumulo.core.iterators.IterUtilTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec
+Running org.apache.accumulo.core.iterators.RegExIteratorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 sec
+Running org.apache.accumulo.core.iterators.system.ColumnFamilySkippingIteratorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.iterators.system.ColumnFilterTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.iterators.system.DeletingIteratorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.core.iterators.system.MultiIteratorTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.iterators.system.SourceSwitchingIteratorTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.iterators.system.TimeSettingIteratorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.iterators.user.CombinerTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.core.iterators.user.FilterTest
+Tests run: 11, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec <<< FAILURE!
+Running org.apache.accumulo.core.iterators.user.GrepIteratorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.iterators.user.IndexedDocIteratorTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.305 sec
+Running org.apache.accumulo.core.iterators.user.IntersectingIteratorTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.368 sec
+Running org.apache.accumulo.core.iterators.user.LargeRowFilterTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 sec
+Running org.apache.accumulo.core.iterators.user.RegExFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.core.iterators.user.RowDeletingIteratorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.iterators.user.RowFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.accumulo.core.iterators.user.VersioningIteratorTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.iterators.user.WholeRowIteratorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.accumulo.core.security.AuthorizationsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.accumulo.core.security.ColumnVisibilityTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.accumulo.core.security.VisibilityEvaluatorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.util.AddressUtilTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.accumulo.core.util.EscapeTokenizerTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.accumulo.core.util.LocalityGroupUtilTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.accumulo.core.util.MergeTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.accumulo.core.util.MetadataTableTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.util.TestStringUtil
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.util.TestVersion
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.util.TextUtilTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+
+Results :
+
+Failed tests:   testAddIterator(org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest): expected:<[v1]> but was:<[junk]>
+  testDeletes(org.apache.accumulo.core.iterators.user.FilterTest): size = 2
+
+Tests run: 291, Failures: 2, Errors: 0, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\core\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ----------------< org.apache.accumulo:accumulo-server >-----------------
+[INFO] Building accumulo-server 1.4.0-incubating-SNAPSHOT                [5/11]
+[INFO]   from src\server\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-server ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-server ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-server ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 38 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ accumulo-server ---
+[INFO] Copying artifact 'commons-configuration:commons-configuration:jar:1.5:compile' (C:\Users\lex\.m2\repository\commons-configuration\commons-configuration\1.5\commons-configuration-1.5.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\lib\commons-configuration-1.5.jar
+[INFO] commons-io:commons-io:jar:1.4 already exists in destination.
+[INFO] commons-lang:commons-lang:jar:2.4 already exists in destination.
+[INFO] jline:jline:jar:0.9.94 already exists in destination.
+[INFO] log4j:log4j:jar:1.2.16 already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-server ---
+[INFO] Compiling 409 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\server\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-server ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\server\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-server ---
+[INFO] Compiling 25 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\server\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ accumulo-server ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\server\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.server.client.BulkImporterTest
+26/11/11 22:30:41 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/11 22:30:41 INFO compress.CodecPool: Got brand-new compressor
+26/11/11 22:30:41 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:41 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:42 INFO compress.CodecPool: Got brand-new decompressor
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.047 sec
+Running org.apache.accumulo.server.constraints.MetadataConstraintsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.server.gc.TestConfirmDeletes
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: offline: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: offline: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: offline: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: offline: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: offline: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: offline: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: offline: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/11 22:30:42 INFO gc.SimpleGarbageCollector: delete threads: 16
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.server.logger.LogFileTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.server.logger.TestLogWriter
+26/11/11 22:30:42 WARN metrics.MetricsConfiguration: Unable to find metrics file: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\server\..\..\conf\accumulo-metrics.xml
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.176 sec
+Running org.apache.accumulo.server.master.balancer.DefaultLoadBalancerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.061 sec
+Running org.apache.accumulo.server.master.balancer.SimpleLoggerBalancerTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec
+Running org.apache.accumulo.server.master.balancer.TableLoadBalancerTest
+26/11/11 22:30:43 INFO balancer.TableLoadBalancer: Loaded class : org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+26/11/11 22:30:43 INFO balancer.TableLoadBalancer: Loaded class : org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+26/11/11 22:30:43 INFO balancer.TableLoadBalancer: Loaded class : org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+26/11/11 22:30:43 INFO balancer.TableLoadBalancer: Loaded class : org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+26/11/11 22:30:43 INFO balancer.TableLoadBalancer: Loaded class : org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+26/11/11 22:30:43 INFO balancer.TableLoadBalancer: Loaded class : org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+26/11/11 22:30:43 INFO balancer.TableLoadBalancer: Loaded class : org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+26/11/11 22:30:43 INFO balancer.TableLoadBalancer: Loaded class : org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec
+Running org.apache.accumulo.server.master.DefaultMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.server.master.state.MergeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.accumulo.server.master.state.RootTabletStateStoreTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.server.master.TestMergeState
+26/11/11 22:30:43 INFO state.MergeStats: Lower split found
+26/11/11 22:30:43 INFO state.MergeStats: Upper split found
+26/11/11 22:30:43 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE
+26/11/11 22:30:43 INFO state.MergeStats: 2 tablets are chopped, 0 are offline
+26/11/11 22:30:43 INFO state.MergeStats: Waiting for 0 unassigned tablets to be 2
+26/11/11 22:30:43 INFO state.MergeStats: Lower split found
+26/11/11 22:30:43 INFO state.MergeStats: Upper split found
+26/11/11 22:30:43 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE
+26/11/11 22:30:43 INFO state.MergeStats: 2 tablets are chopped, 2 are offline
+26/11/11 22:30:43 INFO state.MergeStats: 2 tablets are unassigned
+26/11/11 22:30:43 INFO state.MergeStats: Lower split found
+26/11/11 22:30:43 INFO state.MergeStats: Upper split found
+26/11/11 22:30:43 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE
+26/11/11 22:30:43 WARN state.MergeStats: Unexpected state: chopped tablets should be 3 was 2 merge t;p;e
+26/11/11 22:30:43 INFO state.MergeStats: Lower split found
+26/11/11 22:30:43 INFO state.MergeStats: Upper split found
+26/11/11 22:30:43 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE
+26/11/11 22:30:43 INFO state.MergeStats: 3 tablets are chopped, 2 are offline
+26/11/11 22:30:43 INFO state.MergeStats: Waiting for 2 unassigned tablets to be 3
+26/11/11 22:30:43 INFO state.MergeStats: Lower split found
+26/11/11 22:30:43 INFO state.MergeStats: Upper split found
+26/11/11 22:30:43 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE
+26/11/11 22:30:43 INFO state.MergeStats: 3 tablets are chopped, 3 are offline
+26/11/11 22:30:43 INFO state.MergeStats: 3 tablets are unassigned
+26/11/11 22:30:43 INFO state.MergeStats: Upper split found
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 sec
+Running org.apache.accumulo.server.master.TestTabletServerLoggers
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec <<< FAILURE!
+Running org.apache.accumulo.server.security.ZKAuthenticatorTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec
+Running org.apache.accumulo.server.tabletserver.InMemoryMapTest
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new compressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+26/11/11 22:30:44 INFO compress.CodecPool: Got brand-new decompressor
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.96 sec
+Running org.apache.accumulo.server.tabletserver.log.MultiReaderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.243 sec
+Running org.apache.accumulo.server.tabletserver.log.SortedLogRecoveryTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.14 sec
+Running org.apache.accumulo.server.test.iterator.RegExTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.713 sec
+Running org.apache.accumulo.server.test.randomwalk.FrameworkTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.117 sec
+Running org.apache.accumulo.server.util.CloneTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec
+Running org.apache.accumulo.server.util.DefaultMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.server.util.TabletIteratorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.server.util.time.BaseRelativeTimeTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.server.zookeeper.DistributedReadWriteLockTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 sec
+Running org.apache.accumulo.server.zookeeper.TransactionWatcherTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+
+Results :
+
+Failed tests:   testScanZooKeeperForUpdates(org.apache.accumulo.server.master.TestTabletServerLoggers): expected:<[1.1.1.2:1234, 1.1.1.3:1234]> but was:<[1.1.1.3:1234, 1.1.1.2:1234]>
+
+Tests run: 79, Failures: 1, Errors: 0, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\server\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ---------------< org.apache.accumulo:accumulo-examples >----------------
+[INFO] Building accumulo-examples 1.4.0-incubating-SNAPSHOT              [6/11]
+[INFO]   from src\examples\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-examples ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-examples ---
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ accumulo-examples ---
+[INFO] 
+[INFO] ----------------< org.apache.accumulo:examples-simple >-----------------
+[INFO] Building examples-simple 1.4.0-incubating-SNAPSHOT                [7/11]
+[INFO]   from src\examples\simple\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Downloading from java.net: https://maven.java.net/content/groups/public/org/mortbay/jetty/jetty/maven-metadata.xml
+[WARNING] Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to java.net (https://maven.java.net/content/groups/public): PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ examples-simple ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ examples-simple ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ examples-simple ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\simple\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ examples-simple ---
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ examples-simple ---
+[INFO] Compiling 39 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\simple\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ examples-simple ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\simple\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ examples-simple ---
+[INFO] Compiling 5 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\simple\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ examples-simple ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\simple\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.examples.simple.dirlist.CountTest
+Max depth              : 3
+Time to find max depth : 2 ms
+Time to compute counts : 4 ms
+Entries scanned        : 30 
+Counts inserted        : 4 
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.41 sec
+Running org.apache.accumulo.examples.simple.filedata.ChunkCombinerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.accumulo.examples.simple.filedata.ChunkInputFormatTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.12 sec
+Running org.apache.accumulo.examples.simple.filedata.ChunkInputStreamTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.03 sec
+Running org.apache.accumulo.examples.simple.filedata.KeyUtilTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+
+Results :
+
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --------------< org.apache.accumulo:accumulo-wikisearch >---------------
+[INFO] Building accumulo-wikisearch 1.4.0-incubating-SNAPSHOT            [8/11]
+[INFO]   from src\examples\wikisearch\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-wikisearch ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-wikisearch ---
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ accumulo-wikisearch ---
+[INFO] 
+[INFO] ---------------< org.apache.accumulo:wikisearch-ingest >----------------
+[INFO] Building wikisearch-ingest 1.4.0-incubating-SNAPSHOT              [9/11]
+[INFO]   from src\examples\wikisearch\ingest\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from https://maven.java.net/content/groups/public during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of java.net has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to java.net (https://maven.java.net/content/groups/public): PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ wikisearch-ingest ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ wikisearch-ingest ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ wikisearch-ingest ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\ingest\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:3.7.0:copy-dependencies (copy-dependencies) @ wikisearch-ingest ---
+[INFO] Copying artifact 'commons-lang:commons-lang:jar:2.4:compile' (C:\Users\lex\.m2\repository\commons-lang\commons-lang\2.4\commons-lang-2.4.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\ingest\lib\commons-lang-2.4.jar
+[INFO] Copying artifact 'com.google.collections:google-collections:jar:1.0:compile' (C:\Users\lex\.m2\repository\com\google\collections\google-collections\1.0\google-collections-1.0.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\ingest\lib\google-collections-1.0.jar
+[INFO] Copying artifact 'org.apache.lucene:lucene-core:jar:3.0.2:compile' (C:\Users\lex\.m2\repository\org\apache\lucene\lucene-core\3.0.2\lucene-core-3.0.2.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\ingest\lib\lucene-core-3.0.2.jar
+[INFO] Copying artifact 'org.apache.lucene:lucene-analyzers:jar:3.0.2:compile' (C:\Users\lex\.m2\repository\org\apache\lucene\lucene-analyzers\3.0.2\lucene-analyzers-3.0.2.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\ingest\lib\lucene-analyzers-3.0.2.jar
+[INFO] Copying artifact 'org.apache.lucene:lucene-wikipedia:jar:3.0.2:compile' (C:\Users\lex\.m2\repository\org\apache\lucene\lucene-wikipedia\3.0.2\lucene-wikipedia-3.0.2.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\ingest\lib\lucene-wikipedia-3.0.2.jar
+[INFO] Copying artifact 'com.google.protobuf:protobuf-java:jar:2.3.0:compile' (C:\Users\lex\.m2\repository\com\google\protobuf\protobuf-java\2.3.0\protobuf-java-2.3.0.jar) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\ingest\lib\protobuf-java-2.3.0.jar
+[INFO] Copying artifact 'org.apache.accumulo:accumulo-core:jar:1.4.0-incubating-SNAPSHOT:compile' (E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\core\target\classes) to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\ingest\lib\accumulo-core-1.4.0-incubating-SNAPSHOT.jar
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping wikisearch-query
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --------------< org.apache.accumulo:wikisearch-query-war >--------------
+[INFO] Building wikisearch-query-war 1.4.0-incubating-SNAPSHOT          [10/11]
+[INFO]   from src\examples\wikisearch\query-war\pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ wikisearch-query-war ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ wikisearch-query-war ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ wikisearch-query-war ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\query-war\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ wikisearch-query-war ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ wikisearch-query-war ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ wikisearch-query-war ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ wikisearch-query-war ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-414_ebf22df0\src\examples\wikisearch\query-war\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+Results :
+
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for accumulo 1.4.0-incubating-SNAPSHOT:
+[INFO] 
+[INFO] accumulo ........................................... SUCCESS [  6.078 s]
+[INFO] cloudtrace ......................................... SUCCESS [  7.227 s]
+[INFO] accumulo-start ..................................... SUCCESS [ 19.235 s]
+[INFO] accumulo-core ...................................... SUCCESS [ 53.018 s]
+[INFO] accumulo-server .................................... SUCCESS [ 19.931 s]
+[INFO] accumulo-examples .................................. SUCCESS [  0.028 s]
+[INFO] examples-simple .................................... SUCCESS [  6.315 s]
+[INFO] accumulo-wikisearch ................................ SUCCESS [  0.019 s]
+[INFO] wikisearch-ingest .................................. FAILURE [  0.938 s]
+[INFO] wikisearch-query ................................... SKIPPED
+[INFO] wikisearch-query-war ............................... SUCCESS [  0.410 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:54 min
+[INFO] Finished at: 2026-11-11T22:30:55-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-dependency-plugin:3.7.0:copy-dependencies (copy-dependencies) on project wikisearch-ingest: Artifact 'org.apache.accumulo:accumulo-core:jar:1.4.0-incubating-SNAPSHOT:compile' has not been packaged yet (is a directory). When used on reactor artifact, copy should be executed after packaging: see MDEP-187. -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :wikisearch-ingest

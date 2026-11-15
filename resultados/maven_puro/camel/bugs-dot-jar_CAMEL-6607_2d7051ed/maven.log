@@ -1,0 +1,711 @@
+[INFO] Scanning for projects...
+[WARNING] The project org.apache.camel:camel:pom:2.12-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Camel                                                              [pom]
+[INFO] Camel :: Parent                                                    [pom]
+[INFO] Apache :: Camel Buildtools                                         [jar]
+[INFO] Camel :: Tooling                                                   [pom]
+[INFO] Camel :: SPI Annotations                                           [jar]
+[INFO] Camel :: Annotation Processor                                      [jar]
+[INFO] Camel :: Maven Plugins                                             [pom]
+[INFO] Camel :: Maven Plugins :: Camel Package                   [maven-plugin]
+[INFO] Camel :: Core                                                   [bundle]
+[INFO] Camel :: Components                                                [pom]
+[INFO] Camel :: Test                                                   [bundle]
+[INFO] Camel :: Core XML                                                  [jar]
+[INFO] Camel :: Core OSGi                                              [bundle]
+[INFO] Camel :: Spring                                                 [bundle]
+[INFO] Camel :: Test :: Spring                                         [bundle]
+[INFO] Camel :: TestNG                                                 [bundle]
+[INFO] Camel :: Blueprint                                              [bundle]
+[INFO] Camel :: Test Blueprint                                         [bundle]
+[INFO] Camel :: JUEL                                                   [bundle]
+[INFO] Camel :: BAM                                                    [bundle]
+[INFO] Camel :: Groovy                                                 [bundle]
+[INFO] Camel :: JXPath                                                 [bundle]
+[INFO] Camel :: Velocity                                               [bundle]
+[INFO] Camel :: Scala                                                  [bundle]
+[INFO] Camel :: HTTP                                                   [bundle]
+[INFO] Camel :: HTTP4 (HttpClient 4.x)                                 [bundle]
+[INFO] Camel :: Jetty                                                  [bundle]
+[INFO] Camel :: CXF :: Transport                                       [bundle]
+[INFO] Camel :: Spring JavaConfig                                      [bundle]
+[INFO] Camel :: JAXB                                                   [bundle]
+[INFO] Camel :: CXF                                                    [bundle]
+[INFO] Camel :: Web                                                       [war]
+[INFO] Camel :: Web :: Standalone                                         [jar]
+[INFO] Camel :: JMS                                                    [bundle]
+[INFO] Camel :: AHC                                                    [bundle]
+[INFO] Camel :: AMQP                                                   [bundle]
+[INFO] Camel :: APNS                                                   [bundle]
+[INFO] Camel :: Atom                                                   [bundle]
+[INFO] Camel :: Avro                                                   [bundle]
+[INFO] Camel :: AWS                                                    [bundle]
+[INFO] Camel :: Base64                                                 [bundle]
+[INFO] Camel :: BeanIO                                                 [bundle]
+[INFO] Camel :: Bean validator                                         [bundle]
+[INFO] Camel :: Bindy                                                  [bundle]
+[INFO] Camel :: Cache                                                  [bundle]
+[INFO] Camel :: Castor                                                 [bundle]
+[INFO] Camel :: CDI                                                    [bundle]
+[INFO] Camel :: CMIS                                                   [bundle]
+[INFO] Camel :: Stream                                                 [bundle]
+[INFO] Camel :: Cometd                                                 [bundle]
+[INFO] Camel :: Context                                                [bundle]
+[INFO] Camel :: CouchDB                                                [bundle]
+[INFO] Camel :: Crypto                                                 [bundle]
+[INFO] Camel :: CSV                                                    [bundle]
+[INFO] Camel :: Disruptor                                              [bundle]
+[INFO] Camel :: DNS                                                    [bundle]
+[INFO] Camel :: Dozer                                                  [bundle]
+[INFO] Camel :: Eclipse                                                [bundle]
+[INFO] Camel :: EJB                                                    [bundle]
+[INFO] Camel :: ElasticSearch                                          [bundle]
+[INFO] Camel :: Event Admin                                            [bundle]
+[INFO] Camel :: Exec                                                   [bundle]
+[INFO] Camel :: FlatPack                                               [bundle]
+[INFO] Camel :: FOP                                                    [bundle]
+[INFO] Camel :: Freemarker                                             [bundle]
+[INFO] Camel :: FTP                                                    [bundle]
+[INFO] Camel :: Servlet                                                [bundle]
+[INFO] Camel :: GAE                                                    [bundle]
+[INFO] Camel :: Geocoder                                               [bundle]
+[INFO] Camel :: Gson                                                   [bundle]
+[INFO] Camel :: Guava-EventBus                                         [bundle]
+[INFO] Camel :: Guice                                                  [bundle]
+[INFO] Camel :: HawtDB                                                 [bundle]
+[INFO] Camel :: HazelCast                                              [bundle]
+[INFO] Camel :: Hbase                                                  [bundle]
+[INFO] Camel :: HDFS                                                   [bundle]
+[INFO] Camel :: MINA-2                                                 [bundle]
+[INFO] Camel :: HL7                                                    [bundle]
+[INFO] Camel :: iBatis                                                 [bundle]
+[INFO] Camel :: iCal                                                   [bundle]
+[INFO] Camel :: IRC                                                    [bundle]
+[INFO] Camel :: Jackson                                                [bundle]
+[INFO] Camel :: Javaspace                                              [bundle]
+[INFO] Camel :: Jasypt                                                    [jar]
+[INFO] Camel :: JClouds                                                [bundle]
+[INFO] Camel :: JCR                                                    [bundle]
+[INFO] Camel :: JDBC                                                   [bundle]
+[INFO] Camel :: Jibx                                                   [bundle]
+[INFO] Camel :: Jing                                                   [bundle]
+[INFO] Camel :: JMX                                                    [bundle]
+[INFO] Camel :: JoSQL                                                  [bundle]
+[INFO] Camel :: JPA                                                    [bundle]
+[INFO] Camel :: Jsch                                                   [bundle]
+[INFO] Camel :: Java Toolbox for AS/400                                [bundle]
+[INFO] Camel :: Kestrel                                                [bundle]
+[INFO] Camel :: Krati                                                  [bundle]
+[INFO] Camel :: LDAP                                                   [bundle]
+[INFO] Camel :: LevelDB                                                [bundle]
+[INFO] Camel :: Lucene                                                 [bundle]
+[INFO] Camel :: Mail                                                   [bundle]
+[INFO] Camel :: MINA                                                   [bundle]
+[INFO] Camel :: MongoDB                                                [bundle]
+[INFO] Camel :: MQTT                                                   [bundle]
+[INFO] Camel :: MSV                                                    [bundle]
+[INFO] Camel :: Mustache                                               [bundle]
+[INFO] Camel :: MVEL                                                   [bundle]
+[INFO] Camel :: MyBatis                                                [bundle]
+[INFO] Camel :: Nagios                                                 [bundle]
+[INFO] Camel :: Netty                                                  [bundle]
+[INFO] Camel :: Netty HTTP                                             [bundle]
+[INFO] Camel :: OGNL                                                   [bundle]
+[INFO] Camel :: Pax Logging                                            [bundle]
+[INFO] Camel :: Printer                                                [bundle]
+[INFO] Camel :: Protobuf                                               [bundle]
+[INFO] Camel :: Quartz                                                 [bundle]
+[INFO] Camel :: Quartz2                                                [bundle]
+[INFO] Camel :: QuickFIX/J                                             [bundle]
+[INFO] Camel :: RabbitMQ                                               [bundle]
+[INFO] Camel :: Restlet                                                [bundle]
+[INFO] Camel :: RMI                                                    [bundle]
+[INFO] Camel :: Routebox                                               [bundle]
+[INFO] Camel :: RSS                                                    [bundle]
+[INFO] Camel :: Ruby                                                   [bundle]
+[INFO] Camel :: RX                                                     [bundle]
+[INFO] Camel :: SAP NetWeaver                                          [bundle]
+[INFO] Camel :: SAXON                                                  [bundle]
+[INFO] Camel :: Salesforce :: Parent                                      [pom]
+[INFO] Camel :: Salesforce                                             [bundle]
+[INFO] Camel :: Salesforce :: Maven plugin                       [maven-plugin]
+[INFO] Camel :: Script                                                 [bundle]
+[INFO] Camel :: Servlet Listener                                       [bundle]
+[INFO] Camel :: Shiro                                                  [bundle]
+[INFO] Camel :: SIP                                                    [bundle]
+[INFO] Camel :: SMPP                                                   [bundle]
+[INFO] Camel :: SNMP                                                   [bundle]
+[INFO] Camel :: Simple JMS                                             [bundle]
+[INFO] Camel :: SOAP                                                   [bundle]
+[INFO] Camel :: Solr                                                   [bundle]
+[INFO] Camel :: Spring Batch                                           [bundle]
+[INFO] Camel :: Spring Integration                                     [bundle]
+[INFO] Camel :: Spring LDAP                                            [bundle]
+[INFO] Camel :: Redis                                                  [bundle]
+[INFO] Camel :: Spring Security                                        [bundle]
+[INFO] Camel :: Spring Web Services                                    [bundle]
+[INFO] Camel :: SQL                                                    [bundle]
+[INFO] Camel :: SSH                                                    [bundle]
+[INFO] Camel :: StAX                                                   [bundle]
+[INFO] Camel :: Stomp                                                  [bundle]
+[INFO] Camel :: StringTemplate                                         [bundle]
+[INFO] Camel :: Syslog                                                 [bundle]
+[INFO] Camel :: TagSoup                                                [bundle]
+[INFO] Camel :: Twitter                                                [bundle]
+[INFO] Camel :: URLRewrite                                             [bundle]
+[INFO] Camel :: Weather                                                [bundle]
+[INFO] Camel :: WebSocket                                              [bundle]
+[INFO] Camel :: XMLBeans                                               [bundle]
+[INFO] Camel :: XML JSON                                               [bundle]
+[INFO] Camel :: XML RPC                                                [bundle]
+[INFO] Camel :: XML Security                                           [bundle]
+[INFO] Camel :: XMPP                                                   [bundle]
+[INFO] Camel :: XStream                                                [bundle]
+[INFO] Camel :: Yammer                                                 [bundle]
+[INFO] Camel :: Zip File                                               [bundle]
+[INFO] Camel :: Zookeeper                                              [bundle]
+[INFO] Camel :: Platforms                                                 [pom]
+[INFO] Camel :: Platforms :: Apache Karaf                                 [pom]
+[INFO] Camel :: Platforms :: Apache Karaf :: Commands                  [bundle]
+[INFO] Camel :: Platforms :: Apache Karaf :: Features                     [pom]
+[INFO] Camel :: Maven Plugins :: Camel Maven Run                 [maven-plugin]
+[INFO] Camel :: Maven Plugins :: Camel Maven Guice               [maven-plugin]
+[INFO] Camel :: Archetypes                                                [pom]
+[INFO] Camel :: Archetypes :: Camel Router with ActiveMQ      [maven-archetype]
+[INFO] Camel :: Archetypes :: Blueprint (OSGi) Based Router   [maven-archetype]
+[INFO] Camel :: Archetypes :: Component                       [maven-archetype]
+[INFO] Camel :: Archetypes :: Scala Component                 [maven-archetype]
+[INFO] Camel :: Archetypes :: Data Format                     [maven-archetype]
+[INFO] Camel :: Archetypes :: Groovy Router                   [maven-archetype]
+[INFO] Camel :: Archetypes :: Java Router                     [maven-archetype]
+[INFO] Camel :: Archetypes :: Scala Router                    [maven-archetype]
+[INFO] Camel :: Archetypes :: Spring XML Based Router         [maven-archetype]
+[INFO] Camel :: Archetypes :: Spring DM (OSGi) Based Router   [maven-archetype]
+[INFO] Camel :: Archetypes :: Camel Routes WAR                [maven-archetype]
+[INFO] Camel :: Archetypes :: Camel Router with web console   [maven-archetype]
+[INFO] Camel :: Manual                                                    [jar]
+[INFO] Camel :: Integration Tests :: Test Bundles                         [pom]
+[INFO] Camel :: Integration Tests :: Test Bundles: mock-javamail-1.7   [bundle]
+[INFO] Camel :: Integration Tests                                         [pom]
+[INFO] Camel :: Integration Tests :: Standalone                           [jar]
+[INFO] Camel :: Integration Tests :: Non OSGi                             [jar]
+[INFO] Camel :: Integration Tests :: CDI                                  [jar]
+[INFO] Camel :: Integration Tests :: Spring 3.1                           [jar]
+[INFO] Camel :: Integration Tests :: Blueprint CXF Tests                  [jar]
+[INFO] Camel :: Integration Tests :: Partial Classpath                    [jar]
+[INFO] Camel :: Integration Tests :: TypeConverter Scan                   [jar]
+[INFO] Camel :: Examples                                                  [pom]
+[INFO] Camel :: Example :: ActiveMQ :: Tomcat                             [war]
+[INFO] Camel :: Example :: Aggregate                                   [bundle]
+[INFO] Camel :: Example :: BAM                                         [bundle]
+[INFO] Camel :: Example :: Cafe                                        [bundle]
+[INFO] Camel :: Example :: CDI                                            [war]
+[INFO] Camel :: Example :: CXF                                            [jar]
+[INFO] Camel :: Example :: CXF :: Blueprint                            [bundle]
+[INFO] Camel :: Example :: CXF :: OSGI                                 [bundle]
+[INFO] Camel :: Example :: CXF :: Proxy                                [bundle]
+[INFO] Camel :: Example :: CXF :: Tomcat                                  [war]
+[INFO] Camel :: Example :: Console                                        [jar]
+[INFO] Camel :: Example :: Docs                                           [jar]
+[INFO] Camel :: Example :: ETL                                         [bundle]
+[INFO] Camel :: Example :: FTP                                            [jar]
+[INFO] Camel :: Example :: GAE                                            [war]
+[INFO] Camel :: Example :: GAuth                                          [war]
+[INFO] Camel :: Example :: Guice :: JMS                                [bundle]
+[INFO] Camel :: Example :: JMX                                         [bundle]
+[INFO] Camel :: Example :: JMS-File                                       [jar]
+[INFO] Camel :: Example :: Load Balancing                                 [jar]
+[INFO] Camel :: Example :: Loan-Broker                                 [bundle]
+[INFO] Camel :: Example :: Management                                  [bundle]
+[INFO] Camel :: Example :: MyBatis                                     [bundle]
+[INFO] Camel :: Example :: Netty HTTP                                     [pom]
+[INFO] Camel :: Example :: Netty HTTP :: Shared Netty HTTP Server      [bundle]
+[INFO] Camel :: Example :: Netty HTTP :: My Application One            [bundle]
+[INFO] Camel :: Example :: Netty HTTP :: My Application Two            [bundle]
+[INFO] Camel :: Example :: OSGi                                        [bundle]
+[INFO] Camel :: Example :: OSGi RMI                                    [bundle]
+[INFO] Camel :: Example :: POJO Messaging                              [bundle]
+[INFO] Camel :: Example :: Report Incident                                [war]
+[INFO] Camel :: Example :: Report Incident :: WS-Security              [bundle]
+[INFO] Camel :: Example :: Route :: Throttling                         [bundle]
+[INFO] Camel :: Example :: Servlet Tomcat                                 [war]
+[INFO] Camel :: Example :: Servlet Tomcat without Spring                  [war]
+[INFO] Camel :: Example :: Simple Jira Bot                                [pom]
+[INFO] Camel :: Example :: Simple Jira Bot :: Java DSL                 [bundle]
+[INFO] Camel :: Example :: Simple Jira Bot :: XML Configuration           [jar]
+[INFO] Camel :: Example :: Spring                                      [bundle]
+[INFO] Camel :: Example :: Spring :: JavaConfig                        [bundle]
+[INFO] Camel :: Example :: Spring :: JMS                               [bundle]
+[INFO] Camel :: Example :: Spring :: Web Services                         [war]
+[INFO] Camel :: Example :: Spring :: XQuery                            [bundle]
+[INFO] Camel :: Example :: Spring :: Security                             [war]
+[INFO] Camel :: Example :: SSH                                         [bundle]
+[INFO] Camel :: Example :: SSH :: Security                             [bundle]
+[INFO] Camel :: Example :: SQL                                         [bundle]
+[INFO] Camel :: Example :: Tracer                                      [bundle]
+[INFO] Camel :: Example :: Twitter WebSocket                              [jar]
+[INFO] Camel :: Example :: Twitter WebSocket using OSGi Blueprint      [bundle]
+[INFO] Camel :: Assembly                                                  [pom]
+[INFO] 
+[INFO] -----------------------< org.apache.camel:camel >-----------------------
+[INFO] Building Camel 2.12-SNAPSHOT                                     [1/246]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel ---
+[INFO] 
+[INFO] -------------------< org.apache.camel:camel-parent >--------------------
+[INFO] Building Camel :: Parent 2.12-SNAPSHOT                           [2/246]
+[INFO]   from parent\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-parent ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel-parent ---
+[INFO] 
+[INFO] -----------------< org.apache.camel:camel-buildtools >------------------
+[INFO] Building Apache :: Camel Buildtools 2.12-SNAPSHOT                [3/246]
+[INFO]   from buildingtools\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel-buildtools ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ camel-buildtools ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 6 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ camel-buildtools ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ camel-buildtools ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ camel-buildtools ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ camel-buildtools ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] ----------------------< org.apache.camel:tooling >----------------------
+[INFO] Building Camel :: Tooling 2.12-SNAPSHOT                          [4/246]
+[INFO]   from tooling\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ tooling ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ tooling ---
+[INFO] 
+[INFO] ------------------< org.apache.camel:spi-annotations >------------------
+[INFO] Building Camel :: SPI Annotations 2.12-SNAPSHOT                  [5/246]
+[INFO]   from tooling\spi-annotations\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ spi-annotations ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ spi-annotations ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ spi-annotations ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\camel\bugs-dot-jar_CAMEL-6607_2d7051ed\tooling\spi-annotations\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ spi-annotations ---
+[INFO] Compiling 4 source files to E:\bugsjar-maven-puro\_wt\camel\bugs-dot-jar_CAMEL-6607_2d7051ed\tooling\spi-annotations\target\classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ spi-annotations ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\camel\bugs-dot-jar_CAMEL-6607_2d7051ed\tooling\spi-annotations\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ spi-annotations ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.15:test (default-test) @ spi-annotations ---
+[INFO] 
+[INFO] ------------------------< org.apache.camel:apt >------------------------
+[INFO] Building Camel :: Annotation Processor 2.12-SNAPSHOT             [6/246]
+[INFO]   from tooling\apt\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ apt ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ apt ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ apt ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ apt ---
+[INFO] Compiling 3 source files to E:\bugsjar-maven-puro\_wt\camel\bugs-dot-jar_CAMEL-6607_2d7051ed\tooling\apt\target\classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ apt ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\camel\bugs-dot-jar_CAMEL-6607_2d7051ed\tooling\apt\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ apt ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.15:test (default-test) @ apt ---
+[INFO] 
+[INFO] -------------------< org.apache.camel:maven-plugins >-------------------
+[INFO] Building Camel :: Maven Plugins 2.12-SNAPSHOT                    [7/246]
+[INFO]   from tooling\maven\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ maven-plugins ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ maven-plugins ---
+[INFO] 
+[INFO] ------------< org.apache.camel:camel-package-maven-plugin >-------------
+[INFO] Building Camel :: Maven Plugins :: Camel Package 2.12-SNAPSHOT   [8/246]
+[INFO]   from tooling\maven\camel-package-maven-plugin\pom.xml
+[INFO] ----------------------------[ maven-plugin ]----------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-package-maven-plugin ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel-package-maven-plugin ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ camel-package-maven-plugin ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 4 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ camel-package-maven-plugin ---
+[INFO] Compiling 2 source files to E:\bugsjar-maven-puro\_wt\camel\bugs-dot-jar_CAMEL-6607_2d7051ed\tooling\maven\camel-package-maven-plugin\target\classes
+[INFO] 
+[INFO] --- plugin:3.2:descriptor (default-descriptor) @ camel-package-maven-plugin ---
+[INFO] Using 'UTF-8' encoding to read mojo metadata.
+[INFO] Applying mojo extractor for language: java
+[INFO] Mojo extractor for language: java found 2 mojo descriptors.
+[INFO] Applying mojo extractor for language: bsh
+[INFO] Mojo extractor for language: bsh found 0 mojo descriptors.
+[INFO] Applying mojo extractor for language: java-annotations
+[INFO] Mojo extractor for language: java-annotations found 0 mojo descriptors.
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ camel-package-maven-plugin ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\camel\bugs-dot-jar_CAMEL-6607_2d7051ed\tooling\maven\camel-package-maven-plugin\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ camel-package-maven-plugin ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.15:test (default-test) @ camel-package-maven-plugin ---
+[INFO] 
+[INFO] --------------------< org.apache.camel:camel-core >---------------------
+[INFO] Building Camel :: Core 2.12-SNAPSHOT                             [9/246]
+[INFO]   from camel-core\pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/googlecode/concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.3.2/concurrentlinkedhashmap-lru-1.3.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/googlecode/concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.3.2/concurrentlinkedhashmap-lru-1.3.2.pom (13 kB at 7.7 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/googlecode/concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.3.2/concurrentlinkedhashmap-lru-1.3.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/googlecode/concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.3.2/concurrentlinkedhashmap-lru-1.3.2.jar (55 kB at 192 kB/s)
+[WARNING] Failed to delete tracking file 'C:\Users\lex\.m2\repository\com\googlecode\concurrentlinkedhashmap\concurrentlinkedhashmap-lru\1.3.2\concurrentlinkedhashmap-lru-1.3.2.jar.lastUpdated'
+java.nio.file.AccessDeniedException: C:\Users\lex\.m2\repository\com\googlecode\concurrentlinkedhashmap\concurrentlinkedhashmap-lru\1.3.2\concurrentlinkedhashmap-lru-1.3.2.jar.lastUpdated
+    at sun.nio.fs.WindowsException.translateToIOException (WindowsException.java:83)
+    at sun.nio.fs.WindowsException.rethrowAsIOException (WindowsException.java:97)
+    at sun.nio.fs.WindowsException.rethrowAsIOException (WindowsException.java:102)
+    at sun.nio.fs.WindowsFileSystemProvider.newFileChannel (WindowsFileSystemProvider.java:115)
+    at java.nio.channels.FileChannel.open (FileChannel.java:287)
+    at java.nio.channels.FileChannel.open (FileChannel.java:335)
+    at org.eclipse.aether.internal.impl.DefaultTrackingFileManager.delete (DefaultTrackingFileManager.java:128)
+    at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.touchArtifact (DefaultUpdateCheckManager.java:479)
+    at org.eclipse.aether.internal.impl.DefaultArtifactResolver.evaluateDownloads (DefaultArtifactResolver.java:649)
+    at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads (DefaultArtifactResolver.java:558)
+    at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve (DefaultArtifactResolver.java:450)
+    at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts (DefaultArtifactResolver.java:261)
+    at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveDependencies (DefaultRepositorySystem.java:353)
+    at org.apache.maven.project.DefaultProjectDependenciesResolver.resolve (DefaultProjectDependenciesResolver.java:184)
+    at org.apache.maven.lifecycle.internal.LifecycleDependencyResolver.getDependencies (LifecycleDependencyResolver.java:227)
+    at org.apache.maven.lifecycle.internal.LifecycleDependencyResolver.resolveProjectDependencies (LifecycleDependencyResolver.java:136)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.ensureDependenciesAreResolved (MojoExecutor.java:355)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:314)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:919)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:285)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:207)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:498)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:362)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Camel 2.12-SNAPSHOT:
+[INFO] 
+[INFO] Camel .............................................. SUCCESS [  3.649 s]
+[INFO] Camel :: Parent .................................... SUCCESS [  1.873 s]
+[INFO] Apache :: Camel Buildtools ......................... SUCCESS [  2.148 s]
+[INFO] Camel :: Tooling ................................... SUCCESS [  0.516 s]
+[INFO] Camel :: SPI Annotations ........................... SUCCESS [  4.922 s]
+[INFO] Camel :: Annotation Processor ...................... SUCCESS [  3.560 s]
+[INFO] Camel :: Maven Plugins ............................. SUCCESS [  2.652 s]
+[INFO] Camel :: Maven Plugins :: Camel Package ............ SUCCESS [ 33.285 s]
+[INFO] Camel :: Core ...................................... FAILURE [  4.581 s]
+[INFO] Camel :: Components ................................ SKIPPED
+[INFO] Camel :: Test ...................................... SKIPPED
+[INFO] Camel :: Core XML .................................. SKIPPED
+[INFO] Camel :: Core OSGi ................................. SKIPPED
+[INFO] Camel :: Spring .................................... SKIPPED
+[INFO] Camel :: Test :: Spring ............................ SKIPPED
+[INFO] Camel :: TestNG .................................... SKIPPED
+[INFO] Camel :: Blueprint ................................. SKIPPED
+[INFO] Camel :: Test Blueprint ............................ SKIPPED
+[INFO] Camel :: JUEL ...................................... SKIPPED
+[INFO] Camel :: BAM ....................................... SKIPPED
+[INFO] Camel :: Groovy .................................... SKIPPED
+[INFO] Camel :: JXPath .................................... SKIPPED
+[INFO] Camel :: Velocity .................................. SKIPPED
+[INFO] Camel :: Scala ..................................... SKIPPED
+[INFO] Camel :: HTTP ...................................... SKIPPED
+[INFO] Camel :: HTTP4 (HttpClient 4.x) .................... SKIPPED
+[INFO] Camel :: Jetty ..................................... SKIPPED
+[INFO] Camel :: CXF :: Transport .......................... SKIPPED
+[INFO] Camel :: Spring JavaConfig ......................... SKIPPED
+[INFO] Camel :: JAXB ...................................... SKIPPED
+[INFO] Camel :: CXF ....................................... SKIPPED
+[INFO] Camel :: Web ....................................... SKIPPED
+[INFO] Camel :: Web :: Standalone ......................... SKIPPED
+[INFO] Camel :: JMS ....................................... SKIPPED
+[INFO] Camel :: AHC ....................................... SKIPPED
+[INFO] Camel :: AMQP ...................................... SKIPPED
+[INFO] Camel :: APNS ...................................... SKIPPED
+[INFO] Camel :: Atom ...................................... SKIPPED
+[INFO] Camel :: Avro ...................................... SKIPPED
+[INFO] Camel :: AWS ....................................... SKIPPED
+[INFO] Camel :: Base64 .................................... SKIPPED
+[INFO] Camel :: BeanIO .................................... SKIPPED
+[INFO] Camel :: Bean validator ............................ SKIPPED
+[INFO] Camel :: Bindy ..................................... SKIPPED
+[INFO] Camel :: Cache ..................................... SKIPPED
+[INFO] Camel :: Castor .................................... SKIPPED
+[INFO] Camel :: CDI ....................................... SKIPPED
+[INFO] Camel :: CMIS ...................................... SKIPPED
+[INFO] Camel :: Stream .................................... SKIPPED
+[INFO] Camel :: Cometd .................................... SKIPPED
+[INFO] Camel :: Context ................................... SKIPPED
+[INFO] Camel :: CouchDB ................................... SKIPPED
+[INFO] Camel :: Crypto .................................... SKIPPED
+[INFO] Camel :: CSV ....................................... SKIPPED
+[INFO] Camel :: Disruptor ................................. SKIPPED
+[INFO] Camel :: DNS ....................................... SKIPPED
+[INFO] Camel :: Dozer ..................................... SKIPPED
+[INFO] Camel :: Eclipse ................................... SKIPPED
+[INFO] Camel :: EJB ....................................... SKIPPED
+[INFO] Camel :: ElasticSearch ............................. SKIPPED
+[INFO] Camel :: Event Admin ............................... SKIPPED
+[INFO] Camel :: Exec ...................................... SKIPPED
+[INFO] Camel :: FlatPack .................................. SKIPPED
+[INFO] Camel :: FOP ....................................... SKIPPED
+[INFO] Camel :: Freemarker ................................ SKIPPED
+[INFO] Camel :: FTP ....................................... SKIPPED
+[INFO] Camel :: Servlet ................................... SKIPPED
+[INFO] Camel :: GAE ....................................... SKIPPED
+[INFO] Camel :: Geocoder .................................. SKIPPED
+[INFO] Camel :: Gson ...................................... SKIPPED
+[INFO] Camel :: Guava-EventBus ............................ SKIPPED
+[INFO] Camel :: Guice ..................................... SKIPPED
+[INFO] Camel :: HawtDB .................................... SKIPPED
+[INFO] Camel :: HazelCast ................................. SKIPPED
+[INFO] Camel :: Hbase ..................................... SKIPPED
+[INFO] Camel :: HDFS ...................................... SKIPPED
+[INFO] Camel :: MINA-2 .................................... SKIPPED
+[INFO] Camel :: HL7 ....................................... SKIPPED
+[INFO] Camel :: iBatis .................................... SKIPPED
+[INFO] Camel :: iCal ...................................... SKIPPED
+[INFO] Camel :: IRC ....................................... SKIPPED
+[INFO] Camel :: Jackson ................................... SKIPPED
+[INFO] Camel :: Javaspace ................................. SKIPPED
+[INFO] Camel :: Jasypt .................................... SKIPPED
+[INFO] Camel :: JClouds ................................... SKIPPED
+[INFO] Camel :: JCR ....................................... SKIPPED
+[INFO] Camel :: JDBC ...................................... SKIPPED
+[INFO] Camel :: Jibx ...................................... SKIPPED
+[INFO] Camel :: Jing ...................................... SKIPPED
+[INFO] Camel :: JMX ....................................... SKIPPED
+[INFO] Camel :: JoSQL ..................................... SKIPPED
+[INFO] Camel :: JPA ....................................... SKIPPED
+[INFO] Camel :: Jsch ...................................... SKIPPED
+[INFO] Camel :: Java Toolbox for AS/400 ................... SKIPPED
+[INFO] Camel :: Kestrel ................................... SKIPPED
+[INFO] Camel :: Krati ..................................... SKIPPED
+[INFO] Camel :: LDAP ...................................... SKIPPED
+[INFO] Camel :: LevelDB ................................... SKIPPED
+[INFO] Camel :: Lucene .................................... SKIPPED
+[INFO] Camel :: Mail ...................................... SKIPPED
+[INFO] Camel :: MINA ...................................... SKIPPED
+[INFO] Camel :: MongoDB ................................... SKIPPED
+[INFO] Camel :: MQTT ...................................... SKIPPED
+[INFO] Camel :: MSV ....................................... SKIPPED
+[INFO] Camel :: Mustache .................................. SKIPPED
+[INFO] Camel :: MVEL ...................................... SKIPPED
+[INFO] Camel :: MyBatis ................................... SKIPPED
+[INFO] Camel :: Nagios .................................... SKIPPED
+[INFO] Camel :: Netty ..................................... SKIPPED
+[INFO] Camel :: Netty HTTP ................................ SKIPPED
+[INFO] Camel :: OGNL ...................................... SKIPPED
+[INFO] Camel :: Pax Logging ............................... SKIPPED
+[INFO] Camel :: Printer ................................... SKIPPED
+[INFO] Camel :: Protobuf .................................. SKIPPED
+[INFO] Camel :: Quartz .................................... SKIPPED
+[INFO] Camel :: Quartz2 ................................... SKIPPED
+[INFO] Camel :: QuickFIX/J ................................ SKIPPED
+[INFO] Camel :: RabbitMQ .................................. SKIPPED
+[INFO] Camel :: Restlet ................................... SKIPPED
+[INFO] Camel :: RMI ....................................... SKIPPED
+[INFO] Camel :: Routebox .................................. SKIPPED
+[INFO] Camel :: RSS ....................................... SKIPPED
+[INFO] Camel :: Ruby ...................................... SKIPPED
+[INFO] Camel :: RX ........................................ SKIPPED
+[INFO] Camel :: SAP NetWeaver ............................. SKIPPED
+[INFO] Camel :: SAXON ..................................... SKIPPED
+[INFO] Camel :: Salesforce :: Parent ...................... SKIPPED
+[INFO] Camel :: Salesforce ................................ SKIPPED
+[INFO] Camel :: Salesforce :: Maven plugin ................ SKIPPED
+[INFO] Camel :: Script .................................... SKIPPED
+[INFO] Camel :: Servlet Listener .......................... SKIPPED
+[INFO] Camel :: Shiro ..................................... SKIPPED
+[INFO] Camel :: SIP ....................................... SKIPPED
+[INFO] Camel :: SMPP ...................................... SKIPPED
+[INFO] Camel :: SNMP ...................................... SKIPPED
+[INFO] Camel :: Simple JMS ................................ SKIPPED
+[INFO] Camel :: SOAP ...................................... SKIPPED
+[INFO] Camel :: Solr ...................................... SKIPPED
+[INFO] Camel :: Spring Batch .............................. SKIPPED
+[INFO] Camel :: Spring Integration ........................ SKIPPED
+[INFO] Camel :: Spring LDAP ............................... SKIPPED
+[INFO] Camel :: Redis ..................................... SKIPPED
+[INFO] Camel :: Spring Security ........................... SKIPPED
+[INFO] Camel :: Spring Web Services ....................... SKIPPED
+[INFO] Camel :: SQL ....................................... SKIPPED
+[INFO] Camel :: SSH ....................................... SKIPPED
+[INFO] Camel :: StAX ...................................... SKIPPED
+[INFO] Camel :: Stomp ..................................... SKIPPED
+[INFO] Camel :: StringTemplate ............................ SKIPPED
+[INFO] Camel :: Syslog .................................... SKIPPED
+[INFO] Camel :: TagSoup ................................... SKIPPED
+[INFO] Camel :: Twitter ................................... SKIPPED
+[INFO] Camel :: URLRewrite ................................ SKIPPED
+[INFO] Camel :: Weather ................................... SKIPPED
+[INFO] Camel :: WebSocket ................................. SKIPPED
+[INFO] Camel :: XMLBeans .................................. SKIPPED
+[INFO] Camel :: XML JSON .................................. SKIPPED
+[INFO] Camel :: XML RPC ................................... SKIPPED
+[INFO] Camel :: XML Security .............................. SKIPPED
+[INFO] Camel :: XMPP ...................................... SKIPPED
+[INFO] Camel :: XStream ................................... SKIPPED
+[INFO] Camel :: Yammer .................................... SKIPPED
+[INFO] Camel :: Zip File .................................. SKIPPED
+[INFO] Camel :: Zookeeper ................................. SKIPPED
+[INFO] Camel :: Platforms ................................. SKIPPED
+[INFO] Camel :: Platforms :: Apache Karaf ................. SKIPPED
+[INFO] Camel :: Platforms :: Apache Karaf :: Commands ..... SKIPPED
+[INFO] Camel :: Platforms :: Apache Karaf :: Features ..... SKIPPED
+[INFO] Camel :: Maven Plugins :: Camel Maven Run .......... SKIPPED
+[INFO] Camel :: Maven Plugins :: Camel Maven Guice ........ SKIPPED
+[INFO] Camel :: Archetypes ................................ SKIPPED
+[INFO] Camel :: Archetypes :: Camel Router with ActiveMQ .. SKIPPED
+[INFO] Camel :: Archetypes :: Blueprint (OSGi) Based Router SKIPPED
+[INFO] Camel :: Archetypes :: Component ................... SKIPPED
+[INFO] Camel :: Archetypes :: Scala Component ............. SKIPPED
+[INFO] Camel :: Archetypes :: Data Format ................. SKIPPED
+[INFO] Camel :: Archetypes :: Groovy Router ............... SKIPPED
+[INFO] Camel :: Archetypes :: Java Router ................. SKIPPED
+[INFO] Camel :: Archetypes :: Scala Router ................ SKIPPED
+[INFO] Camel :: Archetypes :: Spring XML Based Router ..... SKIPPED
+[INFO] Camel :: Archetypes :: Spring DM (OSGi) Based Router SKIPPED
+[INFO] Camel :: Archetypes :: Camel Routes WAR ............ SKIPPED
+[INFO] Camel :: Archetypes :: Camel Router with web console SKIPPED
+[INFO] Camel :: Manual .................................... SKIPPED
+[INFO] Camel :: Integration Tests :: Test Bundles ......... SKIPPED
+[INFO] Camel :: Integration Tests :: Test Bundles: mock-javamail-1.7 SKIPPED
+[INFO] Camel :: Integration Tests ......................... SKIPPED
+[INFO] Camel :: Integration Tests :: Standalone ........... SKIPPED
+[INFO] Camel :: Integration Tests :: Non OSGi ............. SKIPPED
+[INFO] Camel :: Integration Tests :: CDI .................. SKIPPED
+[INFO] Camel :: Integration Tests :: Spring 3.1 ........... SKIPPED
+[INFO] Camel :: Integration Tests :: Blueprint CXF Tests .. SKIPPED
+[INFO] Camel :: Integration Tests :: Partial Classpath .... SKIPPED
+[INFO] Camel :: Integration Tests :: TypeConverter Scan ... SKIPPED
+[INFO] Camel :: Examples .................................. SKIPPED
+[INFO] Camel :: Example :: ActiveMQ :: Tomcat ............. SKIPPED
+[INFO] Camel :: Example :: Aggregate ...................... SKIPPED
+[INFO] Camel :: Example :: BAM ............................ SKIPPED
+[INFO] Camel :: Example :: Cafe ........................... SKIPPED
+[INFO] Camel :: Example :: CDI ............................ SKIPPED
+[INFO] Camel :: Example :: CXF ............................ SKIPPED
+[INFO] Camel :: Example :: CXF :: Blueprint ............... SKIPPED
+[INFO] Camel :: Example :: CXF :: OSGI .................... SKIPPED
+[INFO] Camel :: Example :: CXF :: Proxy ................... SKIPPED
+[INFO] Camel :: Example :: CXF :: Tomcat .................. SKIPPED
+[INFO] Camel :: Example :: Console ........................ SKIPPED
+[INFO] Camel :: Example :: Docs ........................... SKIPPED
+[INFO] Camel :: Example :: ETL ............................ SKIPPED
+[INFO] Camel :: Example :: FTP ............................ SKIPPED
+[INFO] Camel :: Example :: GAE ............................ SKIPPED
+[INFO] Camel :: Example :: GAuth .......................... SKIPPED
+[INFO] Camel :: Example :: Guice :: JMS ................... SKIPPED
+[INFO] Camel :: Example :: JMX ............................ SKIPPED
+[INFO] Camel :: Example :: JMS-File ....................... SKIPPED
+[INFO] Camel :: Example :: Load Balancing ................. SKIPPED
+[INFO] Camel :: Example :: Loan-Broker .................... SKIPPED
+[INFO] Camel :: Example :: Management ..................... SKIPPED
+[INFO] Camel :: Example :: MyBatis ........................ SKIPPED
+[INFO] Camel :: Example :: Netty HTTP ..................... SKIPPED
+[INFO] Camel :: Example :: Netty HTTP :: Shared Netty HTTP Server SKIPPED
+[INFO] Camel :: Example :: Netty HTTP :: My Application One SKIPPED
+[INFO] Camel :: Example :: Netty HTTP :: My Application Two SKIPPED
+[INFO] Camel :: Example :: OSGi ........................... SKIPPED
+[INFO] Camel :: Example :: OSGi RMI ....................... SKIPPED
+[INFO] Camel :: Example :: POJO Messaging ................. SKIPPED
+[INFO] Camel :: Example :: Report Incident ................ SKIPPED
+[INFO] Camel :: Example :: Report Incident :: WS-Security . SKIPPED
+[INFO] Camel :: Example :: Route :: Throttling ............ SKIPPED
+[INFO] Camel :: Example :: Servlet Tomcat ................. SKIPPED
+[INFO] Camel :: Example :: Servlet Tomcat without Spring .. SKIPPED
+[INFO] Camel :: Example :: Simple Jira Bot ................ SKIPPED
+[INFO] Camel :: Example :: Simple Jira Bot :: Java DSL .... SKIPPED
+[INFO] Camel :: Example :: Simple Jira Bot :: XML Configuration SKIPPED
+[INFO] Camel :: Example :: Spring ......................... SKIPPED
+[INFO] Camel :: Example :: Spring :: JavaConfig ........... SKIPPED
+[INFO] Camel :: Example :: Spring :: JMS .................. SKIPPED
+[INFO] Camel :: Example :: Spring :: Web Services ......... SKIPPED
+[INFO] Camel :: Example :: Spring :: XQuery ............... SKIPPED
+[INFO] Camel :: Example :: Spring :: Security ............. SKIPPED
+[INFO] Camel :: Example :: SSH ............................ SKIPPED
+[INFO] Camel :: Example :: SSH :: Security ................ SKIPPED
+[INFO] Camel :: Example :: SQL ............................ SKIPPED
+[INFO] Camel :: Example :: Tracer ......................... SKIPPED
+[INFO] Camel :: Example :: Twitter WebSocket .............. SKIPPED
+[INFO] Camel :: Example :: Twitter WebSocket using OSGi Blueprint SKIPPED
+[INFO] Camel :: Assembly .................................. SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:14 min
+[INFO] Finished at: 2026-11-12T21:45:27-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] java.nio.file.AccessDeniedException: C:\Users\lex\.m2\repository\com\googlecode\concurrentlinkedhashmap\concurrentlinkedhashmap-lru\1.3.2\concurrentlinkedhashmap-lru-1.3.2.jar.lastUpdated
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.

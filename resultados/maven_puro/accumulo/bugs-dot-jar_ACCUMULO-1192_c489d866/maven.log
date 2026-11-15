@@ -1,0 +1,1708 @@
+[INFO] Scanning for projects...
+[WARNING] The project org.apache.accumulo:accumulo:pom:1.6.0-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Apache Accumulo                                                    [pom]
+[INFO] Trace                                                              [jar]
+[INFO] Start                                                              [jar]
+[INFO] Fate                                                               [jar]
+[INFO] Core                                                               [jar]
+[INFO] Server                                                             [jar]
+[INFO] Examples                                                           [pom]
+[INFO] Simple Examples                                                    [jar]
+[INFO] Testing                                                            [jar]
+[INFO] Proxy                                                              [jar]
+[INFO] Assemble                                                           [pom]
+[INFO] 
+[INFO] --------------------< org.apache.accumulo:accumulo >--------------------
+[INFO] Building Apache Accumulo 1.6.0-SNAPSHOT                           [1/11]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866
+[INFO] Storing buildNumber: null at timestamp: 1794456474815
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo ---
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo ---
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-trace >-----------------
+[INFO] Building Trace 1.6.0-SNAPSHOT                                     [2/11]
+[INFO]   from trace\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-trace ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\trace
+[INFO] Storing buildNumber: null at timestamp: 1794456480837
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\trace
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-trace ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-trace ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-trace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\trace\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-trace ---
+[INFO] Copying log4j-1.2.16.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\log4j-1.2.16.jar
+[INFO] Copying libthrift-0.9.0.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\libthrift-0.9.0.jar
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-trace ---
+[INFO] Compiling 22 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\trace\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-trace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\trace\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-trace ---
+[INFO] Compiling 3 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\trace\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-trace ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\trace\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.trace.instrument.CountSamplerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.244 sec
+Running org.apache.accumulo.trace.instrument.PerformanceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.trace.instrument.TracerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.573 sec
+
+Results :
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-start >-----------------
+[INFO] Building Start 1.6.0-SNAPSHOT                                     [3/11]
+[INFO]   from start\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/mortbay/jetty/jetty/maven-metadata.xml
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/mortbay/jetty/jetty/maven-metadata.xml (688 B at 587 B/s)
+[WARNING] Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-start ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\start
+[INFO] Storing buildNumber: null at timestamp: 1794456495712
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\start
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-start ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-start ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\start\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-start ---
+[INFO] Copying commons-io-1.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\commons-io-1.4.jar
+[INFO] Copying commons-vfs2-2.0.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\commons-vfs2-2.0.jar
+[INFO] Copying commons-logging-1.0.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\commons-logging-1.0.4.jar
+[INFO] log4j-1.2.16.jar already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-start ---
+[INFO] Compiling 16 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\start\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 4 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-start ---
+[INFO] Compiling 7 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\start\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-start ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\start\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoaderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.23 sec
+Running org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoaderTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.691 sec <<< FAILURE!
+Running org.apache.accumulo.start.classloader.vfs.ContextManagerTest
+26/11/12 01:08:31 INFO impl.DefaultFileSystemManager: Using "C:\Users\lex\AppData\Local\Temp\vfs_cache" as temporary files store.
+26/11/12 01:08:32 INFO impl.DefaultFileSystemManager: Using "C:\Users\lex\AppData\Local\Temp\vfs_cache" as temporary files store.
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.599 sec
+Running org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+Tests run: 15, Failures: 0, Errors: 15, Skipped: 0, Time elapsed: 0.575 sec <<< FAILURE!
+Running org.apache.accumulo.start.classloader.vfs.providers.VfsClassLoaderTest
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.379 sec <<< FAILURE!
+
+Results :
+
+Tests in error: 
+  initializationError(org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoaderTest): Failed to transform class with name org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoaderTest. Reason: java.io.IOException: invalid constant type: 18 at 1
+  testCanRenameTo(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest)
+  testInit(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testRandomAccessContent(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testDoListChildren(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testIsHidden(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testIsWritable(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testRandomAccessContent2(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testEquals(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testLastModificationTime(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testExistsFails(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testIsReadable(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testGetAttributes(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testGetContentSize(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testGetInputStream(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testExistsSucceeds(org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.ReadOnlyHdfsFileProviderTest
+  testFileMonitor(org.apache.accumulo.start.classloader.vfs.providers.VfsClassLoaderTest)
+  testGetClass(org.apache.accumulo.start.classloader.vfs.providers.VfsClassLoaderTest): Could not initialize class org.apache.accumulo.start.classloader.vfs.providers.VfsClassLoaderTest
+
+Tests run: 22, Failures: 0, Errors: 18, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\start\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-fate >------------------
+[INFO] Building Fate 1.6.0-SNAPSHOT                                      [4/11]
+[INFO]   from fate\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-fate ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\fate
+[INFO] Storing buildNumber: null at timestamp: 1794456515286
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\fate
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-fate ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-fate ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-fate ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\fate\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-fate ---
+[INFO] Copying commons-lang-2.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\commons-lang-2.4.jar
+[INFO] log4j-1.2.16.jar already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-fate ---
+[INFO] Compiling 22 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\fate\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-fate ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-fate ---
+[INFO] Compiling 4 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\fate\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-fate ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\fate\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.fate.AgeOffStoreTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.369 sec
+Running org.apache.accumulo.fate.zookeeper.DistributedReadWriteLockTest
+[main] INFO  org.apache.accumulo.fate.zookeeper.DistributedReadWriteLock  - Added lock entry 0 userData locker1 lockType READ
+[main] INFO  org.apache.accumulo.fate.zookeeper.DistributedReadWriteLock  - Added lock entry 1 userData locker1 lockType WRITE
+[main] INFO  org.apache.accumulo.fate.zookeeper.DistributedReadWriteLock  - Added lock entry 2 userData locker1 lockType READ
+[Thread-1] INFO  org.apache.accumulo.fate.zookeeper.DistributedReadWriteLock  - Added lock entry 3 userData locker1 lockType READ
+[Thread-0] INFO  org.apache.accumulo.fate.zookeeper.DistributedReadWriteLock  - Added lock entry 4 userData locker1 lockType WRITE
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 sec
+Running org.apache.accumulo.fate.zookeeper.TransactionWatcherTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+
+Results :
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-core >------------------
+[INFO] Building Core 1.6.0-SNAPSHOT                                      [5/11]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-core ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\core
+[INFO] Storing buildNumber: null at timestamp: 1794456523693
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\core
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-core ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-core ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-core ---
+[INFO] Copying jcommander-1.30.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\jcommander-1.30.jar
+[INFO] Copying commons-collections-3.2.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\commons-collections-3.2.jar
+[INFO] Copying jline-0.9.94.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\jline-0.9.94.jar
+[INFO] log4j-1.2.16.jar already exists in destination.
+[INFO] libthrift-0.9.0.jar already exists in destination.
+[INFO] commons-logging-1.0.4.jar already exists in destination.
+[INFO] commons-lang-2.4.jar already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-core ---
+[INFO] Compiling 489 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\core\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 4 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-core ---
+[INFO] Compiling 77 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\core\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-core ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\core\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.core.cli.TestClientOpts
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.355 sec
+Running org.apache.accumulo.core.client.admin.FindMaxTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.737 sec
+Running org.apache.accumulo.core.client.admin.TableOperationsHelperTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.051 sec
+Running org.apache.accumulo.core.client.BatchWriterConfigTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec
+Running org.apache.accumulo.core.client.ClientSideIteratorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.179 sec
+Running org.apache.accumulo.core.client.impl.ScannerOptionsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running org.apache.accumulo.core.client.impl.TabletLocatorImplTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.09 sec
+Running org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest
+26/11/12 01:09:38 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-1468558112\.staging to 0700
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex2112510289\.staging to 0700
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex274239873\.staging to 0700
+Tests run: 4, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 2.451 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mapred.AccumuloInputFormatTest
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-159434282\.staging to 0700
+Tests run: 6, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.107 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mapred.AccumuloOutputFormatTest
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex1023300637\.staging to 0700
+Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.08 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mapred.AccumuloRowInputFormatTest
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-1688071517\.staging to 0700
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.027 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex934298134\.staging to 0700
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-271170133\.staging to 0700
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-444742473\.staging to 0700
+Tests run: 4, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 0.287 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest
+26/11/12 01:09:38 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-428278314\.staging to 0700
+Tests run: 9, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.182 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mapreduce.AccumuloOutputFormatTest
+26/11/12 01:09:39 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex1647634429\.staging to 0700
+Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.038 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mapreduce.AccumuloRowInputFormatTest
+26/11/12 01:09:39 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex757953841\.staging to 0700
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mapreduce.lib.partition.RangePartitionerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.331 sec
+Running org.apache.accumulo.core.client.mock.MockConnectorTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.138 sec
+Running org.apache.accumulo.core.client.mock.MockTableOperationsTest
+26/11/12 01:09:40 INFO compress.CodecPool: Got brand-new compressor
+26/11/12 01:09:40 INFO compress.CodecPool: Got brand-new decompressor
+Tests run: 6, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.428 sec <<< FAILURE!
+Running org.apache.accumulo.core.client.mock.TestBatchScanner821
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.core.client.RowIteratorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec
+Running org.apache.accumulo.core.client.TestThrift1474
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.497 sec
+Running org.apache.accumulo.core.conf.PropertyTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running org.apache.accumulo.core.data.ColumnTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec
+Running org.apache.accumulo.core.data.KeyExtentTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.accumulo.core.data.KeyTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.accumulo.core.data.MutationTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.112 sec
+Running org.apache.accumulo.core.data.RangeTest
+Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.file.blockfile.cache.TestCachedBlockQueue
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.file.blockfile.cache.TestLruBlockCache
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.131 sec
+Running org.apache.accumulo.core.file.rfile.BlockIndexTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.091 sec
+Running org.apache.accumulo.core.file.rfile.MultiLevelIndexTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.046 sec
+Running org.apache.accumulo.core.file.rfile.RelativeKeyTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec
+Running org.apache.accumulo.core.file.rfile.RFileTest
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.956 sec
+Running org.apache.accumulo.core.iterators.AggregatingIteratorTest
+26/11/12 01:09:47 INFO impl.DefaultFileSystemManager: Using "C:\Users\lex\AppData\Local\Temp\accumulo-vfs-cache-lex" as temporary files store.
+26/11/12 01:09:47 ERROR iterators.AggregatingIterator: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+26/11/12 01:09:47 ERROR iterators.AggregatingIterator: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+26/11/12 01:09:47 ERROR iterators.AggregatingIterator: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+26/11/12 01:09:47 ERROR iterators.AggregatingIterator: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+26/11/12 01:09:47 ERROR iterators.AggregatingIterator: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+26/11/12 01:09:47 ERROR iterators.AggregatingIterator: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+Tests run: 7, Failures: 0, Errors: 6, Skipped: 0, Time elapsed: 0.186 sec <<< FAILURE!
+Running org.apache.accumulo.core.iterators.aggregation.conf.AggregatorConfigurationTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running org.apache.accumulo.core.iterators.aggregation.NumSummationTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.accumulo.core.iterators.FirstEntryInRowIteratorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec
+Running org.apache.accumulo.core.iterators.FirstEntryInRowTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec
+Running org.apache.accumulo.core.iterators.IterUtilTest
+26/11/12 01:09:47 ERROR iterators.IteratorUtil: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.IterUtilTest$AddingIter
+26/11/12 01:09:47 ERROR iterators.IteratorUtil: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.IterUtilTest$AddingIter
+26/11/12 01:09:47 ERROR iterators.IteratorUtil: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.IterUtilTest$SquaringIter
+26/11/12 01:09:47 ERROR iterators.IteratorUtil: java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.user.AgeOffFilter
+Tests run: 5, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 0.023 sec <<< FAILURE!
+Running org.apache.accumulo.core.iterators.system.ColumnFamilySkippingIteratorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.623 sec
+Running org.apache.accumulo.core.iterators.system.ColumnFilterTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.iterators.system.DeletingIteratorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.core.iterators.system.MultiIteratorTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.118 sec
+Running org.apache.accumulo.core.iterators.system.SourceSwitchingIteratorTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.accumulo.core.iterators.system.TimeSettingIteratorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec
+Running org.apache.accumulo.core.iterators.system.VisibilityFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.core.iterators.user.CombinerTest
+Tests run: 14, Failures: 0, Errors: 7, Skipped: 0, Time elapsed: 0.047 sec <<< FAILURE!
+Running org.apache.accumulo.core.iterators.user.FilterTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.119 sec
+Running org.apache.accumulo.core.iterators.user.GrepIteratorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.accumulo.core.iterators.user.IndexedDocIteratorTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.995 sec
+Running org.apache.accumulo.core.iterators.user.IntersectingIteratorTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.955 sec
+Running org.apache.accumulo.core.iterators.user.LargeRowFilterTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 sec
+Running org.apache.accumulo.core.iterators.user.RegExFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 sec
+Running org.apache.accumulo.core.iterators.user.RowDeletingIteratorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 sec
+Running org.apache.accumulo.core.iterators.user.RowFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.iterators.user.TransformingIteratorTest
+26/11/12 01:09:50 ERROR user.TransformingIteratorTest$IllegalVisKeyTransformingIterator: Parse error after transformation : A&|||
+26/11/12 01:09:50 ERROR user.TransformingIteratorTest$IllegalVisKeyTransformingIterator: Parse error after transformation : A&|||
+26/11/12 01:09:50 ERROR user.TransformingIteratorTest$IllegalVisCompactionKeyTransformingIterator: Parse error after transformation : A&|||
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 sec
+Running org.apache.accumulo.core.iterators.user.VersioningIteratorTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.core.iterators.user.VisibilityFilterTest
+26/11/12 01:09:50 ERROR system.VisibilityFilter: Parse Error
+org.apache.accumulo.core.util.BadArgumentException: empty term near index 0
+&
+^
+	at org.apache.accumulo.core.security.ColumnVisibility$ColumnVisibilityParser.processTerm(ColumnVisibility.java:240)
+	at org.apache.accumulo.core.security.ColumnVisibility$ColumnVisibilityParser.parse_(ColumnVisibility.java:253)
+	at org.apache.accumulo.core.security.ColumnVisibility$ColumnVisibilityParser.parse(ColumnVisibility.java:221)
+	at org.apache.accumulo.core.security.ColumnVisibility.validate(ColumnVisibility.java:354)
+	at org.apache.accumulo.core.security.ColumnVisibility.<init>(ColumnVisibility.java:430)
+	at org.apache.accumulo.core.security.ColumnVisibility.<init>(ColumnVisibility.java:388)
+	at org.apache.accumulo.core.iterators.system.VisibilityFilter.accept(VisibilityFilter.java:71)
+	at org.apache.accumulo.core.iterators.user.VisibilityFilter.accept(VisibilityFilter.java:85)
+	at org.apache.accumulo.core.iterators.Filter.findTop(Filter.java:72)
+	at org.apache.accumulo.core.iterators.Filter.seek(Filter.java:65)
+	at org.apache.accumulo.core.iterators.user.VisibilityFilterTest.verify(VisibilityFilterTest.java:85)
+	at org.apache.accumulo.core.iterators.user.VisibilityFilterTest.testFilterUnauthorizedAndBad(VisibilityFilterTest.java:187)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.085 sec
+Running org.apache.accumulo.core.iterators.user.WholeRowIteratorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.accumulo.core.security.AuthorizationsTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec
+Running org.apache.accumulo.core.security.ColumnVisibilityTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 sec
+Running org.apache.accumulo.core.security.VisibilityEvaluatorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.accumulo.core.util.AddressUtilTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec
+Running org.apache.accumulo.core.util.EscapeTokenizerTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.accumulo.core.util.LocalityGroupUtilTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec
+Running org.apache.accumulo.core.util.MergeTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 sec
+Running org.apache.accumulo.core.util.MetadataTableTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+Running org.apache.accumulo.core.util.shell.command.FormatterCommandTest
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 ERROR shell.Shell: Could not load the specified formatter. Using the DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 ERROR shell.Shell: Could not load the specified formatter. Using the DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.82 sec <<< FAILURE!
+Running org.apache.accumulo.core.util.shell.ShellTest
+usage: about [-?] [-v]
+description: displays information about this program
+  -?,--help        display this help
+  -v,--verbose     display detailed session information
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:09:51 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+usage: setauths [-?] -c | -s <comma-separated-authorizations>  [-u <user>]
+description: sets the maximum scan authorizations for a user
+  -?,--help                                                     display this help
+  -c,--clear-authorizations                                     clear the scan authorizations
+  -s,--scan-authorizations <comma-separated-authorizations>     scan authorizations to set
+  -u,--user <user>                                              user to operate on
+usage: addauths [-?] -s <comma-separated-authorizations> [-u <user>]
+description: adds authorizations to the maximum scan authorizations for a user
+  -?,--help                                                     display this help
+  -s,--scan-authorizations <comma-separated-authorizations>     scan authorizations to set
+  -u,--user <user>                                              user to operate on
+Tests run: 7, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.205 sec <<< FAILURE!
+Running org.apache.accumulo.core.util.TestStringUtil
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.util.TestVersion
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.core.util.TextUtilTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+
+Results :
+
+Failed tests:   test(org.apache.accumulo.core.util.shell.command.FormatterCommandTest): expected:<[row cf1:cq1 []    9876fedc]> but was:<[-- hit any key to continue or 'q' to quit --]>
+  duPatternTest(org.apache.accumulo.core.util.shell.ShellTest): 0 [t, tt] present in lex@fake tt> du -p t.*(..)
+  duTest(org.apache.accumulo.core.util.shell.ShellTest): expected:<1> but was:<0>
+
+Tests in error: 
+  testEmptyWrite(org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-1468558112\.staging to 0700
+  testRealWrite(org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex2112510289\.staging to 0700
+  writeBadVisibility(org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex274239873\.staging to 0700
+  testMap(org.apache.accumulo.core.client.mapred.AccumuloInputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-159434282\.staging to 0700
+  testMR(org.apache.accumulo.core.client.mapred.AccumuloOutputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex1023300637\.staging to 0700
+  test(org.apache.accumulo.core.client.mapred.AccumuloRowInputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-1688071517\.staging to 0700
+  testEmptyWrite(org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex934298134\.staging to 0700
+  testRealWrite(org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-271170133\.staging to 0700
+  writeBadVisibility(org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-444742473\.staging to 0700
+  testMap(org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-428278314\.staging to 0700
+  testMR(org.apache.accumulo.core.client.mapreduce.AccumuloOutputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex1647634429\.staging to 0700
+  test(org.apache.accumulo.core.client.mapreduce.AccumuloRowInputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex757953841\.staging to 0700
+  testFailsWithNoTable(org.apache.accumulo.core.client.mock.MockTableOperationsTest): Unexpected exception, expected<org.apache.accumulo.core.client.TableNotFoundException> but was<java.io.IOException>
+  test2(org.apache.accumulo.core.iterators.AggregatingIteratorTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+  test3(org.apache.accumulo.core.iterators.AggregatingIteratorTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+  test4(org.apache.accumulo.core.iterators.AggregatingIteratorTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+  test5(org.apache.accumulo.core.iterators.AggregatingIteratorTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+  test6(org.apache.accumulo.core.iterators.AggregatingIteratorTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+  test7(org.apache.accumulo.core.iterators.AggregatingIteratorTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator
+  test1(org.apache.accumulo.core.iterators.IterUtilTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.IterUtilTest$AddingIter
+  test2(org.apache.accumulo.core.iterators.IterUtilTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.IterUtilTest$AddingIter
+  test3(org.apache.accumulo.core.iterators.IterUtilTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.IterUtilTest$SquaringIter
+  test5(org.apache.accumulo.core.iterators.IterUtilTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.user.AgeOffFilter
+  sumArrayTest(org.apache.accumulo.core.iterators.user.CombinerTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.user.SummingArrayCombiner$VarLongArrayEncoder
+  test2(org.apache.accumulo.core.iterators.user.CombinerTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.LongCombiner$VarLenEncoder
+  test3(org.apache.accumulo.core.iterators.user.CombinerTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.LongCombiner$FixedLenEncoder
+  test5(org.apache.accumulo.core.iterators.user.CombinerTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.LongCombiner$StringEncoder
+  test6(org.apache.accumulo.core.iterators.user.CombinerTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.LongCombiner$VarLenEncoder
+  sumAllColumns(org.apache.accumulo.core.iterators.user.CombinerTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.LongCombiner$StringEncoder
+  testDeepCopy(org.apache.accumulo.core.iterators.user.CombinerTest): java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.LongCombiner$FixedLenEncoder
+
+Tests run: 367, Failures: 3, Errors: 30, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\core\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ----------------< org.apache.accumulo:accumulo-server >-----------------
+[INFO] Building Server 1.6.0-SNAPSHOT                                    [6/11]
+[INFO]   from server\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-server ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\server
+[INFO] Storing buildNumber: null at timestamp: 1794456592864
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\server
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-server ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-server ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-server ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 38 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-server ---
+[INFO] Copying gson-2.2.2.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\gson-2.2.2.jar
+[INFO] Copying commons-configuration-1.5.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\lib\commons-configuration-1.5.jar
+[INFO] log4j-1.2.16.jar already exists in destination.
+[INFO] commons-collections-3.2.jar already exists in destination.
+[INFO] jline-0.9.94.jar already exists in destination.
+[INFO] commons-io-1.4.jar already exists in destination.
+[INFO] libthrift-0.9.0.jar already exists in destination.
+[INFO] commons-lang-2.4.jar already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-server ---
+[INFO] Compiling 241 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\server\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-server ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\server\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-server ---
+[INFO] Compiling 21 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\server\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-server ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\server\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.server.client.BulkImporterTest
+26/11/12 01:10:21 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/12 01:10:21 INFO compress.CodecPool: Got brand-new compressor
+26/11/12 01:10:21 INFO compress.CodecPool: Got brand-new decompressor
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.314 sec
+Running org.apache.accumulo.server.constraints.MetadataConstraintsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.08 sec
+Running org.apache.accumulo.server.data.ServerMutationTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec
+Running org.apache.accumulo.server.gc.TestConfirmDeletes
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: offline: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: offline: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: offline: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: offline: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: offline: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: offline: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: delete threads: 16
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: start delay: 30000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: time delay: 300000 milliseconds
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: safemode: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: offline: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: verbose: false
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: memory threshold: 0.75 of 3801088000 bytes
+26/11/12 01:10:22 INFO gc.SimpleGarbageCollector: delete threads: 16
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.378 sec
+Running org.apache.accumulo.server.logger.LogFileTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec
+Running org.apache.accumulo.server.master.balancer.ChaoticLoadBalancerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.079 sec
+Running org.apache.accumulo.server.master.balancer.DefaultLoadBalancerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.116 sec
+Running org.apache.accumulo.server.master.balancer.TableLoadBalancerTest
+26/11/12 01:10:22 INFO impl.DefaultFileSystemManager: Using "C:\Users\lex\AppData\Local\Temp\accumulo-vfs-cache-lex" as temporary files store.
+26/11/12 01:10:22 WARN balancer.TableLoadBalancer: Failed to load table balancer class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer for table !METADATA
+java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:101)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.constructNewBalancerForTable(TableLoadBalancer.java:47)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.getBalancerForTable(TableLoadBalancer.java:81)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:141)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not find file with URI "/lib/ext/[^.].*.jar" because it is a relative path, and no base URI was provided.
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:719)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:649)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:605)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.resolve(AccumuloVFSClassLoader.java:130)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoader.<init>(AccumuloReloadingVFSClassLoader.java:84)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.createDynamicClassloader(AccumuloVFSClassLoader.java:189)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.getClassLoader(AccumuloVFSClassLoader.java:250)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:99)
+	... 33 more
+26/11/12 01:10:22 INFO balancer.TableLoadBalancer: Using balancer org.apache.accumulo.server.master.balancer.DefaultLoadBalancer for table !METADATA
+26/11/12 01:10:22 WARN balancer.TableLoadBalancer: Failed to load table balancer class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer for table t1
+java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:101)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.constructNewBalancerForTable(TableLoadBalancer.java:47)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.getBalancerForTable(TableLoadBalancer.java:81)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:141)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not find file with URI "/lib/ext/[^.].*.jar" because it is a relative path, and no base URI was provided.
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:719)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:649)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:605)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.resolve(AccumuloVFSClassLoader.java:130)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoader.<init>(AccumuloReloadingVFSClassLoader.java:84)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.createDynamicClassloader(AccumuloVFSClassLoader.java:189)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.getClassLoader(AccumuloVFSClassLoader.java:250)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:99)
+	... 33 more
+26/11/12 01:10:22 INFO balancer.TableLoadBalancer: Using balancer org.apache.accumulo.server.master.balancer.DefaultLoadBalancer for table t1
+26/11/12 01:10:22 WARN balancer.TableLoadBalancer: Failed to load table balancer class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer for table t2
+java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:101)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.constructNewBalancerForTable(TableLoadBalancer.java:47)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.getBalancerForTable(TableLoadBalancer.java:81)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:141)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not find file with URI "/lib/ext/[^.].*.jar" because it is a relative path, and no base URI was provided.
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:719)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:649)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:605)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.resolve(AccumuloVFSClassLoader.java:130)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoader.<init>(AccumuloReloadingVFSClassLoader.java:84)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.createDynamicClassloader(AccumuloVFSClassLoader.java:189)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.getClassLoader(AccumuloVFSClassLoader.java:250)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:99)
+	... 33 more
+26/11/12 01:10:22 INFO balancer.TableLoadBalancer: Using balancer org.apache.accumulo.server.master.balancer.DefaultLoadBalancer for table t2
+26/11/12 01:10:22 WARN balancer.TableLoadBalancer: Failed to load table balancer class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer for table t3
+java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:101)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.constructNewBalancerForTable(TableLoadBalancer.java:47)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.getBalancerForTable(TableLoadBalancer.java:81)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:141)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not find file with URI "/lib/ext/[^.].*.jar" because it is a relative path, and no base URI was provided.
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:719)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:649)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:605)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.resolve(AccumuloVFSClassLoader.java:130)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoader.<init>(AccumuloReloadingVFSClassLoader.java:84)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.createDynamicClassloader(AccumuloVFSClassLoader.java:189)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.getClassLoader(AccumuloVFSClassLoader.java:250)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:99)
+	... 33 more
+26/11/12 01:10:22 INFO balancer.TableLoadBalancer: Using balancer org.apache.accumulo.server.master.balancer.DefaultLoadBalancer for table t3
+26/11/12 01:10:22 WARN balancer.TableLoadBalancer: Failed to load table balancer class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer for table !METADATA
+java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:101)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.constructNewBalancerForTable(TableLoadBalancer.java:47)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.getBalancerForTable(TableLoadBalancer.java:81)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:146)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not find file with URI "/lib/ext/[^.].*.jar" because it is a relative path, and no base URI was provided.
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:719)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:649)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:605)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.resolve(AccumuloVFSClassLoader.java:130)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoader.<init>(AccumuloReloadingVFSClassLoader.java:84)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.createDynamicClassloader(AccumuloVFSClassLoader.java:189)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.getClassLoader(AccumuloVFSClassLoader.java:250)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:99)
+	... 33 more
+26/11/12 01:10:22 INFO balancer.TableLoadBalancer: Using balancer org.apache.accumulo.server.master.balancer.DefaultLoadBalancer for table !METADATA
+26/11/12 01:10:22 WARN balancer.TableLoadBalancer: Failed to load table balancer class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer for table t1
+java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:101)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.constructNewBalancerForTable(TableLoadBalancer.java:47)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.getBalancerForTable(TableLoadBalancer.java:81)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:146)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not find file with URI "/lib/ext/[^.].*.jar" because it is a relative path, and no base URI was provided.
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:719)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:649)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:605)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.resolve(AccumuloVFSClassLoader.java:130)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoader.<init>(AccumuloReloadingVFSClassLoader.java:84)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.createDynamicClassloader(AccumuloVFSClassLoader.java:189)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.getClassLoader(AccumuloVFSClassLoader.java:250)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:99)
+	... 33 more
+26/11/12 01:10:22 INFO balancer.TableLoadBalancer: Using balancer org.apache.accumulo.server.master.balancer.DefaultLoadBalancer for table t1
+26/11/12 01:10:22 ERROR balancer.DefaultLoadBalancer: Unable to select a tablet to move
+java.lang.NullPointerException
+	at org.apache.accumulo.server.master.balancer.TabletBalancer.getOnlineTabletsForTable(TabletBalancer.java:99)
+	at org.apache.accumulo.server.master.balancer.DefaultLoadBalancer.move(DefaultLoadBalancer.java:230)
+	at org.apache.accumulo.server.master.balancer.DefaultLoadBalancer.getMigrations(DefaultLoadBalancer.java:158)
+	at org.apache.accumulo.server.master.balancer.DefaultLoadBalancer.balance(DefaultLoadBalancer.java:311)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:146)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+26/11/12 01:10:22 WARN balancer.TableLoadBalancer: Failed to load table balancer class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer for table t2
+java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:101)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.constructNewBalancerForTable(TableLoadBalancer.java:47)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.getBalancerForTable(TableLoadBalancer.java:81)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:146)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not find file with URI "/lib/ext/[^.].*.jar" because it is a relative path, and no base URI was provided.
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:719)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:649)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:605)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.resolve(AccumuloVFSClassLoader.java:130)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoader.<init>(AccumuloReloadingVFSClassLoader.java:84)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.createDynamicClassloader(AccumuloVFSClassLoader.java:189)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.getClassLoader(AccumuloVFSClassLoader.java:250)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:99)
+	... 33 more
+26/11/12 01:10:22 INFO balancer.TableLoadBalancer: Using balancer org.apache.accumulo.server.master.balancer.DefaultLoadBalancer for table t2
+26/11/12 01:10:22 ERROR balancer.DefaultLoadBalancer: Unable to select a tablet to move
+java.lang.NullPointerException
+	at org.apache.accumulo.server.master.balancer.TabletBalancer.getOnlineTabletsForTable(TabletBalancer.java:99)
+	at org.apache.accumulo.server.master.balancer.DefaultLoadBalancer.move(DefaultLoadBalancer.java:230)
+	at org.apache.accumulo.server.master.balancer.DefaultLoadBalancer.getMigrations(DefaultLoadBalancer.java:158)
+	at org.apache.accumulo.server.master.balancer.DefaultLoadBalancer.balance(DefaultLoadBalancer.java:311)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:146)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+26/11/12 01:10:22 WARN balancer.TableLoadBalancer: Failed to load table balancer class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer for table t3
+java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.server.master.balancer.TableLoadBalancerTest$DefaultLoadBalancer
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:101)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.constructNewBalancerForTable(TableLoadBalancer.java:47)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.getBalancerForTable(TableLoadBalancer.java:81)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:146)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not find file with URI "/lib/ext/[^.].*.jar" because it is a relative path, and no base URI was provided.
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:719)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:649)
+	at org.apache.commons.vfs2.impl.DefaultFileSystemManager.resolveFile(DefaultFileSystemManager.java:605)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.resolve(AccumuloVFSClassLoader.java:130)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloReloadingVFSClassLoader.<init>(AccumuloReloadingVFSClassLoader.java:84)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.createDynamicClassloader(AccumuloVFSClassLoader.java:189)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.getClassLoader(AccumuloVFSClassLoader.java:250)
+	at org.apache.accumulo.start.classloader.vfs.AccumuloVFSClassLoader.loadClass(AccumuloVFSClassLoader.java:99)
+	... 33 more
+26/11/12 01:10:22 INFO balancer.TableLoadBalancer: Using balancer org.apache.accumulo.server.master.balancer.DefaultLoadBalancer for table t3
+26/11/12 01:10:22 ERROR balancer.DefaultLoadBalancer: Unable to select a tablet to move
+java.lang.NullPointerException
+	at org.apache.accumulo.server.master.balancer.TabletBalancer.getOnlineTabletsForTable(TabletBalancer.java:99)
+	at org.apache.accumulo.server.master.balancer.DefaultLoadBalancer.move(DefaultLoadBalancer.java:230)
+	at org.apache.accumulo.server.master.balancer.DefaultLoadBalancer.getMigrations(DefaultLoadBalancer.java:158)
+	at org.apache.accumulo.server.master.balancer.DefaultLoadBalancer.balance(DefaultLoadBalancer.java:311)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancer.balance(TableLoadBalancer.java:140)
+	at org.apache.accumulo.server.master.balancer.TableLoadBalancerTest.test(TableLoadBalancerTest.java:146)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:236)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:134)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:103)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:74)
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.283 sec <<< FAILURE!
+Running org.apache.accumulo.server.master.DefaultMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.accumulo.server.master.state.MergeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.server.master.state.RootTabletStateStoreTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.accumulo.server.master.TestMergeState
+26/11/12 01:10:23 INFO state.MergeStats: Lower split found
+26/11/12 01:10:23 INFO state.MergeStats: Upper split found
+26/11/12 01:10:23 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+26/11/12 01:10:23 INFO state.MergeStats: 2 tablets are chopped, 0 are offline t;p;e
+26/11/12 01:10:23 INFO state.MergeStats: Waiting for 0 unassigned tablets to be 2 t;p;e
+26/11/12 01:10:23 INFO state.MergeStats: Lower split found
+26/11/12 01:10:23 INFO state.MergeStats: Upper split found
+26/11/12 01:10:23 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+26/11/12 01:10:23 INFO state.MergeStats: 2 tablets are chopped, 2 are offline t;p;e
+26/11/12 01:10:23 INFO state.MergeStats: Merge consistency check failed t;p;e
+26/11/12 01:10:23 INFO state.MergeStats: Lower split found
+26/11/12 01:10:23 INFO state.MergeStats: Upper split found
+26/11/12 01:10:23 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+26/11/12 01:10:23 WARN state.MergeStats: Unexpected state: chopped tablets should be 3 was 2 merge t;p;e
+26/11/12 01:10:23 INFO state.MergeStats: Lower split found
+26/11/12 01:10:23 INFO state.MergeStats: Upper split found
+26/11/12 01:10:23 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+26/11/12 01:10:23 INFO state.MergeStats: 3 tablets are chopped, 2 are offline t;p;e
+26/11/12 01:10:23 INFO state.MergeStats: Waiting for 2 unassigned tablets to be 3 t;p;e
+26/11/12 01:10:23 INFO state.MergeStats: Lower split found
+26/11/12 01:10:23 INFO state.MergeStats: Upper split found
+26/11/12 01:10:23 INFO state.MergeStats: Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+26/11/12 01:10:23 INFO state.MergeStats: 3 tablets are chopped, 3 are offline t;p;e
+26/11/12 01:10:23 INFO state.MergeStats: Upper split found
+26/11/12 01:10:23 INFO state.MergeStats: 3 tablets are unassigned t;p;e
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.117 sec
+Running org.apache.accumulo.server.monitor.ZooKeeperStatusTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.accumulo.server.security.handler.ZKAuthenticatorTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.524 sec
+Running org.apache.accumulo.server.tabletserver.InMemoryMapTest
+26/11/12 01:10:25 INFO tabletserver.InMemoryMapTest: 292707,3 mutations per second with 1 threads
+26/11/12 01:10:26 INFO tabletserver.InMemoryMapTest: 371513,9 mutations per second with 2 threads
+26/11/12 01:10:27 INFO tabletserver.InMemoryMapTest: 381694,3 mutations per second with 16 threads
+26/11/12 01:10:27 WARN conf.SiteConfiguration: accumulo-site.xml not found on classpath
+26/11/12 01:10:27 INFO compress.CodecPool: Got brand-new decompressor
+26/11/12 01:10:27 INFO compress.CodecPool: Got brand-new decompressor
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.249 sec
+Running org.apache.accumulo.server.tabletserver.log.MultiReaderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.53 sec
+Running org.apache.accumulo.server.tabletserver.log.SortedLogRecoveryTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.646 sec
+Running org.apache.accumulo.server.util.CloneTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 sec
+Running org.apache.accumulo.server.util.DefaultMapTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.server.util.TabletIteratorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec
+Running org.apache.accumulo.server.util.time.BaseRelativeTimeTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec
+
+Results :
+
+Failed tests:   test(org.apache.accumulo.server.master.balancer.TableLoadBalancerTest): expected:<15> but was:<0>
+
+Tests run: 64, Failures: 1, Errors: 0, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\server\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] ---------------< org.apache.accumulo:accumulo-examples >----------------
+[INFO] Building Examples 1.6.0-SNAPSHOT                                  [7/11]
+[INFO]   from examples\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-examples ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples
+[INFO] Storing buildNumber: null at timestamp: 1794456631247
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-examples ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-examples ---
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-examples ---
+[INFO] 
+[INFO] ------------< org.apache.accumulo:accumulo-examples-simple >------------
+[INFO] Building Simple Examples 1.6.0-SNAPSHOT                           [8/11]
+[INFO]   from examples\simple\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Downloading from java.net: https://maven.java.net/content/groups/public/org/mortbay/jetty/jetty/maven-metadata.xml
+[WARNING] Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to java.net (https://maven.java.net/content/groups/public): PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-examples-simple ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples\simple
+[INFO] Storing buildNumber: null at timestamp: 1794456632338
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples\simple
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-examples-simple ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-examples-simple ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-examples-simple ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples\simple\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-examples-simple ---
+[INFO] Copying log4j-1.2.16.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples\lib\log4j-1.2.16.jar
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-examples-simple ---
+[INFO] Compiling 39 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples\simple\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-examples-simple ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples\simple\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-examples-simple ---
+[INFO] Compiling 5 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples\simple\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-examples-simple ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples\simple\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.examples.simple.dirlist.CountTest
+Max depth              : 3
+Time to find max depth : 2 ms
+Time to compute counts : 8 ms
+Entries scanned        : 30 
+Counts inserted        : 4 
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.751 sec
+Running org.apache.accumulo.examples.simple.filedata.ChunkCombinerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.accumulo.examples.simple.filedata.ChunkInputFormatTest
+26/11/12 01:10:45 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/12 01:10:45 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex1705678409\.staging to 0700
+26/11/12 01:10:45 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-1507336266\.staging to 0700
+26/11/12 01:10:45 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex364351248\.staging to 0700
+Tests run: 3, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 0.218 sec <<< FAILURE!
+Running org.apache.accumulo.examples.simple.filedata.ChunkInputStreamTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.046 sec
+Running org.apache.accumulo.examples.simple.filedata.KeyUtilTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+
+Results :
+
+Tests in error: 
+  testErrorOnNextWithoutClose(org.apache.accumulo.examples.simple.filedata.ChunkInputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex1705678409\.staging to 0700
+  test(org.apache.accumulo.examples.simple.filedata.ChunkInputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-1507336266\.staging to 0700
+  testInfoWithoutChunks(org.apache.accumulo.examples.simple.filedata.ChunkInputFormatTest): Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex364351248\.staging to 0700
+
+Tests run: 15, Failures: 0, Errors: 3, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\examples\simple\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-test >------------------
+[INFO] Building Testing 1.6.0-SNAPSHOT                                   [9/11]
+[INFO]   from test\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-test ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\test
+[INFO] Storing buildNumber: null at timestamp: 1794456645859
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\test
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-test ---
+[INFO] 
+[INFO] --- remote-resources:1.3:process (default) @ accumulo-test ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-test ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\test\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-test ---
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-test ---
+[INFO] Compiling 182 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\test\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-test ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-test ---
+[INFO] Compiling 5 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\test\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-test ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\test\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.fate.zookeeper.ZooLockTest
+26/11/12 01:11:14 ERROR zookeeper.ClientCnxn: Error while calling watcher 
+java.lang.NullPointerException
+	at org.apache.zookeeper.ClientCnxn$EventThread.run(ClientCnxn.java:488)
+26/11/12 01:11:15 ERROR zookeeper.ClientCnxn: Error while calling watcher 
+java.lang.NullPointerException
+	at org.apache.zookeeper.ClientCnxn$EventThread.run(ClientCnxn.java:488)
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.145 sec
+Running org.apache.accumulo.test.iterator.RegExTest
+26/11/12 01:11:15 ERROR zookeeper.ClientCnxn: Error while calling watcher 
+java.lang.NullPointerException
+	at org.apache.zookeeper.ClientCnxn$EventThread.run(ClientCnxn.java:488)
+26/11/12 01:11:15 ERROR zookeeper.ClientCnxn: Error while calling watcher 
+java.lang.NullPointerException
+	at org.apache.zookeeper.ClientCnxn$EventThread.run(ClientCnxn.java:488)
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.042 sec
+Running org.apache.accumulo.test.MiniAccumuloClusterTest
+26/11/12 01:11:24 WARN impl.ServerClient: There are no tablet servers: check that zookeeper and accumulo are running.
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 32.121 sec
+Running org.apache.accumulo.test.randomwalk.FrameworkTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.2 sec
+Running org.apache.accumulo.test.ShellServerTest
+26/11/12 01:11:58 WARN impl.ServerClient: There are no tablet servers: check that zookeeper and accumulo are running.
+26/11/12 01:12:05 AUDIT Shell.audit: root@miniInstance> quit
+26/11/12 01:12:06 AUDIT Shell.audit: root@miniInstance> createtable t
+26/11/12 01:12:09 AUDIT Shell.audit: root@miniInstance t> interpreter -l
+26/11/12 01:12:09 AUDIT Shell.audit: root@miniInstance t> insert \x02 cf cq value
+26/11/12 01:12:10 AUDIT Shell.audit: root@miniInstance t> scan -b 02
+26/11/12 01:12:10 INFO impl.DefaultFileSystemManager: Using "C:\Users\lex\AppData\Local\Temp\accumulo-vfs-cache-lex" as temporary files store.
+26/11/12 01:12:10 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:12:10 ERROR shell.Shell: Could not load the specified formatter. Using the DefaultFormatter
+26/11/12 01:12:10 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:12:10 AUDIT Shell.audit: root@miniInstance t> interpreter -i org.apache.accumulo.core.util.interpret.HexScanInterpreter
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance t> interpreter -l
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance t> scan -b 02
+26/11/12 01:12:11 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:12:11 ERROR shell.Shell: Could not load the specified formatter. Using the DefaultFormatter
+26/11/12 01:12:11 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.HexScanInterpreter
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance t> systempermissions
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance t> createtable t -evc
+26/11/12 01:12:11 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance t> createtable t
+26/11/12 01:12:11 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance t> setgroups -t t alpha=a,b,c num=3,2,1
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance t> getgroups -t t
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance t> createtable xyzzy -evc
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance xyzzy> insert a b c d -l foo
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance xyzzy> createtable t
+26/11/12 01:12:11 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance xyzzy> bye
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance xyzzy> quit
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance xyzzy> exit
+26/11/12 01:12:11 AUDIT Shell.audit: root@miniInstance xyzzy> createtable t
+26/11/12 01:12:11 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:11 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/12 01:12:12 INFO compress.CodecPool: Got brand-new compressor
+26/11/12 01:12:12 INFO compress.CodecPool: Got brand-new compressor
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance xyzzy> createtable t
+26/11/12 01:12:12 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance xyzzy> constraint -l -t !METADATA
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance xyzzy> createtable aaaa
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert this is a value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> renametable aaaa xyzzy
+26/11/12 01:12:12 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table xyzzy exists (Table name already exists: xyzzy)
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> tables
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> createtable t
+26/11/12 01:12:12 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> classpath
+26/11/12 01:12:12 ERROR shell.Shell: java.lang.RuntimeException: org.apache.commons.vfs2.FileSystemException: Could not find file with URI "/lib/ext/[^.].*.jar" because it is a relative path, and no base URI was provided.
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> createtable t
+26/11/12 01:12:12 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row0 cf col0 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row1 cf col1 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row2 cf col2 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row3 cf col3 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row4 cf col4 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row5 cf col5 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row6 cf col6 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row7 cf col7 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row8 cf col8 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> insert row9 cf col9 value
+26/11/12 01:12:12 AUDIT Shell.audit: root@miniInstance aaaa> flush -t t -w
+26/11/12 01:12:13 INFO shell.Shell: Flush of table t completed.
+26/11/12 01:12:13 AUDIT Shell.audit: root@miniInstance aaaa> du t
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> createtable t
+26/11/12 01:12:14 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> help -np
+26/11/12 01:12:14 ERROR shell.Shell: java.lang.IllegalArgumentException: numColumns must be at least 40 (was 1)
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> info
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> createtable t
+26/11/12 01:12:14 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert a cf cq 1
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert a cf cq 1
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert a cf cq 1
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> setshelliter -class org.apache.accumulo.core.iterators.user.SummingCombiner -p 10 -pn sum -n name
+26/11/12 01:12:14 ERROR shell.Shell: java.lang.IllegalArgumentException: IO Error loading class org.apache.accumulo.core.iterators.user.SummingCombiner
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> ping
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> createuser xyzzy
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> createtable t
+26/11/12 01:12:14 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row0 cf col0 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row1 cf col1 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row2 cf col2 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row3 cf col3 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row4 cf col4 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row5 cf col5 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row6 cf col6 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row7 cf col7 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row8 cf col8 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> insert row9 cf col9 value
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> egrep row[123]
+26/11/12 01:12:14 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:12:14 ERROR shell.Shell: Could not load the specified formatter. Using the DefaultFormatter
+26/11/12 01:12:14 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> createtable t
+26/11/12 01:12:14 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> addsplits a m z
+26/11/12 01:12:14 AUDIT Shell.audit: root@miniInstance aaaa> getsplits
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> sleep 0.2
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> trace on
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> createtable t
+26/11/12 01:12:15 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert a cf cq 1
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert a cf cq 1
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert a cf cq 1
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> setscaniter -class org.apache.accumulo.core.iterators.user.SummingCombiner -p 10 -n name
+26/11/12 01:12:15 WARN shell.Shell: Deprecated, use setshelliter
+26/11/12 01:12:15 ERROR shell.Shell: java.lang.IllegalArgumentException: IO Error loading class org.apache.accumulo.core.iterators.user.SummingCombiner
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> cls
+26/11/12 01:12:15 ERROR shell.Shell: java.io.IOException: Terminal does not support ANSI commands
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> createtable t
+26/11/12 01:12:15 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row0 cf col0 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row1 cf col1 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row2 cf col2 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row3 cf col3 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row4 cf col4 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row5 cf col5 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row6 cf col6 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row7 cf col7 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row8 cf col8 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> insert row9 cf col9 value
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> scan -np -t t
+26/11/12 01:12:15 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:12:15 ERROR shell.Shell: Could not load the specified formatter. Using the DefaultFormatter
+26/11/12 01:12:15 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.HexScanInterpreter
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> scan -t !METADATA -np -c file
+26/11/12 01:12:15 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:12:15 ERROR shell.Shell: Could not load the specified formatter. Using the DefaultFormatter
+26/11/12 01:12:15 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> createtable t
+26/11/12 01:12:15 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table t exists
+26/11/12 01:12:15 AUDIT Shell.audit: root@miniInstance aaaa> addsplits row5 row7
+26/11/12 01:12:16 AUDIT Shell.audit: root@miniInstance aaaa> insert row0 cf col0 value
+26/11/12 01:12:16 AUDIT Shell.audit: root@miniInstance aaaa> insert row1 cf col1 value
+26/11/12 01:12:16 AUDIT Shell.audit: root@miniInstance aaaa> insert row2 cf col2 value
+26/11/12 01:12:16 AUDIT Shell.audit: root@miniInstance aaaa> insert row3 cf col3 value
+26/11/12 01:12:16 AUDIT Shell.audit: root@miniInstance aaaa> insert row4 cf col4 value
+26/11/12 01:12:16 AUDIT Shell.audit: root@miniInstance aaaa> insert row5 cf col5 value
+26/11/12 01:12:16 AUDIT Shell.audit: root@miniInstance aaaa> insert row6 cf col6 value
+26/11/12 01:12:17 AUDIT Shell.audit: root@miniInstance aaaa> insert row7 cf col7 value
+26/11/12 01:12:17 AUDIT Shell.audit: root@miniInstance aaaa> insert row8 cf col8 value
+26/11/12 01:12:17 AUDIT Shell.audit: root@miniInstance aaaa> insert row9 cf col9 value
+26/11/12 01:12:17 AUDIT Shell.audit: root@miniInstance aaaa> flush -w -t t
+26/11/12 01:12:18 INFO shell.Shell: Flush of table t completed.
+26/11/12 01:12:18 AUDIT Shell.audit: root@miniInstance aaaa> scan -t !METADATA -np -c file
+26/11/12 01:12:18 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.format.DefaultFormatter
+26/11/12 01:12:18 ERROR shell.Shell: Could not load the specified formatter. Using the DefaultFormatter
+26/11/12 01:12:18 WARN commands.ShellPluginConfigurationCommand: Class not foundIO Error loading class org.apache.accumulo.core.util.interpret.DefaultScanInterpreter
+26/11/12 01:12:18 AUDIT Shell.audit: root@miniInstance aaaa> execfile C:\Users\lex\AppData\Local\Temp\junit5919143514806129413\junit7961764097207392387.tmp
+26/11/12 01:12:18 ERROR shell.Shell: org.apache.accumulo.core.util.BadArgumentException: can only escape single quotes, double quotes, the space character, the backslash, and hex input near index 12
+execfile C:\Users\lex\AppData\Local\Temp\junit5919143514806129413\junit7961764097207392387.tmp
+            ^
+26/11/12 01:12:18 AUDIT Shell.audit: root@miniInstance aaaa> createtable orig -evc
+26/11/12 01:12:18 AUDIT Shell.audit: root@miniInstance orig> config -t orig -s table.split.threshold=123M
+26/11/12 01:12:18 AUDIT Shell.audit: root@miniInstance orig> createtable xyzzy
+26/11/12 01:12:18 ERROR shell.Shell: org.apache.accumulo.core.client.TableExistsException: Table xyzzy exists
+Tests run: 31, Failures: 29, Errors: 0, Skipped: 0, Time elapsed: 28.961 sec <<< FAILURE!
+
+Results :
+
+Failed tests:   interpreter(org.apache.accumulo.test.ShellServerTest): value present in root@miniInstance t> scan -b 02(..)
+  exporttableImporttable(org.apache.accumulo.test.ShellServerTest): expected:<1> but was:<0>
+  groups(org.apache.accumulo.test.ShellServerTest): expected:<2> but was:<0>
+  addauths(org.apache.accumulo.test.ShellServerTest): expected:<2> but was:<0>
+  listscans(org.apache.accumulo.test.ShellServerTest): expected:<3> but was:<0>
+  maxrow(org.apache.accumulo.test.ShellServerTest): expected:<4> but was:<0>
+  importDirectory(org.apache.accumulo.test.ShellServerTest): expected:<5> but was:<0>
+  constraint(org.apache.accumulo.test.ShellServerTest): expected:<5> but was:<0>
+  renametable(org.apache.accumulo.test.ShellServerTest): expected:<6> but was:<0>
+  listcompactions(org.apache.accumulo.test.ShellServerTest): expected:<7> but was:<0>
+  classpath(org.apache.accumulo.test.ShellServerTest): expected:<8> but was:<0>
+  du(org.apache.accumulo.test.ShellServerTest): expected:<9> but was:<0>
+  grep(org.apache.accumulo.test.ShellServerTest): expected:<10> but was:<0>
+  help(org.apache.accumulo.test.ShellServerTest): expected:<11> but was:<0>
+  info(org.apache.accumulo.test.ShellServerTest): expected:<11> but was:<0>
+  iter(org.apache.accumulo.test.ShellServerTest): expected:<13> but was:<0>
+  ping(org.apache.accumulo.test.ShellServerTest): expected:<13> but was:<0>
+  user(org.apache.accumulo.test.ShellServerTest): expected:<13> but was:<0>
+  egrep(org.apache.accumulo.test.ShellServerTest): expected:<14> but was:<0>
+  merge(org.apache.accumulo.test.ShellServerTest): expected:<15> but was:<0>
+  sleep(org.apache.accumulo.test.ShellServerTest): expected:<15> but was:<0>
+  trace(org.apache.accumulo.test.ShellServerTest): expected:<15> but was:<0>
+  setscaniterDeletescaniter(org.apache.accumulo.test.ShellServerTest): expected:<17> but was:<0>
+  clearCls(org.apache.accumulo.test.ShellServerTest): expected:<18> but was:<0>
+  deletemany(org.apache.accumulo.test.ShellServerTest): expected:<10> but was:<2>
+  deleterows(org.apache.accumulo.test.ShellServerTest)
+  execfile(org.apache.accumulo.test.ShellServerTest): expected:<21> but was:<0>
+  clonetable(org.apache.accumulo.test.ShellServerTest): expected:<21> but was:<0>
+  notable(org.apache.accumulo.test.ShellServerTest): expected:<22> but was:<0>
+
+Tests run: 44, Failures: 29, Errors: 0, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-1192_c489d866\test\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-proxy >-----------------
+[INFO] Building Proxy 1.6.0-SNAPSHOT                                    [10/11]
+[INFO]   from proxy\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/13.0.1/guava-13.0.1.pom
+[WARNING] org.mortbay.jetty:jetty/maven-metadata.xml failed to transfer from http://0.0.0.0/ during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of maven-default-http-blocker has elapsed or updates are forced. Original error: Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping Assemble
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Apache Accumulo 1.6.0-SNAPSHOT:
+[INFO] 
+[INFO] Apache Accumulo .................................... SUCCESS [  7.776 s]
+[INFO] Trace .............................................. SUCCESS [ 12.291 s]
+[INFO] Start .............................................. SUCCESS [ 22.740 s]
+[INFO] Fate ............................................... SUCCESS [  8.020 s]
+[INFO] Core ............................................... SUCCESS [01:08 min]
+[INFO] Server ............................................. SUCCESS [ 39.074 s]
+[INFO] Examples ........................................... SUCCESS [  0.446 s]
+[INFO] Simple Examples .................................... SUCCESS [ 13.960 s]
+[INFO] Testing ............................................ SUCCESS [01:33 min]
+[INFO] Proxy .............................................. FAILURE [  0.074 s]
+[INFO] Assemble ........................................... SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  04:28 min
+[INFO] Finished at: 2026-11-12T01:12:19-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project accumulo-proxy: Could not collect dependencies for project org.apache.accumulo:accumulo-proxy:jar:1.6.0-SNAPSHOT
+[ERROR] Failed to read artifact descriptor for com.google.guava:guava:jar:13.0.1
+[ERROR] 	Caused by: The following artifacts could not be resolved: com.google.guava:guava:pom:13.0.1 (absent): Could not transfer artifact com.google.guava:guava:pom:13.0.1 from/to central (https://repo.maven.apache.org/maven2): Connection reset
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :accumulo-proxy

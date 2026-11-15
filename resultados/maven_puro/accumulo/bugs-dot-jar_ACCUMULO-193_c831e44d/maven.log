@@ -1,0 +1,177 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] accumulo                                                           [pom]
+[INFO] cloudtrace                                                         [jar]
+[INFO] accumulo-start                                                     [jar]
+[INFO] accumulo-core                                                      [jar]
+[INFO] accumulo-server                                                    [jar]
+[INFO] accumulo-examples                                                  [jar]
+[INFO] accumulo-assemble                                                  [pom]
+[INFO] 
+[INFO] --------------------< org.apache.accumulo:accumulo >--------------------
+[INFO] Building accumulo 1.5.0-incubating-SNAPSHOT                        [1/7]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo ---
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo ---
+[INFO] 
+[INFO] -------------------< org.apache.accumulo:cloudtrace >-------------------
+[INFO] Building cloudtrace 1.5.0-incubating-SNAPSHOT                      [2/7]
+[INFO]   from src\trace\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ cloudtrace ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ cloudtrace ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ cloudtrace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\trace\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ cloudtrace ---
+[INFO] Copying libthrift-0.6.1.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\lib\libthrift-0.6.1.jar
+[INFO] Copying log4j-1.2.16.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\lib\log4j-1.2.16.jar
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ cloudtrace ---
+[INFO] Compiling 22 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\trace\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ cloudtrace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\trace\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ cloudtrace ---
+[INFO] Compiling 3 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\trace\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ cloudtrace ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\trace\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running cloudtrace.instrument.CountSamplerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.176 sec
+Running cloudtrace.instrument.PerformanceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running cloudtrace.instrument.TracerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.923 sec
+
+Results :
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-start >-----------------
+[INFO] Building accumulo-start 1.5.0-incubating-SNAPSHOT                  [3/7]
+[INFO]   from src\start\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-start ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-start ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\start\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-start ---
+[INFO] Copying commons-jci-core-1.0.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\lib\commons-jci-core-1.0.jar
+[INFO] Copying commons-logging-api-1.0.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\lib\commons-logging-api-1.0.4.jar
+[INFO] Copying commons-io-1.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\lib\commons-io-1.4.jar
+[INFO] Copying commons-jci-fam-1.0.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\lib\commons-jci-fam-1.0.jar
+[INFO] Copying commons-logging-1.0.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\lib\commons-logging-1.0.4.jar
+[INFO] log4j-1.2.16.jar already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-start ---
+[INFO] Compiling 5 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\start\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-start ---
+[INFO] Compiling 2 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\start\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ accumulo-start ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\start\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.start.Test
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 16.496 sec <<< FAILURE!
+
+Results :
+
+Failed tests:   testReloadingClassLoader(org.apache.accumulo.start.Test)
+  testChangingDirectory(org.apache.accumulo.start.Test)
+
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\start\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-core >------------------
+[INFO] Building accumulo-core 1.5.0-incubating-SNAPSHOT                   [4/7]
+[INFO]   from src\core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-core ---
+[INFO] 
+[INFO] --- exec:1.2:exec (generate-core-thrift) @ accumulo-core ---
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-server
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-examples
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-assemble
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for accumulo 1.5.0-incubating-SNAPSHOT:
+[INFO] 
+[INFO] accumulo ........................................... SUCCESS [  3.203 s]
+[INFO] cloudtrace ......................................... SUCCESS [ 11.028 s]
+[INFO] accumulo-start ..................................... SUCCESS [ 19.820 s]
+[INFO] accumulo-core ...................................... FAILURE [  0.672 s]
+[INFO] accumulo-server .................................... SKIPPED
+[INFO] accumulo-examples .................................. SKIPPED
+[INFO] accumulo-assemble .................................. SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  35.852 s
+[INFO] Finished at: 2026-11-11T21:55:11-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.codehaus.mojo:exec-maven-plugin:1.2:exec (generate-core-thrift) on project accumulo-core: Command execution failed. Cannot run program "E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\core\src\main\thrift\thrift.sh" (in directory "E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-193_c831e44d\src\core"): CreateProcess error=193, %1 não é um aplicativo Win32 válido -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :accumulo-core

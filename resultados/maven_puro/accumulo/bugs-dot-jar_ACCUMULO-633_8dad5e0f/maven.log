@@ -1,0 +1,331 @@
+[INFO] Scanning for projects...
+[WARNING] The project org.apache.accumulo:accumulo:pom:1.5.0-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] accumulo                                                           [pom]
+[INFO] cloudtrace                                                         [jar]
+[INFO] accumulo-start                                                     [jar]
+[INFO] accumulo-core                                                      [jar]
+[INFO] accumulo-server                                                    [jar]
+[INFO] accumulo-examples                                                  [pom]
+[INFO] examples-simple                                                    [jar]
+[INFO] accumulo-wikisearch                                                [pom]
+[INFO] wikisearch-ingest                                                  [jar]
+[INFO] wikisearch-query                                                   [ejb]
+[INFO] wikisearch-query-war                                               [war]
+[INFO] accumulo-assemble                                                  [pom]
+[INFO] 
+[INFO] --------------------< org.apache.accumulo:accumulo >--------------------
+[INFO] Building accumulo 1.5.0-SNAPSHOT                                  [1/12]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f
+[INFO] Storing buildNumber: null at timestamp: 1794446974296
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo ---
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo ---
+[INFO] 
+[INFO] -------------------< org.apache.accumulo:cloudtrace >-------------------
+[INFO] Building cloudtrace 1.5.0-SNAPSHOT                                [2/12]
+[INFO]   from trace\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ cloudtrace ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\trace
+[INFO] Storing buildNumber: null at timestamp: 1794446978044
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\trace
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ cloudtrace ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ cloudtrace ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ cloudtrace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\trace\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ cloudtrace ---
+[INFO] Copying libthrift-0.6.1.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\lib\libthrift-0.6.1.jar
+[INFO] Copying log4j-1.2.16.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\lib\log4j-1.2.16.jar
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ cloudtrace ---
+[INFO] Compiling 22 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\trace\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ cloudtrace ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\trace\src\test\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ cloudtrace ---
+[INFO] Compiling 3 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\trace\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ cloudtrace ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\trace\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.cloudtrace.instrument.CountSamplerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.15 sec
+Running org.apache.accumulo.cloudtrace.instrument.PerformanceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.accumulo.cloudtrace.instrument.TracerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.211 sec
+
+Results :
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-start >-----------------
+[INFO] Building accumulo-start 1.5.0-SNAPSHOT                            [3/12]
+[INFO]   from start\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-start ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\start
+[INFO] Storing buildNumber: null at timestamp: 1794446989683
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\start
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-start ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-start ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\start\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-start ---
+[INFO] Copying commons-io-1.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\lib\commons-io-1.4.jar
+[INFO] Copying commons-jci-fam-1.0.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\lib\commons-jci-fam-1.0.jar
+[INFO] Copying commons-logging-1.0.4.jar to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\lib\commons-logging-1.0.4.jar
+[INFO] log4j-1.2.16.jar already exists in destination.
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ accumulo-start ---
+[INFO] Compiling 5 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\start\target\classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ accumulo-start ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ accumulo-start ---
+[INFO] Compiling 2 source files to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\start\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ accumulo-start ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\start\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.start.Test
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 18.899 sec <<< FAILURE!
+
+Results :
+
+Failed tests:   testReloadingClassLoader(org.apache.accumulo.start.Test)
+  testChangingDirectory(org.apache.accumulo.start.Test)
+
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\start\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-core >------------------
+[INFO] Building accumulo-core 1.5.0-SNAPSHOT                             [4/12]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-core/0.20.205.0/hadoop-core-0.20.205.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-core/0.20.205.0/hadoop-core-0.20.205.0.pom (4.2 kB at 6.9 kB/s)
+[WARNING] Could not transfer metadata org.mortbay.jetty:jetty/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-core/0.20.205.0/hadoop-core-0.20.205.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-core/0.20.205.0/hadoop-core-0.20.205.0.jar (3.7 MB at 4.4 MB/s)
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-core ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\core
+[INFO] Storing buildNumber: null at timestamp: 1794447016287
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\core
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-core ---
+[INFO] 
+[INFO] --- exec:1.2.1:exec (generate-core-thrift) @ accumulo-core ---
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-server
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ---------------< org.apache.accumulo:accumulo-examples >----------------
+[INFO] Building accumulo-examples 1.5.0-SNAPSHOT                         [5/12]
+[INFO]   from examples\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-examples ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\examples
+[INFO] Storing buildNumber: null at timestamp: 1794447016620
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\examples
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-examples ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-examples ---
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-examples ---
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping examples-simple
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --------------< org.apache.accumulo:accumulo-wikisearch >---------------
+[INFO] Building accumulo-wikisearch 1.5.0-SNAPSHOT                       [6/12]
+[INFO]   from examples\wikisearch\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ accumulo-wikisearch ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\examples\wikisearch
+[INFO] Storing buildNumber: null at timestamp: 1794447016830
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\examples\wikisearch
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-wikisearch ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ accumulo-wikisearch ---
+[INFO] 
+[INFO] --- dependency:2.3:copy-dependencies (copy-dependencies) @ accumulo-wikisearch ---
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping wikisearch-ingest
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping wikisearch-query
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --------------< org.apache.accumulo:wikisearch-query-war >--------------
+[INFO] Building wikisearch-query-war 1.5.0-SNAPSHOT                      [7/12]
+[INFO]   from examples\wikisearch\query-war\pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- buildnumber:1.1:create (default) @ wikisearch-query-war ---
+[INFO] Checking for local modifications: skipped.
+[INFO] Updating project files from SCM: skipped.
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\examples\wikisearch\query-war
+[INFO] Storing buildNumber: null at timestamp: 1794447017056
+[INFO] Executing: cmd.exe /X /C "svn --non-interactive info"
+[INFO] Working directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\examples\wikisearch\query-war
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ wikisearch-query-war ---
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ wikisearch-query-war ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ wikisearch-query-war ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\examples\wikisearch\query-war\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ wikisearch-query-war ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ wikisearch-query-war ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ wikisearch-query-war ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.12:test (default-test) @ wikisearch-query-war ---
+[INFO] Surefire report directory: E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\examples\wikisearch\query-war\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+Results :
+
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Skipping accumulo-assemble
+[INFO] This project has been banned from the build due to previous failures.
+[INFO] ------------------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for accumulo 1.5.0-SNAPSHOT:
+[INFO] 
+[INFO] accumulo ........................................... SUCCESS [  4.707 s]
+[INFO] cloudtrace ......................................... SUCCESS [ 11.675 s]
+[INFO] accumulo-start ..................................... SUCCESS [ 24.406 s]
+[INFO] accumulo-core ...................................... FAILURE [  2.790 s]
+[INFO] accumulo-server .................................... SKIPPED
+[INFO] accumulo-examples .................................. SUCCESS [  0.212 s]
+[INFO] examples-simple .................................... SKIPPED
+[INFO] accumulo-wikisearch ................................ SUCCESS [  0.223 s]
+[INFO] wikisearch-ingest .................................. SKIPPED
+[INFO] wikisearch-query ................................... SKIPPED
+[INFO] wikisearch-query-war ............................... SUCCESS [  1.314 s]
+[INFO] accumulo-assemble .................................. SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  46.359 s
+[INFO] Finished at: 2026-11-11T22:30:18-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.codehaus.mojo:exec-maven-plugin:1.2.1:exec (generate-core-thrift) on project accumulo-core: Command execution failed. Cannot run program "E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\core\src\main\thrift\thrift.sh" (in directory "E:\bugsjar-maven-puro\_wt\accumulo\bugs-dot-jar_ACCUMULO-633_8dad5e0f\core"): CreateProcess error=193, %1 não é um aplicativo Win32 válido -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :accumulo-core
