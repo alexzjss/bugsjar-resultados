@@ -1,0 +1,277 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39645 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/maven
+Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.18.44-fc-v470", arch: "amd64", family: "unix"
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Oak Parent POM                                                     [pom]
+[INFO] Oak Commons                                                     [bundle]
+[INFO] Oak MicroKernel API                                             [bundle]
+[INFO] Oak MicroKernel                                                 [bundle]
+[INFO] Oak MicroKernel Remoting                                        [bundle]
+[INFO] Oak Mongo MicroKernel                                           [bundle]
+[INFO] Oak Integration Tests for MicroKernel implementations              [jar]
+[INFO] Oak Core                                                        [bundle]
+[INFO] Oak JCR Binding                                                 [bundle]
+[INFO] 
+[INFO] ------------------< org.apache.jackrabbit:oak-parent >------------------
+[INFO] Building Oak Parent POM 0.7-SNAPSHOT                               [1/9]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-parent ---
+[INFO] 
+[INFO] -----------------< org.apache.jackrabbit:oak-commons >------------------
+[INFO] Building Oak Commons 0.7-SNAPSHOT                                  [2/9]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-commons/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-commons ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-commons ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-commons/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-commons ---
+[INFO] Compiling 1 source file to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-commons/target/classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-commons ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-commons/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-commons ---
+[INFO] Compiling 1 source file to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-commons/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-commons ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-commons/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39645 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+OpenJDK 64-Bit Server VM warning: ignoring option MaxPermSize=32m; support was removed in 8.0
+Running org.apache.jackrabbit.oak.commons.PathTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 sec
+
+Results :
+
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] ------------------< org.apache.jackrabbit:oak-mk-api >------------------
+[INFO] Building Oak MicroKernel API 0.7-SNAPSHOT                          [3/9]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-api/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/felix/maven-scr-plugin/1.9.0/maven-scr-plugin-1.9.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/felix/maven-scr-plugin/1.9.0/maven-scr-plugin-1.9.0.pom (4.5 kB at 22 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/felix/maven-scr-plugin/1.9.0/maven-scr-plugin-1.9.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/felix/maven-scr-plugin/1.9.0/maven-scr-plugin-1.9.0.jar (27 kB at 289 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.annotations/1.7.0/org.apache.felix.scr.annotations-1.7.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.annotations/1.7.0/org.apache.felix.scr.annotations-1.7.0.pom (2.7 kB at 81 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.annotations/1.7.0/org.apache.felix.scr.annotations-1.7.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.annotations/1.7.0/org.apache.felix.scr.annotations-1.7.0.jar (32 kB at 578 kB/s)
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mk-api ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mk-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-api/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mk-api ---
+[INFO] Compiling 3 source files to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-api/target/classes
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mk-api ---
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.generator/1.3.0/org.apache.felix.scr.generator-1.3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.generator/1.3.0/org.apache.felix.scr.generator-1.3.0.pom (3.1 kB at 82 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.generator/1.3.0/org.apache.felix.scr.generator-1.3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/felix/org.apache.felix.scr.generator/1.3.0/org.apache.felix.scr.generator-1.3.0.jar (97 kB at 2.8 MB/s)
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mk-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-api/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mk-api ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-mk-api ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-api/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39645 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+OpenJDK 64-Bit Server VM warning: ignoring option MaxPermSize=32m; support was removed in 8.0
+
+Results :
+
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --------------------< org.apache.jackrabbit:oak-mk >--------------------
+[INFO] Building Oak MicroKernel 0.7-SNAPSHOT                              [4/9]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mk ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mk ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mk ---
+[INFO] Compiling 74 source files to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk/target/classes
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mk ---
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.mk.osgi.MicroKernelService.xml
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mk ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mk ---
+[INFO] Compiling 21 source files to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-mk ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39645 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+OpenJDK 64-Bit Server VM warning: ignoring option MaxPermSize=32m; support was removed in 8.0
+Running org.apache.jackrabbit.mk.json.JsopTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec
+Running org.apache.jackrabbit.mk.json.JsopStreamTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.mk.model.IdTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.jackrabbit.mk.util.NameFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running org.apache.jackrabbit.mk.util.StringUtilsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.mk.util.IOUtilsTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.063 sec
+Running org.apache.jackrabbit.mk.util.MicroKernelInputStreamTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.199 sec
+Running org.apache.jackrabbit.mk.concurrent.ConcurrentCacheTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.043 sec
+Running org.apache.jackrabbit.mk.concurrent.ConcurrentTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 1.056 sec
+Running org.apache.jackrabbit.mk.concurrent.ConcurrentBlobTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.051 sec
+Running org.apache.jackrabbit.mk.persistence.GCPersistenceTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.505 sec
+Running org.apache.jackrabbit.mk.MicroKernelImplTest
+Tests run: 21, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.938 sec <<< FAILURE!
+Running org.apache.jackrabbit.mk.blobs.FileBlobStoreTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.343 sec
+Running org.apache.jackrabbit.mk.blobs.DbBlobStoreTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 sec
+Running org.apache.jackrabbit.mk.blobs.MemoryBlobStoreTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 sec
+Running org.apache.jackrabbit.mk.store.DefaultRevisionStoreTest
+Tests run: 5, Failures: 1, Errors: 0, Skipped: 2, Time elapsed: 0.283 sec <<< FAILURE!
+
+Results :
+
+Failed tests:   rebaseAddExistingProperties(org.apache.jackrabbit.mk.MicroKernelImplTest): expected:<...ExistingProperty":{"[q":42,"p]":42,":childNodeCoun...> but was:<...ExistingProperty":{"[p":42,"q]":42,":childNodeCoun...>
+  testRevisionHistory(org.apache.jackrabbit.mk.store.DefaultRevisionStoreTest): expected:<...:childNodeCount":2,"[d":{},"c]":{}},"b":{":childNo...> but was:<...:childNodeCount":2,"[c":{},"d]":{}},"b":{":childNo...>
+
+Tests run: 98, Failures: 2, Errors: 0, Skipped: 3
+
+[ERROR] There are test failures.
+
+Please refer to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk/target/surefire-reports for the individual test results.
+[INFO] 
+[INFO] ----------------< org.apache.jackrabbit:oak-mk-remote >-----------------
+[INFO] Building Oak MicroKernel Remoting 0.7-SNAPSHOT                     [5/9]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-remote/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mk-remote ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mk-remote ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 20 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mk-remote ---
+[INFO] Compiling 15 source files to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-remote/target/classes
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mk-remote ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mk-remote ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-remote/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mk-remote ---
+[INFO] Compiling 1 source file to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-remote/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-mk-remote ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mk-remote/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39645 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+OpenJDK 64-Bit Server VM warning: ignoring option MaxPermSize=32m; support was removed in 8.0
+Running org.apache.jackrabbit.mk.server.BoundaryInputStreamTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec
+
+Results :
+
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -----------------< org.apache.jackrabbit:oak-mongomk >------------------
+[INFO] Building Oak Mongo MicroKernel 0.7-SNAPSHOT                        [6/9]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mongomk/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/jamonapi/jamon/2.4/jamon-2.4.pom
+[WARNING] The POM for com.jamonapi:jamon:jar:2.4 is missing, no dependency information available
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/jamonapi/jamon/2.4/jamon-2.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/jamonapi/jamon/2.4/jamon-2.4.jar (107 kB at 495 kB/s)
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mongomk ---
+[WARNING] Missing POM for com.jamonapi:jamon:jar:2.4
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mongomk ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mongomk ---
+[INFO] Compiling 74 source files to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mongomk/target/classes
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mongomk ---
+[INFO] Generating 1 MetaType Descriptor in /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mongomk/target/scr-plugin-generated/OSGI-INF/metatype/org.apache.jackrabbit.mongomk.osgi.MongoMicroKernelService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mongomk/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.mongomk.osgi.MongoMicroKernelService.xml
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mongomk ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mongomk ---
+[INFO] Compiling 46 source files to /tmp/w/bugs-dot-jar_OAK-606_f0fbacab/oak-mongomk/target/test-classes
