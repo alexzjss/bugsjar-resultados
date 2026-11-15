@@ -1,0 +1,47 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-3684_e3759a5e",
+ "modulos": "flink-libraries/flink-cep",
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 423,
+ "segundos_maven": 420,
+ "testes": 4111,
+ "passaram": 4104,
+ "falhas": 5,
+ "erros": 0,
+ "pulados": 2,
+ "tests_run_final": [
+  15,
+  2,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  15,
+  2,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.flink.cep.operator.CEPOperatorTest.testCEPOperatorWatermarkForwarding",
+  "org.apache.flink.cep.operator.CEPOperatorTest.testKeyedCEPOperatorWatermarkForwarding",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testSortingDataSinkTask",
+  "org.apache.flink.runtime.operators.DataSourceTaskTest.testCancelDataSourceTask",
+  "org.apache.flink.runtime.operators.DataSourceTaskTest.testDataSourceTask"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.flink.cep.operator.CEPOperatorTest.testKeyedCEPOperatorWatermarkForwarding"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.flink.cep.operator.CEPOperatorTest.testCEPOperatorWatermarkForwarding",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testSortingDataSinkTask",
+  "org.apache.flink.runtime.operators.DataSourceTaskTest.testCancelDataSourceTask",
+  "org.apache.flink.runtime.operators.DataSourceTaskTest.testDataSourceTask"
+ ],
+ "primeiro_erro": "[ERROR] [11/15/2026 16:42:23.939] [TestingActorSystem-akka.actor.default-dispatcher-3] [akka://TestingActorSystem/user/$a] Kill (akka.actor.ActorKilledException)",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
