@@ -296,3 +296,440 @@ Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cace
 Running org.apache.jackrabbit.oak.spi.blob.split.SplitBlobStoreTest
 Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.673 sec
 Running org.apache.jackrabbit.oak.spi.blob.FileBlobStoreTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.323 sec
+Running org.apache.jackrabbit.oak.spi.blob.ConcurrentBlobTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.spi.blob.MemoryBlobStoreTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.19 sec
+
+Results :
+
+Tests run: 38, Failures: 0, Errors: 0, Skipped: 1
+
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-blob ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] ----------------< org.apache.jackrabbit:oak-blob-cloud >----------------
+[INFO] Building Oak Cloud Blob Store 1.4-SNAPSHOT                         [4/5]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-blob-cloud/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.11.1/jackrabbit-jcr-commons-2.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.11.1/jackrabbit-jcr-commons-2.11.1.pom (4.6 kB at 15 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-parent/2.11.1/jackrabbit-parent-2.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-parent/2.11.1/jackrabbit-parent-2.11.1.pom (30 kB at 103 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.11.1/jackrabbit-data-2.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.11.1/jackrabbit-data-2.11.1.pom (4.0 kB at 18 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.11.1/jackrabbit-api-2.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.11.1/jackrabbit-api-2.11.1.pom (3.6 kB at 69 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk/1.9.11/aws-java-sdk-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk/1.9.11/aws-java-sdk-1.9.11.pom (9.9 kB at 154 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-pom/1.9.11/aws-java-sdk-pom-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-pom/1.9.11/aws-java-sdk-pom-1.9.11.pom (5.5 kB at 90 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-support/1.9.11/aws-java-sdk-support-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-support/1.9.11/aws-java-sdk-support-1.9.11.pom (1.4 kB at 23 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-core/1.9.11/aws-java-sdk-core-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-core/1.9.11/aws-java-sdk-core-1.9.11.pom (2.0 kB at 33 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.pom (18 kB at 390 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.3.4/httpclient-4.3.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.3.4/httpclient-4.3.4.pom (5.2 kB at 186 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.3.4/httpcomponents-client-4.3.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.3.4/httpcomponents-client-4.3.4.pom (15 kB at 427 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/project/7/project-7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/project/7/project-7.pom (27 kB at 939 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.pom (4.6 kB at 112 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.3.2/httpcomponents-core-4.3.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.3.2/httpcomponents-core-4.3.2.pom (12 kB at 392 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.6/commons-codec-1.6.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.6/commons-codec-1.6.pom (11 kB at 349 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.3.2/jackson-databind-2.3.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.3.2/jackson-databind-2.3.2.pom (5.9 kB at 148 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/12/oss-parent-12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/12/oss-parent-12.pom (23 kB at 631 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.3.0/jackson-annotations-2.3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.3.0/jackson-annotations-2.3.0.pom (1.3 kB at 43 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/11/oss-parent-11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/11/oss-parent-11.pom (23 kB at 682 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.2/jackson-core-2.3.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.2/jackson-core-2.3.2.pom (6.0 kB at 199 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-simpledb/1.9.11/aws-java-sdk-simpledb-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-simpledb/1.9.11/aws-java-sdk-simpledb-1.9.11.pom (1.4 kB at 23 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-simpleworkflow/1.9.11/aws-java-sdk-simpleworkflow-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-simpleworkflow/1.9.11/aws-java-sdk-simpleworkflow-1.9.11.pom (1.4 kB at 26 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-storagegateway/1.9.11/aws-java-sdk-storagegateway-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-storagegateway/1.9.11/aws-java-sdk-storagegateway-1.9.11.pom (1.5 kB at 26 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-route53/1.9.11/aws-java-sdk-route53-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-route53/1.9.11/aws-java-sdk-route53-1.9.11.pom (1.4 kB at 20 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-s3/1.9.11/aws-java-sdk-s3-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-s3/1.9.11/aws-java-sdk-s3-1.9.11.pom (1.4 kB at 13 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kms/1.9.11/aws-java-sdk-kms-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kms/1.9.11/aws-java-sdk-kms-1.9.11.pom (1.4 kB at 44 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-importexport/1.9.11/aws-java-sdk-importexport-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-importexport/1.9.11/aws-java-sdk-importexport-1.9.11.pom (1.4 kB at 41 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sts/1.9.11/aws-java-sdk-sts-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sts/1.9.11/aws-java-sdk-sts-1.9.11.pom (1.4 kB at 23 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sqs/1.9.11/aws-java-sdk-sqs-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sqs/1.9.11/aws-java-sdk-sqs-1.9.11.pom (1.4 kB at 21 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-rds/1.9.11/aws-java-sdk-rds-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-rds/1.9.11/aws-java-sdk-rds-1.9.11.pom (1.4 kB at 29 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-redshift/1.9.11/aws-java-sdk-redshift-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-redshift/1.9.11/aws-java-sdk-redshift-1.9.11.pom (1.4 kB at 50 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticbeanstalk/1.9.11/aws-java-sdk-elasticbeanstalk-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticbeanstalk/1.9.11/aws-java-sdk-elasticbeanstalk-1.9.11.pom (1.5 kB at 22 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-glacier/1.9.11/aws-java-sdk-glacier-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-glacier/1.9.11/aws-java-sdk-glacier-1.9.11.pom (1.8 kB at 29 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sns/1.9.11/aws-java-sdk-sns-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sns/1.9.11/aws-java-sdk-sns-1.9.11.pom (1.4 kB at 23 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-iam/1.9.11/aws-java-sdk-iam-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-iam/1.9.11/aws-java-sdk-iam-1.9.11.pom (1.4 kB at 24 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-datapipeline/1.9.11/aws-java-sdk-datapipeline-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-datapipeline/1.9.11/aws-java-sdk-datapipeline-1.9.11.pom (1.4 kB at 27 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticloadbalancing/1.9.11/aws-java-sdk-elasticloadbalancing-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticloadbalancing/1.9.11/aws-java-sdk-elasticloadbalancing-1.9.11.pom (1.5 kB at 26 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-emr/1.9.11/aws-java-sdk-emr-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-emr/1.9.11/aws-java-sdk-emr-1.9.11.pom (1.4 kB at 21 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticache/1.9.11/aws-java-sdk-elasticache-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticache/1.9.11/aws-java-sdk-elasticache-1.9.11.pom (1.4 kB at 20 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elastictranscoder/1.9.11/aws-java-sdk-elastictranscoder-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elastictranscoder/1.9.11/aws-java-sdk-elastictranscoder-1.9.11.pom (1.5 kB at 28 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-ec2/1.9.11/aws-java-sdk-ec2-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-ec2/1.9.11/aws-java-sdk-ec2-1.9.11.pom (1.4 kB at 24 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-dynamodb/1.9.11/aws-java-sdk-dynamodb-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-dynamodb/1.9.11/aws-java-sdk-dynamodb-1.9.11.pom (1.4 kB at 23 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudtrail/1.9.11/aws-java-sdk-cloudtrail-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudtrail/1.9.11/aws-java-sdk-cloudtrail-1.9.11.pom (1.4 kB at 27 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudwatch/1.9.11/aws-java-sdk-cloudwatch-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudwatch/1.9.11/aws-java-sdk-cloudwatch-1.9.11.pom (1.4 kB at 23 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-logs/1.9.11/aws-java-sdk-logs-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-logs/1.9.11/aws-java-sdk-logs-1.9.11.pom (1.5 kB at 29 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cognitoidentity/1.9.11/aws-java-sdk-cognitoidentity-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cognitoidentity/1.9.11/aws-java-sdk-cognitoidentity-1.9.11.pom (1.5 kB at 30 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cognitosync/1.9.11/aws-java-sdk-cognitosync-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cognitosync/1.9.11/aws-java-sdk-cognitosync-1.9.11.pom (1.5 kB at 32 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-directconnect/1.9.11/aws-java-sdk-directconnect-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-directconnect/1.9.11/aws-java-sdk-directconnect-1.9.11.pom (1.5 kB at 26 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudformation/1.9.11/aws-java-sdk-cloudformation-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudformation/1.9.11/aws-java-sdk-cloudformation-1.9.11.pom (1.5 kB at 29 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudfront/1.9.11/aws-java-sdk-cloudfront-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudfront/1.9.11/aws-java-sdk-cloudfront-1.9.11.pom (1.4 kB at 28 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kinesis/1.9.11/aws-java-sdk-kinesis-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kinesis/1.9.11/aws-java-sdk-kinesis-1.9.11.pom (1.4 kB at 19 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-opsworks/1.9.11/aws-java-sdk-opsworks-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-opsworks/1.9.11/aws-java-sdk-opsworks-1.9.11.pom (1.4 kB at 34 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-ses/1.9.11/aws-java-sdk-ses-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-ses/1.9.11/aws-java-sdk-ses-1.9.11.pom (1.6 kB at 39 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-autoscaling/1.9.11/aws-java-sdk-autoscaling-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-autoscaling/1.9.11/aws-java-sdk-autoscaling-1.9.11.pom (1.4 kB at 22 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudsearch/1.9.11/aws-java-sdk-cloudsearch-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudsearch/1.9.11/aws-java-sdk-cloudsearch-1.9.11.pom (1.4 kB at 32 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudwatchmetrics/1.9.11/aws-java-sdk-cloudwatchmetrics-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudwatchmetrics/1.9.11/aws-java-sdk-cloudwatchmetrics-1.9.11.pom (1.6 kB at 25 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-swf-libraries/1.9.11/aws-java-sdk-swf-libraries-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-swf-libraries/1.9.11/aws-java-sdk-swf-libraries-1.9.11.pom (3.5 kB at 60 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-codedeploy/1.9.11/aws-java-sdk-codedeploy-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-codedeploy/1.9.11/aws-java-sdk-codedeploy-1.9.11.pom (1.4 kB at 25 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-config/1.9.11/aws-java-sdk-config-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-config/1.9.11/aws-java-sdk-config-1.9.11.pom (1.4 kB at 22 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-lambda/1.9.11/aws-java-sdk-lambda-1.9.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-lambda/1.9.11/aws-java-sdk-lambda-1.9.11.pom (1.4 kB at 25 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/jcr/jcr/2.0/jcr-2.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/jcr/jcr/2.0/jcr-2.0.jar (69 kB at 1.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.11.1/jackrabbit-jcr-commons-2.11.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.11.1/jackrabbit-data-2.11.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.11.1/jackrabbit-api-2.11.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk/1.9.11/aws-java-sdk-1.9.11.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-support/1.9.11/aws-java-sdk-support-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk/1.9.11/aws-java-sdk-1.9.11.jar (2.2 kB at 24 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-simpledb/1.9.11/aws-java-sdk-simpledb-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-support/1.9.11/aws-java-sdk-support-1.9.11.jar (208 kB at 1.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-simpleworkflow/1.9.11/aws-java-sdk-simpleworkflow-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-simpledb/1.9.11/aws-java-sdk-simpledb-1.9.11.jar (126 kB at 828 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-storagegateway/1.9.11/aws-java-sdk-storagegateway-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-simpleworkflow/1.9.11/aws-java-sdk-simpleworkflow-1.9.11.jar (560 kB at 2.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-route53/1.9.11/aws-java-sdk-route53-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-storagegateway/1.9.11/aws-java-sdk-storagegateway-1.9.11.jar (487 kB at 2.0 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-s3/1.9.11/aws-java-sdk-s3-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.11.1/jackrabbit-data-2.11.1.jar (166 kB at 612 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-importexport/1.9.11/aws-java-sdk-importexport-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-route53/1.9.11/aws-java-sdk-route53-1.9.11.jar (557 kB at 2.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sts/1.9.11/aws-java-sdk-sts-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-api/2.11.1/jackrabbit-api-2.11.1.jar (42 kB at 150 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sqs/1.9.11/aws-java-sdk-sqs-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-commons/2.11.1/jackrabbit-jcr-commons-2.11.1.jar (399 kB at 1.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-rds/1.9.11/aws-java-sdk-rds-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-importexport/1.9.11/aws-java-sdk-importexport-1.9.11.jar (79 kB at 237 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-redshift/1.9.11/aws-java-sdk-redshift-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sqs/1.9.11/aws-java-sdk-sqs-1.9.11.jar (239 kB at 672 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticbeanstalk/1.9.11/aws-java-sdk-elasticbeanstalk-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-s3/1.9.11/aws-java-sdk-s3-1.9.11.jar (519 kB at 1.5 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-glacier/1.9.11/aws-java-sdk-glacier-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sts/1.9.11/aws-java-sdk-sts-1.9.11.jar (92 kB at 234 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-iam/1.9.11/aws-java-sdk-iam-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-rds/1.9.11/aws-java-sdk-rds-1.9.11.jar (637 kB at 1.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-datapipeline/1.9.11/aws-java-sdk-datapipeline-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-redshift/1.9.11/aws-java-sdk-redshift-1.9.11.jar (650 kB at 1.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticloadbalancing/1.9.11/aws-java-sdk-elasticloadbalancing-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-glacier/1.9.11/aws-java-sdk-glacier-1.9.11.jar (271 kB at 637 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-emr/1.9.11/aws-java-sdk-emr-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticbeanstalk/1.9.11/aws-java-sdk-elasticbeanstalk-1.9.11.jar (353 kB at 822 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticache/1.9.11/aws-java-sdk-elasticache-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-datapipeline/1.9.11/aws-java-sdk-datapipeline-1.9.11.jar (203 kB at 454 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elastictranscoder/1.9.11/aws-java-sdk-elastictranscoder-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticloadbalancing/1.9.11/aws-java-sdk-elasticloadbalancing-1.9.11.jar (352 kB at 728 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-ec2/1.9.11/aws-java-sdk-ec2-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-emr/1.9.11/aws-java-sdk-emr-1.9.11.jar (350 kB at 712 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-dynamodb/1.9.11/aws-java-sdk-dynamodb-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-iam/1.9.11/aws-java-sdk-iam-1.9.11.jar (670 kB at 1.4 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sns/1.9.11/aws-java-sdk-sns-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elasticache/1.9.11/aws-java-sdk-elasticache-1.9.11.jar (424 kB at 839 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudtrail/1.9.11/aws-java-sdk-cloudtrail-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-elastictranscoder/1.9.11/aws-java-sdk-elastictranscoder-1.9.11.jar (291 kB at 554 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudwatch/1.9.11/aws-java-sdk-cloudwatch-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudtrail/1.9.11/aws-java-sdk-cloudtrail-1.9.11.jar (93 kB at 167 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sns/1.9.11/aws-java-sdk-sns-1.9.11.jar (219 kB at 388 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-logs/1.9.11/aws-java-sdk-logs-1.9.11.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cognitoidentity/1.9.11/aws-java-sdk-cognitoidentity-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-dynamodb/1.9.11/aws-java-sdk-dynamodb-1.9.11.jar (617 kB at 1.0 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cognitosync/1.9.11/aws-java-sdk-cognitosync-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-logs/1.9.11/aws-java-sdk-logs-1.9.11.jar (146 kB at 227 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-directconnect/1.9.11/aws-java-sdk-directconnect-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudwatch/1.9.11/aws-java-sdk-cloudwatch-1.9.11.jar (142 kB at 220 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudformation/1.9.11/aws-java-sdk-cloudformation-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cognitosync/1.9.11/aws-java-sdk-cognitosync-1.9.11.jar (174 kB at 264 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudfront/1.9.11/aws-java-sdk-cloudfront-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-ec2/1.9.11/aws-java-sdk-ec2-1.9.11.jar (1.7 MB at 2.5 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kinesis/1.9.11/aws-java-sdk-kinesis-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudformation/1.9.11/aws-java-sdk-cloudformation-1.9.11.jar (196 kB at 274 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-opsworks/1.9.11/aws-java-sdk-opsworks-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-opsworks/1.9.11/aws-java-sdk-opsworks-1.9.11.jar (670 kB at 847 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-ses/1.9.11/aws-java-sdk-ses-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kinesis/1.9.11/aws-java-sdk-kinesis-1.9.11.jar (143 kB at 176 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-autoscaling/1.9.11/aws-java-sdk-autoscaling-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cognitoidentity/1.9.11/aws-java-sdk-cognitoidentity-1.9.11.jar (148 kB at 175 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudsearch/1.9.11/aws-java-sdk-cloudsearch-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-ses/1.9.11/aws-java-sdk-ses-1.9.11.jar (179 kB at 208 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudwatchmetrics/1.9.11/aws-java-sdk-cloudwatchmetrics-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-autoscaling/1.9.11/aws-java-sdk-autoscaling-1.9.11.jar (423 kB at 485 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-swf-libraries/1.9.11/aws-java-sdk-swf-libraries-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudwatchmetrics/1.9.11/aws-java-sdk-cloudwatchmetrics-1.9.11.jar (46 kB at 49 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-codedeploy/1.9.11/aws-java-sdk-codedeploy-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudsearch/1.9.11/aws-java-sdk-cloudsearch-1.9.11.jar (639 kB at 682 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kms/1.9.11/aws-java-sdk-kms-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-directconnect/1.9.11/aws-java-sdk-directconnect-1.9.11.jar (230 kB at 245 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-config/1.9.11/aws-java-sdk-config-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-swf-libraries/1.9.11/aws-java-sdk-swf-libraries-1.9.11.jar (508 kB at 537 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-lambda/1.9.11/aws-java-sdk-lambda-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-cloudfront/1.9.11/aws-java-sdk-cloudfront-1.9.11.jar (729 kB at 743 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-core/1.9.11/aws-java-sdk-core-1.9.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-codedeploy/1.9.11/aws-java-sdk-codedeploy-1.9.11.jar (369 kB at 376 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-config/1.9.11/aws-java-sdk-config-1.9.11.jar (160 kB at 160 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.3.4/httpclient-4.3.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-lambda/1.9.11/aws-java-sdk-lambda-1.9.11.jar (139 kB at 139 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.3.2/jackson-databind-2.3.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kms/1.9.11/aws-java-sdk-kms-1.9.11.jar (244 kB at 242 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.3.0/jackson-annotations-2.3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar (62 kB at 61 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.2/jackson-core-2.3.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.3.0/jackson-annotations-2.3.0.jar (35 kB at 34 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/joda-time/joda-time/2.2/joda-time-2.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.2/jackson-core-2.3.2.jar (200 kB at 188 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.3.4/httpclient-4.3.4.jar (590 kB at 554 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.11.1/jackrabbit-data-2.11.1-tests.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.3.2/jackson-databind-2.3.2.jar (915 kB at 801 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-core/1.9.11/aws-java-sdk-core-1.9.11.jar (474 kB at 410 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/joda-time/joda-time/2.2/joda-time-2.2.jar (574 kB at 493 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-data/2.11.1/jackrabbit-data-2.11.1-tests.jar (38 kB at 29 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.jar (282 kB at 5.9 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.6/commons-codec-1.6.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.6/commons-codec-1.6.jar (233 kB at 6.7 MB/s)
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-blob-cloud ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-blob-cloud ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-blob-cloud ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-blob-cloud/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-blob-cloud ---
+[INFO] Compiling 6 source files to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-blob-cloud/target/classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-blob-cloud ---
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-blob-cloud ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-blob-cloud ---
+[INFO] Compiling 7 source files to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-blob-cloud/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-blob-cloud ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-blob-cloud/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46049 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.blob.cloud.aws.s3.TestAll
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.635 sec
+
+Results :
+
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-blob-cloud ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-core >-------------------
+[INFO] Building Oak Core 1.4-SNAPSHOT                                     [5/5]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-aws-ext/2.11.1/jackrabbit-aws-ext-2.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-aws-ext/2.11.1/jackrabbit-aws-ext-2.11.1.pom (4.6 kB at 21 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-s3/1.9.22/aws-java-sdk-s3-1.9.22.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-s3/1.9.22/aws-java-sdk-s3-1.9.22.pom (1.4 kB at 27 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-pom/1.9.22/aws-java-sdk-pom-1.9.22.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-pom/1.9.22/aws-java-sdk-pom-1.9.22.pom (5.6 kB at 110 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kms/1.9.22/aws-java-sdk-kms-1.9.22.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kms/1.9.22/aws-java-sdk-kms-1.9.22.pom (1.4 kB at 28 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-core/1.9.22/aws-java-sdk-core-1.9.22.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-core/1.9.22/aws-java-sdk-core-1.9.22.pom (2.0 kB at 17 kB/s)
+[WARNING] Could not transfer metadata joda-time:joda-time/maven-metadata.xml from/to maven-default-http-blocker (http://0.0.0.0/): Blocked mirror for repositories: [apache.snapshots (http://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.13.0/mongo-java-driver-2.13.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.13.0/mongo-java-driver-2.13.0.pom (869 B at 26 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/h2database/h2/1.4.185/h2-1.4.185.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/h2database/h2/1.4.185/h2-1.4.185.pom (966 B at 24 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/junit-addons/junit-addons/1.4/junit-addons-1.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/junit-addons/junit-addons/1.4/junit-addons-1.4.pom (626 B at 15 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/xerces/xercesImpl/2.6.2/xercesImpl-2.6.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/xerces/xercesImpl/2.6.2/xercesImpl-2.6.2.pom (150 B at 4.4 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/xerces/xmlParserAPIs/2.6.2/xmlParserAPIs-2.6.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/xerces/xmlParserAPIs/2.6.2/xmlParserAPIs-2.6.2.pom (153 B at 4.5 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.testing.osgi-mock/1.3.0/org.apache.sling.testing.osgi-mock-1.3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.testing.osgi-mock/1.3.0/org.apache.sling.testing.osgi-mock-1.3.0.pom (5.5 kB at 75 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/sling/sling/22/sling-22.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/sling/sling/22/sling-22.pom (47 kB at 1.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.commons.osgi/2.2.0/org.apache.sling.commons.osgi-2.2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.commons.osgi/2.2.0/org.apache.sling.commons.osgi-2.2.0.pom (5.2 kB at 154 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/sling/sling/13/sling-13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/sling/sling/13/sling-13.pom (37 kB at 1.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.0.1/commons-lang3-3.0.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.0.1/commons-lang3-3.0.1.pom (18 kB at 487 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-jdbc/7.0.64/tomcat-jdbc-7.0.64.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-jdbc/7.0.64/tomcat-jdbc-7.0.64.pom (1.5 kB at 15 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-juli/7.0.64/tomcat-juli-7.0.64.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-juli/7.0.64/tomcat-juli-7.0.64.pom (1.3 kB at 24 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-aws-ext/2.11.1/jackrabbit-aws-ext-2.11.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-aws-ext/2.11.1/jackrabbit-aws-ext-2.11.1.jar (33 kB at 158 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-s3/1.9.22/aws-java-sdk-s3-1.9.22.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.13.0/mongo-java-driver-2.13.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/h2database/h2/1.4.185/h2-1.4.185.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/junit-addons/junit-addons/1.4/junit-addons-1.4.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/xerces/xercesImpl/2.6.2/xercesImpl-2.6.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/junit-addons/junit-addons/1.4/junit-addons-1.4.jar (54 kB at 1.3 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/xerces/xmlParserAPIs/2.6.2/xmlParserAPIs-2.6.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.13.0/mongo-java-driver-2.13.0.jar (604 kB at 9.7 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.testing.osgi-mock/1.3.0/org.apache.sling.testing.osgi-mock-1.3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/xerces/xercesImpl/2.6.2/xercesImpl-2.6.2.jar (1.0 MB at 15 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.commons.osgi/2.2.0/org.apache.sling.commons.osgi-2.2.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/xerces/xmlParserAPIs/2.6.2/xmlParserAPIs-2.6.2.jar (125 kB at 1.7 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.0.1/commons-lang3-3.0.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/h2database/h2/1.4.185/h2-1.4.185.jar (1.7 MB at 20 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-jdbc/7.0.64/tomcat-jdbc-7.0.64.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.commons.osgi/2.2.0/org.apache.sling.commons.osgi-2.2.0.jar (26 kB at 245 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-juli/7.0.64/tomcat-juli-7.0.64.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.0.1/commons-lang3-3.0.1.jar (313 kB at 2.8 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-s3/1.9.22/aws-java-sdk-s3-1.9.22.jar (540 kB at 4.4 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-juli/7.0.64/tomcat-juli-7.0.64.jar (38 kB at 167 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/sling/org.apache.sling.testing.osgi-mock/1.3.0/org.apache.sling.testing.osgi-mock-1.3.0.jar (58 kB at 202 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-jdbc/7.0.64/tomcat-jdbc-7.0.64.jar (127 kB at 351 kB/s)
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-core ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-core ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-core ---
+[INFO] Compiling 920 source files to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-core ---
+[WARNING] /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/src/main/java/org/apache/jackrabbit/oak/plugins/index/property/PropertyIndexEditorProvider.java [1:1]: Property type in class org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexEditorProvider is set as private. This is redundant as no metatype will be generated.
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.spi.security.user.action.DefaultAuthorizableActionProvider.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.plugins.blob.datastore.DataStoreTextProviderService.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.plugins.document.DocumentNodeStoreService.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.plugins.segment.SegmentNodeStoreService.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.user.UserConfigurationImpl.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.user.RandomAuthorizableNodeName.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.authorization.AuthorizationConfigurationImpl.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.authentication.AuthenticationConfigurationImpl.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.authentication.token.TokenConfigurationImpl.xml
+[INFO] Generating 1 MetaType Descriptors in /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/metatype/org.apache.jackrabbit.oak.security.internal.SecurityProviderRegistration.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.spi.security.user.action.DefaultAuthorizableActionProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.cache.ConsolidatedCacheStats.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.name.NameValidatorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.name.NamespaceEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.datastore.S3DataStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.datastore.CachingFDSService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.datastore.DataStoreTextProviderService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.datastore.FileDataStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.datastore.SharedS3DataStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.datastore.DbDataStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.blob.migration.BlobMigration.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.nodetype.TypeEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.atomic.AtomicCounterEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.document.DocumentNodeStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.document.DocumentDiscoveryLiteService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.commit.ConflictValidatorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.version.VersionEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.itemsave.ItemSaveValidatorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.nodetype.NodeTypeIndexProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.reference.ReferenceIndexProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.reference.ReferenceEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.OrderedPropertyIndexProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.OrderedPropertyIndexEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.counter.NodeCounterEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.segment.SegmentNodeStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.plugins.segment.SegmentDiscoveryLiteService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.privilege.PrivilegeConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.user.UserConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.user.RandomAuthorizableNodeName.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.user.UserAuthenticationFactoryImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.principal.PrincipalConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.authorization.restriction.RestrictionProviderImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.authorization.AuthorizationConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.authentication.AuthenticationConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.authentication.token.TokenConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/classes/OSGI-INF/org.apache.jackrabbit.oak.security.internal.SecurityProviderRegistration.xml
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 12 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-core ---
+[INFO] Compiling 438 source files to /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-core ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-1648_fdc54465/oak-core/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46049 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
