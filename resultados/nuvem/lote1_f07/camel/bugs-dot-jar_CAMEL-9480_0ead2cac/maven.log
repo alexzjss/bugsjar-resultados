@@ -288,3 +288,256 @@ Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
 [INFO] --- compiler:3.3:compile (default-compile) @ camel-core ---
 [INFO] Changes detected - recompiling the module!
 [INFO] Compiling 1391 source files to /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/camel-core/target/classes
+[INFO] 
+[INFO] --- camel-package:2.17-SNAPSHOT:generate-eips-list (eips) @ camel-core ---
+[INFO] Generated /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/camel-core/target/generated/camel/models/META-INF/services/org/apache/camel/model.properties containing 165 Camel models
+[INFO] 
+[INFO] --- camel-package:2.17-SNAPSHOT:generate-dataformats-list (dataformats) @ camel-core ---
+[INFO] Generated /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/camel-core/target/generated/camel/dataformats/META-INF/services/org/apache/camel/dataformat.properties containing 4 Camel dataformats: gzip string zip serialization
+[INFO] 
+[INFO] --- camel-package:2.17-SNAPSHOT:generate-languages-list (languages) @ camel-core ---
+[INFO] Generated /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/camel-core/target/generated/camel/languages/META-INF/services/org/apache/camel/language.properties containing 10 Camel languages: file bean exchangeProperty constant xtokenize header simple ref tokenize xpath
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ camel-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 130 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:testCompile (default-testCompile) @ camel-core ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 2428 source files to /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/camel-core/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.16:test (default-test) @ camel-core ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_CAMEL-9480_0ead2cac/camel-core/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39645 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.camel.BodyAndHeaderConvertTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.288 sec - in org.apache.camel.BodyAndHeaderConvertTest
+Running org.apache.camel.CamelExceptionsTest
+Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.255 sec - in org.apache.camel.CamelExceptionsTest
+Running org.apache.camel.ExchangePatternTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.camel.ExchangePatternTest
+Running org.apache.camel.InjectorDefaultsTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec - in org.apache.camel.InjectorDefaultsTest
+Running org.apache.camel.LoggingLevelTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.camel.LoggingLevelTest
+Running org.apache.camel.SuspendableServiceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.camel.SuspendableServiceTest
+Running org.apache.camel.UnitOfWorkSyncProcessTest
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.2 sec <<< FAILURE! - in org.apache.camel.UnitOfWorkSyncProcessTest
+testUnitOfWorkSync(org.apache.camel.UnitOfWorkSyncProcessTest)  Time elapsed: 0.2 sec  <<< FAILURE!
+junit.framework.AssertionFailedError: expected not same
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failSame(Assert.java:320)
+	at junit.framework.Assert.assertNotSame(Assert.java:306)
+	at junit.framework.Assert.assertNotSame(Assert.java:315)
+	at junit.framework.TestCase.assertNotSame(TestCase.java:484)
+	at org.apache.camel.UnitOfWorkSyncProcessTest.testUnitOfWorkSync(UnitOfWorkSyncProcessTest.java:58)
+
+Running org.apache.camel.builder.AddRoutesAtRuntimeTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec - in org.apache.camel.builder.AddRoutesAtRuntimeTest
+Running org.apache.camel.builder.BuilderWithScopesTest
+Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.139 sec - in org.apache.camel.builder.BuilderWithScopesTest
+Running org.apache.camel.builder.ContextErrorHandlerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.05 sec - in org.apache.camel.builder.ContextErrorHandlerTest
+Running org.apache.camel.builder.ErrorHandlerBuilderRefTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec - in org.apache.camel.builder.ErrorHandlerBuilderRefTest
+Running org.apache.camel.builder.ErrorHandlerTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.26 sec - in org.apache.camel.builder.ErrorHandlerTest
+Running org.apache.camel.builder.ExceptionBuilderTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.88 sec - in org.apache.camel.builder.ExceptionBuilderTest
+Running org.apache.camel.builder.ExceptionBuilderWithHandledExceptionTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 sec - in org.apache.camel.builder.ExceptionBuilderWithHandledExceptionTest
+Running org.apache.camel.builder.ExchangeBuilderTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec - in org.apache.camel.builder.ExchangeBuilderTest
+Running org.apache.camel.builder.ExpressionBuilderTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 sec - in org.apache.camel.builder.ExpressionBuilderTest
+Running org.apache.camel.builder.ExpressionClauseTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.061 sec - in org.apache.camel.builder.ExpressionClauseTest
+Running org.apache.camel.builder.LoggingErrorHandlerBuilderTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.09 sec - in org.apache.camel.builder.LoggingErrorHandlerBuilderTest
+Running org.apache.camel.builder.NotifyBuilderFromRouteTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 sec - in org.apache.camel.builder.NotifyBuilderFromRouteTest
+Running org.apache.camel.builder.NotifyBuilderTest
+Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.638 sec - in org.apache.camel.builder.NotifyBuilderTest
+Running org.apache.camel.builder.NotifyBuilderWhenDoneByIndexTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.522 sec - in org.apache.camel.builder.NotifyBuilderWhenDoneByIndexTest
+Running org.apache.camel.builder.PredicateBinaryCoerceRouteTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.096 sec - in org.apache.camel.builder.PredicateBinaryCoerceRouteTest
+Running org.apache.camel.builder.PredicateBinaryCoerceTypeTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 sec - in org.apache.camel.builder.PredicateBinaryCoerceTypeTest
+Running org.apache.camel.builder.PredicateBuilderConcurrentTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 sec - in org.apache.camel.builder.PredicateBuilderConcurrentTest
+Running org.apache.camel.builder.PredicateBuilderTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 sec - in org.apache.camel.builder.PredicateBuilderTest
+Running org.apache.camel.builder.ProxyBuilderSkipJavaLangObjectMethodsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.camel.builder.ProxyBuilderSkipJavaLangObjectMethodsTest
+Running org.apache.camel.builder.ProxyBuilderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.016 sec - in org.apache.camel.builder.ProxyBuilderTest
+Running org.apache.camel.builder.RouteBuilderAddRoutesOnlyInterceptTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec - in org.apache.camel.builder.RouteBuilderAddRoutesOnlyInterceptTest
+Running org.apache.camel.builder.RouteBuilderAddRoutesTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec - in org.apache.camel.builder.RouteBuilderAddRoutesTest
+Running org.apache.camel.builder.RouteBuilderTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.444 sec - in org.apache.camel.builder.RouteBuilderTest
+Running org.apache.camel.builder.SimpleBuilderTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 sec - in org.apache.camel.builder.SimpleBuilderTest
+Running org.apache.camel.builder.ThreadPoolBuilderTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 sec - in org.apache.camel.builder.ThreadPoolBuilderTest
+Running org.apache.camel.builder.ValueBuilderTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.camel.builder.ValueBuilderTest
+Running org.apache.camel.builder.xml.DefaultNamespaceContextTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec - in org.apache.camel.builder.xml.DefaultNamespaceContextTest
+Running org.apache.camel.builder.xml.ExtractXPathWithNamespaceTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.camel.builder.xml.ExtractXPathWithNamespaceTest
+Running org.apache.camel.builder.xml.NodeListToDocumentTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.001 sec - in org.apache.camel.builder.xml.NodeListToDocumentTest
+Running org.apache.camel.builder.xml.XPathContentBasedRouterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.camel.builder.xml.XPathContentBasedRouterTest
+Running org.apache.camel.builder.xml.XPathFeatureTest
+[Fatal Error] :1:106: The markup in the document following the root element must be well-formed.
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec - in org.apache.camel.builder.xml.XPathFeatureTest
+Running org.apache.camel.builder.xml.XPathFunctionsTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 sec - in org.apache.camel.builder.xml.XPathFunctionsTest
+Running org.apache.camel.builder.xml.XPathHeaderNameResultTypeAndNamespaceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec - in org.apache.camel.builder.xml.XPathHeaderNameResultTypeAndNamespaceTest
+Running org.apache.camel.builder.xml.XPathHeaderNameTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 sec - in org.apache.camel.builder.xml.XPathHeaderNameTest
+Running org.apache.camel.builder.xml.XPathHeaderTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec - in org.apache.camel.builder.xml.XPathHeaderTest
+Running org.apache.camel.builder.xml.XPathMockTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 sec - in org.apache.camel.builder.xml.XPathMockTest
+Running org.apache.camel.builder.xml.XPathNamespaceResultTypeTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 sec - in org.apache.camel.builder.xml.XPathNamespaceResultTypeTest
+Running org.apache.camel.builder.xml.XPathNamespaceTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 sec - in org.apache.camel.builder.xml.XPathNamespaceTest
+Running org.apache.camel.builder.xml.XPathNestedNamespaceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec - in org.apache.camel.builder.xml.XPathNestedNamespaceTest
+Running org.apache.camel.builder.xml.XPathTest
+Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.256 sec - in org.apache.camel.builder.xml.XPathTest
+Running org.apache.camel.builder.xml.XPathTransformRouteTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.03 sec - in org.apache.camel.builder.xml.XPathTransformRouteTest
+Running org.apache.camel.builder.xml.XPathTransformTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 sec - in org.apache.camel.builder.xml.XPathTransformTest
+Running org.apache.camel.builder.xml.XPathWithNamespacesFromDomTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec - in org.apache.camel.builder.xml.XPathWithNamespacesFromDomTest
+Running org.apache.camel.builder.xml.XsltBuilderTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.248 sec - in org.apache.camel.builder.xml.XsltBuilderTest
+Running org.apache.camel.builder.xml.XsltOutputFileTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec - in org.apache.camel.builder.xml.XsltOutputFileTest
+Running org.apache.camel.builder.xml.XsltTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.camel.builder.xml.XsltTest
+Running org.apache.camel.builder.xml.XsltTestErrorListenerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.camel.builder.xml.XsltTestErrorListenerTest
+Running org.apache.camel.component.ComponentDiscoveryTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.camel.component.ComponentDiscoveryTest
+Running org.apache.camel.component.bean.BeanByteArrayBodyTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.05 sec - in org.apache.camel.component.bean.BeanByteArrayBodyTest
+Running org.apache.camel.component.bean.BeanChoseMethodWithMatchingTypeAndSkipSettersTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.107 sec - in org.apache.camel.component.bean.BeanChoseMethodWithMatchingTypeAndSkipSettersTest
+Running org.apache.camel.component.bean.BeanComponentConfigurationAndDocumentationTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec - in org.apache.camel.component.bean.BeanComponentConfigurationAndDocumentationTest
+Running org.apache.camel.component.bean.BeanConcurrentTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 sec - in org.apache.camel.component.bean.BeanConcurrentTest
+Running org.apache.camel.component.bean.BeanEndpointTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 sec - in org.apache.camel.component.bean.BeanEndpointTest
+Running org.apache.camel.component.bean.BeanExchangeAsReturnTypeNotAllowedTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.camel.component.bean.BeanExchangeAsReturnTypeNotAllowedTest
+Running org.apache.camel.component.bean.BeanExcludedMethodTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.camel.component.bean.BeanExcludedMethodTest
+Running org.apache.camel.component.bean.BeanExplicitMethodAmbiguousTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec - in org.apache.camel.component.bean.BeanExplicitMethodAmbiguousTest
+Running org.apache.camel.component.bean.BeanExplicitMethodTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 sec - in org.apache.camel.component.bean.BeanExplicitMethodTest
+Running org.apache.camel.component.bean.BeanExpressionConcurrentTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.093 sec - in org.apache.camel.component.bean.BeanExpressionConcurrentTest
+Running org.apache.camel.component.bean.BeanHandlerMethodPredicateTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.camel.component.bean.BeanHandlerMethodPredicateTest
+Running org.apache.camel.component.bean.BeanHandlerMethodTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec - in org.apache.camel.component.bean.BeanHandlerMethodTest
+Running org.apache.camel.component.bean.BeanImplicitMethodTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.camel.component.bean.BeanImplicitMethodTest
+Running org.apache.camel.component.bean.BeanInPipelineTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.camel.component.bean.BeanInPipelineTest
+Running org.apache.camel.component.bean.BeanInfoAMoreComplexOverloadedTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.camel.component.bean.BeanInfoAMoreComplexOverloadedTest
+Running org.apache.camel.component.bean.BeanInfoInheritanceTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.camel.component.bean.BeanInfoInheritanceTest
+Running org.apache.camel.component.bean.BeanInfoOverloadedTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.camel.component.bean.BeanInfoOverloadedTest
+Running org.apache.camel.component.bean.BeanInfoSelectMethodTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 sec - in org.apache.camel.component.bean.BeanInfoSelectMethodTest
+Running org.apache.camel.component.bean.BeanInfoTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.camel.component.bean.BeanInfoTest
+Running org.apache.camel.component.bean.BeanInvocationSerializeTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.camel.component.bean.BeanInvocationSerializeTest
+Running org.apache.camel.component.bean.BeanInvokeSimpleOgnlToStringMethodTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.camel.component.bean.BeanInvokeSimpleOgnlToStringMethodTest
+Running org.apache.camel.component.bean.BeanInvokeStaticTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec - in org.apache.camel.component.bean.BeanInvokeStaticTest
+Running org.apache.camel.component.bean.BeanInvokeTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.05 sec - in org.apache.camel.component.bean.BeanInvokeTest
+Running org.apache.camel.component.bean.BeanInvokeToStringMethodTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec - in org.apache.camel.component.bean.BeanInvokeToStringMethodTest
+Running org.apache.camel.component.bean.BeanInvokeWithNullBodyTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.camel.component.bean.BeanInvokeWithNullBodyTest
+Running org.apache.camel.component.bean.BeanLookupUsingJndiRegistryIssueTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.camel.component.bean.BeanLookupUsingJndiRegistryIssueTest
+Running org.apache.camel.component.bean.BeanMapPutTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.camel.component.bean.BeanMapPutTest
+Running org.apache.camel.component.bean.BeanMethodBeanTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.camel.component.bean.BeanMethodBeanTest
+Running org.apache.camel.component.bean.BeanMethodNameHeaderIssueTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec - in org.apache.camel.component.bean.BeanMethodNameHeaderIssueTest
+Running org.apache.camel.component.bean.BeanMethodValueWithCommaTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 sec - in org.apache.camel.component.bean.BeanMethodValueWithCommaTest
+Running org.apache.camel.component.bean.BeanMethodValueWithExchangeTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.camel.component.bean.BeanMethodValueWithExchangeTest
+Running org.apache.camel.component.bean.BeanMethodWithEmptyParameterAndNoMethodWithNoParameterIssueTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.camel.component.bean.BeanMethodWithEmptyParameterAndNoMethodWithNoParameterIssueTest
+Running org.apache.camel.component.bean.BeanMethodWithExchangeTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.camel.component.bean.BeanMethodWithExchangeTest
+Running org.apache.camel.component.bean.BeanMethodWithMultipleParametersTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.03 sec - in org.apache.camel.component.bean.BeanMethodWithMultipleParametersTest
+Running org.apache.camel.component.bean.BeanMethodWithStringParameterTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec - in org.apache.camel.component.bean.BeanMethodWithStringParameterTest
+Running org.apache.camel.component.bean.BeanNoCacheTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec - in org.apache.camel.component.bean.BeanNoCacheTest
+Running org.apache.camel.component.bean.BeanNoTypeConvertionPossibleTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.camel.component.bean.BeanNoTypeConvertionPossibleTest
+Running org.apache.camel.component.bean.BeanNoTypeConvertionPossibleWhenHeaderTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.camel.component.bean.BeanNoTypeConvertionPossibleWhenHeaderTest
+Running org.apache.camel.component.bean.BeanOgnlBodyMethodReturnNullValueTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.camel.component.bean.BeanOgnlBodyMethodReturnNullValueTest
+Running org.apache.camel.component.bean.BeanOgnlPerformanceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.28 sec - in org.apache.camel.component.bean.BeanOgnlPerformanceTest
+Running org.apache.camel.component.bean.BeanOnglStaticMethodTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 sec - in org.apache.camel.component.bean.BeanOnglStaticMethodTest
+Running org.apache.camel.component.bean.BeanOverloadedCovariantMethodTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec - in org.apache.camel.component.bean.BeanOverloadedCovariantMethodTest
+Running org.apache.camel.component.bean.BeanOverloadedMethodFQNTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec - in org.apache.camel.component.bean.BeanOverloadedMethodFQNTest
+Running org.apache.camel.component.bean.BeanOverloadedMethodParameterValueTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 sec - in org.apache.camel.component.bean.BeanOverloadedMethodParameterValueTest
+Running org.apache.camel.component.bean.BeanOverloadedMethodTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.12 sec - in org.apache.camel.component.bean.BeanOverloadedMethodTest
+Running org.apache.camel.component.bean.BeanParameterInfoTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.camel.component.bean.BeanParameterInfoTest
+Running org.apache.camel.component.bean.BeanParameterInvalidValueTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 sec - in org.apache.camel.component.bean.BeanParameterInvalidValueTest
+Running org.apache.camel.component.bean.BeanParameterMethodCallThreeBodyOgnlTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec - in org.apache.camel.component.bean.BeanParameterMethodCallThreeBodyOgnlTest
+Running org.apache.camel.component.bean.BeanParameterNoBeanBindingTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec - in org.apache.camel.component.bean.BeanParameterNoBeanBindingTest
+Running org.apache.camel.component.bean.BeanParameterThreeBodyOgnlTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 sec - in org.apache.camel.component.bean.BeanParameterThreeBodyOgnlTest
+Running org.apache.camel.component.bean.BeanParameterValueOgnlTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec - in org.apache.camel.component.bean.BeanParameterValueOgnlTest
+Running org.apache.camel.component.bean.BeanParameterValueOverloadedTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 sec - in org.apache.camel.component.bean.BeanParameterValueOverloadedTest
+Running org.apache.camel.component.bean.BeanParameterValueTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.176 sec - in org.apache.camel.component.bean.BeanParameterValueTest
+Running org.apache.camel.component.bean.BeanPerformanceTest
