@@ -27,7 +27,7 @@ else
   [ -f .bugs-dot-jar/developer-patch.diff ] && cp .bugs-dot-jar/developer-patch.diff "$OUT/"
   ESC=()
   if [ "$MODS" != "." ]; then ESC=(-pl "$MODS" -am -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false); fi
-  export JAVA_TOOL_OPTIONS="-Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US"
+  export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:-} -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US"
   export MAVEN_OPTS="${MAVEN_OPTS:--Xmx2g}"
   t0=$(date +%s)
   timeout "$TIMEOUT_S" mvn -B -V -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true \
