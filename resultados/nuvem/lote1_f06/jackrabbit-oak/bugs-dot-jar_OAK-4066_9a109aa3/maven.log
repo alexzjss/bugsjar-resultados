@@ -1164,3 +1164,177 @@ Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.069 sec
 Running org.apache.jackrabbit.oak.plugins.segment.migration.DepthFirstNodeIteratorTest
 Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec
 Running org.apache.jackrabbit.oak.plugins.segment.migration.ExternalToExternalMigrationTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.762 sec
+Running org.apache.jackrabbit.oak.plugins.segment.migration.SegmentToExternalMigrationTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.005 sec
+Running org.apache.jackrabbit.oak.plugins.segment.RecordIdMapTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.jackrabbit.oak.plugins.segment.RecordUsageAnalyserTest
+Tests run: 42, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.537 sec
+Running org.apache.jackrabbit.oak.plugins.segment.TemplateTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+Running org.apache.jackrabbit.oak.plugins.segment.CheckpointTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.022 sec
+
+Results :
+
+Tests run: 203, Failures: 0, Errors: 0, Skipped: 7
+
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-segment ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] --------------------< org.apache.jackrabbit:oak-it >--------------------
+[INFO] Building Oak Integration Tests 1.4-SNAPSHOT                        [7/9]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-it/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-it ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-it ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-it ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-it/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-it ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-it ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-it ---
+[INFO] Compiling 17 source files to /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-it/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-it ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-it/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33801 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.spi.state.NodeStoreTest
+Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.733 sec
+Running org.apache.jackrabbit.oak.spi.state.NodeBuilderTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.jackrabbit.oak.spi.state.NodeStateTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec
+Running org.apache.jackrabbit.oak.spi.state.LargeNodeStateTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.jackrabbit.oak.spi.state.CheckpointTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec
+Running org.apache.jackrabbit.oak.api.TreeTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.142 sec
+Running org.apache.jackrabbit.oak.api.ContentSessionTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec
+Running org.apache.jackrabbit.oak.api.RootTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.jackrabbit.oak.core.ImmutableRootTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec
+Running org.apache.jackrabbit.oak.core.MutableTreeTest
+Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.505 sec
+Running org.apache.jackrabbit.oak.core.RootTest
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.306 sec
+Running org.apache.jackrabbit.oak.plugins.name.ReadWriteNamespaceRegistryTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.29 sec
+Running org.apache.jackrabbit.oak.plugins.index.AsyncIndexUpdateLeaseTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.196 sec
+
+Results :
+
+Tests run: 117, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:report (post-unit-test) @ oak-it ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-jcr >--------------------
+[INFO] Building Oak JCR Binding 1.4-SNAPSHOT                              [8/9]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-jcr/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-tests/2.12.1/jackrabbit-jcr-tests-2.12.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-tests/2.12.1/jackrabbit-jcr-tests-2.12.1.pom (2.5 kB at 8.9 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-core/2.12.1/jackrabbit-core-2.12.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-core/2.12.1/jackrabbit-core-2.12.1.pom (24 kB at 165 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi-commons/2.12.1/jackrabbit-spi-commons-2.12.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi-commons/2.12.1/jackrabbit-spi-commons-2.12.1.pom (6.7 kB at 43 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi/2.12.1/jackrabbit-spi-2.12.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi/2.12.1/jackrabbit-spi-2.12.1.pom (3.0 kB at 38 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-server/2.12.1/jackrabbit-jcr-server-2.12.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-server/2.12.1/jackrabbit-jcr-server-2.12.1.pom (8.6 kB at 37 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-webdav/2.12.1/jackrabbit-webdav-2.12.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-webdav/2.12.1/jackrabbit-webdav-2.12.1.pom (4.9 kB at 37 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-tests/2.12.1/jackrabbit-jcr-tests-2.12.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-tests/2.12.1/jackrabbit-jcr-tests-2.12.1.jar (852 kB at 2.5 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-core/2.12.1/jackrabbit-core-2.12.1-tests.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi-commons/2.12.1/jackrabbit-spi-commons-2.12.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi/2.12.1/jackrabbit-spi-2.12.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-core/2.12.1/jackrabbit-core-2.12.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-server/2.12.1/jackrabbit-jcr-server-2.12.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi-commons/2.12.1/jackrabbit-spi-commons-2.12.1.jar (800 kB at 3.5 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-webdav/2.12.1/jackrabbit-webdav-2.12.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi/2.12.1/jackrabbit-spi-2.12.1.jar (28 kB at 125 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-core/2.12.1/jackrabbit-core-2.12.1.jar (2.4 MB at 7.3 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-server/2.12.1/jackrabbit-jcr-server-2.12.1.jar (368 kB at 939 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-webdav/2.12.1/jackrabbit-webdav-2.12.1.jar (330 kB at 838 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-core/2.12.1/jackrabbit-core-2.12.1-tests.jar (1.2 MB at 2.6 MB/s)
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-jcr ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-jcr ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-jcr ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-jcr ---
+[INFO] Compiling 103 source files to /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-jcr/target/classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-jcr ---
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-jcr/target/classes/OSGI-INF/org.apache.jackrabbit.oak.jcr.observation.ConsolidatedListenerMBeanImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-jcr/target/classes/OSGI-INF/org.apache.jackrabbit.oak.jcr.osgi.RepositoryManager.xml
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-jcr ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 8 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-jcr ---
+[INFO] Compiling 175 source files to /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-jcr/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-jcr ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-4066_9a109aa3/oak-jcr/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33801 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.jcr.MoveRemoveTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.727 sec
+Running org.apache.jackrabbit.oak.jcr.observation.ObservationRefreshTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.294 sec
+Running org.apache.jackrabbit.oak.jcr.observation.ObservationJcrTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.623 sec
+Running org.apache.jackrabbit.oak.jcr.observation.ObservationTest
+Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.844 sec
+Running org.apache.jackrabbit.oak.jcr.SameNameSiblingTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.322 sec
+Running org.apache.jackrabbit.oak.jcr.ConcurrentAddReferenceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.783 sec
+Running org.apache.jackrabbit.oak.jcr.ValueJcrTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.286 sec
+Running org.apache.jackrabbit.oak.jcr.LongPathTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.154 sec
+Running org.apache.jackrabbit.oak.jcr.xml.ImportMvPropertyTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.11 sec
+Running org.apache.jackrabbit.oak.jcr.xml.ImportTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.149 sec
+Running org.apache.jackrabbit.oak.jcr.RepositoryTest
