@@ -1,0 +1,400 @@
+[INFO] Compiling 153 source files to E:\work\r5\accumulo\test\target\classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ accumulo-test ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 4 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ accumulo-test ---
+[INFO] Compiling 80 source files to E:\work\r5\accumulo\test\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ accumulo-test ---
+[INFO] Surefire report directory: E:\work\r5\accumulo\test\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.fate.zookeeper.ZooLockTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 18.658 sec <<< FAILURE!
+org.apache.accumulo.fate.zookeeper.ZooLockTest  Time elapsed: 18.658 sec  <<< ERROR!
+java.lang.RuntimeException: Could not set master goal state, process returned 1
+	at org.apache.accumulo.minicluster.MiniAccumuloCluster.start(MiniAccumuloCluster.java:359)
+	at org.apache.accumulo.fate.zookeeper.ZooLockTest.setupMiniCluster(ZooLockTest.java:96)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.accumulo.test.AuditMessageTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 16.911 sec <<< FAILURE!
+org.apache.accumulo.test.AuditMessageTest  Time elapsed: 16.911 sec  <<< ERROR!
+java.lang.RuntimeException: Could not set master goal state, process returned 1
+	at org.apache.accumulo.minicluster.MiniAccumuloCluster.start(MiniAccumuloCluster.java:359)
+	at org.apache.accumulo.test.AuditMessageTest.setupMiniCluster(AuditMessageTest.java:101)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.accumulo.test.ConditionalWriterTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 20.528 sec <<< FAILURE!
+org.apache.accumulo.test.ConditionalWriterTest  Time elapsed: 20.528 sec  <<< ERROR!
+java.lang.RuntimeException: Could not set master goal state, process returned 1
+	at org.apache.accumulo.minicluster.MiniAccumuloCluster.start(MiniAccumuloCluster.java:359)
+	at org.apache.accumulo.test.ConditionalWriterTest.setUpBeforeClass(ConditionalWriterTest.java:100)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.accumulo.test.iterator.RegExTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.1 sec
+Running org.apache.accumulo.test.MetaSplitTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 18.128 sec <<< FAILURE!
+org.apache.accumulo.test.MetaSplitTest  Time elapsed: 18.128 sec  <<< ERROR!
+java.lang.RuntimeException: Could not set master goal state, process returned 1
+	at org.apache.accumulo.minicluster.MiniAccumuloCluster.start(MiniAccumuloCluster.java:359)
+	at org.apache.accumulo.test.MetaSplitTest.setUpBeforeClass(MetaSplitTest.java:48)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.accumulo.test.randomwalk.FrameworkTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.134 sec
+Running org.apache.accumulo.test.TestAccumuloSplitRecovery
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 40.587 sec <<< FAILURE!
+test(org.apache.accumulo.test.TestAccumuloSplitRecovery)  Time elapsed: 40.586 sec  <<< ERROR!
+java.lang.RuntimeException: Could not set master goal state, process returned 1
+	at org.apache.accumulo.minicluster.MiniAccumuloCluster.start(MiniAccumuloCluster.java:359)
+	at org.apache.accumulo.test.TestAccumuloSplitRecovery.setUp(TestAccumuloSplitRecovery.java:57)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.accumulo.test.VolumeTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 19.276 sec <<< FAILURE!
+org.apache.accumulo.test.VolumeTest  Time elapsed: 19.276 sec  <<< ERROR!
+java.lang.RuntimeException: Could not set master goal state, process returned 1
+	at org.apache.accumulo.minicluster.MiniAccumuloCluster.start(MiniAccumuloCluster.java:359)
+	at org.apache.accumulo.test.VolumeTest.setUpBeforeClass(VolumeTest.java:68)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+
+Results :
+
+Tests in error: 
+  org.apache.accumulo.fate.zookeeper.ZooLockTest: Could not set master goal state, process returned 1
+  org.apache.accumulo.test.AuditMessageTest: Could not set master goal state, process returned 1
+  org.apache.accumulo.test.ConditionalWriterTest: Could not set master goal state, process returned 1
+  org.apache.accumulo.test.MetaSplitTest: Could not set master goal state, process returned 1
+  test(org.apache.accumulo.test.TestAccumuloSplitRecovery): Could not set master goal state, process returned 1
+  org.apache.accumulo.test.VolumeTest: Could not set master goal state, process returned 1
+
+Tests run: 11, Failures: 0, Errors: 6, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\work\r5\accumulo\test\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] --- dependency:2.7:build-classpath (default-cli) @ accumulo-test ---
+[INFO] Wrote classpath file 'E:\work\r5\accumulo\test\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-proxy >-----------------
+[INFO] Building Proxy 1.6.0-SNAPSHOT                                    [12/14]
+[INFO]   from proxy\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- sortpom:2.1.0:verify (verify-sorted-pom) @ accumulo-proxy ---
+[INFO] Verifying file E:\work\r5\accumulo\proxy\pom.xml
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-proxy ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ accumulo-proxy ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ accumulo-proxy ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\work\r5\accumulo\proxy\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ accumulo-proxy ---
+[INFO] Compiling 38 source files to E:\work\r5\accumulo\proxy\target\classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ accumulo-proxy ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ accumulo-proxy ---
+[INFO] Compiling 5 source files to E:\work\r5\accumulo\proxy\target\test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ accumulo-proxy ---
+[INFO] Surefire report directory: E:\work\r5\accumulo\proxy\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.accumulo.proxy.SimpleTest
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 14.893 sec <<< FAILURE!
+org.apache.accumulo.proxy.SimpleTest  Time elapsed: 14.893 sec  <<< ERROR!
+java.lang.RuntimeException: Could not set master goal state, process returned 1
+	at org.apache.accumulo.minicluster.MiniAccumuloCluster.start(MiniAccumuloCluster.java:359)
+	at org.apache.accumulo.proxy.SimpleTest.setupMiniCluster(SimpleTest.java:142)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.accumulo.proxy.TestProxyInstanceOperations
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.914 sec <<< FAILURE!
+testClassLoad(org.apache.accumulo.proxy.TestProxyInstanceOperations)  Time elapsed: 0.163 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:86)
+	at org.junit.Assert.assertTrue(Assert.java:41)
+	at org.junit.Assert.assertTrue(Assert.java:52)
+	at org.apache.accumulo.proxy.TestProxyInstanceOperations.testClassLoad(TestProxyInstanceOperations.java:80)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+
+Running org.apache.accumulo.proxy.TestProxyReadWrite
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.767 sec
+Running org.apache.accumulo.proxy.TestProxySecurityOperations
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.2 sec
+Running org.apache.accumulo.proxy.TestProxyTableOperations
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.299 sec
+
+Results :
+
+Failed tests:   testClassLoad(org.apache.accumulo.proxy.TestProxyInstanceOperations)
+
+Tests in error: 
+  org.apache.accumulo.proxy.SimpleTest: Could not set master goal state, process returned 1
+
+Tests run: 24, Failures: 1, Errors: 1, Skipped: 0
+
+[ERROR] There are test failures.
+
+Please refer to E:\work\r5\accumulo\proxy\target\surefire-reports for the individual test results.
+[INFO] 
+[INFO] --- dependency:2.7:build-classpath (default-cli) @ accumulo-proxy ---
+[INFO] Wrote classpath file 'E:\work\r5\accumulo\proxy\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] --------------------< org.apache.accumulo:accumulo >--------------------
+[INFO] Building Assemblies 1.6.0-SNAPSHOT                               [13/14]
+[INFO]   from assemble\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- sortpom:2.1.0:verify (verify-sorted-pom) @ accumulo ---
+[INFO] Verifying file E:\work\r5\accumulo\assemble\pom.xml
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ accumulo ---
+[INFO] 
+[INFO] --- dependency:2.7:build-classpath (default-cli) @ accumulo ---
+[INFO] Wrote classpath file 'E:\work\r5\accumulo\assemble\target\jaguar-cp.txt'.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-docs >------------------
+[INFO] Building Documentation 1.6.0-SNAPSHOT                            [14/14]
+[INFO]   from docs\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- sortpom:2.1.0:verify (verify-sorted-pom) @ accumulo-docs ---
+[INFO] Verifying file E:\work\r5\accumulo\docs\pom.xml
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-docs ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ accumulo-docs ---
+[INFO] 
+[INFO] --- dependency:2.7:build-classpath (default-cli) @ accumulo-docs ---
+[INFO] Wrote classpath file 'E:\work\r5\accumulo\docs\target\jaguar-cp.txt'.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Apache Accumulo Project 1.6.0-SNAPSHOT:
+[INFO] 
+[INFO] Apache Accumulo Project ............................ SUCCESS [  8.413 s]
+[INFO] Trace .............................................. SUCCESS [ 16.313 s]
+[INFO] Fate ............................................... SUCCESS [  5.438 s]
+[INFO] Start .............................................. SUCCESS [ 32.784 s]
+[INFO] Core ............................................... SUCCESS [01:31 min]
+[INFO] Server ............................................. SUCCESS [ 29.673 s]
+[INFO] Examples ........................................... SUCCESS [  0.047 s]
+[INFO] Simple Examples .................................... SUCCESS [  7.938 s]
+[INFO] MiniCluster ........................................ SUCCESS [ 29.844 s]
+[INFO] Accumulo Maven Plugin .............................. SUCCESS [ 24.355 s]
+[INFO] Testing ............................................ SUCCESS [02:36 min]
+[INFO] Proxy .............................................. SUCCESS [ 33.516 s]
+[INFO] Assemblies ......................................... SUCCESS [  2.550 s]
+[INFO] Documentation ...................................... SUCCESS [  0.401 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  07:20 min
+[INFO] Finished at: 2026-10-29T18:41:21-03:00
+[INFO] ------------------------------------------------------------------------

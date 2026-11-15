@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.apache.commons.math3.fitting.PolynomialCurveFitterTest" time="1.23" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="java.specification.version" value="11"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="jaguar2.classesDirs" value="E:\JFLP\cobertura\w\e53a8e16\target\classes"/>
+    <property name="java.class.path" value="E:\JFLP\cobertura\w\e53a8e16\target\test-classes;E:\JFLP\cobertura\w\e53a8e16\target\classes;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="maven.javadoc.skip" value="true"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="java.vm.specification.version" value="11"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="rat.skip" value="true"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-11.0.32.1\bin"/>
+    <property name="sun.java.command" value="C:\Users\lex\AppData\Local\Temp\surefire18280358132918483979\surefirebooter-20261031143417818_3.jar C:\Users\lex\AppData\Local\Temp\surefire18280358132918483979 2026-10-31T14-34-15_282-jvmRun1 surefire-20261031143417818_1tmp surefire_0-20261031143417818_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\JFLP\cobertura\w\e53a8e16\target\test-classes;E:\JFLP\cobertura\w\e53a8e16\target\classes;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\lex"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-11.0.32.1"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\JFLP\cobertura\w\e53a8e16"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="checkstyle.skip" value="true"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Users\lex\AppData\Local\Temp\surefire18280358132918483979\surefirebooter-20261031143417818_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="11.0.32.1+1-LTS-5"/>
+    <property name="user.name" value="lex"/>
+    <property name="findbugs.skip" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="18.9"/>
+    <property name="localRepository" value="E:\JFLP\home\m2"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\lex\AppData\Local\Temp\"/>
+    <property name="java.version" value="11.0.32.1"/>
+    <property name="user.dir" value="E:\JFLP\cobertura\w\e53a8e16"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="license.skip" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="animal.sniffer.skip" value="true"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="failIfNoTests" value="false"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-11.0.32.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-11.0.32.1\bin;C:\apache-maven\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI\;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;E:\Apps\IBM Bob\bin;C:\msys64\ucrt64\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vm.version" value="11.0.32.1+1-LTS-5"/>
+    <property name="java.specification.maintenance.version" value="3"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="enforcer.skip" value="true"/>
+    <property name="maven.repo.local" value="E:\JFLP\home\m2"/>
+    <property name="java.class.version" value="55.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+  </properties>
+  <testcase name="testFit" classname="org.apache.commons.math3.fitting.PolynomialCurveFitterTest" time="0.008"/>
+  <testcase name="testSmallError" classname="org.apache.commons.math3.fitting.PolynomialCurveFitterTest" time="0.017"/>
+  <testcase name="testRedundantSolvable" classname="org.apache.commons.math3.fitting.PolynomialCurveFitterTest" time="0.015"/>
+  <testcase name="testNoError" classname="org.apache.commons.math3.fitting.PolynomialCurveFitterTest" time="0.021"/>
+  <testcase name="testLargeSample" classname="org.apache.commons.math3.fitting.PolynomialCurveFitterTest" time="1.165"/>
+</testsuite>

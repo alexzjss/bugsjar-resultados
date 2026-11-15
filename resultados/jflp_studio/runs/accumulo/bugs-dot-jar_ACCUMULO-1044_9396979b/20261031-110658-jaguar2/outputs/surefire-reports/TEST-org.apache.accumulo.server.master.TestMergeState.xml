@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.apache.accumulo.server.master.TestMergeState" time="0.137" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="java.specification.version" value="11"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="jaguar2.classesDirs" value="E:\JFLP\cobertura\w\a857bda3\server\target\classes"/>
+    <property name="java.class.path" value="E:\JFLP\cobertura\w\a857bda3\server\target\test-classes;E:\JFLP\cobertura\w\a857bda3\server\target\classes;E:\JFLP\home\m2\org\apache\accumulo\accumulo-start\1.6.0-SNAPSHOT\accumulo-start-1.6.0-SNAPSHOT.jar;E:\JFLP\home\m2\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;E:\JFLP\home\m2\org\apache\commons\commons-vfs2\2.0\commons-vfs2-2.0.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-api\1.4\maven-scm-api-1.4.jar;E:\JFLP\home\m2\org\codehaus\plexus\plexus-utils\1.5.6\plexus-utils-1.5.6.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-provider-svnexe\1.4\maven-scm-provider-svnexe-1.4.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-provider-svn-commons\1.4\maven-scm-provider-svn-commons-1.4.jar;E:\JFLP\home\m2\regexp\regexp\1.3\regexp-1.3.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-fate\1.6.0-SNAPSHOT\accumulo-fate-1.6.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-core\1.6.0-SNAPSHOT\accumulo-core-1.6.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.4.3\slf4j-api-1.4.3.jar;E:\JFLP\home\m2\com\beust\jcommander\1.30\jcommander-1.30.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-trace\1.6.0-SNAPSHOT\accumulo-trace-1.6.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\slf4j\slf4j-log4j12\1.4.3\slf4j-log4j12-1.4.3.jar;E:\JFLP\home\m2\org\apache\thrift\libthrift\0.9.0\libthrift-0.9.0.jar;E:\JFLP\home\m2\org\apache\httpcomponents\httpclient\4.1.3\httpclient-4.1.3.jar;E:\JFLP\home\m2\org\apache\httpcomponents\httpcore\4.1.3\httpcore-4.1.3.jar;E:\JFLP\home\m2\org\apache\zookeeper\zookeeper\3.3.1\zookeeper-3.3.1.jar;E:\JFLP\home\m2\log4j\log4j\1.2.16\log4j-1.2.16.jar;E:\JFLP\home\m2\commons-cli\commons-cli\1.2\commons-cli-1.2.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.3\commons-codec-1.3.jar;E:\JFLP\home\m2\commons-collections\commons-collections\3.2\commons-collections-3.2.jar;E:\JFLP\home\m2\javax\servlet\servlet-api\2.4\servlet-api-2.4.jar;E:\JFLP\home\m2\jline\jline\0.9.94\jline-0.9.94.jar;E:\JFLP\home\m2\commons-configuration\commons-configuration\1.5\commons-configuration-1.5.jar;E:\JFLP\home\m2\commons-digester\commons-digester\1.8\commons-digester-1.8.jar;E:\JFLP\home\m2\commons-beanutils\commons-beanutils\1.7.0\commons-beanutils-1.7.0.jar;E:\JFLP\home\m2\commons-beanutils\commons-beanutils-core\1.7.0\commons-beanutils-core-1.7.0.jar;E:\JFLP\home\m2\commons-io\commons-io\1.4\commons-io-1.4.jar;E:\JFLP\home\m2\commons-lang\commons-lang\2.4\commons-lang-2.4.jar;E:\JFLP\home\m2\org\mortbay\jetty\jetty\6.1.26\jetty-6.1.26.jar;E:\JFLP\home\m2\org\mortbay\jetty\jetty-util\6.1.26\jetty-util-6.1.26.jar;E:\JFLP\home\m2\org\mortbay\jetty\servlet-api\2.5-20081211\servlet-api-2.5-20081211.jar;E:\JFLP\home\m2\com\google\code\gson\gson\2.2.2\gson-2.2.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;E:\JFLP\home\m2\org\apache\hadoop\hadoop-core\1.0.4\hadoop-core-1.0.4.jar;E:\JFLP\home\m2\xmlenc\xmlenc\0.52\xmlenc-0.52.jar;E:\JFLP\home\m2\commons-httpclient\commons-httpclient\3.0.1\commons-httpclient-3.0.1.jar;E:\JFLP\home\m2\org\apache\commons\commons-math\2.2\commons-math-2.2.jar;E:\JFLP\home\m2\commons-net\commons-net\1.4.1\commons-net-1.4.1.jar;E:\JFLP\home\m2\tomcat\jasper-runtime\5.5.12\jasper-runtime-5.5.12.jar;E:\JFLP\home\m2\tomcat\jasper-compiler\5.5.12\jasper-compiler-5.5.12.jar;E:\JFLP\home\m2\org\mortbay\jetty\jsp-api-2.1\6.1.14\jsp-api-2.1-6.1.14.jar;E:\JFLP\home\m2\org\mortbay\jetty\servlet-api-2.5\6.1.14\servlet-api-2.5-6.1.14.jar;E:\JFLP\home\m2\org\mortbay\jetty\jsp-2.1\6.1.14\jsp-2.1-6.1.14.jar;E:\JFLP\home\m2\ant\ant\1.6.5\ant-1.6.5.jar;E:\JFLP\home\m2\commons-el\commons-el\1.0\commons-el-1.0.jar;E:\JFLP\home\m2\net\java\dev\jets3t\jets3t\0.7.1\jets3t-0.7.1.jar;E:\JFLP\home\m2\net\sf\kosmosfs\kfs\0.3\kfs-0.3.jar;E:\JFLP\home\m2\hsqldb\hsqldb\1.8.0.10\hsqldb-1.8.0.10.jar;E:\JFLP\home\m2\oro\oro\2.0.8\oro-2.0.8.jar;E:\JFLP\home\m2\org\eclipse\jdt\core\3.1.1\core-3.1.1.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-mapper-asl\1.0.1\jackson-mapper-asl-1.0.1.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-core-asl\1.0.1\jackson-core-asl-1.0.1.jar;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="maven.javadoc.skip" value="true"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="java.vm.specification.version" value="11"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="rat.skip" value="true"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-11.0.32.1\bin"/>
+    <property name="sun.java.command" value="C:\Users\lex\AppData\Local\Temp\surefire16135603006548734407\surefirebooter-20261031110950067_3.jar C:\Users\lex\AppData\Local\Temp\surefire16135603006548734407 2026-10-31T11-09-48_626-jvmRun1 surefire-20261031110950067_1tmp surefire_0-20261031110950067_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\JFLP\cobertura\w\a857bda3\server\target\test-classes;E:\JFLP\cobertura\w\a857bda3\server\target\classes;E:\JFLP\home\m2\org\apache\accumulo\accumulo-start\1.6.0-SNAPSHOT\accumulo-start-1.6.0-SNAPSHOT.jar;E:\JFLP\home\m2\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;E:\JFLP\home\m2\org\apache\commons\commons-vfs2\2.0\commons-vfs2-2.0.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-api\1.4\maven-scm-api-1.4.jar;E:\JFLP\home\m2\org\codehaus\plexus\plexus-utils\1.5.6\plexus-utils-1.5.6.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-provider-svnexe\1.4\maven-scm-provider-svnexe-1.4.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-provider-svn-commons\1.4\maven-scm-provider-svn-commons-1.4.jar;E:\JFLP\home\m2\regexp\regexp\1.3\regexp-1.3.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-fate\1.6.0-SNAPSHOT\accumulo-fate-1.6.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-core\1.6.0-SNAPSHOT\accumulo-core-1.6.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.4.3\slf4j-api-1.4.3.jar;E:\JFLP\home\m2\com\beust\jcommander\1.30\jcommander-1.30.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-trace\1.6.0-SNAPSHOT\accumulo-trace-1.6.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\slf4j\slf4j-log4j12\1.4.3\slf4j-log4j12-1.4.3.jar;E:\JFLP\home\m2\org\apache\thrift\libthrift\0.9.0\libthrift-0.9.0.jar;E:\JFLP\home\m2\org\apache\httpcomponents\httpclient\4.1.3\httpclient-4.1.3.jar;E:\JFLP\home\m2\org\apache\httpcomponents\httpcore\4.1.3\httpcore-4.1.3.jar;E:\JFLP\home\m2\org\apache\zookeeper\zookeeper\3.3.1\zookeeper-3.3.1.jar;E:\JFLP\home\m2\log4j\log4j\1.2.16\log4j-1.2.16.jar;E:\JFLP\home\m2\commons-cli\commons-cli\1.2\commons-cli-1.2.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.3\commons-codec-1.3.jar;E:\JFLP\home\m2\commons-collections\commons-collections\3.2\commons-collections-3.2.jar;E:\JFLP\home\m2\javax\servlet\servlet-api\2.4\servlet-api-2.4.jar;E:\JFLP\home\m2\jline\jline\0.9.94\jline-0.9.94.jar;E:\JFLP\home\m2\commons-configuration\commons-configuration\1.5\commons-configuration-1.5.jar;E:\JFLP\home\m2\commons-digester\commons-digester\1.8\commons-digester-1.8.jar;E:\JFLP\home\m2\commons-beanutils\commons-beanutils\1.7.0\commons-beanutils-1.7.0.jar;E:\JFLP\home\m2\commons-beanutils\commons-beanutils-core\1.7.0\commons-beanutils-core-1.7.0.jar;E:\JFLP\home\m2\commons-io\commons-io\1.4\commons-io-1.4.jar;E:\JFLP\home\m2\commons-lang\commons-lang\2.4\commons-lang-2.4.jar;E:\JFLP\home\m2\org\mortbay\jetty\jetty\6.1.26\jetty-6.1.26.jar;E:\JFLP\home\m2\org\mortbay\jetty\jetty-util\6.1.26\jetty-util-6.1.26.jar;E:\JFLP\home\m2\org\mortbay\jetty\servlet-api\2.5-20081211\servlet-api-2.5-20081211.jar;E:\JFLP\home\m2\com\google\code\gson\gson\2.2.2\gson-2.2.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;E:\JFLP\home\m2\org\apache\hadoop\hadoop-core\1.0.4\hadoop-core-1.0.4.jar;E:\JFLP\home\m2\xmlenc\xmlenc\0.52\xmlenc-0.52.jar;E:\JFLP\home\m2\commons-httpclient\commons-httpclient\3.0.1\commons-httpclient-3.0.1.jar;E:\JFLP\home\m2\org\apache\commons\commons-math\2.2\commons-math-2.2.jar;E:\JFLP\home\m2\commons-net\commons-net\1.4.1\commons-net-1.4.1.jar;E:\JFLP\home\m2\tomcat\jasper-runtime\5.5.12\jasper-runtime-5.5.12.jar;E:\JFLP\home\m2\tomcat\jasper-compiler\5.5.12\jasper-compiler-5.5.12.jar;E:\JFLP\home\m2\org\mortbay\jetty\jsp-api-2.1\6.1.14\jsp-api-2.1-6.1.14.jar;E:\JFLP\home\m2\org\mortbay\jetty\servlet-api-2.5\6.1.14\servlet-api-2.5-6.1.14.jar;E:\JFLP\home\m2\org\mortbay\jetty\jsp-2.1\6.1.14\jsp-2.1-6.1.14.jar;E:\JFLP\home\m2\ant\ant\1.6.5\ant-1.6.5.jar;E:\JFLP\home\m2\commons-el\commons-el\1.0\commons-el-1.0.jar;E:\JFLP\home\m2\net\java\dev\jets3t\jets3t\0.7.1\jets3t-0.7.1.jar;E:\JFLP\home\m2\net\sf\kosmosfs\kfs\0.3\kfs-0.3.jar;E:\JFLP\home\m2\hsqldb\hsqldb\1.8.0.10\hsqldb-1.8.0.10.jar;E:\JFLP\home\m2\oro\oro\2.0.8\oro-2.0.8.jar;E:\JFLP\home\m2\org\eclipse\jdt\core\3.1.1\core-3.1.1.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-mapper-asl\1.0.1\jackson-mapper-asl-1.0.1.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-core-asl\1.0.1\jackson-core-asl-1.0.1.jar;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\lex"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-11.0.32.1"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\JFLP\cobertura\w\a857bda3\server"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="checkstyle.skip" value="true"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Users\lex\AppData\Local\Temp\surefire16135603006548734407\surefirebooter-20261031110950067_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="11.0.32.1+1-LTS-5"/>
+    <property name="user.name" value="lex"/>
+    <property name="findbugs.skip" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="18.9"/>
+    <property name="localRepository" value="E:\JFLP\home\m2"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\lex\AppData\Local\Temp\"/>
+    <property name="java.version" value="11.0.32.1"/>
+    <property name="user.dir" value="E:\JFLP\cobertura\w\a857bda3\server"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="license.skip" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="animal.sniffer.skip" value="true"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="failIfNoTests" value="false"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-11.0.32.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-11.0.32.1\bin;C:\apache-maven\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI\;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;E:\Apps\IBM Bob\bin;C:\msys64\ucrt64\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vm.version" value="11.0.32.1+1-LTS-5"/>
+    <property name="java.specification.maintenance.version" value="3"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="enforcer.skip" value="true"/>
+    <property name="maven.repo.local" value="E:\JFLP\home\m2"/>
+    <property name="java.class.version" value="55.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+  </properties>
+  <testcase name="test" classname="org.apache.accumulo.server.master.TestMergeState" time="0.137">
+    <system-out><![CDATA[[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Lower split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Upper split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - 2 tablets are chopped, 0 are offline t;p;e
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Waiting for 0 unassigned tablets to be 2 t;p;e
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Lower split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Upper split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - 2 tablets are chopped, 2 are offline t;p;e
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Merge consistency check failed t;p;e
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Lower split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Upper split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+[main} WARN  org.apache.accumulo.server.master.state.MergeStats  - Unexpected state: chopped tablets should be 3 was 2 merge t;p;e
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Lower split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Upper split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - 3 tablets are chopped, 2 are offline t;p;e
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Waiting for 2 unassigned tablets to be 3 t;p;e
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Lower split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Upper split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Computing next merge state for t;p;e which is presently WAITING_FOR_OFFLINE isDelete : false
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - 3 tablets are chopped, 3 are offline t;p;e
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - Upper split found
+[main} INFO  org.apache.accumulo.server.master.state.MergeStats  - 3 tablets are unassigned t;p;e
+]]></system-out>
+  </testcase>
+</testsuite>

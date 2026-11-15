@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.flink.api.java.type.extractor.PojoTypeExtractionTest
+-------------------------------------------------------------------------------
+Tests run: 10, Failures: 0, Errors: 1, Skipped: 2, Time elapsed: 0.419 sec <<< FAILURE! - in org.apache.flink.api.java.type.extractor.PojoTypeExtractionTest
+testGetterSetterWithVertex(org.apache.flink.api.java.type.extractor.PojoTypeExtractionTest)  Time elapsed: 0.233 sec  <<< ERROR!
+java.lang.IllegalStateException: Detected more than one getters
+	at org.apache.flink.api.java.typeutils.TypeExtractor.isValidPojoField(TypeExtractor.java:981)
+	at org.apache.flink.api.java.typeutils.TypeExtractor.analyzePojo(TypeExtractor.java:1025)
+	at org.apache.flink.api.java.typeutils.TypeExtractor.privateGetForClass(TypeExtractor.java:937)
+	at org.apache.flink.api.java.typeutils.TypeExtractor.privateGetForClass(TypeExtractor.java:863)
+	at org.apache.flink.api.java.typeutils.TypeExtractor.privateGetForObject(TypeExtractor.java:1146)
+	at org.apache.flink.api.java.typeutils.TypeExtractor.getForObject(TypeExtractor.java:1116)
+	at org.apache.flink.api.java.ExecutionEnvironment.fromElements(ExecutionEnvironment.java:466)
+	at org.apache.flink.api.java.type.extractor.PojoTypeExtractionTest.testGetterSetterWithVertex(PojoTypeExtractionTest.java:561)
+

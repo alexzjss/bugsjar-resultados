@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuite tests="220" failures="1" name="org.apache.jackrabbit.oak.jcr.query.QueryJcrTest" time="19.181" errors="0" skipped="0">
+  <properties>
+    <property name="java.vendor" value="Temurin"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="sun.boot.class.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="findbugs.skip" value="true"/>
+    <property name="sun.desktop" value="windows"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.runtime.version" value="1.8.0_504-b01"/>
+    <property name="user.name" value="lex"/>
+    <property name="maven.javadoc.skip" value="true"/>
+    <property name="guice.disable.misplaced.annotation.check" value="true"/>
+    <property name="maven.repo.local" value="E:\JFLP\home\m2"/>
+    <property name="user.language" value="pt"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin"/>
+    <property name="classworlds.conf" value="E:\JFLP\home\tools\apache-maven-3.6.3\bin\..\bin\m2.conf"/>
+    <property name="java.version" value="1.8.0_504"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="rat.skip" value="true"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.endorsed.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="file.separator" value="\"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="maven.conf" value="E:\JFLP\home\tools\apache-maven-3.6.3\bin\../conf"/>
+    <property name="jacoco.skip" value="true"/>
+    <property name="java.class.version" value="52.0"/>
+    <property name="checkstyle.skip" value="true"/>
+    <property name="user.country" value="BR"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="os.version" value="10.0"/>
+    <property name="path.separator" value=";"/>
+    <property name="java.vm.version" value="25.504-b01"/>
+    <property name="user.variant" value=""/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="user.script" value=""/>
+    <property name="user.home" value="C:\Users\lex"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="library.jansi.path" value="E:\JFLP\home\tools\apache-maven-3.6.3\bin\..\lib\jansi-native"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;E:\JFLP\home\tools\apache-maven-3.6.3\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI\;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;E:\Apps\IBM Bob\bin;C:\msys64\ucrt64\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="java.vm.vendor" value="Temurin"/>
+    <property name="maven.home" value="E:\JFLP\home\tools\apache-maven-3.6.3\bin\.."/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher -B -Dmaven.repo.local=E:\JFLP\home\m2 -s E:\JFLP\home\tools\jflp-settings-mirror.xml clean test -Drat.skip=true -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Djacoco.skip=true -Dmaven.test.failure.ignore=true -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false"/>
+    <property name="java.class.path" value="E:\JFLP\home\tools\apache-maven-3.6.3\bin\..\boot\plexus-classworlds-2.6.0.jar"/>
+    <property name="animal.sniffer.skip" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.io.tmpdir" value="C:\Users\lex\AppData\Local\Temp\"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="maven.multiModuleProjectDirectory" value="E:\JFLP\cobertura\w\13f818e8\oak-jcr"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="java.ext.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/>
+    <property name="user.dir" value="E:\JFLP\cobertura\w\13f818e8\oak-jcr"/>
+    <property name="line.separator" value="
+"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="enforcer.skip" value="true"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+    <property name="failIfNoTests" value="false"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="license.skip" value="true"/>
+    <property name="java.specification.version" value="1.8"/>
+  </properties>
+  <testcase classname="org.apache.jackrabbit.oak.jcr.tck.TCKBase$Setup" name="testSetup" time="0"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testWildcard" time="0.467"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testMultiByte" time="0.031"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testFulltextPhraseSQL" time="0.022"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testFulltextSimpleSQL2" time="0.023"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testFulltextMultiWordSQL" time="0.021"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OffsetLimitTest" name="testNoConstraints" time="0.014"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OffsetLimitTest" name="testSimplePagination" time="0.014"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OffsetLimitTest" name="testOffsetEqSize" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OffsetLimitTest" name="test2BigPages" time="0.012"/>
+  <testcase classname="org.apache.jackrabbit.core.query.PathQueryNodeTest" name="testNeedsSystemTree" time="0.005"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextSQL2QueryTest" name="testFulltextSimpleSQL" time="0.003"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextSQL2QueryTest" name="testFulltextBindVariableSQL" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.PathQueryNodeTest" name="testNeedsSystemTreeForAllNodesByNodeType" time="0.002"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2QueryResultTest" name="testSQL2SelectColums" time="0.042"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SelectClauseTest" name="testSelectSQL" time="0.079"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SelectClauseTest" name="testSameNameSiblingSQL" time="0.005"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SelectClauseTest" name="testPropertyCountSQL" time="0.299"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FnNameQueryTest" name="testLikeWithPrefix" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FnNameQueryTest" name="testLikeWithWildcardAndLowerCase" time="0.017"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FnNameQueryTest" name="testLikeWithWildcard" time="0.015"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FnNameQueryTest" name="testWithSpace" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FnNameQueryTest" name="testSimple" time="0.013"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ShareableNodeTest" name="testPathConstraint" time="0.013"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ShareableNodeTest" name="testName" time="0.019"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OffsetLimitTest" name="testLimitGtSize" time="0.03"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OffsetLimitTest" name="testOffsetGtSize" time="0.016"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OffsetLimitTest" name="testLimitEqSize" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.VersionStoreQueryTest" name="testCheckin" time="0.477"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2PathEscapingTest" name="testGetChildrenEscapedNode" time="0.017"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2PathEscapingTest" name="testGetChildrenEscapedFull" time="0.014"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2PathEscapingTest" name="testGetChildrenApiDirect" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2PathEscapingTest" name="testGetChildrenApiStatement" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testEqualsGeneralComparison" time="0.107"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testWrongCaseNeverMatches" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2PathEscapingTest" name="testGetChildrenNoEscaping" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantSelfAxisAndChildRelative" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantSelfAxisTestRoot2Relative" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testSimpleQuerySQL2" time="0.006"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testSimpleQuerySQL1" time="0.049"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ParentNodeTest" name="testParentWithAnd" time="0.021"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ParentNodeTest" name="testParentInAttribute2" time="0.016"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAndDescendantSelfAxisRelative" time="0.035"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantAxisTestRootRelative" time="0.024"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantSelfAxisRelativeTestPath" time="0.022"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantSelfAxisTestRoot1Relative" time="0.017"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAndDescendantSelfAxis" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAxisTestRootRelative" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantAxisTestRoot" time="0.035"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAndNodeTestAxis" time="0.016"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildChildAxisRelative" time="0.022"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimilarQueryTest" name="testSimilar" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testRangeWithEmptyString" time="0.424"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testNotEqualsGeneralComparison" time="0.198"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testLikeComparisonRandom" time="2.087"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testGreaterThanGeneralComparison" time="0.108"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testLessThanGeneralComparison" time="0.119"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testLessEqualsGeneralComparison" time="0.198"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testLikeComparison" time="0.133"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testInvalidQuery" time="0.016"/>
+  <testcase classname="org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest" name="testGreaterEqualsGeneralComparison" time="0.098"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAxisLeaf" time="0.024"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantSelfAxisAndChild" time="0.02"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantSelfAxisNonDesc" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testFulltextOrSQL" time="0.017"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testFulltextIntercapSQL" time="0.015"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testContainsStarXPath" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testContainsPropScopeSQL" time="0.015"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testContainsPropScopeXPath" time="0.006"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testFulltextSimpleSQL1" time="0.019"/>
+  <testcase classname="org.apache.jackrabbit.core.query.DerefTest" name="testDerefInPredicate" time="0.018"/>
+  <testcase classname="org.apache.jackrabbit.core.query.DerefTest" name="testMultipleDeref" time="0.012"/>
+  <testcase classname="org.apache.jackrabbit.core.query.LimitAndOffsetTest" name="testOffset" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.LimitAndOffsetTest" name="testOffsetAndSkip" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.LimitAndOffsetTest" name="testOffsetAndLimitWithGetSize" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.LimitAndOffsetTest" name="testOffsetAndLimit" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testIndex0Descendant" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantSelfAxisTestRoot1" time="0.018"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAxisRoot" time="0.017"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantAxisLeaf" time="0.012"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testIndex1Descendant" time="0.014"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantSelfAxisTestRoot2" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAxisTestRoot" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAxisLeafRelative" time="0.016"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testDescendantAxisLeafRelative" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testFulltextExcludeSQL" time="0.022"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testContainsStarSQL" time="0.017"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testPredefinedEntityReference" time="0.02"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testColonInContains" time="0.022"/>
+  <testcase classname="org.apache.jackrabbit.core.query.FulltextQueryTest" name="testMultipleOrExpressions" time="0.012"/>
+  <testcase classname="org.apache.jackrabbit.core.query.DerefTest" name="testDerefToVersionNode" time="0.023"/>
+  <testcase classname="org.apache.jackrabbit.core.query.DerefTest" name="testDeref" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.DerefTest" name="testRewrite" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildChildAxis" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ParentNodeTest" name="testParentInAttribute4" time="0.016"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ParentNodeTest" name="testParentInAttribute3" time="0.005"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ParentNodeTest" name="testParentInAttribute1" time="0.006"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ParentNodeTest" name="testParentInPath" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ParentNodeTest" name="testParentAttributeWithDescendant" time="0.018"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ChildAxisQueryTest" name="testNotIsDescendantNodeQuery" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ChildAxisQueryTest" name="testMultiRelation" time="0.006"/>
+  <testcase classname="org.apache.jackrabbit.core.query.QueryResultTest" name="testIteratorNextOrderByScore" time="0.101"/>
+  <testcase classname="org.apache.jackrabbit.core.query.QueryResultTest" name="testPositionEmptyResult" time="0.027"/>
+  <testcase classname="org.apache.jackrabbit.core.query.QueryResultTest" name="testSkipOrderByProperty" time="0.691"/>
+  <testcase classname="org.apache.jackrabbit.core.query.QueryResultTest" name="testGetSizeOrderByScore" time="0.038"/>
+  <testcase classname="org.apache.jackrabbit.core.query.QueryResultTest" name="testGetPositionOrderBy" time="0.039"/>
+  <testcase classname="org.apache.jackrabbit.core.query.QueryResultTest" name="testSkip" time="0.017"/>
+  <testcase classname="org.apache.jackrabbit.core.query.QueryResultTest" name="testGetSize" time="0.036"/>
+  <testcase classname="org.apache.jackrabbit.core.query.QueryResultTest" name="testGetPosition" time="0.037"/>
+  <testcase classname="org.apache.jackrabbit.core.query.QueryResultTest" name="testIteratorNext" time="0.039"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAndNodeTestAxisRelative" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testIndex3Descendant" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.JoinTest" name="testJoinWithOR3" time="0.043"/>
+  <testcase classname="org.apache.jackrabbit.core.query.MixinTest" name="testBuiltInMixin" time="0.047"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testExactRelative" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OuterJoinTest" name="testOuterJoinDoubleJoinSplit" time="0.064"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OuterJoinTest" name="testOuterJoinExtraNode" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OuterJoinTest" name="testOuterJoinWithCondition" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OuterJoinTest" name="testOuterJoinMissingNode" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testChildAxisJCRRoot" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQLTest" name="testFulltextSimple" time="0.021"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQLTest" name="testSimpleQuery1" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testIndex2Descendant" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.XPathAxisTest" name="testRootQuery" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testLikeEmptyAsChild" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testLikeAllAsChild" time="0.006"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testLowerLocalNameOrContains" time="0.042"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OuterJoinTest" name="testOuterJoinMissingProperty" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OuterJoinTest" name="testOuterJoinExtraNodeWithCondition" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OuterJoinTest" name="testOuterJoinMissingNodeWithCondition" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OrderByTest" name="testOrderByValMultDesc" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OrderByTest" name="testOrderByValMultMix" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OrderByTest" name="testOrderByFncDesc" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SkipDeletedNodesTest" name="testRemoveSomeNodeAfterHasNext" time="0.013"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SkipDeletedNodesTest" name="testRemoveFirstNode" time="0.647"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SkipDeletedNodesTest" name="testRemoveSomeNode" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SkipDeletedNodesTest" name="testRemoveLastNode" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SkipDeletedNodesTest" name="testRemoveFirstNodeAfterHasNext" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testMoreTextDotsAtStart" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testPunctuationStartsFragment" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testHighlightMultipleTerms" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testHightlightLastWord" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ChildAxisQueryTest" name="testRelationQuery" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ChildAxisQueryTest" name="testRelationQueryDeep" time="0.004"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ChildAxisQueryTest" name="testLike" time="0.004"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ChildAxisQueryTest" name="testContains" time="0.004"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ChildAxisQueryTest" name="testStarNameTest" time="0.005"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ChildAxisQueryTest" name="testSimpleQuery" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testMoreTextDotsAtStartAndEnd" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testQuotedPhraseNoMatch" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testHightlightWordBetween" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OrderByTest" name="testOrderByValMult" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OuterJoinTest" name="testOuterJoin" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testUpperLocalName" time="0.023"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testLowerLocalName" time="0.031"/>
+  <testcase classname="org.apache.jackrabbit.core.query.LimitAndOffsetTest" name="testLimit" time="0.017"/>
+  <testcase classname="org.apache.jackrabbit.core.query.JoinTest" name="testJoinWithOR4" time="0.034"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testUpperLocalNameOrContains" time="0.057"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testEq" time="0.019"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testHightlightFirstWord" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.JoinTest" name="testJoinWithOR5" time="0.021"/>
+  <testcase classname="org.apache.jackrabbit.core.query.JoinTest" name="testJoinWithOR2" time="0.028"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testEncodeIllegalCharsHighlights" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testQuotedPhraseNoMatchScrambled" time="0.013"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testQuotedPhraseNoMatchGap" time="0.015"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testMoreTextDotsAtEnd" time="0.015"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testMatchMultipleNonMatchingTokens" time="0.022"/>
+  <testcase classname="org.apache.jackrabbit.core.query.JoinTest" name="testJoinWithOR" time="0.027"/>
+  <testcase classname="org.apache.jackrabbit.core.query.JoinTest" name="testMultiValuedReferenceJoin" time="0.03"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testPunctuationStartsFragmentEndsWithDots" time="0.034"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OrderByTest" name="testOrderByScore" time="0.018">
+    <failure message="expected:&lt;/testroot/node[1]&gt; but was:&lt;/testroot/node[2]&gt;" type="junit.framework.ComparisonFailure">junit.framework.ComparisonFailure: expected:&lt;/testroot/node[1]&gt; but was:&lt;/testroot/node[2]&gt;
+	at junit.framework.Assert.assertEquals(Assert.java:85)
+	at junit.framework.Assert.assertEquals(Assert.java:91)
+	at org.apache.jackrabbit.core.query.SQL2OrderByTest.checkSeq(SQL2OrderByTest.java:239)
+	at org.apache.jackrabbit.core.query.SQL2OrderByTest.testOrderByScore(SQL2OrderByTest.java:72)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at junit.framework.TestCase.runTest(TestCase.java:168)
+	at junit.framework.TestCase.runBare(TestCase.java:134)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at org.apache.jackrabbit.test.ConcurrentTestSuite.access$001(ConcurrentTestSuite.java:29)
+	at org.apache.jackrabbit.test.ConcurrentTestSuite$2.run(ConcurrentTestSuite.java:67)
+	at EDU.oswego.cs.dl.util.concurrent.PooledExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Thread.java:750)
+</failure>
+  </testcase>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OrderByTest" name="testOrderByMVP" time="0.012"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OrderByTest" name="testOrderByFnc" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testEncodeIllegalCharsNoHighlights" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testQuotedPhrase" time="0.01"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testLikeNoHits" time="0.024"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OrderByTest" name="testOrderByVal" time="0.018"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2OrderByTest" name="testOrderByValDesc" time="0.012"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisBoolean" time="0.034"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testLikeEmpty" time="0.022"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testSimpleQuerySQL3" time="0.042"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testSimpleQuerySQL4" time="0"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testLogicalExpression" time="0.034"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testLikePatternBetween" time="0.1"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testBigDecimalField" time="0.031"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testLikePatternEnd" time="0.085"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testGeneralComparison" time="0.043"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testNegativeNumber" time="0.012"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testLikeWithLineTerminator" time="0.052"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testLikePatternEscaped" time="0.101"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testQuotes" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testIsNull" time="0.021"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisDeep" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisLong" time="0.024"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testEagerMatch2" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisMixedTypes" time="0.019"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testLikeEnd" time="0.021"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testPreferPhrase" time="0.008"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testEagerMatch3" time="0.007"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testHighlightJa" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testLikeMiddle" time="0.03"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest" name="testLowerName" time="0.034"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisPath" time="0.028"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisName" time="0.034"/>
+  <testcase classname="org.apache.jackrabbit.core.query.ExcerptTest" name="testEagerMatch" time="0.011"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisCalendar" time="0.046"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testOrderByLowerCase" time="0.063"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisDouble" time="0.027"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testOrderByUpperCase" time="0.03"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisString" time="0.028"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testChildAxisNoValue" time="0.017"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testOrderByScore" time="0.021"/>
+  <testcase classname="org.apache.jackrabbit.core.query.OrderByTest" name="testOrderByMVP" time="0.031"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testIsNotNull" time="0.009"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testLikePattern" time="0.054"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testDoubleField" time="0.05"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testLongField" time="0.062"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testNotEqual" time="0.03"/>
+  <testcase classname="org.apache.jackrabbit.core.query.SimpleQueryTest" name="testDateField1" time="0.044"/>
+  <testcase classname="org.apache.jackrabbit.oak.jcr.tck.TCKBase$TearDown" name="testTearDown" time="0"/>
+</testsuite>

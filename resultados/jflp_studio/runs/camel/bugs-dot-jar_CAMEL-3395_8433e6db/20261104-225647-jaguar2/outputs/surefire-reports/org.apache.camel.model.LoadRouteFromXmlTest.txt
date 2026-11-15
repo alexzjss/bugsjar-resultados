@@ -1,0 +1,78 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.camel.model.LoadRouteFromXmlTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0 s <<< FAILURE! -- in org.apache.camel.model.LoadRouteFromXmlTest
+org.apache.camel.model.LoadRouteFromXmlTest.testLoadRouteFromXml -- Time elapsed: 0 s <<< ERROR!
+javax.xml.bind.JAXBException: 
+Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions
+Class has two properties of the same name "outputs"
+	this problem is related to the following location:
+		at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()
+		at org.apache.camel.model.ResequenceDefinition
+	this problem is related to the following location:
+		at private java.util.List org.apache.camel.model.ResequenceDefinition.outputs
+		at org.apache.camel.model.ResequenceDefinition
+
+ - with linked exception:
+[com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions
+Class has two properties of the same name "outputs"
+	this problem is related to the following location:
+		at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()
+		at org.apache.camel.model.ResequenceDefinition
+	this problem is related to the following location:
+		at private java.util.List org.apache.camel.model.ResequenceDefinition.outputs
+		at org.apache.camel.model.ResequenceDefinition
+]
+	at javax.xml.bind.ContextFinder.newInstance(ContextFinder.java:146)
+	at javax.xml.bind.ContextFinder.find(ContextFinder.java:356)
+	at javax.xml.bind.JAXBContext.newInstance(JAXBContext.java:431)
+	at javax.xml.bind.JAXBContext.newInstance(JAXBContext.java:394)
+	at javax.xml.bind.JAXBContext.newInstance(JAXBContext.java:298)
+	at org.apache.camel.impl.DefaultCamelContext.loadRoutesDefinition(DefaultCamelContext.java:574)
+	at org.apache.camel.model.LoadRouteFromXmlTest.testLoadRouteFromXml(LoadRouteFromXmlTest.java:43)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at junit.framework.TestCase.runTest(TestCase.java:176)
+	at junit.framework.TestCase.runBare(TestCase.java:141)
+	at org.apache.camel.TestSupport.runBare(TestSupport.java:62)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:129)
+	at junit.framework.TestSuite.runTest(TestSuite.java:252)
+	at junit.framework.TestSuite.run(TestSuite.java:247)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:86)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions
+Class has two properties of the same name "outputs"
+	this problem is related to the following location:
+		at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()
+		at org.apache.camel.model.ResequenceDefinition
+	this problem is related to the following location:
+		at private java.util.List org.apache.camel.model.ResequenceDefinition.outputs
+		at org.apache.camel.model.ResequenceDefinition
+
+	at com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException$Builder.check(IllegalAnnotationsException.java:91)
+	at com.sun.xml.internal.bind.v2.runtime.JAXBContextImpl.getTypeInfoSet(JAXBContextImpl.java:445)
+	at com.sun.xml.internal.bind.v2.runtime.JAXBContextImpl.<init>(JAXBContextImpl.java:277)
+	at com.sun.xml.internal.bind.v2.runtime.JAXBContextImpl.<init>(JAXBContextImpl.java:124)
+	at com.sun.xml.internal.bind.v2.runtime.JAXBContextImpl$JAXBContextBuilder.build(JAXBContextImpl.java:1123)
+	at com.sun.xml.internal.bind.v2.ContextFactory.createContext(ContextFactory.java:147)
+	at com.sun.xml.internal.bind.v2.ContextFactory.createContext(ContextFactory.java:271)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at javax.xml.bind.ContextFinder.newInstance(ContextFinder.java:171)
+	at javax.xml.bind.ContextFinder.newInstance(ContextFinder.java:131)
+	... 28 more
+

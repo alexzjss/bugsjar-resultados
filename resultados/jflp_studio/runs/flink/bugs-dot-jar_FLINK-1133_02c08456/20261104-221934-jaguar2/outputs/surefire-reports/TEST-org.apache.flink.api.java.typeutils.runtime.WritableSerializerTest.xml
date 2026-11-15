@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.apache.flink.api.java.typeutils.runtime.WritableSerializerTest" time="0.262" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="log4j.configuration" value="log4j-test.properties"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="forkNumber" value="017"/>
+    <property name="jaguar2.classesDirs" value="E:\JFLP\cobertura\w\4220bd78\flink-java\target\classes"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\JFLP\cobertura\w\4220bd78\flink-java\target\test-classes;E:\JFLP\cobertura\w\4220bd78\flink-java\target\classes;E:\JFLP\home\m2\org\apache\flink\flink-core\0.7-incubating-SNAPSHOT\flink-core-0.7-incubating-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\flink\flink-shaded\0.7-incubating-SNAPSHOT\flink-shaded-0.7-incubating-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\avro\avro\1.7.6\avro-1.7.6.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-core-asl\1.9.13\jackson-core-asl-1.9.13.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-mapper-asl\1.9.13\jackson-mapper-asl-1.9.13.jar;E:\JFLP\home\m2\com\thoughtworks\paranamer\paranamer\2.3\paranamer-2.3.jar;E:\JFLP\home\m2\org\xerial\snappy\snappy-java\1.0.5\snappy-java-1.0.5.jar;E:\JFLP\home\m2\org\apache\commons\commons-compress\1.4.1\commons-compress-1.4.1.jar;E:\JFLP\home\m2\org\tukaani\xz\1.0\xz-1.0.jar;E:\JFLP\home\m2\com\esotericsoftware\kryo\kryo\2.24.0\kryo-2.24.0.jar;E:\JFLP\home\m2\com\esotericsoftware\minlog\minlog\1.2\minlog-1.2.jar;E:\JFLP\home\m2\org\objenesis\objenesis\2.1\objenesis-2.1.jar;E:\JFLP\home\m2\com\google\guava\guava\17.0\guava-17.0.jar;E:\JFLP\home\m2\org\apache\flink\flink-core\0.7-incubating-SNAPSHOT\flink-core-0.7-incubating-SNAPSHOT-tests.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;E:\JFLP\home\m2\org\apache\commons\commons-lang3\3.3.2\commons-lang3-3.3.2.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.7.7\slf4j-api-1.7.7.jar;E:\JFLP\home\m2\org\slf4j\slf4j-log4j12\1.7.7\slf4j-log4j12-1.7.7.jar;E:\JFLP\home\m2\log4j\log4j\1.2.17\log4j-1.2.17.jar;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;E:\JFLP\home\m2\org\mockito\mockito-all\1.9.5\mockito-all-1.9.5.jar;E:\JFLP\home\m2\org\powermock\powermock-module-junit4\1.5.5\powermock-module-junit4-1.5.5.jar;E:\JFLP\home\m2\org\powermock\powermock-module-junit4-common\1.5.5\powermock-module-junit4-common-1.5.5.jar;E:\JFLP\home\m2\org\powermock\powermock-core\1.5.5\powermock-core-1.5.5.jar;E:\JFLP\home\m2\org\javassist\javassist\3.18.1-GA\javassist-3.18.1-GA.jar;E:\JFLP\home\m2\org\powermock\powermock-reflect\1.5.5\powermock-reflect-1.5.5.jar;E:\JFLP\home\m2\org\powermock\powermock-api-mockito\1.5.5\powermock-api-mockito-1.5.5.jar;E:\JFLP\home\m2\org\powermock\powermock-api-support\1.5.5\powermock-api-support-1.5.5.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-all\1.3\hamcrest-all-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Temurin"/>
+    <property name="maven.javadoc.skip" value="true"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="rat.skip" value="true"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\lex\AppData\Local\Temp\surefire6162193790116536785\surefirebooter-20261104222254525_37.jar C:\Users\lex\AppData\Local\Temp\surefire6162193790116536785 2026-11-04T22-22-53_179-jvmRun17 surefire-20261104222254525_33tmp surefire_14-20261104222254525_35tmp"/>
+    <property name="surefire.test.class.path" value="E:\JFLP\cobertura\w\4220bd78\flink-java\target\test-classes;E:\JFLP\cobertura\w\4220bd78\flink-java\target\classes;E:\JFLP\home\m2\org\apache\flink\flink-core\0.7-incubating-SNAPSHOT\flink-core-0.7-incubating-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\flink\flink-shaded\0.7-incubating-SNAPSHOT\flink-shaded-0.7-incubating-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\avro\avro\1.7.6\avro-1.7.6.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-core-asl\1.9.13\jackson-core-asl-1.9.13.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-mapper-asl\1.9.13\jackson-mapper-asl-1.9.13.jar;E:\JFLP\home\m2\com\thoughtworks\paranamer\paranamer\2.3\paranamer-2.3.jar;E:\JFLP\home\m2\org\xerial\snappy\snappy-java\1.0.5\snappy-java-1.0.5.jar;E:\JFLP\home\m2\org\apache\commons\commons-compress\1.4.1\commons-compress-1.4.1.jar;E:\JFLP\home\m2\org\tukaani\xz\1.0\xz-1.0.jar;E:\JFLP\home\m2\com\esotericsoftware\kryo\kryo\2.24.0\kryo-2.24.0.jar;E:\JFLP\home\m2\com\esotericsoftware\minlog\minlog\1.2\minlog-1.2.jar;E:\JFLP\home\m2\org\objenesis\objenesis\2.1\objenesis-2.1.jar;E:\JFLP\home\m2\com\google\guava\guava\17.0\guava-17.0.jar;E:\JFLP\home\m2\org\apache\flink\flink-core\0.7-incubating-SNAPSHOT\flink-core-0.7-incubating-SNAPSHOT-tests.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;E:\JFLP\home\m2\org\apache\commons\commons-lang3\3.3.2\commons-lang3-3.3.2.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.7.7\slf4j-api-1.7.7.jar;E:\JFLP\home\m2\org\slf4j\slf4j-log4j12\1.7.7\slf4j-log4j12-1.7.7.jar;E:\JFLP\home\m2\log4j\log4j\1.2.17\log4j-1.2.17.jar;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;E:\JFLP\home\m2\org\mockito\mockito-all\1.9.5\mockito-all-1.9.5.jar;E:\JFLP\home\m2\org\powermock\powermock-module-junit4\1.5.5\powermock-module-junit4-1.5.5.jar;E:\JFLP\home\m2\org\powermock\powermock-module-junit4-common\1.5.5\powermock-module-junit4-common-1.5.5.jar;E:\JFLP\home\m2\org\powermock\powermock-core\1.5.5\powermock-core-1.5.5.jar;E:\JFLP\home\m2\org\javassist\javassist\3.18.1-GA\javassist-3.18.1-GA.jar;E:\JFLP\home\m2\org\powermock\powermock-reflect\1.5.5\powermock-reflect-1.5.5.jar;E:\JFLP\home\m2\org\powermock\powermock-api-mockito\1.5.5\powermock-api-mockito-1.5.5.jar;E:\JFLP\home\m2\org\powermock\powermock-api-support\1.5.5\powermock-api-support-1.5.5.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-all\1.3\hamcrest-all-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\lex"/>
+    <property name="user.language" value="en"/>
+    <property name="maven.compiler.fork" value="true"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\JFLP\cobertura\w\4220bd78\flink-java"/>
+    <property name="checkstyle.skip" value="true"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Users\lex\AppData\Local\Temp\surefire6162193790116536785\surefirebooter-20261104222254525_37.jar;E:\\JFLP\\home\\m2\\org\\jacoco\\org.jacoco.agent\\0.8.7\\org.jacoco.agent-0.8.7-runtime.jar"/>
+    <property name="sun.boot.class.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="1.8.0_504-b01"/>
+    <property name="user.name" value="lex"/>
+    <property name="findbugs.skip" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.endorsed.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="E:\JFLP\home\m2"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\lex\AppData\Local\Temp\"/>
+    <property name="java.version" value="1.8.0_504"/>
+    <property name="user.dir" value="E:\JFLP\cobertura\w\4220bd78\flink-java"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="license.skip" value="true"/>
+    <property name="animal.sniffer.skip" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="compiler.fork" value="true"/>
+    <property name="failIfNoTests" value="false"/>
+    <property name="maven.compiler.executable" value="E:\Documentos\GitHub\bugs-dot-jar\relatorios_cobertura\_tools\jdks\zulu7.56.0.11-ca-jdk7.0.352-win_x64\bin\javac.exe"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Users\lex\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\lex\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts;C:\Python314;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Git\cmd;C:\Program Files\dotnet;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;E:\Apps\IBM Bob\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;E:\Ollama;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\Program Files\GitHub CLI;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vendor" value="Temurin"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vm.version" value="25.504-b01"/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.ext.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/>
+    <property name="maven.repo.local" value="E:\JFLP\home\m2"/>
+    <property name="enforcer.skip" value="true"/>
+    <property name="java.class.version" value="52.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+  </properties>
+  <testcase name="testStringArrayWritable" classname="org.apache.flink.api.java.typeutils.runtime.WritableSerializerTest" time="0.252"/>
+</testsuite>

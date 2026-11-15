@@ -1,0 +1,32 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.logging.log4j.core.net.server.SslXmlSocketServerTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 4, Skipped: 2, Time elapsed: 2.417 s <<< FAILURE! - in org.apache.logging.log4j.core.net.server.SslXmlSocketServerTest
+org.apache.logging.log4j.core.net.server.SslXmlSocketServerTest.test10ShortMessages  Time elapsed: 1.537 s  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:1101
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+
+org.apache.logging.log4j.core.net.server.SslXmlSocketServerTest.test64KBMessages  Time elapsed: 0.137 s  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:1101
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+
+org.apache.logging.log4j.core.net.server.SslXmlSocketServerTest.test2ShortMessages  Time elapsed: 0.133 s  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:1101
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+
+org.apache.logging.log4j.core.net.server.SslXmlSocketServerTest.test1ShortMessages  Time elapsed: 0.312 s  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:1101
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+

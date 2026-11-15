@@ -1,0 +1,295 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/jackrabbit-oak/bugs-dot-jar_OAK-1075_79467350",
+  "benchmark": "bugsjar",
+  "project": "jackrabbit-oak",
+  "bug_id": "bugs-dot-jar_OAK-1075_79467350",
+  "status": "desconhecido",
+  "started": "2026-10-31T14:38:11",
+  "finished": "2026-10-31T14:43:06",
+  "seconds": 295.018,
+  "attempts": 8,
+  "parent": null,
+  "diagnosis": {
+    "status": "desconhecido",
+    "cause": "Falha não reconhecida; veja o log",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [
+    "tentativa 3 ignorada: JDK 17 não encontrado — baixe na tela Ambiente",
+    "tentativa 1 (JDK 11): desconhecido",
+    "tentativa 4 (JDK 11): desconhecido",
+    "tentativa 5 (JDK 11): desconhecido",
+    "tentativa 6 (JDK 11): desconhecido",
+    "tentativa 7 (JDK 11): desconhecido",
+    "tentativa 8 (JDK 11): desconhecido"
+  ],
+  "tests": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 17,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "override-version",
+        "skip-rat"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8,
+        "override-version": {
+          "plugins": {
+            "org.apache.maven.plugins:maven-surefire-plugin": "3.5.3"
+          }
+        }
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "override-version",
+        "skip-rat"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8,
+        "override-version": {
+          "plugins": {
+            "org.apache.maven.plugins:maven-surefire-plugin": "3.2.5"
+          }
+        }
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "override-version",
+        "skip-rat"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8,
+        "override-version": {
+          "plugins": {
+            "org.apache.maven.plugins:maven-surefire-plugin": "3.0.0-M5"
+          }
+        }
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "skip-rat"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8,
+        "compiler-java": {
+          "version": "3.8.0"
+        }
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "skip-rat"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8,
+        "compiler-java": {
+          "version": "3.1"
+        }
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.jackrabbit.oak.query.index.FilterTest",
+    "org.apache.jackrabbit.oak.query.index.TraversingIndexQueryTest"
+  ],
+  "module": "oak-core",
+  "truth": [
+    {
+      "cls": "org.apache.jackrabbit.oak.query.ast.ComparisonImpl",
+      "line": 121,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 255,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 256,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 257,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 258,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 259,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 261,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 262,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 263,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 264,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 272,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 273,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 276,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 277,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 280,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 281,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 284,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 285,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 288,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 289,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.query.index.FilterImpl",
+      "line": 290,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.spi.query.PropertyValues",
+      "line": 170,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.spi.query.PropertyValues",
+      "line": 187,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.jackrabbit.oak.spi.query.PropertyValues",
+      "line": 188,
+      "kind": "anchor"
+    }
+  ],
+  "recipe": null
+}

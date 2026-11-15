@@ -1,0 +1,292 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/logging-log4j2/bugs-dot-jar_LOG4J2-1025_a96b455c",
+  "benchmark": "bugsjar",
+  "project": "logging-log4j2",
+  "bug_id": "bugs-dot-jar_LOG4J2-1025_a96b455c",
+  "status": "jaguar_sem_saida",
+  "started": "2026-11-04T22:40:55",
+  "finished": "2026-11-04T22:46:02",
+  "seconds": 306.669,
+  "attempts": 4,
+  "parent": null,
+  "diagnosis": {
+    "status": "jaguar_sem_saida",
+    "cause": "testes falharam mas o relatório do Jaguar 2 está vazio (cobertura/classesDirs não ligados)",
+    "evidence": [],
+    "suggestions": [
+      {
+        "fix": "junit4",
+        "params": {},
+        "jdk": null,
+        "maven": null,
+        "label": "Forçar JUnit 4 (o Surefire pode estar usando o provedor JUnit 3)"
+      }
+    ],
+    "warnings": [
+      "nenhuma classe do código foi instrumentada (módulo sem código-fonte ou classes fora de target/classes)"
+    ]
+  },
+  "warnings": [
+    "nenhuma classe do código foi instrumentada (módulo sem código-fonte ou classes fora de target/classes)",
+    "tentativa 3 ignorada: JDK 17 não encontrado — baixe na tela Ambiente",
+    "tentativa 1 (JDK 11): compilacao_falhou",
+    "tentativa 2 (JDK 8): jaguar_sem_saida"
+  ],
+  "tests": {
+    "total": 55,
+    "passed": 46,
+    "failed": 9,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "test": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest#testCustomJulLevelNearFine",
+      "message": "expected:<DEBUG> but was:<null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest",
+        "method": "testCustomJulLevelNearFine",
+        "file": "DefaultLevelConverterCustomJulLevelsTest.java",
+        "line": 98
+      }
+    },
+    {
+      "test": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest#testCustomJulLevelNearInfo",
+      "message": "expected:<INFO> but was:<null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest",
+        "method": "testCustomJulLevelNearInfo",
+        "file": "DefaultLevelConverterCustomJulLevelsTest.java",
+        "line": 116
+      }
+    },
+    {
+      "test": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest#testCustomJulLevelNearAll",
+      "message": "expected:<ALL> but was:<null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest",
+        "method": "testCustomJulLevelNearAll",
+        "file": "DefaultLevelConverterCustomJulLevelsTest.java",
+        "line": 72
+      }
+    },
+    {
+      "test": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest#testCustomJulLevelNearOff",
+      "message": "expected:<OFF> but was:<null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest",
+        "method": "testCustomJulLevelNearOff",
+        "file": "DefaultLevelConverterCustomJulLevelsTest.java",
+        "line": 143
+      }
+    },
+    {
+      "test": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest#testCustomJulLevelNearConfig",
+      "message": "expected:<CONFIG> but was:<null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest",
+        "method": "testCustomJulLevelNearConfig",
+        "file": "DefaultLevelConverterCustomJulLevelsTest.java",
+        "line": 107
+      }
+    },
+    {
+      "test": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest#testCustomJulLevelNearFinest",
+      "message": "expected:<FINEST> but was:<null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest",
+        "method": "testCustomJulLevelNearFinest",
+        "file": "DefaultLevelConverterCustomJulLevelsTest.java",
+        "line": 80
+      }
+    },
+    {
+      "test": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest#testCustomJulLevelNearSevere",
+      "message": "expected:<ERROR> but was:<null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest",
+        "method": "testCustomJulLevelNearSevere",
+        "file": "DefaultLevelConverterCustomJulLevelsTest.java",
+        "line": 134
+      }
+    },
+    {
+      "test": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest#testCustomJulLevelNearFiner",
+      "message": "expected:<TRACE> but was:<null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest",
+        "method": "testCustomJulLevelNearFiner",
+        "file": "DefaultLevelConverterCustomJulLevelsTest.java",
+        "line": 89
+      }
+    },
+    {
+      "test": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest#testCustomJulLevelNearWarning",
+      "message": "expected:<WARN> but was:<null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest",
+        "method": "testCustomJulLevelNearWarning",
+        "file": "DefaultLevelConverterCustomJulLevelsTest.java",
+        "line": 125
+      }
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 17,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "override-version",
+        "skip-rat"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8,
+        "override-version": {
+          "plugins": {
+            "org.apache.maven.plugins:maven-surefire-plugin": "3.5.3"
+          }
+        }
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.logging.log4j.jul.DefaultLevelConverterCustomJulLevelsTest"
+  ],
+  "module": "log4j-jul",
+  "truth": [
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 19,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 20,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 21,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 27,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 31,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 32,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 33,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 34,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 37,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 45,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 47,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 56,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 58,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 60,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 65,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 67,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.logging.log4j.jul.DefaultLevelConverter",
+      "line": 80,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}

@@ -1,0 +1,63 @@
+{
+  "config": {
+    "fixes_on": [],
+    "fixes_off": [],
+    "params": {},
+    "jdk": 8,
+    "maven": null,
+    "test_scope": "relevant"
+  },
+  "diagnosis": {
+    "status": "plugin_incompativel",
+    "cause": "Surefire incompatível ou JVM de teste caiu",
+    "evidence": [
+      "[INFO] Total time:  32.549 s",
+      "[INFO] Finished at: 2026-10-21T23:32:18-03:00",
+      "[INFO] ------------------------------------------------------------------------",
+      "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.14.1:test (default-test) on project commons-math3: Execution default-test of goal org.apache.maven.plugins:maven-surefire-plugin:2.14.1:test failed: The forked VM terminated without saying properly goodbye. VM crash or S",
+      "[ERROR] Command wascmd.exe /X /C \"\"C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\jre\\bin\\java\" -javaagent:C:\\Users\\lex\\AppData\\Local\\jflp\\m2\\org\\jacoco\\org.jacoco.agent\\0.6.2.201302030002\\org.jacoco.agent-0.6.2.201302030002-runtime.jar=destfile=C:\\Users\\lex\\AppData\\Local\\jflp\\work\\w\\3dfe94",
+      "[ERROR] -> [Help 1]",
+      "[ERROR] ",
+      "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch."
+    ],
+    "suggestions": [],
+    "warnings": []
+  },
+  "command": [
+    "C:\\Users\\lex\\AppData\\Local\\jflp\\tools\\apache-maven-3.6.3\\bin\\mvn.cmd",
+    "-B",
+    "-Dmaven.repo.local=C:\\Users\\lex\\AppData\\Local\\jflp\\m2",
+    "clean",
+    "test",
+    "-Drat.skip=true",
+    "-Denforcer.skip=true",
+    "-Dcheckstyle.skip=true",
+    "-Dlicense.skip=true",
+    "-Dmaven.javadoc.skip=true",
+    "-Danimal.sniffer.skip=true",
+    "-Dfindbugs.skip=true",
+    "-Dmaven.test.failure.ignore=true",
+    "-DfailIfNoTests=false",
+    "-Dsurefire.failIfNoSpecifiedTests=false",
+    "-Dtest=org.apache.commons.math3.util.MathArraysTest"
+  ],
+  "toolenv": {
+    "jdk": {
+      "home": "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot",
+      "major": 8,
+      "version": "1.8.0_504",
+      "source": "system"
+    },
+    "maven": {
+      "home": "C:\\Users\\lex\\AppData\\Local\\jflp\\tools\\apache-maven-3.6.3",
+      "version": "3.6.3",
+      "source": "managed"
+    },
+    "m2": "C:\\Users\\lex\\AppData\\Local\\jflp\\m2"
+  },
+  "status": "plugin_incompativel",
+  "rc": 1,
+  "timed_out": false,
+  "seconds": 35.0,
+  "extra": {}
+}

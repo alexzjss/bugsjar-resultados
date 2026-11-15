@@ -1,0 +1,6 @@
+# fase: compilar
+set "JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot"
+C:\Users\lex\AppData\Local\jflp\tools\apache-maven-3.6.3\bin\mvn.cmd -B -Dmaven.repo.local=C:\Users\lex\AppData\Local\jflp\m2 test-compile -Drat.skip=true -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true
+# fase: dependencias
+set "JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot"
+C:\Users\lex\AppData\Local\jflp\tools\apache-maven-3.6.3\bin\mvn.cmd -B -Dmaven.repo.local=C:\Users\lex\AppData\Local\jflp\m2 dependency:copy-dependencies -DoutputDirectory=target/dependency -Drat.skip=true -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true

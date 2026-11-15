@@ -1,0 +1,37 @@
+-------------------------------------------------------------------------------
+Test set: wicket.markup.html.ScopedComponentResolverTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.033 sec <<< FAILURE!
+testRenderHomePage(wicket.markup.html.ScopedComponentResolverTest)  Time elapsed: 0.033 sec  <<< ERROR!
+wicket.markup.MarkupException: file:/E:/JFLP/cobertura/w/4d4031a2/wicket/target/test-classes/wicket/markup/html/ScopedPage.html: Markup with path 'clicked' not found in fragment: null
+	at wicket.markup.MarkupFragment.getChildFragment(MarkupFragment.java:265)
+	at wicket.markup.MarkupFragment.getChildFragment(MarkupFragment.java:181)
+	at wicket.Page.getMarkupFragment(Page.java:1276)
+	at wicket.Component.getMarkupFragment(Component.java:743)
+	at wicket.Component.<init>(Component.java:634)
+	at wicket.markup.html.WebComponent.<init>(WebComponent.java:55)
+	at wicket.markup.html.basic.Label.<init>(Label.java:111)
+	at wicket.markup.html.ScopedLabel.<init>(ScopedLabel.java:39)
+	at wicket.markup.html.ScopedPage.<init>(ScopedPage.java:40)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at java.lang.Class.newInstance(Class.java:442)
+	at wicket.session.DefaultPageFactory.newPage(DefaultPageFactory.java:57)
+	at wicket.request.target.component.BookmarkablePageRequestTarget.newPage(BookmarkablePageRequestTarget.java:271)
+	at wicket.request.target.component.BookmarkablePageRequestTarget.getPage(BookmarkablePageRequestTarget.java:290)
+	at wicket.request.target.component.BookmarkablePageRequestTarget.processEvents(BookmarkablePageRequestTarget.java:208)
+	at wicket.request.compound.DefaultEventProcessorStrategy.processEvents(DefaultEventProcessorStrategy.java:68)
+	at wicket.request.compound.AbstractCompoundRequestCycleProcessor.processEvents(AbstractCompoundRequestCycleProcessor.java:56)
+	at wicket.RequestCycle.doProcessEventsAndRespond(RequestCycle.java:938)
+	at wicket.RequestCycle.processEventsAndRespond(RequestCycle.java:973)
+	at wicket.RequestCycle.step(RequestCycle.java:1054)
+	at wicket.RequestCycle.steps(RequestCycle.java:1125)
+	at wicket.RequestCycle.request(RequestCycle.java:516)
+	at wicket.protocol.http.MockWebApplication.processRequestCycle(MockWebApplication.java:346)
+	at wicket.util.tester.WicketTester.startPage(WicketTester.java:325)
+	at wicket.WicketTestCase.accessPage(WicketTestCase.java:88)
+	at wicket.WicketTestCase.executeTest(WicketTestCase.java:74)
+	at wicket.markup.html.ScopedComponentResolverTest.testRenderHomePage(ScopedComponentResolverTest.java:54)
+

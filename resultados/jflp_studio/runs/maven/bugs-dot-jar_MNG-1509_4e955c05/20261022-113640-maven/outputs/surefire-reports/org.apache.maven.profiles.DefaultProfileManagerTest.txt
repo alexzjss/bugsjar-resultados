@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.maven.profiles.DefaultProfileManagerTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.355 sec <<< FAILURE!
+testOsActivationProfile(org.apache.maven.profiles.DefaultProfileManagerTest)  Time elapsed: 0.023 sec  <<< ERROR!
+java.lang.NullPointerException
+	at org.apache.maven.profiles.activation.OperatingSystemProfileActivator.determineFamilyMatch(OperatingSystemProfileActivator.java:128)
+	at org.apache.maven.profiles.activation.OperatingSystemProfileActivator.isActive(OperatingSystemProfileActivator.java:41)
+	at org.apache.maven.profiles.DefaultProfileManager.isActive(DefaultProfileManager.java:184)
+	at org.apache.maven.profiles.DefaultProfileManager.getActiveProfiles(DefaultProfileManager.java:149)
+	at org.apache.maven.profiles.DefaultProfileManagerTest.testOsActivationProfile(DefaultProfileManagerTest.java:179)
+

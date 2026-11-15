@@ -1,0 +1,60 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 0, Errors: 8, Skipped: 0, Time elapsed: 55.42 s <<< FAILURE! -- in org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterPrivilegeWithIllegalName -- Time elapsed: 11.14 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+	at java.util.HashMap.newNode(HashMap.java:1774)
+	at java.util.HashMap.putVal(HashMap.java:632)
+	at java.util.HashMap.putMapEntries(HashMap.java:516)
+	at java.util.HashMap.putAll(HashMap.java:786)
+	at org.apache.jackrabbit.mk.model.StagedNodeTree$StagedNode.add(StagedNodeTree.java:662)
+	at org.apache.jackrabbit.mk.model.StagedNodeTree$StagedNode.add(StagedNodeTree.java:664)
+	at org.apache.jackrabbit.mk.model.StagedNodeTree$StagedNode.add(StagedNodeTree.java:664)
+	at org.apache.jackrabbit.mk.model.StagedNodeTree$StagedNode.add(StagedNodeTree.java:664)
+	at org.apache.jackrabbit.mk.model.StagedNodeTree$StagedNode.add(StagedNodeTree.java:664)
+	at org.apache.jackrabbit.mk.model.StagedNodeTree$StagedNode.add(StagedNodeTree.java:664)
+	at org.apache.jackrabbit.mk.model.StagedNodeTree.add(StagedNodeTree.java:149)
+	at org.apache.jackrabbit.mk.model.CommitBuilder$AddNode.apply(CommitBuilder.java:304)
+	at org.apache.jackrabbit.mk.model.CommitBuilder.addNode(CommitBuilder.java:59)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.commit(MicroKernelImpl.java:440)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStore.commit(KernelNodeStore.java:250)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$Persisted.persistTransientHead(KernelNodeStoreBranch.java:395)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$Persisted.<init>(KernelNodeStoreBranch.java:326)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$BranchState.persist(KernelNodeStoreBranch.java:168)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$InMemory.setRoot(KernelNodeStoreBranch.java:268)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch.setRoot(KernelNodeStoreBranch.java:86)
+	at org.apache.jackrabbit.oak.kernel.KernelRootBuilder.purge(KernelRootBuilder.java:168)
+	at org.apache.jackrabbit.oak.kernel.KernelRootBuilder.merge(KernelRootBuilder.java:136)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStore.merge(KernelNodeStore.java:169)
+	at org.apache.jackrabbit.oak.spi.lifecycle.OakInitializer.initialize(OakInitializer.java:44)
+	at org.apache.jackrabbit.oak.Oak.createContentRepository(Oak.java:399)
+	at org.apache.jackrabbit.oak.jcr.Jcr.createRepository(Jcr.java:154)
+	at org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.setUp(PrivilegeRegistrationTest.java:59)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomPrivilegeVisibleAfterRefresh -- Time elapsed: 6.010 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterBuiltInPrivilege -- Time elapsed: 3.328 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterReservedName -- Time elapsed: 5.571 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomEquivalentDefinitions -- Time elapsed: 5.368 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterInvalidNewAggregate -- Time elapsed: 4.227 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterCustomPrivileges -- Time elapsed: 4.135 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterInvalidNewAggregate2 -- Time elapsed: 3.735 s <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+

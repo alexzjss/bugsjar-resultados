@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest" time="0.026" tests="2" errors="2" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="jaguar2.classesDirs" value="E:\JFLP\cobertura\w\6c9568df\oak-jcr\target\classes"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\JFLP\cobertura\w\6c9568df\oak-jcr\target\test-classes;E:\JFLP\cobertura\w\6c9568df\oak-jcr\target\classes;E:\JFLP\home\m2\org\osgi\org.osgi.core\4.2.0\org.osgi.core-4.2.0.jar;E:\JFLP\home\m2\org\osgi\org.osgi.compendium\4.2.0\org.osgi.compendium-4.2.0.jar;E:\JFLP\home\m2\javax\jcr\jcr\2.0\jcr-2.0.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-core\0.11-SNAPSHOT\oak-core-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk-api\0.11-SNAPSHOT\oak-mk-api-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk\0.11-SNAPSHOT\oak-mk-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk-remote\0.11-SNAPSHOT\oak-mk-remote-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.5\commons-codec-1.5.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-commons\0.11-SNAPSHOT\oak-commons-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-api\2.7.1\jackrabbit-api-2.7.1.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-jcr-commons\2.7.1\jackrabbit-jcr-commons-2.7.1.jar;E:\JFLP\home\m2\com\google\guava\guava\14.0.1\guava-14.0.1.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.6.6\slf4j-api-1.6.6.jar;E:\JFLP\home\m2\com\google\code\findbugs\jsr305\2.0.0\jsr305-2.0.0.jar;E:\JFLP\home\m2\junit\junit\4.10\junit-4.10.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.1\hamcrest-core-1.1.jar;E:\JFLP\home\m2\org\mongodb\mongo-java-driver\2.9.1\mongo-java-driver-2.9.1.jar;E:\JFLP\home\m2\ch\qos\logback\logback-classic\1.0.11\logback-classic-1.0.11.jar;E:\JFLP\home\m2\ch\qos\logback\logback-core\1.0.11\logback-core-1.0.11.jar;E:\JFLP\home\m2\org\slf4j\jul-to-slf4j\1.7.4\jul-to-slf4j-1.7.4.jar;E:\JFLP\home\m2\com\h2database\h2\1.3.158\h2-1.3.158.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-jcr-tests\2.7.1\jackrabbit-jcr-tests-2.7.1.jar;E:\JFLP\home\m2\concurrent\concurrent\1.3.4\concurrent-1.3.4.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-core\2.7.1\jackrabbit-core-2.7.1-tests.jar;E:\JFLP\home\m2\commons-collections\commons-collections\3.2.1\commons-collections-3.2.1.jar;E:\JFLP\home\m2\commons-io\commons-io\2.2\commons-io-2.2.jar;E:\JFLP\home\m2\commons-dbcp\commons-dbcp\1.3\commons-dbcp-1.3.jar;E:\JFLP\home\m2\commons-pool\commons-pool\1.5.4\commons-pool-1.5.4.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-spi-commons\2.7.1\jackrabbit-spi-commons-2.7.1.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-spi\2.7.1\jackrabbit-spi-2.7.1.jar;E:\JFLP\home\m2\org\apache\tika\tika-core\1.3\tika-core-1.3.jar;E:\JFLP\home\m2\org\apache\lucene\lucene-core\3.6.0\lucene-core-3.6.0.jar;E:\JFLP\home\m2\org\apache\derby\derby\10.5.3.0_1\derby-10.5.3.0_1.jar;E:\JFLP\home\m2\org\slf4j\jcl-over-slf4j\1.7.4\jcl-over-slf4j-1.7.4.jar;E:\JFLP\home\m2\org\apache\geronimo\specs\geronimo-jta_1.0.1B_spec\1.0.1\geronimo-jta_1.0.1B_spec-1.0.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="update.limit" value="100"/>
+    <property name="java.vm.vendor" value="Temurin"/>
+    <property name="maven.javadoc.skip" value="true"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="mongo.host" value="127.0.0.1"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="rat.skip" value="true"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\lex\AppData\Local\Temp\surefire4182021104708568358\surefirebooter-20261105063831566_3.jar C:\Users\lex\AppData\Local\Temp\surefire4182021104708568358 2026-11-05T06-38-31_132-jvmRun1 surefire-20261105063831566_1tmp surefire_0-20261105063831566_2tmp"/>
+    <property name="segment.db" value="SegmentMK"/>
+    <property name="surefire.test.class.path" value="E:\JFLP\cobertura\w\6c9568df\oak-jcr\target\test-classes;E:\JFLP\cobertura\w\6c9568df\oak-jcr\target\classes;E:\JFLP\home\m2\org\osgi\org.osgi.core\4.2.0\org.osgi.core-4.2.0.jar;E:\JFLP\home\m2\org\osgi\org.osgi.compendium\4.2.0\org.osgi.compendium-4.2.0.jar;E:\JFLP\home\m2\javax\jcr\jcr\2.0\jcr-2.0.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-core\0.11-SNAPSHOT\oak-core-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk-api\0.11-SNAPSHOT\oak-mk-api-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk\0.11-SNAPSHOT\oak-mk-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk-remote\0.11-SNAPSHOT\oak-mk-remote-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.5\commons-codec-1.5.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-commons\0.11-SNAPSHOT\oak-commons-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-api\2.7.1\jackrabbit-api-2.7.1.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-jcr-commons\2.7.1\jackrabbit-jcr-commons-2.7.1.jar;E:\JFLP\home\m2\com\google\guava\guava\14.0.1\guava-14.0.1.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.6.6\slf4j-api-1.6.6.jar;E:\JFLP\home\m2\com\google\code\findbugs\jsr305\2.0.0\jsr305-2.0.0.jar;E:\JFLP\home\m2\junit\junit\4.10\junit-4.10.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.1\hamcrest-core-1.1.jar;E:\JFLP\home\m2\org\mongodb\mongo-java-driver\2.9.1\mongo-java-driver-2.9.1.jar;E:\JFLP\home\m2\ch\qos\logback\logback-classic\1.0.11\logback-classic-1.0.11.jar;E:\JFLP\home\m2\ch\qos\logback\logback-core\1.0.11\logback-core-1.0.11.jar;E:\JFLP\home\m2\org\slf4j\jul-to-slf4j\1.7.4\jul-to-slf4j-1.7.4.jar;E:\JFLP\home\m2\com\h2database\h2\1.3.158\h2-1.3.158.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-jcr-tests\2.7.1\jackrabbit-jcr-tests-2.7.1.jar;E:\JFLP\home\m2\concurrent\concurrent\1.3.4\concurrent-1.3.4.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-core\2.7.1\jackrabbit-core-2.7.1-tests.jar;E:\JFLP\home\m2\commons-collections\commons-collections\3.2.1\commons-collections-3.2.1.jar;E:\JFLP\home\m2\commons-io\commons-io\2.2\commons-io-2.2.jar;E:\JFLP\home\m2\commons-dbcp\commons-dbcp\1.3\commons-dbcp-1.3.jar;E:\JFLP\home\m2\commons-pool\commons-pool\1.5.4\commons-pool-1.5.4.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-spi-commons\2.7.1\jackrabbit-spi-commons-2.7.1.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-spi\2.7.1\jackrabbit-spi-2.7.1.jar;E:\JFLP\home\m2\org\apache\tika\tika-core\1.3\tika-core-1.3.jar;E:\JFLP\home\m2\org\apache\lucene\lucene-core\3.6.0\lucene-core-3.6.0.jar;E:\JFLP\home\m2\org\apache\derby\derby\10.5.3.0_1\derby-10.5.3.0_1.jar;E:\JFLP\home\m2\org\slf4j\jcl-over-slf4j\1.7.4\jcl-over-slf4j-1.7.4.jar;E:\JFLP\home\m2\org\apache\geronimo\specs\geronimo-jta_1.0.1B_spec\1.0.1\geronimo-jta_1.0.1B_spec-1.0.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\lex"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\JFLP\cobertura\w\6c9568df\oak-jcr"/>
+    <property name="checkstyle.skip" value="true"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\lex\AppData\Local\Temp\surefire4182021104708568358\surefirebooter-20261105063831566_3.jar;E:\\JFLP\\home\\m2\\org\\jacoco\\org.jacoco.agent\\0.8.7\\org.jacoco.agent-0.8.7-runtime.jar"/>
+    <property name="mongo.port" value="27017"/>
+    <property name="sun.boot.class.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="known.issues" value="org.apache.jackrabbit.test.api.AddNodeTest#testSameNameSiblings                                  &#10;      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionSrc               &#10;      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionDest              &#10;      org.apache.jackrabbit.test.api.SessionTest#testMoveLockException&#10;      org.apache.jackrabbit.test.api.SessionUUIDTest#testSaveReferentialIntegrityException             &#10;      org.apache.jackrabbit.test.api.NodeTest#testRemoveNodeParentLocked&#10;      org.apache.jackrabbit.test.api.NodeUUIDTest#testSaveReferentialIntegrityException                &#10;      org.apache.jackrabbit.test.api.NodeSetPrimaryTypeTest#testLocked&#10;      org.apache.jackrabbit.test.api.WorkspaceCopyVersionableTest#testCopyNodesVersionableAndCheckedIn &#10;      org.apache.jackrabbit.test.api.WorkspaceMoveVersionableTest#testMoveNodesVersionableAndCheckedIn &#10;      org.apache.jackrabbit.test.api.SessionRemoveItemTest#testRemoveLockedChildItem&#10;      org.apache.jackrabbit.test.api.NodeAddMixinTest#testLocked&#10;      org.apache.jackrabbit.test.api.NodeCanAddMixinTest#testLocked&#10;      org.apache.jackrabbit.test.api.NodeRemoveMixinTest#testLocked&#10;      org.apache.jackrabbit.test.api.WorkspaceCopySameNameSibsTest#testCopyNodesNodeExistsAtDestPath2  &#10;      org.apache.jackrabbit.test.api.WorkspaceCopyTest#testCopyNodesLocked                             &#10;      org.apache.jackrabbit.test.api.WorkspaceMoveSameNameSibsTest#testMoveNodesOrderingSupportedByParent &#10;      org.apache.jackrabbit.test.api.WorkspaceMoveTest#testMoveNodesLocked                             &#10;      &#10;      org.apache.jackrabbit.test.api.lock.LockTest#testNodeLocked&#10;      org.apache.jackrabbit.test.api.lock.LockTest#testParentChildDeepLock&#10;      org.apache.jackrabbit.test.api.lock.LockTest#testAddRemoveLockToken&#10;&#10;      org.apache.jackrabbit.test.api.lock.SetValueLockExceptionTest#testSetValueLockException&#10;&#10;      org.apache.jackrabbit.test.api.lock.DeepLockTest#testParentChildDeepLock&#10;      org.apache.jackrabbit.test.api.lock.DeepLockTest#testDeepLockAboveLockedChild&#10;      org.apache.jackrabbit.test.api.lock.DeepLockTest#testRemoveLockedChild&#10;&#10;      org.apache.jackrabbit.test.api.lock.LockManagerTest#testLockTransfer2&#10;      org.apache.jackrabbit.test.api.lock.LockManagerTest#testRemoveLockToken3&#10;      org.apache.jackrabbit.test.api.lock.LockManagerTest#testAddLockTokenToAnotherSession&#10;&#10;      org.apache.jackrabbit.test.api.lock.SessionScopedLockTest#testImplicitUnlock&#10;      org.apache.jackrabbit.test.api.lock.SessionScopedLockTest#testImplicitUnlock2&#10;&#10;      &#10;      org.apache.jackrabbit.test.api.LifecycleTest&#10;&#10;      &#10;      org.apache.jackrabbit.test.api.observation.NodeMovedTest#testMoveNode&#10;      org.apache.jackrabbit.test.api.observation.NodeMovedTest#testMoveTree&#10;      org.apache.jackrabbit.test.api.observation.NodeMovedTest#testMoveWithRemove&#10;      org.apache.jackrabbit.test.api.observation.GetIdentifierTest#testNodeMoved&#10;      org.apache.jackrabbit.test.api.observation.LockingTest#testAddLockToNode&#10;      org.apache.jackrabbit.test.api.observation.LockingTest#testRemoveLockFromNode&#10;&#10;      &#10;      org.apache.jackrabbit.test.api.version.VersionTest#testUpdate&#10;      org.apache.jackrabbit.test.api.version.VersionTest#testGetCorrespondingNodePath&#10;      org.apache.jackrabbit.test.api.version.VersionTest#testGetLock&#10;      org.apache.jackrabbit.test.api.version.VersionTest#testGetLockJcr2&#10;      org.apache.jackrabbit.test.api.version.VersionTest#testMerge&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testUpdate&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testGetCorrespondingNodePath&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testGetLock&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testGetLockJcr2&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testMerge&#10;      org.apache.jackrabbit.test.api.version.CopyTest&#10;      org.apache.jackrabbit.test.api.version.RestoreTest#testRestoreLabel&#10;      org.apache.jackrabbit.test.api.version.RestoreTest#testRestoreLabelJcr2&#10;      org.apache.jackrabbit.test.api.version.WorkspaceRestoreTest&#10;      org.apache.jackrabbit.test.api.version.GetReferencesNodeTest#testGetReferencesNeverFromVersions &#10;      org.apache.jackrabbit.test.api.version.MergeCancelMergeTest&#10;      org.apache.jackrabbit.test.api.version.MergeCheckedoutSubNodeTest&#10;      org.apache.jackrabbit.test.api.version.MergeDoneMergeTest&#10;      org.apache.jackrabbit.test.api.version.MergeNodeIteratorTest&#10;      org.apache.jackrabbit.test.api.version.MergeNodeTest&#10;      org.apache.jackrabbit.test.api.version.MergeShallowTest&#10;      org.apache.jackrabbit.test.api.version.MergeNonVersionableSubNodeTest&#10;      org.apache.jackrabbit.test.api.version.MergeSubNodeTest&#10;&#10;      &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest#testWriteOnParentWithNoReadePriv&#10;&#10;      org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest#testRemoveVersion   &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest#testRemoveVersion2  &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest#testRemoveVersion3  &#10;&#10;      org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest#testCopyInvisibleSubTree         &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest#testCopyInvisibleProperty        &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest#testCopyInvisibleAcContent       &#10;      &#10;      org.apache.jackrabbit.oak.jcr.security.user.MemberNodeImportTest                               &#10;      &#10;      org.apache.jackrabbit.test.api.query.ElementTest#testElementTestNameTestSomeNTWithSNS          &#10;      org.apache.jackrabbit.test.api.query.SaveTest#testItemExistsException                          &#10;      org.apache.jackrabbit.test.api.query.SaveTest#testLockException&#10;      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoin                                      &#10;      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinNtBase                                &#10;      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinFilterPrimaryType                     &#10;      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinSNS                                   &#10;      org.apache.jackrabbit.test.api.query.qom.DescendantNodeJoinConditionTest#testInnerJoin         &#10;      org.apache.jackrabbit.test.api.query.qom.DescendantNodeJoinConditionTest#testLeftOuterJoin     &#10;      &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtEnd                             &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStart                           &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStartAndEnd                     &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragment                     &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragmentEndsWithDots         &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testPreferPhrase                                  &#10;&#10;      org.apache.jackrabbit.core.query.QueryResultTest#testSkip                                      &#10;      org.apache.jackrabbit.core.query.SimilarQueryTest#testSimilar                                  &#10;      org.apache.jackrabbit.core.query.DerefTest#testDeref                                           &#10;      org.apache.jackrabbit.core.query.DerefTest#testDerefInPredicate                                &#10;      org.apache.jackrabbit.core.query.DerefTest#testRewrite                                         &#10;      org.apache.jackrabbit.core.query.DerefTest#testDerefToVersionNode                              &#10;      org.apache.jackrabbit.core.query.DerefTest#testMultipleDeref                                   &#10;      org.apache.jackrabbit.core.query.FulltextQueryTest#testContainsPropScopeSQL                    &#10;      org.apache.jackrabbit.core.query.FulltextQueryTest#testContainsPropScopeXPath                  &#10;      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex0Descendant                            &#10;      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex1Descendant                            &#10;      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex2Descendant                            &#10;      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex3Descendant                            &#10;      org.apache.jackrabbit.core.query.SQL2QueryResultTest#testSQL2SelectColums                      &#10;      org.apache.jackrabbit.core.query.SimpleQueryTest#testGeneralComparison                         &#10;      org.apache.jackrabbit.core.query.FnNameQueryTest#testLikeWithPrefix                            &#10;      org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest#testInvalidQuery                      &#10;      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenNoEscaping                &#10;      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedFull               &#10;      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedNode               &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQuery                          &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQueryDeep                      &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testMultiRelation                          &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testLike                                   &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testContains                               &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testStarNameTest                           &#10;      org.apache.jackrabbit.core.query.SelectClauseTest#testSameNameSiblingSQL                       &#10;      org.apache.jackrabbit.core.query.ShareableNodeTest#testName                                    &#10;      org.apache.jackrabbit.core.query.ShareableNodeTest#testPathConstraint                          &#10;      org.apache.jackrabbit.core.observation.ShareableNodesTest#testAddShare                         &#10;      org.apache.jackrabbit.core.observation.ShareableNodesTest#testRemoveShare                      &#10;      org.apache.jackrabbit.oak.jcr.query.QueryTest#fnNameEncoding                                   &#10;      org.apache.jackrabbit.core.query.SQL2OrderByTest#testOrderByScore                              &#10;      &#10;      org.apache.jackrabbit.oak.jcr.nodetype.NodeDefinitionTest#testRootType"/>
+    <property name="java.runtime.version" value="1.8.0_504-b01"/>
+    <property name="user.name" value="lex"/>
+    <property name="findbugs.skip" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.endorsed.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="mongo.db2" value="MongoMKDB2"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="E:\JFLP\home\m2"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\lex\AppData\Local\Temp\"/>
+    <property name="java.version" value="1.8.0_504"/>
+    <property name="user.dir" value="E:\JFLP\cobertura\w\6c9568df\oak-jcr"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="license.skip" value="true"/>
+    <property name="animal.sniffer.skip" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="failIfNoTests" value="false"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Users\lex\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\lex\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts;C:\Python314;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Git\cmd;C:\Program Files\dotnet;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;E:\Apps\IBM Bob\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;E:\Ollama;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\Program Files\GitHub CLI;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vendor" value="Temurin"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vm.version" value="25.504-b01"/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.ext.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/>
+    <property name="maven.repo.local" value="E:\JFLP\home\m2"/>
+    <property name="enforcer.skip" value="true"/>
+    <property name="java.class.version" value="52.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+    <property name="mongo.db" value="MongoMKDB"/>
+  </properties>
+  <testcase name="testRemoveListedAuthorizable" classname="org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest" time="0.0">
+    <error message="Failed to get Repository instance." type="javax.jcr.RepositoryException"><![CDATA[javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.RepositoryHelper.getProperty(RepositoryHelper.java:152)
+	at org.apache.jackrabbit.test.AbstractJCRTest.getProperty(AbstractJCRTest.java:514)
+	at org.apache.jackrabbit.test.AbstractJCRTest.setUp(AbstractJCRTest.java:308)
+	at org.apache.jackrabbit.oak.jcr.security.user.AbstractUserTest.setUp(AbstractUserTest.java:53)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 21 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 22 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 26 more
+]]></error>
+  </testcase>
+  <testcase name="testObjectMethods" classname="org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest" time="0.023">
+    <error message="Failed to get Repository instance." type="javax.jcr.RepositoryException"><![CDATA[javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.RepositoryHelper.getProperty(RepositoryHelper.java:152)
+	at org.apache.jackrabbit.test.AbstractJCRTest.getProperty(AbstractJCRTest.java:514)
+	at org.apache.jackrabbit.test.AbstractJCRTest.setUp(AbstractJCRTest.java:308)
+	at org.apache.jackrabbit.oak.jcr.security.user.AbstractUserTest.setUp(AbstractUserTest.java:53)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 21 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 22 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 26 more
+]]></error>
+  </testcase>
+</testsuite>

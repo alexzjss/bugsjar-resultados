@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="36.369" tests="324" errors="0" skipped="6" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="jaguar2.classesDirs" value="E:\JFLP\cobertura\w\24c4904a\oak-jcr\target\classes"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\JFLP\cobertura\w\24c4904a\oak-jcr\target\test-classes;E:\JFLP\cobertura\w\24c4904a\oak-jcr\target\classes;E:\JFLP\home\m2\org\osgi\org.osgi.core\4.2.0\org.osgi.core-4.2.0.jar;E:\JFLP\home\m2\org\osgi\org.osgi.compendium\4.2.0\org.osgi.compendium-4.2.0.jar;E:\JFLP\home\m2\javax\jcr\jcr\2.0\jcr-2.0.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-core\0.11-SNAPSHOT\oak-core-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk-api\0.11-SNAPSHOT\oak-mk-api-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk\0.11-SNAPSHOT\oak-mk-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk-remote\0.11-SNAPSHOT\oak-mk-remote-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.5\commons-codec-1.5.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-commons\0.11-SNAPSHOT\oak-commons-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-api\2.7.1\jackrabbit-api-2.7.1.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-jcr-commons\2.7.1\jackrabbit-jcr-commons-2.7.1.jar;E:\JFLP\home\m2\com\google\guava\guava\14.0.1\guava-14.0.1.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.6.6\slf4j-api-1.6.6.jar;E:\JFLP\home\m2\com\google\code\findbugs\jsr305\2.0.0\jsr305-2.0.0.jar;E:\JFLP\home\m2\junit\junit\4.10\junit-4.10.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.1\hamcrest-core-1.1.jar;E:\JFLP\home\m2\org\mongodb\mongo-java-driver\2.9.1\mongo-java-driver-2.9.1.jar;E:\JFLP\home\m2\ch\qos\logback\logback-classic\1.0.11\logback-classic-1.0.11.jar;E:\JFLP\home\m2\ch\qos\logback\logback-core\1.0.11\logback-core-1.0.11.jar;E:\JFLP\home\m2\org\slf4j\jul-to-slf4j\1.7.4\jul-to-slf4j-1.7.4.jar;E:\JFLP\home\m2\com\h2database\h2\1.3.158\h2-1.3.158.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-jcr-tests\2.7.1\jackrabbit-jcr-tests-2.7.1.jar;E:\JFLP\home\m2\concurrent\concurrent\1.3.4\concurrent-1.3.4.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-core\2.7.1\jackrabbit-core-2.7.1-tests.jar;E:\JFLP\home\m2\commons-collections\commons-collections\3.2.1\commons-collections-3.2.1.jar;E:\JFLP\home\m2\commons-io\commons-io\2.2\commons-io-2.2.jar;E:\JFLP\home\m2\commons-dbcp\commons-dbcp\1.3\commons-dbcp-1.3.jar;E:\JFLP\home\m2\commons-pool\commons-pool\1.5.4\commons-pool-1.5.4.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-spi-commons\2.7.1\jackrabbit-spi-commons-2.7.1.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-spi\2.7.1\jackrabbit-spi-2.7.1.jar;E:\JFLP\home\m2\org\apache\tika\tika-core\1.3\tika-core-1.3.jar;E:\JFLP\home\m2\org\apache\lucene\lucene-core\3.6.0\lucene-core-3.6.0.jar;E:\JFLP\home\m2\org\apache\derby\derby\10.5.3.0_1\derby-10.5.3.0_1.jar;E:\JFLP\home\m2\org\slf4j\jcl-over-slf4j\1.7.4\jcl-over-slf4j-1.7.4.jar;E:\JFLP\home\m2\org\apache\geronimo\specs\geronimo-jta_1.0.1B_spec\1.0.1\geronimo-jta_1.0.1B_spec-1.0.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="update.limit" value="100"/>
+    <property name="java.vm.vendor" value="Temurin"/>
+    <property name="maven.javadoc.skip" value="true"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="mongo.host" value="127.0.0.1"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="rat.skip" value="true"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\lex\AppData\Local\Temp\surefire2899422332857950978\surefirebooter-20261031161613408_3.jar C:\Users\lex\AppData\Local\Temp\surefire2899422332857950978 2026-10-31T16-16-12_511-jvmRun1 surefire-20261031161613408_1tmp surefire_0-20261031161613408_2tmp"/>
+    <property name="segment.db" value="SegmentMK"/>
+    <property name="surefire.test.class.path" value="E:\JFLP\cobertura\w\24c4904a\oak-jcr\target\test-classes;E:\JFLP\cobertura\w\24c4904a\oak-jcr\target\classes;E:\JFLP\home\m2\org\osgi\org.osgi.core\4.2.0\org.osgi.core-4.2.0.jar;E:\JFLP\home\m2\org\osgi\org.osgi.compendium\4.2.0\org.osgi.compendium-4.2.0.jar;E:\JFLP\home\m2\javax\jcr\jcr\2.0\jcr-2.0.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-core\0.11-SNAPSHOT\oak-core-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk-api\0.11-SNAPSHOT\oak-mk-api-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk\0.11-SNAPSHOT\oak-mk-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-mk-remote\0.11-SNAPSHOT\oak-mk-remote-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.5\commons-codec-1.5.jar;E:\JFLP\home\m2\org\apache\jackrabbit\oak-commons\0.11-SNAPSHOT\oak-commons-0.11-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-api\2.7.1\jackrabbit-api-2.7.1.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-jcr-commons\2.7.1\jackrabbit-jcr-commons-2.7.1.jar;E:\JFLP\home\m2\com\google\guava\guava\14.0.1\guava-14.0.1.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.6.6\slf4j-api-1.6.6.jar;E:\JFLP\home\m2\com\google\code\findbugs\jsr305\2.0.0\jsr305-2.0.0.jar;E:\JFLP\home\m2\junit\junit\4.10\junit-4.10.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.1\hamcrest-core-1.1.jar;E:\JFLP\home\m2\org\mongodb\mongo-java-driver\2.9.1\mongo-java-driver-2.9.1.jar;E:\JFLP\home\m2\ch\qos\logback\logback-classic\1.0.11\logback-classic-1.0.11.jar;E:\JFLP\home\m2\ch\qos\logback\logback-core\1.0.11\logback-core-1.0.11.jar;E:\JFLP\home\m2\org\slf4j\jul-to-slf4j\1.7.4\jul-to-slf4j-1.7.4.jar;E:\JFLP\home\m2\com\h2database\h2\1.3.158\h2-1.3.158.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-jcr-tests\2.7.1\jackrabbit-jcr-tests-2.7.1.jar;E:\JFLP\home\m2\concurrent\concurrent\1.3.4\concurrent-1.3.4.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-core\2.7.1\jackrabbit-core-2.7.1-tests.jar;E:\JFLP\home\m2\commons-collections\commons-collections\3.2.1\commons-collections-3.2.1.jar;E:\JFLP\home\m2\commons-io\commons-io\2.2\commons-io-2.2.jar;E:\JFLP\home\m2\commons-dbcp\commons-dbcp\1.3\commons-dbcp-1.3.jar;E:\JFLP\home\m2\commons-pool\commons-pool\1.5.4\commons-pool-1.5.4.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-spi-commons\2.7.1\jackrabbit-spi-commons-2.7.1.jar;E:\JFLP\home\m2\org\apache\jackrabbit\jackrabbit-spi\2.7.1\jackrabbit-spi-2.7.1.jar;E:\JFLP\home\m2\org\apache\tika\tika-core\1.3\tika-core-1.3.jar;E:\JFLP\home\m2\org\apache\lucene\lucene-core\3.6.0\lucene-core-3.6.0.jar;E:\JFLP\home\m2\org\apache\derby\derby\10.5.3.0_1\derby-10.5.3.0_1.jar;E:\JFLP\home\m2\org\slf4j\jcl-over-slf4j\1.7.4\jcl-over-slf4j-1.7.4.jar;E:\JFLP\home\m2\org\apache\geronimo\specs\geronimo-jta_1.0.1B_spec\1.0.1\geronimo-jta_1.0.1B_spec-1.0.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\lex"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\JFLP\cobertura\w\24c4904a\oak-jcr"/>
+    <property name="checkstyle.skip" value="true"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\lex\AppData\Local\Temp\surefire2899422332857950978\surefirebooter-20261031161613408_3.jar;E:\\JFLP\\home\\m2\\org\\jacoco\\org.jacoco.agent\\0.8.7\\org.jacoco.agent-0.8.7-runtime.jar"/>
+    <property name="mongo.port" value="27017"/>
+    <property name="sun.boot.class.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="known.issues" value="org.apache.jackrabbit.test.api.AddNodeTest#testSameNameSiblings                                  &#10;      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionSrc               &#10;      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionDest              &#10;      org.apache.jackrabbit.test.api.SessionTest#testMoveLockException&#10;      org.apache.jackrabbit.test.api.SessionUUIDTest#testSaveReferentialIntegrityException             &#10;      org.apache.jackrabbit.test.api.NodeTest#testRemoveNodeParentLocked&#10;      org.apache.jackrabbit.test.api.NodeUUIDTest#testSaveReferentialIntegrityException                &#10;      org.apache.jackrabbit.test.api.NodeSetPrimaryTypeTest#testLocked&#10;      org.apache.jackrabbit.test.api.WorkspaceCopyVersionableTest#testCopyNodesVersionableAndCheckedIn &#10;      org.apache.jackrabbit.test.api.WorkspaceMoveVersionableTest#testMoveNodesVersionableAndCheckedIn &#10;      org.apache.jackrabbit.test.api.SessionRemoveItemTest#testRemoveLockedChildItem&#10;      org.apache.jackrabbit.test.api.NodeAddMixinTest#testLocked&#10;      org.apache.jackrabbit.test.api.NodeCanAddMixinTest#testLocked&#10;      org.apache.jackrabbit.test.api.NodeRemoveMixinTest#testLocked&#10;      org.apache.jackrabbit.test.api.WorkspaceCopySameNameSibsTest#testCopyNodesNodeExistsAtDestPath2  &#10;      org.apache.jackrabbit.test.api.WorkspaceCopyTest#testCopyNodesLocked                             &#10;      org.apache.jackrabbit.test.api.WorkspaceMoveSameNameSibsTest#testMoveNodesOrderingSupportedByParent &#10;      org.apache.jackrabbit.test.api.WorkspaceMoveTest#testMoveNodesLocked                             &#10;      &#10;      org.apache.jackrabbit.test.api.lock.LockTest#testNodeLocked&#10;      org.apache.jackrabbit.test.api.lock.LockTest#testParentChildDeepLock&#10;      org.apache.jackrabbit.test.api.lock.LockTest#testAddRemoveLockToken&#10;&#10;      org.apache.jackrabbit.test.api.lock.SetValueLockExceptionTest#testSetValueLockException&#10;&#10;      org.apache.jackrabbit.test.api.lock.DeepLockTest#testParentChildDeepLock&#10;      org.apache.jackrabbit.test.api.lock.DeepLockTest#testDeepLockAboveLockedChild&#10;      org.apache.jackrabbit.test.api.lock.DeepLockTest#testRemoveLockedChild&#10;&#10;      org.apache.jackrabbit.test.api.lock.LockManagerTest#testLockTransfer2&#10;      org.apache.jackrabbit.test.api.lock.LockManagerTest#testRemoveLockToken3&#10;      org.apache.jackrabbit.test.api.lock.LockManagerTest#testAddLockTokenToAnotherSession&#10;&#10;      org.apache.jackrabbit.test.api.lock.SessionScopedLockTest#testImplicitUnlock&#10;      org.apache.jackrabbit.test.api.lock.SessionScopedLockTest#testImplicitUnlock2&#10;&#10;      &#10;      org.apache.jackrabbit.test.api.LifecycleTest&#10;&#10;      &#10;      org.apache.jackrabbit.test.api.observation.NodeMovedTest#testMoveNode&#10;      org.apache.jackrabbit.test.api.observation.NodeMovedTest#testMoveTree&#10;      org.apache.jackrabbit.test.api.observation.NodeMovedTest#testMoveWithRemove&#10;      org.apache.jackrabbit.test.api.observation.GetIdentifierTest#testNodeMoved&#10;      org.apache.jackrabbit.test.api.observation.LockingTest#testAddLockToNode&#10;      org.apache.jackrabbit.test.api.observation.LockingTest#testRemoveLockFromNode&#10;&#10;      &#10;      org.apache.jackrabbit.test.api.version.VersionTest#testUpdate&#10;      org.apache.jackrabbit.test.api.version.VersionTest#testGetCorrespondingNodePath&#10;      org.apache.jackrabbit.test.api.version.VersionTest#testGetLock&#10;      org.apache.jackrabbit.test.api.version.VersionTest#testGetLockJcr2&#10;      org.apache.jackrabbit.test.api.version.VersionTest#testMerge&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testUpdate&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testGetCorrespondingNodePath&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testGetLock&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testGetLockJcr2&#10;      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testMerge&#10;      org.apache.jackrabbit.test.api.version.CopyTest&#10;      org.apache.jackrabbit.test.api.version.RestoreTest#testRestoreLabel&#10;      org.apache.jackrabbit.test.api.version.RestoreTest#testRestoreLabelJcr2&#10;      org.apache.jackrabbit.test.api.version.WorkspaceRestoreTest&#10;      org.apache.jackrabbit.test.api.version.GetReferencesNodeTest#testGetReferencesNeverFromVersions &#10;      org.apache.jackrabbit.test.api.version.MergeCancelMergeTest&#10;      org.apache.jackrabbit.test.api.version.MergeCheckedoutSubNodeTest&#10;      org.apache.jackrabbit.test.api.version.MergeDoneMergeTest&#10;      org.apache.jackrabbit.test.api.version.MergeNodeIteratorTest&#10;      org.apache.jackrabbit.test.api.version.MergeNodeTest&#10;      org.apache.jackrabbit.test.api.version.MergeShallowTest&#10;      org.apache.jackrabbit.test.api.version.MergeNonVersionableSubNodeTest&#10;      org.apache.jackrabbit.test.api.version.MergeSubNodeTest&#10;&#10;      &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest#testWriteOnParentWithNoReadePriv&#10;&#10;      org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest#testRemoveVersion   &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest#testRemoveVersion2  &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest#testRemoveVersion3  &#10;&#10;      org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest#testCopyInvisibleSubTree         &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest#testCopyInvisibleProperty        &#10;      org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest#testCopyInvisibleAcContent       &#10;      &#10;      org.apache.jackrabbit.oak.jcr.security.user.MemberNodeImportTest                               &#10;      &#10;      org.apache.jackrabbit.test.api.query.ElementTest#testElementTestNameTestSomeNTWithSNS          &#10;      org.apache.jackrabbit.test.api.query.SaveTest#testItemExistsException                          &#10;      org.apache.jackrabbit.test.api.query.SaveTest#testLockException&#10;      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoin                                      &#10;      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinNtBase                                &#10;      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinFilterPrimaryType                     &#10;      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinSNS                                   &#10;      org.apache.jackrabbit.test.api.query.qom.DescendantNodeJoinConditionTest#testInnerJoin         &#10;      org.apache.jackrabbit.test.api.query.qom.DescendantNodeJoinConditionTest#testLeftOuterJoin     &#10;      &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtEnd                             &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStart                           &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStartAndEnd                     &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragment                     &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragmentEndsWithDots         &#10;      org.apache.jackrabbit.core.query.ExcerptTest#testPreferPhrase                                  &#10;&#10;      org.apache.jackrabbit.core.query.QueryResultTest#testSkip                                      &#10;      org.apache.jackrabbit.core.query.SimilarQueryTest#testSimilar                                  &#10;      org.apache.jackrabbit.core.query.DerefTest#testDeref                                           &#10;      org.apache.jackrabbit.core.query.DerefTest#testDerefInPredicate                                &#10;      org.apache.jackrabbit.core.query.DerefTest#testRewrite                                         &#10;      org.apache.jackrabbit.core.query.DerefTest#testDerefToVersionNode                              &#10;      org.apache.jackrabbit.core.query.DerefTest#testMultipleDeref                                   &#10;      org.apache.jackrabbit.core.query.FulltextQueryTest#testContainsPropScopeSQL                    &#10;      org.apache.jackrabbit.core.query.FulltextQueryTest#testContainsPropScopeXPath                  &#10;      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex0Descendant                            &#10;      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex1Descendant                            &#10;      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex2Descendant                            &#10;      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex3Descendant                            &#10;      org.apache.jackrabbit.core.query.SQL2QueryResultTest#testSQL2SelectColums                      &#10;      org.apache.jackrabbit.core.query.SimpleQueryTest#testGeneralComparison                         &#10;      org.apache.jackrabbit.core.query.FnNameQueryTest#testLikeWithPrefix                            &#10;      org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest#testInvalidQuery                      &#10;      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenNoEscaping                &#10;      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedFull               &#10;      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedNode               &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQuery                          &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQueryDeep                      &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testMultiRelation                          &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testLike                                   &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testContains                               &#10;      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testStarNameTest                           &#10;      org.apache.jackrabbit.core.query.SelectClauseTest#testSameNameSiblingSQL                       &#10;      org.apache.jackrabbit.core.query.ShareableNodeTest#testName                                    &#10;      org.apache.jackrabbit.core.query.ShareableNodeTest#testPathConstraint                          &#10;      org.apache.jackrabbit.core.observation.ShareableNodesTest#testAddShare                         &#10;      org.apache.jackrabbit.core.observation.ShareableNodesTest#testRemoveShare                      &#10;      org.apache.jackrabbit.oak.jcr.query.QueryTest#fnNameEncoding                                   &#10;      org.apache.jackrabbit.core.query.SQL2OrderByTest#testOrderByScore                              &#10;      &#10;      org.apache.jackrabbit.oak.jcr.nodetype.NodeDefinitionTest#testRootType"/>
+    <property name="java.runtime.version" value="1.8.0_504-b01"/>
+    <property name="user.name" value="lex"/>
+    <property name="findbugs.skip" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.endorsed.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="mongo.db2" value="MongoMKDB2"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="E:\JFLP\home\m2"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\lex\AppData\Local\Temp\"/>
+    <property name="java.version" value="1.8.0_504"/>
+    <property name="user.dir" value="E:\JFLP\cobertura\w\24c4904a\oak-jcr"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="license.skip" value="true"/>
+    <property name="animal.sniffer.skip" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="failIfNoTests" value="false"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI\;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;E:\Apps\IBM Bob\bin;C:\msys64\ucrt64\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vendor" value="Temurin"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vm.version" value="25.504-b01"/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.ext.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/>
+    <property name="maven.repo.local" value="E:\JFLP\home\m2"/>
+    <property name="enforcer.skip" value="true"/>
+    <property name="java.class.version" value="52.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+    <property name="mongo.db" value="MongoMKDB"/>
+  </properties>
+  <testcase name="getProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.054"/>
+  <testcase name="getProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.068"/>
+  <testcase name="getProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.086"/>
+  <testcase name="getProperties[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.085"/>
+  <testcase name="getProperties[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.087"/>
+  <testcase name="getRoot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.12"/>
+  <testcase name="getProperties[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.073"/>
+  <testcase name="getRoot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.074"/>
+  <testcase name="getNode[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.054"/>
+  <testcase name="getNode[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.08"/>
+  <testcase name="getRoot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="removeNode[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.119"/>
+  <testcase name="removeNode[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.12"/>
+  <testcase name="move[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.358"/>
+  <testcase name="move[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.075"/>
+  <testcase name="getNode[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.076"/>
+  <testcase name="createRepository[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.053"/>
+  <testcase name="createRepository[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.083"/>
+  <testcase name="addNode[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.108"/>
+  <testcase name="removeNode[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.109"/>
+  <testcase name="addNode[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.075"/>
+  <testcase name="login[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.045"/>
+  <testcase name="login[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="setPrimaryType[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.092"/>
+  <testcase name="setPrimaryType[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.085"/>
+  <testcase name="move[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.086"/>
+  <testcase name="getNodes[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.062"/>
+  <testcase name="getNodes[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.062"/>
+  <testcase name="mixin[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.111"/>
+  <testcase name="mixin[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.219"/>
+  <testcase name="createRepository[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.219"/>
+  <testcase name="testExceptionThrownForInvalidPath[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.659"/>
+  <testcase name="testExceptionThrownForInvalidPath[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.05"/>
+  <testcase name="invalidItemStateExceptionOnRemovedNode[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.071"/>
+  <testcase name="addNode[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.104"/>
+  <testcase name="liveNode[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="invalidItemStateExceptionOnRemovedNode[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="removeNode2[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.081"/>
+  <testcase name="login[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.088"/>
+  <testcase name="liveNode[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.089"/>
+  <testcase name="getReferences[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.133"/>
+  <testcase name="removeNode2[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.117"/>
+  <testcase name="sessionIsolation[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.084"/>
+  <testcase name="setPrimaryType[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.085"/>
+  <testcase name="transientChanges[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.123"/>
+  <testcase name="getReferences[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.086"/>
+  <testcase name="getNodes[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.077"/>
+  <testcase name="sessionIsolation[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.09"/>
+  <testcase name="liveNodes[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.091"/>
+  <testcase name="mixin[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.099"/>
+  <testcase name="removeProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="transientChanges[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="expandedName[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.1"/>
+  <testcase name="liveNodes[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.075"/>
+  <testcase name="testExceptionThrownForInvalidPath[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.052"/>
+  <testcase name="oak962[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.057"/>
+  <testcase name="removeProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.069"/>
+  <testcase name="setPropertyAgain[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.258"/>
+  <testcase name="invalidItemStateExceptionOnRemovedNode[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.091"/>
+  <testcase name="expandedName[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.092"/>
+  <testcase name="nullProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.061"/>
+  <testcase name="oak962[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.152"/>
+  <testcase name="liveNode[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.144"/>
+  <testcase name="sessionSave[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.145"/>
+  <testcase name="setPropertyAgain[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.058"/>
+  <testcase name="nodeTypeRegistry[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.161"/>
+  <testcase name="nullProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="removeNode2[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="importNodeType[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="sessionSave[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.074"/>
+  <testcase name="addPathProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.093"/>
+  <testcase name="getReferences[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.244"/>
+  <testcase name="nodeTypeRegistry[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.043"/>
+  <testcase name="saveConflict[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.068"/>
+  <testcase name="sessionIsolation[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.149"/>
+  <testcase name="importNodeType[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.15"/>
+  <testcase name="workspaceMove[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.071"/>
+  <testcase name="addPathProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.13"/>
+  <testcase name="sessionRefresh[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.077"/>
+  <testcase name="transientChanges[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.078"/>
+  <testcase name="saveConflict[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.066"/>
+  <testcase name="moveToDescendant[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.081"/>
+  <testcase name="liveNodes[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.113"/>
+  <testcase name="getNodeFromNode[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.211"/>
+  <testcase name="workspaceMove[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.212"/>
+  <testcase name="getRootGetDotDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.076"/>
+  <testcase name="removeProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.084"/>
+  <testcase name="sessionRefresh[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.084"/>
+  <testcase name="testAddNodeDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.06"/>
+  <testcase name="moveToDescendant[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.133"/>
+  <testcase name="expandedName[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.075"/>
+  <testcase name="getRootFromPath[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.076"/>
+  <testcase name="getNodeFromNode[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.056"/>
+  <testcase name="oak962[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.642"/>
+  <testcase name="addDateProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.644"/>
+  <testcase name="getRootGetDotDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.091"/>
+  <testcase name="addURIProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.158"/>
+  <testcase name="setPropertyAgain[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.086"/>
+  <testcase name="testAddNodeDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.087"/>
+  <testcase name="addNameProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.059"/>
+  <testcase name="getRootFromPath[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.276"/>
+  <testcase name="nullProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.085"/>
+  <testcase name="hasPropertyDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.086"/>
+  <testcase name="addDateProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.059"/>
+  <testcase name="addLongProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.095"/>
+  <testcase name="sessionSave[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.085"/>
+  <testcase name="getNodeDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.093"/>
+  <testcase name="addURIProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.093"/>
+  <testcase name="hasNodeDotDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.102"/>
+  <testcase name="addNameProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.079"/>
+  <testcase name="nodeTypeRegistry[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.086"/>
+  <testcase name="hasPropertyDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.088"/>
+  <testcase name="getNodeByUUID[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.088"/>
+  <testcase name="addLongProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.278"/>
+  <testcase name="getPropertyDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.074"/>
+  <testcase name="importNodeType[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.048"/>
+  <testcase name="getNodeDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.046"/>
+  <testcase name="getNodeDotDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.04"/>
+  <testcase name="hasNodeDotDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.123"/>
+  <testcase name="hasNodeDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.09"/>
+  <testcase name="addPathProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.063"/>
+  <testcase name="getNodeByUUID[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.059"/>
+  <testcase name="getNonExistingNode[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.076"/>
+  <testcase name="getPropertyDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.107"/>
+  <testcase name="saveConflict[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.087"/>
+  <testcase name="getNodeAbsolutePath[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.088"/>
+  <testcase name="getNodeDotDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.069"/>
+  <testcase name="getRootChildByUUID[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.087"/>
+  <testcase name="workspaceMove[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.583"/>
+  <testcase name="getPropertyFromNode[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.076"/>
+  <testcase name="hasNodeDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.077"/>
+  <testcase name="getNonExistingNode[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.129"/>
+  <testcase name="sessionRefresh[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.074"/>
+  <testcase name="testAddNodeWithExpandedName[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.075"/>
+  <testcase name="getNodeAbsolutePath[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.056"/>
+  <testcase name="addNodeWithSpecialChars[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.081"/>
+  <testcase name="getRootChildByUUID[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.195"/>
+  <testcase name="moveToDescendant[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.196"/>
+  <testcase name="addNodeWithNodeType[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.07"/>
+  <testcase name="getPropertyFromNode[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.042"/>
+  <testcase name="addMultiValuedString[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.083"/>
+  <testcase name="getNodeFromNode[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.084"/>
+  <testcase name="testAddNodeWithExpandedName[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.085"/>
+  <testcase name="loginInvalidWorkspace[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.06"/>
+  <testcase name="getWorkspaceNames[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.0">
+    <skipped message="OAK-118"/>
+  </testcase>
+  <testcase name="addNodeWithSpecialChars[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.133"/>
+  <testcase name="getRootGetDotDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.401"/>
+  <testcase name="testAddNodeDotDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.401"/>
+  <testcase name="addNodeWithNodeType[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.079"/>
+  <testcase name="addNodeToRootNode[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.103"/>
+  <testcase name="testAddNodeDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.096"/>
+  <testcase name="addStringProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.077"/>
+  <testcase name="addMultiValuedString[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.078"/>
+  <testcase name="addMultiValuedLong[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.119"/>
+  <testcase name="getRootFromPath[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.1"/>
+  <testcase name="loginInvalidWorkspace[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.101"/>
+  <testcase name="getWorkspaceNames[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.0">
+    <skipped message="OAK-118"/>
+  </testcase>
+  <testcase name="addDoubleProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.074"/>
+  <testcase name="createDeleteWorkspace[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.0">
+    <skipped message="OAK-118"/>
+  </testcase>
+  <testcase name="testAddNodeDotDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.163"/>
+  <testcase name="addDateProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.105"/>
+  <testcase name="hasPropertyDotDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.106"/>
+  <testcase name="addNodeToRootNode[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.065"/>
+  <testcase name="getNodeByIdentifier[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.086"/>
+  <testcase name="addURIProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.109"/>
+  <testcase name="loginWithAttribute[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.078"/>
+  <testcase name="addStringProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.079"/>
+  <testcase name="getPropertyDotDot[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.098"/>
+  <testcase name="addMultiValuedLong[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.084"/>
+  <testcase name="addNameProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.041"/>
+  <testcase name="addMultiValuedReference[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.062"/>
+  <testcase name="addDoubleProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.078"/>
+  <testcase name="createDeleteWorkspace[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.0">
+    <skipped message="OAK-118"/>
+  </testcase>
+  <testcase name="addSmallBinaryProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.109"/>
+  <testcase name="hasPropertyDotDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.081"/>
+  <testcase name="hasPropertyDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.082"/>
+  <testcase name="getNamedWeakReferences[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.064"/>
+  <testcase name="getNodeByIdentifier[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.074"/>
+  <testcase name="accessRemovedProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.078"/>
+  <testcase name="loginWithAttribute[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.085"/>
+  <testcase name="addLongProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.086"/>
+  <testcase name="getWeakReferences[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.045"/>
+  <testcase name="getPropertyDotDot[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.057"/>
+  <testcase name="getNamedReferences[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.106"/>
+  <testcase name="getNodeDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.072"/>
+  <testcase name="addMultiValuedReference[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.072"/>
+  <testcase name="addDecimalProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.051"/>
+  <testcase name="addSmallBinaryProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.125"/>
+  <testcase name="hasNodeDotDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.094"/>
+  <testcase name="addMultiValuedURI[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.095"/>
+  <testcase name="getNamedWeakReferences[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.075"/>
+  <testcase name="addBigBinaryProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.1"/>
+  <testcase name="accessRemovedProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.09"/>
+  <testcase name="getNodeByUUID[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.091"/>
+  <testcase name="addMultiValuedBinary[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.072"/>
+  <testcase name="getWeakReferences[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.177"/>
+  <testcase name="getPropertyDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.139"/>
+  <testcase name="addReferenceProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.14"/>
+  <testcase name="getNamedReferences[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.078"/>
+  <testcase name="setStringProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.084"/>
+  <testcase name="getNodeDotDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.098"/>
+  <testcase name="addDecimalProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.069"/>
+  <testcase name="addEmptyMultiValue[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.07"/>
+  <testcase name="addMultiValuedURI[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.113"/>
+  <testcase name="moveReferenceable[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.074"/>
+  <testcase name="hasNodeDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.075"/>
+  <testcase name="addBigBinaryProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.083"/>
+  <testcase name="addMultiValuedDouble[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.089"/>
+  <testcase name="getNonExistingNode[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.086"/>
+  <testcase name="setPropertyWithConversion[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.07"/>
+  <testcase name="addMultiValuedBinary[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.071"/>
+  <testcase name="addEmptyMultiValueName[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.091"/>
+  <testcase name="addReferenceProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.089"/>
+  <testcase name="getNodeAbsolutePath[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.043"/>
+  <testcase name="addMultiValuedPath[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.062"/>
+  <testcase name="setStringProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.062"/>
+  <testcase name="addBinaryProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.1"/>
+  <testcase name="getRootChildByUUID[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.079"/>
+  <testcase name="addEmptyMultiValue[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.08"/>
+  <testcase name="sessionRefreshFalse[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.065"/>
+  <testcase name="moveReferenceable[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.132"/>
+  <testcase name="getPropertyFromNode[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.091"/>
+  <testcase name="addEmptyMultiValuedProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.091"/>
+  <testcase name="addMultiValuedDouble[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.068"/>
+  <testcase name="setMultiValuedProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.084"/>
+  <testcase name="testAddNodeWithExpandedName[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.119"/>
+  <testcase name="setPropertyWithConversion[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.085"/>
+  <testcase name="registryRemappedNamespace[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.06"/>
+  <testcase name="addEmptyMultiValueName[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.137"/>
+  <testcase name="addNodeWithSpecialChars[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.091"/>
+  <testcase name="saveRefreshConflict[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.092"/>
+  <testcase name="addMultiValuedPath[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.053"/>
+  <testcase name="addMultiValuedDate[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.124"/>
+  <testcase name="addBinaryProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.1"/>
+  <testcase name="addNodeWithNodeType[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.1"/>
+  <testcase name="setDoubleNaNProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.053"/>
+  <testcase name="sessionRefreshFalse[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.065"/>
+  <testcase name="addWeakReferenceProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.122"/>
+  <testcase name="addMultiValuedString[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.174"/>
+  <testcase name="addEmptyMultiValuedProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.175"/>
+  <testcase name="accessRemovedItem[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.077"/>
+  <testcase name="setMultiValuedProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.174"/>
+  <testcase name="loginInvalidWorkspace[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.108"/>
+  <testcase name="addMultiValuedBoolean[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.109"/>
+  <testcase name="getWorkspaceNames[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.0">
+    <skipped message="OAK-118"/>
+  </testcase>
+  <testcase name="registryRemappedNamespace[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.104"/>
+  <testcase name="sessionRemappedNamespace[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.132"/>
+  <testcase name="saveRefreshConflict[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.234"/>
+  <testcase name="testAddNodeDotDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.237"/>
+  <testcase name="testGetDefinitionWithSNS[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.087"/>
+  <testcase name="addMultiValuedDate[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.161"/>
+  <testcase name="testNamespaceRegistry[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.128"/>
+  <testcase name="addNodeToRootNode[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.116"/>
+  <testcase name="setDoubleNaNProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.074"/>
+  <testcase name="workspaceCopyWithReferences[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.075"/>
+  <testcase name="addWeakReferenceProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.146"/>
+  <testcase name="addStringProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.104"/>
+  <testcase name="addBooleanProperty[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.105"/>
+  <testcase name="accessRemovedItem[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.062"/>
+  <testcase name="addMultiValuedDecimal[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.115"/>
+  <testcase name="addMultiValuedBoolean[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.099"/>
+  <testcase name="addMultiValuedLong[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.041"/>
+  <testcase name="addMultiValuedWeakReference[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.064"/>
+  <testcase name="sessionRemappedNamespace[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.088"/>
+  <testcase name="sessionRefreshTrue[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.107"/>
+  <testcase name="addDoubleProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.114"/>
+  <testcase name="createDeleteWorkspace[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.0">
+    <skipped message="OAK-118"/>
+  </testcase>
+  <testcase name="addMultiValuedName[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.077"/>
+  <testcase name="testGetDefinitionWithSNS[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.078"/>
+  <testcase name="addMultiValuedStringWithNull[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.1"/>
+  <testcase name="hasPropertyDotDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.106"/>
+  <testcase name="testNamespaceRegistry[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.106"/>
+  <testcase name="inThreadSessionSynchronisation[2]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.049"/>
+  <testcase name="workspaceCopyWithReferences[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.182"/>
+  <testcase name="getNodeByIdentifier[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.457"/>
+  <testcase name="addBooleanProperty[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.081"/>
+  <testcase name="loginWithAttribute[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.459"/>
+  <testcase name="addMultiValuedDecimal[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.126"/>
+  <testcase name="addMultiValuedWeakReference[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.265"/>
+  <testcase name="getPropertyDotDot[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.143"/>
+  <testcase name="sessionRefreshTrue[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.158"/>
+  <testcase name="addMultiValuedReference[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.181"/>
+  <testcase name="addMultiValuedName[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.093"/>
+  <testcase name="addMultiValuedStringWithNull[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.22"/>
+  <testcase name="addSmallBinaryProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.106"/>
+  <testcase name="inThreadSessionSynchronisation[0]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.147"/>
+  <testcase name="getNamedWeakReferences[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.313"/>
+  <testcase name="accessRemovedProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.257"/>
+  <testcase name="getWeakReferences[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.244"/>
+  <testcase name="getNamedReferences[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.237"/>
+  <testcase name="addDecimalProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.231"/>
+  <testcase name="addMultiValuedURI[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.224"/>
+  <testcase name="addBigBinaryProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.223"/>
+  <testcase name="addMultiValuedBinary[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.226"/>
+  <testcase name="addReferenceProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.23"/>
+  <testcase name="setStringProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.254"/>
+  <testcase name="addEmptyMultiValue[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.231"/>
+  <testcase name="moveReferenceable[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.217"/>
+  <testcase name="addMultiValuedDouble[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.23"/>
+  <testcase name="setPropertyWithConversion[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.249"/>
+  <testcase name="addEmptyMultiValueName[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.206"/>
+  <testcase name="addMultiValuedPath[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.217"/>
+  <testcase name="addBinaryProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.222"/>
+  <testcase name="sessionRefreshFalse[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.222"/>
+  <testcase name="addEmptyMultiValuedProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.216"/>
+  <testcase name="setMultiValuedProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.213"/>
+  <testcase name="registryRemappedNamespace[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.21"/>
+  <testcase name="saveRefreshConflict[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.218"/>
+  <testcase name="addMultiValuedDate[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.231"/>
+  <testcase name="setDoubleNaNProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.23"/>
+  <testcase name="addWeakReferenceProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.232"/>
+  <testcase name="accessRemovedItem[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.217"/>
+  <testcase name="addMultiValuedBoolean[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.213"/>
+  <testcase name="sessionRemappedNamespace[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.216"/>
+  <testcase name="testGetDefinitionWithSNS[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.213"/>
+  <testcase name="testNamespaceRegistry[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.212"/>
+  <testcase name="workspaceCopyWithReferences[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.218"/>
+  <testcase name="addBooleanProperty[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.221"/>
+  <testcase name="addMultiValuedDecimal[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.21"/>
+  <testcase name="addMultiValuedWeakReference[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.22"/>
+  <testcase name="sessionRefreshTrue[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.208"/>
+  <testcase name="addMultiValuedName[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.215"/>
+  <testcase name="addMultiValuedStringWithNull[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.244"/>
+  <testcase name="inThreadSessionSynchronisation[1]" classname="org.apache.jackrabbit.oak.jcr.RepositoryTest" time="0.235"/>
+</testsuite>

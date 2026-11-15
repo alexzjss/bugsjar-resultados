@@ -1,0 +1,88 @@
+{
+  "config": {
+    "fixes_on": [
+      "compiler-java",
+      "junit4",
+      "source-dirs"
+    ],
+    "fixes_off": [],
+    "params": {
+      "cobertura": true,
+      "max_attempts": 8
+    },
+    "jdk": null,
+    "maven": null,
+    "test_scope": "all"
+  },
+  "diagnosis": {
+    "status": "compilacao_falhou",
+    "cause": "Erro de compilação",
+    "evidence": [
+      "[INFO] 1 warning",
+      "[INFO] -------------------------------------------------------------",
+      "[INFO] -------------------------------------------------------------",
+      "[ERROR] COMPILATION ERROR : ",
+      "[INFO] -------------------------------------------------------------",
+      "[ERROR] Source option 5 is no longer supported. Use 6 or later.",
+      "[ERROR] Target option 1.5 is no longer supported. Use 1.6 or later.",
+      "[INFO] 2 errors "
+    ],
+    "suggestions": [
+      {
+        "fix": "source-dirs",
+        "params": {},
+        "jdk": null,
+        "maven": null,
+        "label": "Ajustar diretórios de fontes"
+      },
+      {
+        "fix": "junit4",
+        "params": {},
+        "jdk": null,
+        "maven": null,
+        "label": "Adicionar JUnit 4"
+      }
+    ],
+    "warnings": []
+  },
+  "command": [
+    "C:\\apache-maven\\bin\\mvn.cmd",
+    "-B",
+    "-Dmaven.repo.local=E:\\JFLP\\home\\m2",
+    "-s",
+    "E:\\JFLP\\home\\tools\\jflp-settings-mirror.xml",
+    "install",
+    "-DskipTests",
+    "-pl",
+    "wicket",
+    "-am",
+    "-Drat.skip=true",
+    "-Denforcer.skip=true",
+    "-Dcheckstyle.skip=true",
+    "-Dlicense.skip=true",
+    "-Dmaven.javadoc.skip=true",
+    "-Danimal.sniffer.skip=true",
+    "-Dfindbugs.skip=true"
+  ],
+  "toolenv": {
+    "jdk": {
+      "home": "C:\\Program Files\\Java\\jdk-11.0.32.1",
+      "major": 11,
+      "version": "11.0.32.1",
+      "source": "system"
+    },
+    "maven": {
+      "home": "C:\\apache-maven",
+      "version": "3.9.16",
+      "source": "system"
+    },
+    "m2": "E:\\JFLP\\home\\m2"
+  },
+  "status": "compilacao_falhou",
+  "rc": 1,
+  "timed_out": false,
+  "seconds": 12.2,
+  "extra": {
+    "fase": "reactor"
+  }
+}

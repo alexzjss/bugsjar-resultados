@@ -1,0 +1,74 @@
+{
+  "kind": "jaguar1",
+  "bug": "bugsjar/maven/bugs-dot-jar_MNG-1205_1bdeeccc",
+  "benchmark": "bugsjar",
+  "project": "maven",
+  "bug_id": "bugs-dot-jar_MNG-1205_1bdeeccc",
+  "status": "ok_testes_falhando",
+  "started": "2026-10-22T13:40:16",
+  "finished": "2026-10-22T13:41:01",
+  "seconds": 45.835,
+  "attempts": 1,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [],
+  "tests": {
+    "total": 30,
+    "passed": 29,
+    "failed": 1,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "test": "org.apache.maven.artifact.resolver.DefaultArtifactCollectorTest#testOptionalIncludedAtRoot",
+      "message": null,
+      "type": null,
+      "frame": null
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {},
+      "jdk": null,
+      "maven": null,
+      "test_scope": "relevant"
+    }
+  ],
+  "test_scope": "relevant",
+  "relevant_tests": [
+    "org.apache.maven.artifact.resolver.DefaultArtifactCollectorTest"
+  ],
+  "module": "maven-artifact",
+  "truth": [
+    {
+      "cls": "org.apache.maven.artifact.resolver.DefaultArtifactCollector",
+      "line": 85,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.artifact.resolver.DefaultArtifactCollector",
+      "line": 227,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.artifact.resolver.ResolutionNode",
+      "line": 148,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.maven.artifact.resolver.ResolutionNode",
+      "line": 149,
+      "kind": "anchor"
+    }
+  ],
+  "recipe": null
+}

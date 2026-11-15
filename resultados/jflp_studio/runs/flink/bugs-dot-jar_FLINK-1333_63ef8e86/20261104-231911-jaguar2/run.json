@@ -1,0 +1,135 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/flink/bugs-dot-jar_FLINK-1333_63ef8e86",
+  "benchmark": "bugsjar",
+  "project": "flink",
+  "bug_id": "bugs-dot-jar_FLINK-1333_63ef8e86",
+  "status": "plugin_incompativel",
+  "started": "2026-11-04T23:19:11",
+  "finished": "2026-11-04T23:20:45",
+  "seconds": 94.272,
+  "attempts": 4,
+  "parent": null,
+  "diagnosis": {
+    "status": "plugin_incompativel",
+    "cause": "verificação de licenças (Apache RAT) reprovou arquivos",
+    "evidence": [
+      "[INFO] Total time:  10.321 s",
+      "[INFO] Finished at: 2026-11-04T23:20:44-03:00",
+      "[INFO] ------------------------------------------------------------------------",
+      "[ERROR] Failed to execute goal org.apache.rat:apache-rat-plugin:0.10:check (default) on project flink-parent: Too many files with unapproved license: 1 See RAT report in: E:\\JFLP\\cobertura\\w\\26135999\\target\\rat.txt -> [Help 1]",
+      "[ERROR] ",
+      "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+      "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+      "[ERROR] "
+    ],
+    "suggestions": [
+      {
+        "fix": "rat-flags",
+        "params": {},
+        "jdk": null,
+        "maven": null,
+        "label": "Ignorar o RAT na linha de comando (-Drat.ignoreErrors=true)"
+      },
+      {
+        "fix": "skip-rat",
+        "params": {},
+        "jdk": null,
+        "maven": null,
+        "label": "Pular o Apache RAT"
+      }
+    ],
+    "warnings": []
+  },
+  "warnings": [
+    "tentativa 4 ignorada: JDK 17 não encontrado — baixe na tela Ambiente",
+    "tentativa 1 (JDK 11): plugin_incompativel",
+    "tentativa 2 (JDK 11): jdk_incompativel"
+  ],
+  "tests": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "rat-flags",
+        "skip-rat"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 17,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.flink.api.java.type.extractor.PojoTypeExtractionTest"
+  ],
+  "module": "flink-java",
+  "truth": [
+    {
+      "cls": "org.apache.flink.api.java.typeutils.TypeExtractor",
+      "line": 992,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.api.java.typeutils.TypeExtractor",
+      "line": 993,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.api.java.typeutils.TypeExtractor",
+      "line": 997,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.api.java.typeutils.TypeExtractor",
+      "line": 1007,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}

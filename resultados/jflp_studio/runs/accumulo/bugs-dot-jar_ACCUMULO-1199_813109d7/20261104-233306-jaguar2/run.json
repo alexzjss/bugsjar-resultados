@@ -1,0 +1,882 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/accumulo/bugs-dot-jar_ACCUMULO-1199_813109d7",
+  "benchmark": "bugsjar",
+  "project": "accumulo",
+  "bug_id": "bugs-dot-jar_ACCUMULO-1199_813109d7",
+  "status": "plugin_incompativel",
+  "started": "2026-11-04T23:33:06",
+  "finished": "2026-11-04T23:35:49",
+  "seconds": 162.422,
+  "attempts": 3,
+  "parent": null,
+  "diagnosis": {
+    "status": "plugin_incompativel",
+    "cause": "o maven-sortpom-plugin reprovou o jaguar2-pom.xml gerado (POM não ordenado)",
+    "evidence": [
+      "[INFO] --- sortpom:2.1.0:verify (verify-sorted-pom) @ accumulo-proxy ---",
+      "[INFO] Verifying file E:\\JFLP\\cobertura\\w\\dc8a1c9a\\proxy\\jaguar2-pom.xml",
+      "[ERROR] The xml element <groupId>br.usp.each.saeg</groupId> should be placed before <groupId>junit</groupId>",
+      "[ERROR] The file E:\\JFLP\\cobertura\\w\\dc8a1c9a\\proxy\\jaguar2-pom.xml is not sorted",
+      "[INFO] ------------------------------------------------------------------------",
+      "[INFO] BUILD FAILURE",
+      "[INFO] ------------------------------------------------------------------------",
+      "[INFO] Total time:  5.273 s"
+    ],
+    "suggestions": [
+      {
+        "fix": "sortpom-warn",
+        "params": {},
+        "jdk": null,
+        "maven": null,
+        "label": "Só avisar no sortpom (-Dsort.verifyFail=warn)"
+      }
+    ],
+    "warnings": []
+  },
+  "warnings": [
+    "tentativa 3 ignorada: JDK 17 não encontrado — baixe na tela Ambiente",
+    "tentativa 1 (JDK 11): compilacao_falhou"
+  ],
+  "tests": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 17,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.accumulo.proxy.SimpleTest"
+  ],
+  "module": "proxy",
+  "truth": [
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 52,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 53,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 147,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 160,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 178,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 179,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 181,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 184,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 189,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 192,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 631,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 843,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 853,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.ProxyServer",
+      "line": 1238,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 107,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 111,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 117,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1209,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1224,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1233,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1234,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1269,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1284,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1293,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1294,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1362,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1378,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1387,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 1388,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 3578,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 3657,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 3774,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 5985,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 5986,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 6039,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 6040,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 6123,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 6124,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 39946,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 39947,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 39955,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 39956,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 39960,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 39978,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 39979,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40025,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40026,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40035,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40039,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40040,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40051,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40052,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40061,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40062,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40111,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40112,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40129,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40130,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40140,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40141,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40155,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40156,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40190,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40191,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40226,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40227,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40261,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40262,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40322,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40323,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40347,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40348,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40372,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40378,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40379,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40384,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40394,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 40395,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42246,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42247,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42255,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42256,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42260,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42278,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42279,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42325,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42326,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42335,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42339,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42340,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42351,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42352,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42361,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42362,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42411,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42412,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42429,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42430,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42440,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42441,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42455,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42456,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42490,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42491,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42526,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42527,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42561,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42562,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42622,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42623,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42647,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42648,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42672,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42678,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42679,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42684,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42694,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 42695,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45820,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45821,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45829,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45830,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45834,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45852,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45853,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45899,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45900,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45909,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45913,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45914,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45925,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45926,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45935,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45936,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45985,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 45986,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46003,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46004,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46014,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46015,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46029,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46030,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46064,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46065,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46100,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46101,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46135,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46136,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46196,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46197,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46221,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46222,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46246,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46252,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46253,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46258,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46268,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.proxy.thrift.AccumuloProxy",
+      "line": 46269,
+      "kind": "anchor"
+    }
+  ],
+  "recipe": null
+}

@@ -1,0 +1,24 @@
+-------------------------------------------------------------------------------
+Test set: wicket.ajax.AjaxTimerBehaviorTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.072 sec <<< FAILURE!
+testAddToWebPage(wicket.ajax.AjaxTimerBehaviorTest)  Time elapsed: 0.027 sec  <<< FAILURE!
+junit.framework.AssertionFailedError: There should be 1 and only 1 script in the markup for this behavior,but 2 were found expected:<1> but was:<2>
+	at junit.framework.Assert.fail(Assert.java:47)
+	at junit.framework.Assert.failNotEquals(Assert.java:282)
+	at junit.framework.Assert.assertEquals(Assert.java:64)
+	at junit.framework.Assert.assertEquals(Assert.java:201)
+	at wicket.ajax.AjaxTimerBehaviorTest.validateTimerScript(AjaxTimerBehaviorTest.java:167)
+	at wicket.ajax.AjaxTimerBehaviorTest.validate(AjaxTimerBehaviorTest.java:144)
+	at wicket.ajax.AjaxTimerBehaviorTest.testAddToWebPage(AjaxTimerBehaviorTest.java:116)
+
+testAddToAjaxUpdate(wicket.ajax.AjaxTimerBehaviorTest)  Time elapsed: 0.042 sec  <<< FAILURE!
+junit.framework.AssertionFailedError: There should be 1 and only 1 script in the markup for this behavior,but 2 were found expected:<1> but was:<2>
+	at junit.framework.Assert.fail(Assert.java:47)
+	at junit.framework.Assert.failNotEquals(Assert.java:282)
+	at junit.framework.Assert.assertEquals(Assert.java:64)
+	at junit.framework.Assert.assertEquals(Assert.java:201)
+	at wicket.ajax.AjaxTimerBehaviorTest.validateTimerScript(AjaxTimerBehaviorTest.java:167)
+	at wicket.ajax.AjaxTimerBehaviorTest.validate(AjaxTimerBehaviorTest.java:132)
+	at wicket.ajax.AjaxTimerBehaviorTest.testAddToAjaxUpdate(AjaxTimerBehaviorTest.java:89)
+

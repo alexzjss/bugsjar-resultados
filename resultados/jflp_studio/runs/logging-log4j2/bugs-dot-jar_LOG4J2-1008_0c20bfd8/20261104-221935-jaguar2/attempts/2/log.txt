@@ -1,0 +1,274 @@
+# jflp fase: reactor
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Apache Log4j 2                                                     [pom]
+[INFO] Apache Log4j API                                                   [jar]
+[INFO] Apache Log4j Core                                                  [jar]
+[INFO] 
+[INFO] -------------------< org.apache.logging.log4j:log4j >-------------------
+[INFO] Building Apache Log4j 2 2.3-SNAPSHOT                               [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] --- failsafe:2.18.1:integration-test (integration-tests) @ log4j ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- failsafe:2.18.1:verify (verify) @ log4j ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- source:2.3:jar-no-fork (attach-sources) @ log4j ---
+[INFO] 
+[INFO] --- install:2.3.1:install (default-install) @ log4j ---
+[INFO] Installing E:\JFLP\cobertura\w\c97497ca\pom.xml to E:\JFLP\home\m2\org\apache\logging\log4j\log4j\2.3-SNAPSHOT\log4j-2.3-SNAPSHOT.pom
+[INFO] 
+[INFO] -----------------< org.apache.logging.log4j:log4j-api >-----------------
+[INFO] Building Apache Log4j API 2.3-SNAPSHOT                             [2/3]
+[INFO]   from log4j-api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-api ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ log4j-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\JFLP\cobertura\w\c97497ca\log4j-api\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:compile (default-compile) @ log4j-api ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 70 source files to E:\JFLP\cobertura\w\c97497ca\log4j-api\target\classes
+[INFO] 
+[INFO] --- bundle:2.5.3:manifest (default) @ log4j-api ---
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ log4j-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 7 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:testCompile (default-testCompile) @ log4j-api ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 44 source files to E:\JFLP\cobertura\w\c97497ca\log4j-api\target\test-classes
+[WARNING] ignature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+E:\JFLP\cobertura\w\c97497ca\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[25,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] ignature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+E:\JFLP\cobertura\w\c97497ca\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[25,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] ignature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+E:\JFLP\cobertura\w\c97497ca\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[25,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[42,16] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[42,26] [deprecation] getCallerClass(int) in Reflection has been deprecated
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[51,38] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[51,48] [deprecation] getCallerClass(int) in Reflection has been deprecated
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-api\src\test\java\org\apache\logging\log4j\message\ObjectMessageTest.java:[80,8] [overrides] Class NonSerializable overrides equals, but neither it nor any superclass overrides hashCode method
+[INFO] 
+[INFO] --- surefire:2.18.1:test (default-test) @ log4j-api ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:2.3.1:jar (default-jar) @ log4j-api ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c97497ca\log4j-api\target\log4j-api-2.3-SNAPSHOT.jar
+[INFO] 
+[INFO] --- jar:2.3.1:test-jar (default) @ log4j-api ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c97497ca\log4j-api\target\log4j-api-2.3-SNAPSHOT-tests.jar
+[INFO] 
+[INFO] --- failsafe:2.18.1:integration-test (integration-tests) @ log4j-api ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- failsafe:2.18.1:verify (verify) @ log4j-api ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- source:2.3:jar-no-fork (attach-sources) @ log4j-api ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c97497ca\log4j-api\target\log4j-api-2.3-SNAPSHOT-sources.jar
+[INFO] 
+[INFO] --- install:2.3.1:install (default-install) @ log4j-api ---
+[INFO] Installing E:\JFLP\cobertura\w\c97497ca\log4j-api\target\log4j-api-2.3-SNAPSHOT.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.3-SNAPSHOT\log4j-api-2.3-SNAPSHOT.jar
+[INFO] Installing E:\JFLP\cobertura\w\c97497ca\log4j-api\pom.xml to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.3-SNAPSHOT\log4j-api-2.3-SNAPSHOT.pom
+[INFO] Installing E:\JFLP\cobertura\w\c97497ca\log4j-api\target\log4j-api-2.3-SNAPSHOT-tests.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.3-SNAPSHOT\log4j-api-2.3-SNAPSHOT-tests.jar
+[INFO] Installing E:\JFLP\cobertura\w\c97497ca\log4j-api\target\log4j-api-2.3-SNAPSHOT-sources.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.3-SNAPSHOT\log4j-api-2.3-SNAPSHOT-sources.jar
+[INFO] 
+[INFO] ----------------< org.apache.logging.log4j:log4j-core >-----------------
+[INFO] Building Apache Log4j Core 2.3-SNAPSHOT                            [3/3]
+[INFO]   from log4j-core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ log4j-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 8 resources
+[INFO] 
+[INFO] --- compiler:3.3:compile (default-compile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 408 source files to E:\JFLP\cobertura\w\c97497ca\log4j-core\target\classes
+[WARNING] ootstrap class path not set in conjunction with -source 1.6
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\impl\ThrowableProxy.java:[594,53] [deprecation] getSuppressed(Throwable) in Throwables has been deprecated
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLoggerConfigHelper.java:[121,14] [rawtypes] found raw type: ExceptionHandler
+[WARNING]   missing type arguments for generic class ExceptionHandler<T>
+  where T is a type-variable:
+    T extends Object declared in interface ExceptionHandler
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLoggerConfigHelper.java:[122,38] [unchecked] unchecked method invocation: method handleExceptionsWith in class Disruptor is applied to given types
+[WARNING]   required: ExceptionHandler<? super T>
+  found: ExceptionHandler
+  where T is a type-variable:
+    T extends Object declared in class Disruptor
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLoggerConfigHelper.java:[122,39] [unchecked] unchecked conversion
+[WARNING]   required: ExceptionHandler<? super T>
+  found:    ExceptionHandler
+  where T is a type-variable:
+    T extends Object declared in class Disruptor
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLoggerConfigHelper.java:[167,19] [rawtypes] found raw type: ExceptionHandler
+[WARNING]   missing type arguments for generic class ExceptionHandler<T>
+  where T is a type-variable:
+    T extends Object declared in interface ExceptionHandler
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLoggerConfigHelper.java:[175,34] [rawtypes] found raw type: ExceptionHandler
+[WARNING]   missing type arguments for generic class ExceptionHandler<T>
+  where T is a type-variable:
+    T extends Object declared in interface ExceptionHandler
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLoggerConfigHelper.java:[175,77] [rawtypes] found raw type: ExceptionHandler
+[WARNING]   missing type arguments for generic class ExceptionHandler<T>
+  where T is a type-variable:
+    T extends Object declared in interface ExceptionHandler
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLoggerConfigHelper.java:[177,18] [rawtypes] found raw type: ExceptionHandler
+[WARNING]   missing type arguments for generic class ExceptionHandler<T>
+  where T is a type-variable:
+    T extends Object declared in interface ExceptionHandler
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLogger.java:[127,38] [unchecked] unchecked method invocation: method handleExceptionsWith in class Disruptor is applied to given types
+[WARNING]   required: ExceptionHandler<? super T>
+  found: ExceptionHandler
+  where T is a type-variable:
+    T extends Object declared in class Disruptor
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLogger.java:[127,58] [unchecked] unchecked conversion
+[WARNING]   required: ExceptionHandler<? super T>
+  found:    ExceptionHandler
+  where T is a type-variable:
+    T extends Object declared in class Disruptor
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLogger.java:[128,34] [unchecked] unchecked generic array creation for varargs parameter of type EventHandler<? super RingBufferLogEvent>[]
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLogger.java:[186,19] [rawtypes] found raw type: ExceptionHandler
+[WARNING]   missing type arguments for generic class ExceptionHandler<T>
+  where T is a type-variable:
+    T extends Object declared in interface ExceptionHandler
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLogger.java:[193,18] [rawtypes] found raw type: ExceptionHandler
+[WARNING]   missing type arguments for generic class ExceptionHandler<T>
+  where T is a type-variable:
+    T extends Object declared in interface ExceptionHandler
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\config\plugins\util\ResolverUtil.java:[240,36] [cast] redundant cast to BundleWiring
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\config\plugins\util\ResolverUtil.java:[243,40] [cast] redundant cast to Collection<String>
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\jackson\ListOfMapEntrySerializer.java:[35,7] [serial] serializable class ListOfMapEntrySerializer has no definition of serialVersionUID
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\main\java\org\apache\logging\log4j\core\jackson\MessageSerializer.java:[33,6] [serial] serializable class MessageSerializer has no definition of serialVersionUID
+[INFO] 
+[INFO] --- compiler:3.3:compile (process-plugins) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 408 source files to E:\JFLP\cobertura\w\c97497ca\log4j-core\target\classes
+[INFO] 
+[INFO] --- bundle:2.5.3:manifest (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ log4j-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 158 resources
+[INFO] 
+[INFO] --- compiler:3.3:testCompile (default-testCompile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 294 source files to E:\JFLP\cobertura\w\c97497ca\log4j-core\target\test-classes
+[WARNING] ootstrap class path not set in conjunction with -source 1.6
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\selector\TestClassLoader.java:[28,15] IOUtils is internal proprietary API and may be removed in a future release
+[WARNING] warning: Supported source version 'RELEASE_5' from annotation processor 'ch.qos.cal10n.verifier.processor.CAL10NAnnotationProcessor' less than -source '1.6'
+warning: No processor claimed any of these annotations: com.fasterxml.jackson.annotation.JsonProperty,org.junit.BeforeClass,org.junit.runner.RunWith,org.junit.runners.Parameterized.Parameters,javax.persistence.Table,org.junit.After,org.junit.ClassRule,org.junit.Before,javax.persistence.Id,javax.persistence.Entity,org.junit.AfterClass,org.junit.Test,org.junit.experimental.categories.Category,javax.persistence.Basic,javax.persistence.Column,org.junit.Rule,org.junit.Ignore,javax.persistence.GeneratedValue,javax.persistence.Temporal,javax.persistence.Transient,com.fasterxml.jackson.databind.annotation.JsonDeserialize,javax.persistence.Convert
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\selector\TestClassLoader.java:[28,15] IOUtils is internal proprietary API and may be removed in a future release
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\selector\TestClassLoader.java:[28,15] IOUtils is internal proprietary API and may be removed in a future release
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\layout\LogEventFixtures.java:[57,18] [deprecation] addSuppressed(Throwable,Throwable) in Throwables has been deprecated
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\layout\LogEventFixtures.java:[58,18] [deprecation] addSuppressed(Throwable,Throwable) in Throwables has been deprecated
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\test\appender\DeadlockAppender.java:[16,7] [serial] serializable class DeadlockAppender has no definition of serialVersionUID
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\test\layout\BasicLayout.java:[31,7] [serial] serializable class BasicLayout has no definition of serialVersionUID
+[WARNING] E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[92,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[93,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[94,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[95,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[122,66] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[93,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[94,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[95,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[96,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[123,66] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c97497ca\log4j-core\src\test\java\org\apache\logging\log4j\core\selector\TestClassLoader.java:[63,27] IOUtils is internal proprietary API and may be removed in a future release
+[INFO] 
+[INFO] --- surefire:2.18.1:test (default-test) @ log4j-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:2.3.1:jar (default-jar) @ log4j-core ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c97497ca\log4j-core\target\log4j-core-2.3-SNAPSHOT.jar
+[INFO] 
+[INFO] --- jar:2.3.1:test-jar (default) @ log4j-core ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c97497ca\log4j-core\target\log4j-core-2.3-SNAPSHOT-tests.jar
+[INFO] 
+[INFO] --- failsafe:2.18.1:integration-test (integration-tests) @ log4j-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- failsafe:2.18.1:verify (verify) @ log4j-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- source:2.3:jar-no-fork (attach-sources) @ log4j-core ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c97497ca\log4j-core\target\log4j-core-2.3-SNAPSHOT-sources.jar
+[INFO] 
+[INFO] --- install:2.3.1:install (default-install) @ log4j-core ---
+[INFO] Installing E:\JFLP\cobertura\w\c97497ca\log4j-core\target\log4j-core-2.3-SNAPSHOT.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-core\2.3-SNAPSHOT\log4j-core-2.3-SNAPSHOT.jar
+[INFO] Installing E:\JFLP\cobertura\w\c97497ca\log4j-core\pom.xml to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-core\2.3-SNAPSHOT\log4j-core-2.3-SNAPSHOT.pom
+[INFO] Installing E:\JFLP\cobertura\w\c97497ca\log4j-core\target\log4j-core-2.3-SNAPSHOT-tests.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-core\2.3-SNAPSHOT\log4j-core-2.3-SNAPSHOT-tests.jar
+[INFO] Installing E:\JFLP\cobertura\w\c97497ca\log4j-core\target\log4j-core-2.3-SNAPSHOT-sources.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-core\2.3-SNAPSHOT\log4j-core-2.3-SNAPSHOT-sources.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Apache Log4j 2 2.3-SNAPSHOT:
+[INFO] 
+[INFO] Apache Log4j 2 ..................................... SUCCESS [  2.365 s]
+[INFO] Apache Log4j API ................................... SUCCESS [ 15.129 s]
+[INFO] Apache Log4j Core .................................. SUCCESS [ 51.344 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:11 min
+[INFO] Finished at: 2026-11-04T22:21:49-03:00
+[INFO] ------------------------------------------------------------------------
+# jflp fase: pom
+# jflp fase: jaguar2

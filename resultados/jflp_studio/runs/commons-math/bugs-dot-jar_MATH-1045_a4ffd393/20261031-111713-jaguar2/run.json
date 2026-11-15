@@ -1,0 +1,96 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/commons-math/bugs-dot-jar_MATH-1045_a4ffd393",
+  "benchmark": "bugsjar",
+  "project": "commons-math",
+  "bug_id": "bugs-dot-jar_MATH-1045_a4ffd393",
+  "status": "sem_teste_falhando",
+  "started": "2026-10-31T11:17:13",
+  "finished": "2026-10-31T11:26:21",
+  "seconds": 547.83,
+  "attempts": 2,
+  "parent": null,
+  "diagnosis": {
+    "status": "sem_teste_falhando",
+    "cause": "Nenhum teste falhou: o SBFL precisa de ao menos um teste falhando para apontar linhas. Confira se está no commit com o bug e no módulo certo.",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": [
+      "nenhuma classe do código foi instrumentada (módulo sem código-fonte ou classes fora de target/classes)"
+    ]
+  },
+  "warnings": [
+    "nenhuma classe do código foi instrumentada (módulo sem código-fonte ou classes fora de target/classes)",
+    "tentativa 1 (JDK 11): desconhecido"
+  ],
+  "tests": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.commons.math3.linear.EigenSolverTest"
+  ],
+  "module": ".",
+  "truth": [
+    {
+      "cls": "org.apache.commons.math3.linear.EigenDecomposition",
+      "line": 515,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.commons.math3.linear.EigenDecomposition",
+      "line": 516,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.commons.math3.linear.EigenDecomposition",
+      "line": 517,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.commons.math3.linear.EigenDecomposition",
+      "line": 518,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.commons.math3.linear.EigenDecomposition",
+      "line": 524,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.commons.math3.linear.EigenDecomposition",
+      "line": 525,
+      "kind": "anchor"
+    }
+  ],
+  "recipe": null
+}

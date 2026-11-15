@@ -1,0 +1,90 @@
+{
+  "config": {
+    "fixes_on": [
+      "compiler-java",
+      "scr-jdk7",
+      "skip-rat"
+    ],
+    "fixes_off": [],
+    "params": {
+      "cobertura": true,
+      "max_attempts": 8
+    },
+    "jdk": 8,
+    "maven": null,
+    "test_scope": "all"
+  },
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "command": [
+    "C:\\apache-maven\\bin\\mvn.cmd",
+    "-B",
+    "-Dmaven.repo.local=E:\\JFLP\\home\\m2",
+    "-s",
+    "E:\\JFLP\\home\\tools\\jflp-settings-mirror.xml",
+    "-f",
+    "jaguar2-pom.xml",
+    "clean",
+    "test",
+    "-Djaguar2.classesDirs=E:\\JFLP\\cobertura\\w\\9fcea14a\\oak-core\\target\\classes",
+    "-Dmaven.test.failure.ignore=true",
+    "-DfailIfNoTests=false",
+    "-Dsurefire.failIfNoSpecifiedTests=false",
+    "-Drat.skip=true",
+    "-Denforcer.skip=true",
+    "-Dcheckstyle.skip=true",
+    "-Dlicense.skip=true",
+    "-Dmaven.javadoc.skip=true",
+    "-Danimal.sniffer.skip=true",
+    "-Dfindbugs.skip=true"
+  ],
+  "toolenv": {
+    "jdk": {
+      "home": "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot",
+      "major": 8,
+      "version": "1.8.0_504",
+      "source": "system"
+    },
+    "maven": {
+      "home": "C:\\apache-maven",
+      "version": "3.9.16",
+      "source": "system"
+    },
+    "m2": "E:\\JFLP\\home\\m2"
+  },
+  "status": "ok_testes_falhando",
+  "rc": 0,
+  "timed_out": false,
+  "seconds": 543.9,
+  "extra": {
+    "pom_plan": {
+      "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd \">\n  <modelVersion>4.0.0</modelVersion>\n  <parent>\n    <groupId>org.apache.jackrabbit</groupId>\n    <artifactId>oak-parent</artifactId>\n    <version>0.10-SNAPSHOT</version>\n    <relativePath>../oak-parent/pom.xml</relativePath>\n  </parent>\n  <artifactId>oak-core</artifactId>\n  <name>Oak Core</name>\n  <packaging>bundle</packaging>\n  <build>\n    <plugins>\n      <plugin>\n        <groupId>org.apache.felix</groupId>\n        <artifactId>maven-bundle-plugin</artifactId>\n        <configuration>\n          <instructions>\n            <Import-Package>\n            \t\t*\n            </Import-Package>\n            <Export-Package>\n              org.apache.jackrabbit.oak,\n              org.apache.jackrabbit.oak.api,\n              org.apache.jackrabbit.oak.core,\n              org.apache.jackrabbit.oak.kernel,\n              org.apache.jackrabbit.oak.util,\n              org.apache.jackrabbit.oak.namepath,\n              org.apache.jackrabbit.oak.plugins.value,\n              org.apache.jackrabbit.oak.plugins.commit,\n              org.apache.jackrabbit.oak.plugins.index,\n              org.apache.jackrabbit.oak.plugins.index.aggregate,\n              org.apache.jackrabbit.oak.plugins.index.nodetype,\n              org.apache.jackrabbit.oak.plugins.index.property,\n              org.apache.jackrabbit.oak.plugins.memory,\n              org.apache.jackrabbit.oak.plugins.name,\n              org.apache.jackrabbit.oak.plugins.nodetype,\n              org.apache.jackrabbit.oak.plugins.nodetype.write,\n              org.apache.jackrabbit.oak.plugins.observation,\n              org.apache.jackrabbit.oak.plugins.version,\n              org.apache.jackrabbit.oak.spi.query,\n              org.apache.jackrabbit.oak.spi.commit,\n              org.apache.jackrabbit.oak.spi.lifecycle,\n              org.apache.jackrabbit.oak.spi.state,\n              org.apache.jackrabbit.oak.spi.security,\n              org.apache.jackrabbit.oak.spi.security.authentication,\n              org.apache.jackrabbit.oak.spi.security.authentication.callback,\n              org.apache.jackrabbit.oak.spi.security.authentication.external,\n              org.apache.jackrabbit.oak.spi.security.authentication.token,\n              org.apache.jackrabbit.oak.spi.security.authorization,\n              org.apache.jackrabbit.oak.spi.security.authorization.permission,\n              org.apache.jackrabbit.oak.spi.security.authorization.restriction,\n              org.apache.jackrabbit.oak.spi.security.principal,\n              org.apache.jackrabbit.oak.spi.security.privilege,\n              org.apache.jackrabbit.oak.spi.security.user,\n              org.apache.jackrabbit.oak.spi.security.user.action,\n              org.apache.jackrabbit.oak.spi.security.user.util,\n              org.apache.jackrabbit.oak.spi.whiteboard,\n              org.apache.jackrabbit.oak.spi.xml,\n              org.apache.jackrabbit.oak.query.fulltext,\n              org.apache.jackrabbit.oak.security\n            </Export-Package>\n            <Jaas-ModuleClass>\n              org.apache.jackrabbit.oak.spi.security.authentication.GuestLoginModule,\n           \t  org.apache.jackrabbit.oak.security.authentication.user.LoginModuleImpl,\n              org.apache.jackrabbit.oak.security.authentication.token.TokenLoginModule,\n              org.apache.jackrabbit.oak.security.authentication.ldap.LdapLoginModule\n           \t</Jaas-ModuleClass>\n            <Bundle-Activator>\n              org.apache.jackrabbit.oak.osgi.Activator\n            </Bundle-Activator>\n            <DynamicImport-Package>\n              org.apache.felix.jaas.boot\n            </DynamicImport-Package>\n            <Embed-Dependency>\n              org.apache.sling.commons.osgi;inline=org/apache/sling/commons/osgi/PropertiesUtil.class\n            </Embed-Dependency>\n          </instructions>\n        </configuration>\n      </plugin>\n      <plugin>\n        <groupId>org.apache.felix</groupId>\n        <artifactId>maven-scr-plugin</artifactId>\n        <version>1.9.0</version>\n        <executions>\n          <execution>\n            <id>generate-scr-scrdescriptor</id>\n            <phase>none</phase>\n          </execution>\n        </executions>\n      </plugin>\n      <plugin>\n        <groupId>org.apache.maven.plugins</groupId>\n        <artifactId>maven-jar-plugin</artifactId>\n        <executions>\n          <execution>\n            <goals>\n              <goal>test-jar</goal>\n            </goals>\n            <configuration>\n              <excludes>\n                <exclude>logback-test.xml</exclude>\n              </excludes>\n            </configuration>\n          </execution>\n        </executions>\n      </plugin>\n      <plugin>\n        <groupId>org.jacoco</groupId>\n        <artifactId>jacoco-maven-plugin</artifactId>\n        <version>0.8.7</version>\n        <executions>\n          <execution>\n            <id>prepare-agent</id>\n            <goals>\n              <goal>prepare-agent</goal>\n            </goals>\n          </execution>\n        </executions>\n      </plugin>\n      <plugin>\n        <groupId>org.apache.maven.plugins</groupId>\n        <artifactId>maven-surefire-plugin</artifactId>\n        <version>3.5.3</version>\n        <configuration>\n          <properties combine.children=\"append\">\n            <property>\n              <name>listener</name>\n              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>\n            </property>\n          </properties>\n          <argLine>@{argLine} ${test.opts}</argLine>\n        </configuration>\n      </plugin>\n      <plugin>\n        <groupId>org.apache.maven.plugins</groupId>\n        <artifactId>maven-compiler-plugin</artifactId>\n        <version>3.8.0</version>\n        <configuration>\n          <source>1.6</source>\n          <target>1.6</target>\n          <encoding>UTF-8</encoding>\n          <fork>true</fork>\n          <executable>E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\javac.exe</executable>\n        </configuration>\n      </plugin>\n      <plugin>\n        <groupId>org.apache.rat</groupId>\n        <artifactId>apache-rat-plugin</artifactId>\n        <version>0.8</version>\n        <configuration>\n          <skip>true</skip>\n          <numUnapprovedLicenses>999999</numUnapprovedLicenses>\n        </configuration>\n      </plugin>\n    </plugins>\n    <pluginManagement>\n      <plugins>\n        <plugin>\n          <groupId>org.apache.rat</groupId>\n          <artifactId>apache-rat-plugin</artifactId>\n          <configuration>\n            <excludes>\n              <exclude>\n                src/test/resources/org/apache/jackrabbit/oak/util/test.json\n              </exclude>\n            </excludes>\n          </configuration>\n        </plugin>\n      </plugins>\n    </pluginManagement>\n  </build>\n  <dependencies>\n    <!-- Optional OSGi dependencies, used only when running within OSGi -->\n    <dependency>\n      <groupId>org.osgi</groupId>\n      <artifactId>org.osgi.core</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.osgi</groupId>\n      <artifactId>org.osgi.compendium</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <!-- Classes from this jar are inlined via Embed-Dependency tag as\n    we do not want to depend on Sling jar in OSGi env-->\n    <dependency>\n      <groupId>org.apache.sling</groupId>\n      <artifactId>org.apache.sling.commons.osgi</artifactId>\n      <version>2.1.0</version>\n      <optional>true</optional>\n    </dependency>\n    <dependency>\n      <groupId>biz.aQute</groupId>\n      <artifactId>bndlib</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.felix</groupId>\n      <artifactId>org.apache.felix.scr.annotations</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.jackrabbit</groupId>\n      <artifactId>oak-mk-api</artifactId>\n      <version>${project.version}</version>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.jackrabbit</groupId>\n      <artifactId>oak-mk</artifactId>\n      <version>${project.version}</version>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.jackrabbit</groupId>\n      <artifactId>oak-mk-remote</artifactId>\n      <version>${project.version}</version>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.jackrabbit</groupId>\n      <artifactId>oak-commons</artifactId>\n      <version>${project.version}</version>\n    </dependency>\n    <dependency>\n      <groupId>com.google.guava</groupId>\n      <artifactId>guava</artifactId>\n    </dependency>\n    <dependency>\n      <groupId>commons-codec</groupId>\n      <artifactId>commons-codec</artifactId>\n      <version>1.5</version>\n    </dependency>\n    <!-- Optional dependencies for different persistence backends -->\n    <dependency>\n      <groupId>org.mongodb</groupId>\n      <artifactId>mongo-java-driver</artifactId>\n      <optional>true</optional>\n    </dependency>\n    <!-- JCR and Jackrabbit dependencies -->\n    <dependency>\n      <groupId>javax.jcr</groupId>\n      <artifactId>jcr</artifactId>\n      <version>2.0</version>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.jackrabbit</groupId>\n      <artifactId>jackrabbit-api</artifactId>\n      <version>${jackrabbit.version}</version>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.jackrabbit</groupId>\n      <artifactId>jackrabbit-jcr-commons</artifactId>\n      <version>${jackrabbit.version}</version>\n    </dependency>\n    <!-- Logging -->\n    <dependency>\n      <groupId>org.slf4j</groupId>\n      <artifactId>slf4j-api</artifactId>\n    </dependency>\n    <!-- Findbugs annotations -->\n    <dependency>\n      <groupId>com.google.code.findbugs</groupId>\n      <artifactId>jsr305</artifactId>\n      <version>2.0.0</version>\n      <scope>provided</scope>\n    </dependency>\n    <!-- Test Dependencies -->\n    <dependency>\n      <groupId>junit</groupId>\n      <artifactId>junit</artifactId>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.easymock</groupId>\n      <artifactId>easymock</artifactId>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>com.h2database</groupId>\n      <artifactId>h2</artifactId>\n      <version>1.3.158</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>ch.qos.logback</groupId>\n      <artifactId>logback-classic</artifactId>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.directory.server</groupId>\n      <artifactId>apacheds-server-unit</artifactId>\n      <version>1.5.5</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>com.googlecode.json-simple</groupId>\n      <artifactId>json-simple</artifactId>\n      <version>1.1</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-junit4</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-jacoco-provider</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-core</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-xml-exporter</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-csv-exporter</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n  </dependencies>\n</project>\n",
+      "diff": "--- pom.xml\n+++ jaguar2-pom.xml\n@@ -82,6 +82,13 @@\n       <plugin>\n         <groupId>org.apache.felix</groupId>\n         <artifactId>maven-scr-plugin</artifactId>\n+        <version>1.9.0</version>\n+        <executions>\n+          <execution>\n+            <id>generate-scr-scrdescriptor</id>\n+            <phase>none</phase>\n+          </execution>\n+        </executions>\n       </plugin>\n       <plugin>\n         <groupId>org.apache.maven.plugins</groupId>\n@@ -98,6 +105,54 @@\n             </configuration>\n           </execution>\n         </executions>\n+      </plugin>\n+      <plugin>\n+        <groupId>org.jacoco</groupId>\n+        <artifactId>jacoco-maven-plugin</artifactId>\n+        <version>0.8.7</version>\n+        <executions>\n+          <execution>\n+            <id>prepare-agent</id>\n+            <goals>\n+              <goal>prepare-agent</goal>\n+            </goals>\n+          </execution>\n+        </executions>\n+      </plugin>\n+      <plugin>\n+        <groupId>org.apache.maven.plugins</groupId>\n+        <artifactId>maven-surefire-plugin</artifactId>\n+        <version>3.5.3</version>\n+        <configuration>\n+          <properties combine.children=\"append\">\n+            <property>\n+              <name>listener</name>\n+              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>\n+            </property>\n+          </properties>\n+          <argLine>@{argLine} ${test.opts}</argLine>\n+        </configuration>\n+      </plugin>\n+      <plugin>\n+        <groupId>org.apache.maven.plugins</groupId>\n+        <artifactId>maven-compiler-plugin</artifactId>\n+        <version>3.8.0</version>\n+        <configuration>\n+          <source>1.6</source>\n+          <target>1.6</target>\n+          <encoding>UTF-8</encoding>\n+          <fork>true</fork>\n+          <executable>E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\javac.exe</executable>\n+        </configuration>\n+      </plugin>\n+      <plugin>\n+        <groupId>org.apache.rat</groupId>\n+        <artifactId>apache-rat-plugin</artifactId>\n+        <version>0.8</version>\n+        <configuration>\n+          <skip>true</skip>\n+          <numUnapprovedLicenses>999999</numUnapprovedLicenses>\n+        </configuration>\n       </plugin>\n     </plugins>\n     <pluginManagement>\n@@ -243,5 +298,35 @@\n       <version>1.1</version>\n       <scope>test</scope>\n     </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-junit4</artifactId>\n+      <version>0.0.2</version>\n+      <scope>test</scope>\n+    </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-jacoco-provider</artifactId>\n+      <version>0.0.2</version>\n+      <scope>test</scope>\n+    </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-core</artifactId>\n+      <version>0.0.2</version>\n+      <scope>test</scope>\n+    </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-xml-exporter</artifactId>\n+      <version>0.0.2</version>\n+      <scope>test</scope>\n+    </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-csv-exporter</artifactId>\n+      <version>0.0.2</version>\n+      <scope>test</scope>\n+    </dependency>\n   </dependencies>\n </project>",
+      "detected": [
+        "compiler-java",
+        "skip-rat"
+      ],
+      "applied": [
+        "compiler-java",
+        "skip-rat",
+        "javac7",
+        "scr-jdk7"
+      ],
+      "params": {
+        "compiler-java": {},
+        "skip-rat": {},
+        "javac7": {
+          "executable": "E:\\Documentos\\GitHub\\bugs-dot-jar\\relatorios_cobertura\\_tools\\jdks\\zulu7.56.0.11-ca-jdk7.0.352-win_x64\\bin\\javac.exe"
+        },
+        "scr-jdk7": {}
+      },
+      "warnings": [],
+      "jaguar2_version": "0.0.2"
+    }
+  }
+}

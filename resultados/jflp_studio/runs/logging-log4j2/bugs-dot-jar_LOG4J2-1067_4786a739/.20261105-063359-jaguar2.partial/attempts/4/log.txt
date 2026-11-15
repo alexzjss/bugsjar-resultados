@@ -1,0 +1,2099 @@
+# jflp fase: reactor
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Apache Log4j 2                                                     [pom]
+[INFO] Apache Log4j API                                                   [jar]
+[INFO] Apache Log4j Core                                                  [jar]
+[INFO] 
+[INFO] -------------------< org.apache.logging.log4j:log4j >-------------------
+[INFO] Building Apache Log4j 2 2.4-SNAPSHOT                               [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] --- failsafe:2.18.1:integration-test (integration-tests) @ log4j ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- failsafe:2.18.1:verify (verify) @ log4j ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- source:2.4:jar-no-fork (attach-sources) @ log4j ---
+[INFO] 
+[INFO] --- install:2.3.1:install (default-install) @ log4j ---
+[INFO] Installing E:\JFLP\cobertura\w\c024f5fe\pom.xml to E:\JFLP\home\m2\org\apache\logging\log4j\log4j\2.4-SNAPSHOT\log4j-2.4-SNAPSHOT.pom
+[INFO] 
+[INFO] -----------------< org.apache.logging.log4j:log4j-api >-----------------
+[INFO] Building Apache Log4j API 2.4-SNAPSHOT                             [2/3]
+[INFO]   from log4j-api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-api ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ log4j-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory E:\JFLP\cobertura\w\c024f5fe\log4j-api\src\main\resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:compile (default-compile) @ log4j-api ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 70 source files to E:\JFLP\cobertura\w\c024f5fe\log4j-api\target\classes
+[INFO] 
+[INFO] --- bundle:2.5.3:manifest (default) @ log4j-api ---
+[INFO] 
+[INFO] --- resources:2.7:testResources (default-testResources) @ log4j-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 7 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.3:testCompile (default-testCompile) @ log4j-api ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 44 source files to E:\JFLP\cobertura\w\c024f5fe\log4j-api\target\test-classes
+[WARNING] ootstrap class path not set in conjunction with -source 1.7
+E:\JFLP\cobertura\w\c024f5fe\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[25,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] ignature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+warning: No processor claimed any of these annotations: org.junit.AfterClass,org.junit.Rule,org.junit.BeforeClass,org.junit.Ignore,org.junit.runner.RunWith,org.junit.runners.Parameterized.Parameters,org.junit.Test,org.junit.ClassRule,org.junit.Before
+E:\JFLP\cobertura\w\c024f5fe\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[25,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] ignature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+E:\JFLP\cobertura\w\c024f5fe\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[25,18] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] ignature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+E:\JFLP\cobertura\w\c024f5fe\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[42,16] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[42,26] [deprecation] getCallerClass(int) in Reflection has been deprecated
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[51,38] Reflection is internal proprietary API and may be removed in a future release
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-api\src\test\java\org\apache\logging\log4j\util\ReflectionUtilTest.java:[51,48] [deprecation] getCallerClass(int) in Reflection has been deprecated
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-api\src\test\java\org\apache\logging\log4j\message\ObjectMessageTest.java:[80,8] [overrides] Class NonSerializable overrides equals, but neither it nor any superclass overrides hashCode method
+[INFO] 
+[INFO] --- surefire:2.18.1:test (default-test) @ log4j-api ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:2.3.1:jar (default-jar) @ log4j-api ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c024f5fe\log4j-api\target\log4j-api-2.4-SNAPSHOT.jar
+[INFO] 
+[INFO] --- jar:2.3.1:test-jar (default) @ log4j-api ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c024f5fe\log4j-api\target\log4j-api-2.4-SNAPSHOT-tests.jar
+[INFO] 
+[INFO] --- failsafe:2.18.1:integration-test (integration-tests) @ log4j-api ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- failsafe:2.18.1:verify (verify) @ log4j-api ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- source:2.4:jar-no-fork (attach-sources) @ log4j-api ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c024f5fe\log4j-api\target\log4j-api-2.4-SNAPSHOT-sources.jar
+[INFO] 
+[INFO] --- install:2.3.1:install (default-install) @ log4j-api ---
+[INFO] Installing E:\JFLP\cobertura\w\c024f5fe\log4j-api\target\log4j-api-2.4-SNAPSHOT.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.4-SNAPSHOT\log4j-api-2.4-SNAPSHOT.jar
+[INFO] Installing E:\JFLP\cobertura\w\c024f5fe\log4j-api\pom.xml to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.4-SNAPSHOT\log4j-api-2.4-SNAPSHOT.pom
+[INFO] Installing E:\JFLP\cobertura\w\c024f5fe\log4j-api\target\log4j-api-2.4-SNAPSHOT-tests.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.4-SNAPSHOT\log4j-api-2.4-SNAPSHOT-tests.jar
+[INFO] Installing E:\JFLP\cobertura\w\c024f5fe\log4j-api\target\log4j-api-2.4-SNAPSHOT-sources.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.4-SNAPSHOT\log4j-api-2.4-SNAPSHOT-sources.jar
+[INFO] 
+[INFO] ----------------< org.apache.logging.log4j:log4j-core >-----------------
+[INFO] Building Apache Log4j Core 2.4-SNAPSHOT                            [3/3]
+[INFO]   from log4j-core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ log4j-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 8 resources
+[INFO] 
+[INFO] --- compiler:3.3:compile (default-compile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 412 source files to E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\classes
+[WARNING] ootstrap class path not set in conjunction with -source 1.7
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\jackson\ListOfMapEntrySerializer.java:[35,7] [serial] serializable class ListOfMapEntrySerializer has no definition of serialVersionUID
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLogger.java:[128,34] [unchecked] unchecked generic array creation for varargs parameter of type EventHandler<? super RingBufferLogEvent>[]
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLogger.java:[193,91] [unchecked] unchecked conversion
+[WARNING]   required: ExceptionHandler<RingBufferLogEvent>
+  found:    ExceptionHandler
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\config\plugins\util\ResolverUtil.java:[252,36] [cast] redundant cast to BundleWiring
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\config\plugins\util\ResolverUtil.java:[255,40] [cast] redundant cast to Collection<String>
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\jackson\MessageSerializer.java:[33,6] [serial] serializable class MessageSerializer has no definition of serialVersionUID
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\lookup\MainMapLookup.java:[63,23] [deprecation] setMainArguments(String[]) in MapLookup has been deprecated
+[INFO] 
+[INFO] --- compiler:3.3:compile (process-plugins) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 412 source files to E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\classes
+[INFO] 
+[INFO] --- bundle:2.5.3:manifest (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.7:testResources (default-testResources) @ log4j-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 160 resources
+[INFO] 
+[INFO] --- compiler:3.3:testCompile (default-testCompile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 301 source files to E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes
+[WARNING] ootstrap class path not set in conjunction with -source 1.7
+Note: CAL10NAnnotationProcessor 0.8.1 initialized
+warning: Supported source version 'RELEASE_5' from annotation processor 'ch.qos.cal10n.verifier.processor.CAL10NAnnotationProcessor' less than -source '1.7'
+warning: No processor claimed any of these annotations: com.fasterxml.jackson.annotation.JsonProperty,org.junit.BeforeClass,org.junit.runner.RunWith,org.junit.runners.Parameterized.Parameters,javax.persistence.Table,org.junit.After,org.junit.ClassRule,org.junit.Before,javax.persistence.Id,javax.persistence.Entity,org.junit.AfterClass,org.junit.Test,org.junit.experimental.categories.Category,javax.persistence.Basic,javax.persistence.Column,org.junit.Rule,org.junit.Ignore,javax.persistence.GeneratedValue,javax.persistence.Temporal,javax.persistence.Transient,com.fasterxml.jackson.databind.annotation.JsonDeserialize,javax.persistence.Convert
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\appender\rolling\action\FileRenameActionTest.java:[71,31] [try] auto-closeable resource pos is never referenced in body of corresponding try statement
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\test\appender\DeadlockAppender.java:[32,7] [serial] serializable class DeadlockAppender has no definition of serialVersionUID
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[93,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[94,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[95,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[96,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[123,66] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\lookup\MapLookupTest.java:[55,17] [deprecation] setMainArguments(String[]) in MapLookup has been deprecated
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[93,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[94,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[95,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[96,73] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[123,66] [rawtypes] found raw type: Class
+[WARNING]   missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\test\layout\BasicLayout.java:[32,7] [serial] serializable class BasicLayout has no definition of serialVersionUID
+[INFO] 
+[INFO] --- surefire:2.18.1:test (default-test) @ log4j-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:2.3.1:jar (default-jar) @ log4j-core ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\log4j-core-2.4-SNAPSHOT.jar
+[INFO] 
+[INFO] --- jar:2.3.1:test-jar (default) @ log4j-core ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\log4j-core-2.4-SNAPSHOT-tests.jar
+[INFO] 
+[INFO] --- failsafe:2.18.1:integration-test (integration-tests) @ log4j-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- failsafe:2.18.1:verify (verify) @ log4j-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- source:2.4:jar-no-fork (attach-sources) @ log4j-core ---
+[INFO] Building jar: E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\log4j-core-2.4-SNAPSHOT-sources.jar
+[INFO] 
+[INFO] --- install:2.3.1:install (default-install) @ log4j-core ---
+[INFO] Installing E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\log4j-core-2.4-SNAPSHOT.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-core\2.4-SNAPSHOT\log4j-core-2.4-SNAPSHOT.jar
+[INFO] Installing E:\JFLP\cobertura\w\c024f5fe\log4j-core\pom.xml to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-core\2.4-SNAPSHOT\log4j-core-2.4-SNAPSHOT.pom
+[INFO] Installing E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\log4j-core-2.4-SNAPSHOT-tests.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-core\2.4-SNAPSHOT\log4j-core-2.4-SNAPSHOT-tests.jar
+[INFO] Installing E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\log4j-core-2.4-SNAPSHOT-sources.jar to E:\JFLP\home\m2\org\apache\logging\log4j\log4j-core\2.4-SNAPSHOT\log4j-core-2.4-SNAPSHOT-sources.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Apache Log4j 2 2.4-SNAPSHOT:
+[INFO] 
+[INFO] Apache Log4j 2 ..................................... SUCCESS [  2.220 s]
+[INFO] Apache Log4j API ................................... SUCCESS [ 14.948 s]
+[INFO] Apache Log4j Core .................................. SUCCESS [ 36.817 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:02 min
+[INFO] Finished at: 2026-11-05T06:55:32-03:00
+[INFO] ------------------------------------------------------------------------
+# jflp fase: pom
+# jflp fase: jaguar2
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< org.apache.logging.log4j:log4j-core >-----------------
+[INFO] Building Apache Log4j Core 2.4-SNAPSHOT
+[INFO]   from jaguar2-pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:2.4.1:clean (default-clean) @ log4j-core ---
+[INFO] Deleting E:\JFLP\cobertura\w\c024f5fe\log4j-core\target
+[INFO] 
+[INFO] --- jacoco:0.8.7:prepare-agent (prepare-agent) @ log4j-core ---
+[INFO] argLine set to -javaagent:E:\\JFLP\\home\\m2\\org\\jacoco\\org.jacoco.agent\\0.8.7\\org.jacoco.agent-0.8.7-runtime.jar=destfile=E:\\JFLP\\cobertura\\w\\c024f5fe\\log4j-core\\target\\jacoco.exec
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-core ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] --- resources:2.7:resources (default-resources) @ log4j-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 8 resources
+[INFO] 
+[INFO] --- compiler:3.8.0:compile (default-compile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 412 source files to E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\classes
+[WARNING] Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\jackson\ListOfMapEntrySerializer.java:[35,7] [serial] serializable class ListOfMapEntrySerializer has no definition of serialVersionUID
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLogger.java:[128,34] [unchecked] unchecked generic array creation for varargs parameter of type EventHandler<? super RingBufferLogEvent>[]
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\async\AsyncLogger.java:[193,91] [unchecked] unchecked conversion
+  required: ExceptionHandler<RingBufferLogEvent>
+  found:    ExceptionHandler
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\config\plugins\util\ResolverUtil.java:[252,36] [cast] redundant cast to BundleWiring
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\config\plugins\util\ResolverUtil.java:[255,40] [cast] redundant cast to Collection<String>
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\jackson\MessageSerializer.java:[33,6] [serial] serializable class MessageSerializer has no definition of serialVersionUID
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\main\java\org\apache\logging\log4j\core\lookup\MainMapLookup.java:[63,23] [deprecation] setMainArguments(String[]) in MapLookup has been deprecated
+[INFO] 
+[INFO] --- compiler:3.8.0:compile (process-plugins) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 412 source files to E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\classes
+[INFO] 
+[INFO] --- bundle:2.5.3:manifest (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.7:testResources (default-testResources) @ log4j-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 160 resources
+[INFO] 
+[INFO] --- compiler:3.8.0:testCompile (default-testCompile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 301 source files to E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes
+[WARNING] ad path element "E:\JFLP\home\m2\org\mockejb\mockejb\0.6-beta2\commons-logging.jar": no such file or directory
+Note: CAL10NAnnotationProcessor 0.8.1 initialized
+warning: Supported source version 'RELEASE_5' from annotation processor 'ch.qos.cal10n.verifier.processor.CAL10NAnnotationProcessor' less than -source '1.8'
+warning: No processor claimed any of these annotations: com.fasterxml.jackson.annotation.JsonProperty,org.junit.BeforeClass,org.junit.runner.RunWith,org.junit.runners.Parameterized.Parameters,javax.persistence.Table,org.junit.After,org.junit.ClassRule,org.junit.Before,javax.persistence.Id,javax.persistence.Entity,org.junit.AfterClass,org.junit.Test,org.junit.experimental.categories.Category,javax.persistence.Basic,javax.persistence.Column,org.junit.Rule,org.junit.Ignore,javax.persistence.GeneratedValue,javax.persistence.Temporal,javax.persistence.Transient,com.fasterxml.jackson.databind.annotation.JsonDeserialize,javax.persistence.Convert
+E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\appender\rolling\action\FileRenameActionTest.java:[71,31] [try] auto-closeable resource pos is never referenced in body of corresponding try statement
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\test\appender\DeadlockAppender.java:[32,7] [serial] serializable class DeadlockAppender has no definition of serialVersionUID
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[93,73] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[94,73] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[95,73] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[96,73] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateCustomLoggerTest.java:[123,66] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\lookup\MapLookupTest.java:[55,17] [deprecation] setMainArguments(String[]) in MapLookup has been deprecated
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[93,73] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[94,73] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[95,73] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[96,73] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\core\tools\GenerateExtendedLoggerTest.java:[123,66] [rawtypes] found raw type: Class
+  missing type arguments for generic class Class<T>
+  where T is a type-variable:
+    T extends Object declared in class Class
+[WARNING] E:\JFLP\cobertura\w\c024f5fe\log4j-core\src\test\java\org\apache\logging\log4j\test\layout\BasicLayout.java:[32,7] [serial] serializable class BasicLayout has no definition of serialVersionUID
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ log4j-core ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.AsyncAppenderNoLocationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.860 s -- in org.apache.logging.log4j.core.appender.AsyncAppenderNoLocationTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.AsyncAppenderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.348 s -- in org.apache.logging.log4j.core.appender.AsyncAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.ConsoleAppenderTest
+Test
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.018 s -- in org.apache.logging.log4j.core.appender.ConsoleAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.AbstractDatabaseAppenderTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.520 s -- in org.apache.logging.log4j.core.appender.db.AbstractDatabaseAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.AbstractDatabaseManagerTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.563 s -- in org.apache.logging.log4j.core.appender.db.AbstractDatabaseManagerTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jdbc.ColumnConfigTest
+ERROR StatusLogger The pattern, literal, and isEventTimestamp attributes are mutually exclusive.
+ERROR StatusLogger The pattern, literal, and isEventTimestamp attributes are mutually exclusive.
+ERROR StatusLogger The column config is not valid because it does not contain a column name.
+ERROR StatusLogger The pattern, literal, and isEventTimestamp attributes are mutually exclusive.
+ERROR StatusLogger To configure a column you must specify a pattern or literal or set isEventDate to true.
+ERROR StatusLogger To configure a column you must specify a pattern or literal or set isEventDate to true.
+ERROR StatusLogger To configure a column you must specify a pattern or literal or set isEventDate to true.
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.635 s -- in org.apache.logging.log4j.core.appender.db.jdbc.ColumnConfigTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jdbc.DataSourceConnectionSourceTest
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.812 s -- in org.apache.logging.log4j.core.appender.db.jdbc.DataSourceConnectionSourceTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jdbc.FactoryMethodConnectionSourceTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.216 s -- in org.apache.logging.log4j.core.appender.db.jdbc.FactoryMethodConnectionSourceTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jdbc.JdbcH2AppenderTest
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.576 s -- in org.apache.logging.log4j.core.appender.db.jdbc.JdbcH2AppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jdbc.JdbcHyperSqlAppenderTest
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.440 s -- in org.apache.logging.log4j.core.appender.db.jdbc.JdbcHyperSqlAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.converter.ContextMapAttributeConverterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.105 s -- in org.apache.logging.log4j.core.appender.db.jpa.converter.ContextMapAttributeConverterTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.converter.ContextMapJsonAttributeConverterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.742 s -- in org.apache.logging.log4j.core.appender.db.jpa.converter.ContextMapJsonAttributeConverterTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.converter.ContextStackAttributeConverterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.101 s -- in org.apache.logging.log4j.core.appender.db.jpa.converter.ContextStackAttributeConverterTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.converter.ContextStackJsonAttributeConverterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.751 s -- in org.apache.logging.log4j.core.appender.db.jpa.converter.ContextStackJsonAttributeConverterTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.converter.MarkerAttributeConverterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.101 s -- in org.apache.logging.log4j.core.appender.db.jpa.converter.MarkerAttributeConverterTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.converter.MessageAttributeConverterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.155 s -- in org.apache.logging.log4j.core.appender.db.jpa.converter.MessageAttributeConverterTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.converter.StackTraceElementAttributeConverterTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.120 s -- in org.apache.logging.log4j.core.appender.db.jpa.converter.StackTraceElementAttributeConverterTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.converter.ThrowableAttributeConverterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.143 s -- in org.apache.logging.log4j.core.appender.db.jpa.converter.ThrowableAttributeConverterTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.JpaH2AppenderTest
+[EL Info]: server: 2026-11-05 06:57:32.745--ServerSession(1911273697)--Detected server platform: org.eclipse.persistence.platform.server.NoServerPlatform.
+[EL Info]: server: 2026-11-05 06:57:34.799--ServerSession(1911273697)--Detected server platform: org.eclipse.persistence.platform.server.NoServerPlatform.
+[EL Info]: 2026-11-05 06:57:34.872--ServerSession(1911273697)--EclipseLink, version: Eclipse Persistence Services - 2.6.0.v20150309-bf26070
+[EL Info]: connection: 2026-11-05 06:57:35.044--ServerSession(1911273697)--/file:/E:/JFLP/cobertura/w/c024f5fe/log4j-core/target/test-classes/_h2JpaAppenderTestUnit login successful
+[EL Info]: connection: 2026-11-05 06:57:35.177--ServerSession(1911273697)--/file:/E:/JFLP/cobertura/w/c024f5fe/log4j-core/target/test-classes/_h2JpaAppenderTestUnit logout successful
+[EL Warning]: 2026-11-05 06:57:35.177--session_manager_no_partition
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[EL Info]: server: 2026-11-05 06:57:35.662--ServerSession(1475580416)--Detected server platform: org.eclipse.persistence.platform.server.NoServerPlatform.
+[EL Info]: server: 2026-11-05 06:57:36.253--ServerSession(1475580416)--Detected server platform: org.eclipse.persistence.platform.server.NoServerPlatform.
+[EL Info]: 2026-11-05 06:57:36.254--ServerSession(1475580416)--EclipseLink, version: Eclipse Persistence Services - 2.6.0.v20150309-bf26070
+[EL Info]: connection: 2026-11-05 06:57:36.257--ServerSession(1475580416)--/file:/E:/JFLP/cobertura/w/c024f5fe/log4j-core/target/test-classes/_h2JpaAppenderTestUnit login successful
+[EL Info]: connection: 2026-11-05 06:57:36.298--ServerSession(1475580416)--/file:/E:/JFLP/cobertura/w/c024f5fe/log4j-core/target/test-classes/_h2JpaAppenderTestUnit logout successful
+[EL Warning]: 2026-11-05 06:57:36.298--session_manager_no_partition
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.459 s -- in org.apache.logging.log4j.core.appender.db.jpa.JpaH2AppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.db.jpa.JpaHyperSqlAppenderTest
+ERROR StatusLogger Attributes entityClassName and persistenceUnitName are required for JPA Appender.
+ERROR StatusLogger Entity class [org.apache.logging.log4j.core.appender.db.jpa.JpaHyperSqlAppenderTest$BadConstructorEntity1] does not have a no-arg constructor. The JPA provider will reject it.
+ERROR StatusLogger Entity class [org.apache.logging.log4j.core.appender.db.jpa.JpaHyperSqlAppenderTest$BadConstructorEntity2] does not have a constructor with a single argument of type LogEvent.
+ERROR StatusLogger Attributes entityClassName and persistenceUnitName are required for JPA Appender.
+ERROR StatusLogger Could not load entity class [com.foo.Bar].
+ java.lang.ClassNotFoundException: com.foo.Bar
+	at java.net.URLClassLoader.findClass(URLClassLoader.java:387)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:418)
+	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:352)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:351)
+	at java.lang.Class.forName0(Native Method)
+	at java.lang.Class.forName(Class.java:264)
+	at org.apache.logging.log4j.util.LoaderUtil.loadClass(LoaderUtil.java:117)
+	at org.apache.logging.log4j.core.util.Loader.loadClass(Loader.java:226)
+	at org.apache.logging.log4j.core.appender.db.jpa.JpaAppender.createAppender(JpaAppender.java:90)
+	at org.apache.logging.log4j.core.appender.db.jpa.JpaHyperSqlAppenderTest.testBadEntityClassName(JpaHyperSqlAppenderTest.java:78)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+ERROR StatusLogger Entity class [java.lang.Object] does not extend AbstractLogEventWrapperEntity.
+[EL Info]: server: 2026-11-05 06:57:41.645--ServerSession(96441914)--Detected server platform: org.eclipse.persistence.platform.server.NoServerPlatform.
+[EL Info]: server: 2026-11-05 06:57:43.318--ServerSession(96441914)--Detected server platform: org.eclipse.persistence.platform.server.NoServerPlatform.
+[EL Info]: 2026-11-05 06:57:43.398--ServerSession(96441914)--EclipseLink, version: Eclipse Persistence Services - 2.6.0.v20150309-bf26070
+[EL Info]: connection: 2026-11-05 06:57:43.574--ServerSession(96441914)--/file:/E:/JFLP/cobertura/w/c024f5fe/log4j-core/target/test-classes/_hyperSqlJpaAppenderTestUnit login successful
+[EL Info]: connection: 2026-11-05 06:57:43.683--ServerSession(96441914)--/file:/E:/JFLP/cobertura/w/c024f5fe/log4j-core/target/test-classes/_hyperSqlJpaAppenderTestUnit logout successful
+[EL Warning]: 2026-11-05 06:57:43.683--session_manager_no_partition
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[EL Info]: server: 2026-11-05 06:57:44.11--ServerSession(1981278389)--Detected server platform: org.eclipse.persistence.platform.server.NoServerPlatform.
+[EL Info]: server: 2026-11-05 06:57:44.707--ServerSession(1981278389)--Detected server platform: org.eclipse.persistence.platform.server.NoServerPlatform.
+[EL Info]: 2026-11-05 06:57:44.708--ServerSession(1981278389)--EclipseLink, version: Eclipse Persistence Services - 2.6.0.v20150309-bf26070
+[EL Info]: connection: 2026-11-05 06:57:44.711--ServerSession(1981278389)--/file:/E:/JFLP/cobertura/w/c024f5fe/log4j-core/target/test-classes/_hyperSqlJpaAppenderTestUnit login successful
+[EL Info]: connection: 2026-11-05 06:57:44.753--ServerSession(1981278389)--/file:/E:/JFLP/cobertura/w/c024f5fe/log4j-core/target/test-classes/_hyperSqlJpaAppenderTestUnit logout successful
+[EL Warning]: 2026-11-05 06:57:44.753--session_manager_no_partition
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.803 s -- in org.apache.logging.log4j.core.appender.db.jpa.JpaHyperSqlAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.FailoverAppenderTest
+ERROR StatusLogger appender Failover has no parameter that matches element Failovers
+ERROR StatusLogger appender Failover has no parameter that matches element Failovers
+ERROR StatusLogger appender Failover has no parameter that matches element Failovers
+ERROR StatusLogger appender Failover has no parameter that matches element Failovers
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.601 s -- in org.apache.logging.log4j.core.appender.FailoverAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.FileAppenderTest
+[WARNING] Tests run: 6, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 5.567 s -- in org.apache.logging.log4j.core.appender.FileAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.JsonCompleteFileAppenderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.274 s -- in org.apache.logging.log4j.core.appender.JsonCompleteFileAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.MemoryMappedFileAppenderLocationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.638 s -- in org.apache.logging.log4j.core.appender.MemoryMappedFileAppenderLocationTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.MemoryMappedFileAppenderRemapTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.141 s -- in org.apache.logging.log4j.core.appender.MemoryMappedFileAppenderRemapTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.MemoryMappedFileAppenderSimpleTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.949 s -- in org.apache.logging.log4j.core.appender.MemoryMappedFileAppenderSimpleTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.MemoryMappedFileManagerTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.765 s -- in org.apache.logging.log4j.core.appender.MemoryMappedFileManagerTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+[INFO] Running org.apache.logging.log4j.core.appender.mom.JmsAppenderTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.979 s -- in org.apache.logging.log4j.core.appender.mom.JmsAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.OutputStreamAppenderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.120 s -- in org.apache.logging.log4j.core.appender.OutputStreamAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.RandomAccessFileAppenderTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.611 s -- in org.apache.logging.log4j.core.appender.RandomAccessFileAppenderTests
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.RandomAccessFileManagerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.580 s -- in org.apache.logging.log4j.core.appender.RandomAccessFileManagerTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rewrite.LoggerNameLevelRewritePolicyTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.122 s -- in org.apache.logging.log4j.core.appender.rewrite.LoggerNameLevelRewritePolicyTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.130 s -- in org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.610 s -- in org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.action.FileRenameActionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.129 s -- in org.apache.logging.log4j.core.appender.rolling.action.FileRenameActionTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.OnStartupTriggeringPolicyTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.438 s -- in org.apache.logging.log4j.core.appender.rolling.OnStartupTriggeringPolicyTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.PatternProcessorTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.528 s -- in org.apache.logging.log4j.core.appender.rolling.PatternProcessorTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderSizeTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.117 s -- in org.apache.logging.log4j.core.appender.rolling.RollingAppenderSizeTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeAndSizeTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.648 s -- in org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeAndSizeTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.108 s -- in org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.RollingAppenderUncompressedTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.208 s -- in org.apache.logging.log4j.core.appender.rolling.RollingAppenderUncompressedTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.RollingFileAppenderAccessTest
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.222 s -- in org.apache.logging.log4j.core.appender.rolling.RollingFileAppenderAccessTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.RollingRandomAccessFileManagerHeaderFooterTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.409 s -- in org.apache.logging.log4j.core.appender.rolling.RollingRandomAccessFileManagerHeaderFooterTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.rolling.RollingRandomAccessFileManagerTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.932 s -- in org.apache.logging.log4j.core.appender.rolling.RollingRandomAccessFileManagerTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.RollingRandomAccessFileAppenderRolloverTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.548 s -- in org.apache.logging.log4j.core.appender.RollingRandomAccessFileAppenderRolloverTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.routing.JsonRoutingAppender2Test
+2026-11-05 06:59:07,490 ERROR No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.179 s -- in org.apache.logging.log4j.core.appender.routing.JsonRoutingAppender2Test
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.routing.JsonRoutingAppenderTest
+2026-11-05 06:59:11,137 ERROR No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.152 s -- in org.apache.logging.log4j.core.appender.routing.JsonRoutingAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.790 s -- in org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.routing.RoutingAppenderWithJndiTest
+Context [Test ] This is a message from unknown context
+log4j:WARN No appenders could be found for logger (org.mockejb.jndi.MockContext).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+Context [Test ] This is a message from Application1
+Context [Test ] This is a message from Application2
+Context [Test ] This is another message from Application2
+Context [Test ] This is a message from Application3
+Context [Test ] This is a message from Application4
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.993 s -- in org.apache.logging.log4j.core.appender.routing.RoutingAppenderWithJndiTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.routing.RoutingDefaultAppenderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.731 s -- in org.apache.logging.log4j.core.appender.routing.RoutingDefaultAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.SmtpAppenderTest
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.767 s -- in org.apache.logging.log4j.core.appender.SmtpAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Running org.apache.logging.log4j.core.appender.SocketAppenderTest
+ERROR StatusLogger TcpSocketManager (TCP:localhost:1102) java.net.ConnectException: Connection refused: connect
+ERROR StatusLogger TcpSocketManager (TCP:localhost:1103) java.net.ConnectException: Connection refused: connect
+ERROR StatusLogger Unable to write to stream TCP:localhost:1103 for appender Test
+ERROR StatusLogger An exception occurred processing Appender Test
+ org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TCP:localhost:1103 socket not available
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:126)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:135)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:430)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:409)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.logMessage(AbstractLogger.java:727)
+	at org.apache.logging.log4j.spi.AbstractLogger.logIfEnabled(AbstractLogger.java:716)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:232)
+	at org.apache.logging.log4j.core.appender.SocketAppenderTest.testTcpAppenderNoWait(SocketAppenderTest.java:201)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.674 s -- in org.apache.logging.log4j.core.appender.SocketAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Running org.apache.logging.log4j.core.appender.SyslogAppenderTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.721 s -- in org.apache.logging.log4j.core.appender.SyslogAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Running org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest
+ERROR StatusLogger Unable to write to stream TLS:localhost:8199 for appender Test
+ERROR StatusLogger An exception occurred processing Appender Test
+ org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:140)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:135)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:430)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:409)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.logIfEnabled(AbstractLogger.java:685)
+	at org.apache.logging.log4j.spi.AbstractLogger.info(AbstractLogger.java:471)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendStructuredMessage(SyslogAppenderTestBase.java:100)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckStructuredMessages(SyslogAppenderTestBase.java:77)
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls(TlsSyslogAppenderTest.java:79)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:332)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:270)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1365)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1184)
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:131)
+	... 50 more
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:386)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	... 64 more
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:135)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	... 70 more
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	... 75 more
+java.io.IOException: javax.net.ssl.SSLException: readHandshakeRecord
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.processFrames(MockTlsSyslogServer.java:124)
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.run(MockTlsSyslogServer.java:68)
+Caused by: javax.net.ssl.SSLException: readHandshakeRecord
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1318)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:913)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:873)
+	at org.apache.logging.log4j.core.net.ssl.TlsSyslogInputStreamReader.readBytesUntilNextSpace(TlsSyslogInputStreamReader.java:74)
+	at org.apache.logging.log4j.core.net.ssl.TlsSyslogInputStreamReader.readMessageLength(TlsSyslogInputStreamReader.java:52)
+	at org.apache.logging.log4j.core.net.ssl.TlsSyslogInputStreamReader.read(TlsSyslogInputStreamReader.java:45)
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.processFrames(MockTlsSyslogServer.java:113)
+	... 1 more
+	Suppressed: java.net.SocketException: Software caused connection abort: socket write error
+		at java.net.SocketOutputStream.socketWrite0(Native Method)
+		at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+		at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+		at sun.security.ssl.SSLSocketOutputRecord.encodeAlert(SSLSocketOutputRecord.java:81)
+		at sun.security.ssl.TransportContext.fatal(TransportContext.java:368)
+		at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+		at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:443)
+		... 9 more
+Caused by: java.net.SocketException: Software caused connection abort: socket write error
+	at java.net.SocketOutputStream.socketWrite0(Native Method)
+	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+	at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+	at sun.security.ssl.SSLSocketOutputRecord.flush(SSLSocketOutputRecord.java:251)
+	at sun.security.ssl.HandshakeOutStream.flush(HandshakeOutStream.java:89)
+	at sun.security.ssl.Finished$T13FinishedProducer.onProduceFinished(Finished.java:751)
+	at sun.security.ssl.Finished$T13FinishedProducer.produce(Finished.java:640)
+	at sun.security.ssl.SSLHandshake.produce(SSLHandshake.java:421)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.goServerHello(ClientHello.java:1141)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.consume(ClientHello.java:1077)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.onClientHello(ClientHello.java:714)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.consume(ClientHello.java:682)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	... 10 more
+ERROR StatusLogger Unable to write to stream TLS:localhost:8199 for appender Test
+ERROR StatusLogger An exception occurred processing Appender Test
+ org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:140)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:135)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:430)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:409)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.logIfEnabled(AbstractLogger.java:685)
+	at org.apache.logging.log4j.spi.AbstractLogger.info(AbstractLogger.java:471)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendStructuredMessage(SyslogAppenderTestBase.java:100)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckStructuredMessage(SyslogAppenderTestBase.java:84)
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls(TlsSyslogAppenderTest.java:71)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:332)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:270)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1365)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1184)
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:131)
+	... 50 more
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:386)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	... 64 more
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:135)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	... 70 more
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	... 75 more
+ERROR StatusLogger Unable to write to stream TLS:localhost:8199 for appender Test
+ERROR StatusLogger An exception occurred processing Appender Test
+ org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:140)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:135)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:430)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:409)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.logMessage(AbstractLogger.java:727)
+	at org.apache.logging.log4j.spi.AbstractLogger.logIfEnabled(AbstractLogger.java:716)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:232)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendLegacyBSDMessage(SyslogAppenderTestBase.java:72)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckLegacyBSDMessages(SyslogAppenderTestBase.java:58)
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls(TlsSyslogAppenderTest.java:64)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:332)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:270)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1365)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1184)
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:131)
+	... 51 more
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:386)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	... 65 more
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:135)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	... 71 more
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	... 76 more
+java.io.IOException: javax.net.ssl.SSLException: readHandshakeRecord
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.processFrames(MockTlsSyslogServer.java:124)
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.run(MockTlsSyslogServer.java:68)
+Caused by: javax.net.ssl.SSLException: readHandshakeRecord
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1318)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:913)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:873)
+	at org.apache.logging.log4j.core.net.ssl.TlsSyslogInputStreamReader.readBytesUntilNextSpace(TlsSyslogInputStreamReader.java:74)
+	at org.apache.logging.log4j.core.net.ssl.TlsSyslogInputStreamReader.readMessageLength(TlsSyslogInputStreamReader.java:52)
+	at org.apache.logging.log4j.core.net.ssl.TlsSyslogInputStreamReader.read(TlsSyslogInputStreamReader.java:45)
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.processFrames(MockTlsSyslogServer.java:113)
+	... 1 more
+	Suppressed: java.net.SocketException: Software caused connection abort: socket write error
+		at java.net.SocketOutputStream.socketWrite0(Native Method)
+		at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+		at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+		at sun.security.ssl.SSLSocketOutputRecord.encodeAlert(SSLSocketOutputRecord.java:81)
+		at sun.security.ssl.TransportContext.fatal(TransportContext.java:368)
+		at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+		at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:443)
+		... 9 more
+Caused by: java.net.SocketException: Software caused connection abort: socket write error
+	at java.net.SocketOutputStream.socketWrite0(Native Method)
+	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+	at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+	at sun.security.ssl.SSLSocketOutputRecord.flush(SSLSocketOutputRecord.java:251)
+	at sun.security.ssl.HandshakeOutStream.flush(HandshakeOutStream.java:89)
+	at sun.security.ssl.Finished$T13FinishedProducer.onProduceFinished(Finished.java:751)
+	at sun.security.ssl.Finished$T13FinishedProducer.produce(Finished.java:640)
+	at sun.security.ssl.SSLHandshake.produce(SSLHandshake.java:421)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.goServerHello(ClientHello.java:1141)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.consume(ClientHello.java:1077)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.onClientHello(ClientHello.java:714)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.consume(ClientHello.java:682)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	... 10 more
+java.io.IOException: javax.net.ssl.SSLException: readHandshakeRecord
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.processFrames(MockTlsSyslogServer.java:124)
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.run(MockTlsSyslogServer.java:68)
+Caused by: javax.net.ssl.SSLException: readHandshakeRecord
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1318)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:913)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:873)
+	at org.apache.logging.log4j.core.net.ssl.LegacyBsdTlsSyslogInputStreamReader.read(LegacyBsdTlsSyslogInputStreamReader.java:39)
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.processFrames(MockTlsSyslogServer.java:113)
+	... 1 more
+	Suppressed: java.net.SocketException: Software caused connection abort: socket write error
+		at java.net.SocketOutputStream.socketWrite0(Native Method)
+		at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+		at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+		at sun.security.ssl.SSLSocketOutputRecord.encodeAlert(SSLSocketOutputRecord.java:81)
+		at sun.security.ssl.TransportContext.fatal(TransportContext.java:368)
+		at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+		at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:443)
+		... 7 more
+Caused by: java.net.SocketException: Software caused connection abort: socket write error
+	at java.net.SocketOutputStream.socketWrite0(Native Method)
+	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+	at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+	at sun.security.ssl.SSLSocketOutputRecord.flush(SSLSocketOutputRecord.java:251)
+	at sun.security.ssl.HandshakeOutStream.flush(HandshakeOutStream.java:89)
+	at sun.security.ssl.Finished$T13FinishedProducer.onProduceFinished(Finished.java:751)
+	at sun.security.ssl.Finished$T13FinishedProducer.produce(Finished.java:640)
+	at sun.security.ssl.SSLHandshake.produce(SSLHandshake.java:421)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.goServerHello(ClientHello.java:1141)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.consume(ClientHello.java:1077)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.onClientHello(ClientHello.java:714)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.consume(ClientHello.java:682)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	... 8 more
+ERROR StatusLogger Unable to write to stream TLS:localhost:8199 for appender Test
+ERROR StatusLogger An exception occurred processing Appender Test
+ org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:140)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:135)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:430)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:409)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.logMessage(AbstractLogger.java:727)
+	at org.apache.logging.log4j.spi.AbstractLogger.logIfEnabled(AbstractLogger.java:716)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:232)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendLegacyBSDMessage(SyslogAppenderTestBase.java:72)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckLegacyBSDMessage(SyslogAppenderTestBase.java:65)
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLargeLegacyBsdMessageOverTls(TlsSyslogAppenderTest.java:55)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:332)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:270)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1365)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1184)
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:131)
+	... 51 more
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:386)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	... 65 more
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:135)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	... 71 more
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	... 76 more
+java.io.IOException: javax.net.ssl.SSLException: readHandshakeRecord
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.processFrames(MockTlsSyslogServer.java:124)
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.run(MockTlsSyslogServer.java:68)
+Caused by: javax.net.ssl.SSLException: readHandshakeRecord
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1318)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:913)
+	at sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:873)
+	at org.apache.logging.log4j.core.net.ssl.LegacyBsdTlsSyslogInputStreamReader.read(LegacyBsdTlsSyslogInputStreamReader.java:39)
+	at org.apache.logging.log4j.core.net.mock.MockTlsSyslogServer.processFrames(MockTlsSyslogServer.java:113)
+	... 1 more
+	Suppressed: java.net.SocketException: Software caused connection abort: socket write error
+		at java.net.SocketOutputStream.socketWrite0(Native Method)
+		at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+		at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+		at sun.security.ssl.SSLSocketOutputRecord.encodeAlert(SSLSocketOutputRecord.java:81)
+		at sun.security.ssl.TransportContext.fatal(TransportContext.java:368)
+		at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+		at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:443)
+		... 7 more
+Caused by: java.net.SocketException: Software caused connection abort: socket write error
+	at java.net.SocketOutputStream.socketWrite0(Native Method)
+	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:111)
+	at java.net.SocketOutputStream.write(SocketOutputStream.java:155)
+	at sun.security.ssl.SSLSocketOutputRecord.flush(SSLSocketOutputRecord.java:251)
+	at sun.security.ssl.HandshakeOutStream.flush(HandshakeOutStream.java:89)
+	at sun.security.ssl.Finished$T13FinishedProducer.onProduceFinished(Finished.java:751)
+	at sun.security.ssl.Finished$T13FinishedProducer.produce(Finished.java:640)
+	at sun.security.ssl.SSLHandshake.produce(SSLHandshake.java:421)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.goServerHello(ClientHello.java:1141)
+	at sun.security.ssl.ClientHello$T13ClientHelloConsumer.consume(ClientHello.java:1077)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.onClientHello(ClientHello.java:714)
+	at sun.security.ssl.ClientHello$ClientHelloConsumer.consume(ClientHello.java:682)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	... 8 more
+[ERROR] Tests run: 9, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 2.121 s <<< FAILURE! -- in org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest
+[ERROR] org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls -- Time elapsed: 0.341 s <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:140)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:135)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:430)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:409)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.logIfEnabled(AbstractLogger.java:685)
+	at org.apache.logging.log4j.spi.AbstractLogger.info(AbstractLogger.java:471)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendStructuredMessage(SyslogAppenderTestBase.java:100)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckStructuredMessages(SyslogAppenderTestBase.java:77)
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls(TlsSyslogAppenderTest.java:79)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:332)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:270)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1365)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1184)
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:131)
+	... 50 more
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:386)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	... 64 more
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:135)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	... 70 more
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	... 75 more
+
+[ERROR] org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls -- Time elapsed: 0.048 s <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:140)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:135)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:430)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:409)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.logIfEnabled(AbstractLogger.java:685)
+	at org.apache.logging.log4j.spi.AbstractLogger.info(AbstractLogger.java:471)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendStructuredMessage(SyslogAppenderTestBase.java:100)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckStructuredMessage(SyslogAppenderTestBase.java:84)
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls(TlsSyslogAppenderTest.java:71)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:332)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:270)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1365)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1184)
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:131)
+	... 50 more
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:386)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	... 64 more
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:135)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	... 70 more
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	... 75 more
+
+[ERROR] org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls -- Time elapsed: 0.050 s <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:140)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:135)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:430)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:409)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.logMessage(AbstractLogger.java:727)
+	at org.apache.logging.log4j.spi.AbstractLogger.logIfEnabled(AbstractLogger.java:716)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:232)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendLegacyBSDMessage(SyslogAppenderTestBase.java:72)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckLegacyBSDMessages(SyslogAppenderTestBase.java:58)
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls(TlsSyslogAppenderTest.java:64)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:332)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:270)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1365)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1184)
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:131)
+	... 51 more
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:386)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	... 65 more
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:135)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	... 71 more
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	... 76 more
+
+[ERROR] org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLargeLegacyBsdMessageOverTls -- Time elapsed: 0.063 s <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:140)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.write(OutputStreamManager.java:135)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:110)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:99)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:430)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:409)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:367)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:112)
+	at org.apache.logging.log4j.spi.AbstractLogger.logMessage(AbstractLogger.java:727)
+	at org.apache.logging.log4j.spi.AbstractLogger.logIfEnabled(AbstractLogger.java:716)
+	at org.apache.logging.log4j.spi.AbstractLogger.debug(AbstractLogger.java:232)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendLegacyBSDMessage(SyslogAppenderTestBase.java:72)
+	at org.apache.logging.log4j.core.appender.SyslogAppenderTestBase.sendAndCheckLegacyBSDMessage(SyslogAppenderTestBase.java:65)
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLargeLegacyBsdMessageOverTls(TlsSyslogAppenderTest.java:55)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.ssl.Alert.createSSLException(Alert.java:131)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:332)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:275)
+	at sun.security.ssl.TransportContext.fatal(TransportContext.java:270)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1365)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1240)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1183)
+	at sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:377)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:444)
+	at sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:422)
+	at sun.security.ssl.TransportContext.dispatch(TransportContext.java:183)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:152)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1401)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1309)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:440)
+	at sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:822)
+	at sun.security.ssl.SSLSocketImpl.access$200(SSLSocketImpl.java:73)
+	at sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1184)
+	at org.apache.logging.log4j.core.net.TcpSocketManager.write(TcpSocketManager.java:131)
+	... 51 more
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:386)
+	at sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:279)
+	at sun.security.validator.Validator.validate(Validator.java:271)
+	at sun.security.ssl.X509TrustManagerImpl.validate(X509TrustManagerImpl.java:315)
+	at sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:223)
+	at sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:129)
+	at sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1349)
+	... 65 more
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:135)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:220)
+	at sun.security.provider.certpath.PKIXCertPathValidator.validate(PKIXCertPathValidator.java:140)
+	at sun.security.provider.certpath.PKIXCertPathValidator.engineValidate(PKIXCertPathValidator.java:79)
+	at java.security.cert.CertPathValidator.validate(CertPathValidator.java:292)
+	at sun.security.validator.PKIXValidator.doValidate(PKIXValidator.java:381)
+	... 71 more
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at sun.security.x509.CertificateValidity.valid(CertificateValidity.java:277)
+	at sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:671)
+	at sun.security.provider.certpath.BasicChecker.verifyValidity(BasicChecker.java:190)
+	at sun.security.provider.certpath.BasicChecker.check(BasicChecker.java:144)
+	at sun.security.provider.certpath.PKIXMasterCertPathValidator.validate(PKIXMasterCertPathValidator.java:125)
+	... 76 more
+
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.TlsSyslogFrameTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.089 s -- in org.apache.logging.log4j.core.appender.TlsSyslogFrameTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.XmlCompactFileAppenderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.214 s -- in org.apache.logging.log4j.core.appender.XmlCompactFileAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.XmlCompactFileAppenderValidationTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.013 s -- in org.apache.logging.log4j.core.appender.XmlCompactFileAppenderValidationTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.XmlCompactFileAsyncAppenderValidationTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.011 s -- in org.apache.logging.log4j.core.appender.XmlCompactFileAsyncAppenderValidationTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.XmlCompleteFileAppenderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.110 s -- in org.apache.logging.log4j.core.appender.XmlCompleteFileAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.XmlFileAppenderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.477 s -- in org.apache.logging.log4j.core.appender.XmlFileAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.appender.XmlRandomAccessFileAppenderTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.013 s -- in org.apache.logging.log4j.core.appender.XmlRandomAccessFileAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.AppenderRefLevelJsonTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.136 s -- in org.apache.logging.log4j.core.AppenderRefLevelJsonTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.AppenderRefLevelTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 s -- in org.apache.logging.log4j.core.AppenderRefLevelTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerConfigAutoFlushTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.860 s -- in org.apache.logging.log4j.core.async.AsyncLoggerConfigAutoFlushTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerConfigTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.768 s -- in org.apache.logging.log4j.core.async.AsyncLoggerConfigTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerConfigUseAfterShutdownTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.583 s -- in org.apache.logging.log4j.core.async.AsyncLoggerConfigUseAfterShutdownTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerContextSelectorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.349 s -- in org.apache.logging.log4j.core.async.AsyncLoggerContextSelectorTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerContextTest
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.922 s -- in org.apache.logging.log4j.core.async.AsyncLoggerContextTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerLocationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.927 s -- in org.apache.logging.log4j.core.async.AsyncLoggerLocationTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+2026-11-05 07:00:31,708 ERROR Unable to set up error Appender. No appender named STDOUT was configured
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggersWithAsyncAppenderTest
+2026-11-05 07:00:32,323 ERROR No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.242 s -- in org.apache.logging.log4j.core.async.AsyncLoggersWithAsyncAppenderTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggersWithAsyncLoggerConfigTest
+2026-11-05 07:00:37,425 ERROR No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.217 s -- in org.apache.logging.log4j.core.async.AsyncLoggersWithAsyncLoggerConfigTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.483 s -- in org.apache.logging.log4j.core.async.AsyncLoggerTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerThreadContextTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.010 s -- in org.apache.logging.log4j.core.async.AsyncLoggerThreadContextTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerThreadNameStrategyTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.479 s -- in org.apache.logging.log4j.core.async.AsyncLoggerThreadNameStrategyTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerTimestampMessageTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.547 s -- in org.apache.logging.log4j.core.async.AsyncLoggerTimestampMessageTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncLoggerUseAfterShutdownTest
+2026-11-05 07:00:59,969 FATAL Ignoring log event after log4j was shut down
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.920 s -- in org.apache.logging.log4j.core.async.AsyncLoggerUseAfterShutdownTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.AsyncRootReloadTest
+2026-11-05 07:01:04,410 DEBUG Starting LoggerContext[name=414493378] from configuration at classpath:LOG4J2-807.xml
+2026-11-05 07:01:04,412 DEBUG Starting LoggerContext[name=414493378, org.apache.logging.log4j.core.LoggerContext@5922d3e9] with configuration XmlConfiguration[location=E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes\LOG4J2-807.xml]...
+2026-11-05 07:01:04,413 DEBUG Shutdown hook enabled. Registering a new one.
+2026-11-05 07:01:04,417 DEBUG Starting configuration XmlConfiguration[location=E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes\LOG4J2-807.xml]
+2026-11-05 07:01:04,418 DEBUG PluginManager 'Core' found 78 plugins
+2026-11-05 07:01:04,418 DEBUG PluginManager 'Level' found 1 plugins
+2026-11-05 07:01:04,420 DEBUG PluginManager 'Lookup' found 13 plugins
+2026-11-05 07:01:04,425 DEBUG Building Plugin[name=layout, class=org.apache.logging.log4j.core.layout.PatternLayout]. Searching for builder factory method...
+2026-11-05 07:01:04,429 DEBUG Found builder factory method [newBuilder]: public static org.apache.logging.log4j.core.layout.PatternLayout$Builder org.apache.logging.log4j.core.layout.PatternLayout.newBuilder().
+2026-11-05 07:01:04,446 DEBUG TypeConverterRegistry initializing.
+2026-11-05 07:01:04,447 DEBUG PluginManager 'TypeConverter' found 21 plugins
+2026-11-05 07:01:04,466 DEBUG Calling build() on class class org.apache.logging.log4j.core.layout.PatternLayout$Builder for element PatternLayout with params(name="%d %-5p [%c{1.}] %m%n", Configuration(asynRootConfig), null, name="null", name="null", name="null", name="null", name="null", )
+2026-11-05 07:01:04,466 DEBUG PluginManager 'Converter' found 33 plugins
+2026-11-05 07:01:04,468 DEBUG Built Plugin[name=layout] OK from builder factory method.
+2026-11-05 07:01:04,469 DEBUG Building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for builder factory method...
+2026-11-05 07:01:04,473 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.RandomAccessFileAppender. Going to try finding a factory method instead.
+2026-11-05 07:01:04,473 DEBUG Still building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for factory method...
+2026-11-05 07:01:04,473 DEBUG Found factory method [createAppender]: public static org.apache.logging.log4j.core.appender.RandomAccessFileAppender org.apache.logging.log4j.core.appender.RandomAccessFileAppender.createAppender(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,org.apache.logging.log4j.core.Layout,org.apache.logging.log4j.core.Filter,java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.Configuration).
+2026-11-05 07:01:04,480 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.RandomAccessFileAppender for element RandomAccessFile with params(name="target/LOG4J2-807.log", name="true", name="FILE_APPENDER", name="false", name="null", name="null", PatternLayout(%d %-5p [%c{1.}] %m%n), null, name="null", name="null", Configuration(asynRootConfig))
+2026-11-05 07:01:04,487 DEBUG Starting RandomAccessFileManager target/LOG4J2-807.log
+2026-11-05 07:01:04,488 DEBUG Built Plugin[name=appender] OK from factory method.
+2026-11-05 07:01:04,488 DEBUG Building Plugin[name=appenders, class=org.apache.logging.log4j.core.config.AppendersPlugin]. Searching for builder factory method...
+2026-11-05 07:01:04,489 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.AppendersPlugin. Going to try finding a factory method instead.
+2026-11-05 07:01:04,489 DEBUG Still building Plugin[name=appenders, class=org.apache.logging.log4j.core.config.AppendersPlugin]. Searching for factory method...
+2026-11-05 07:01:04,489 DEBUG Found factory method [createAppenders]: public static java.util.concurrent.ConcurrentMap org.apache.logging.log4j.core.config.AppendersPlugin.createAppenders(org.apache.logging.log4j.core.Appender[]).
+2026-11-05 07:01:04,490 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.AppendersPlugin for element Appenders with params(={FILE_APPENDER})
+2026-11-05 07:01:04,490 DEBUG Built Plugin[name=appenders] OK from factory method.
+2026-11-05 07:01:04,491 DEBUG Building Plugin[name=AppenderRef, class=org.apache.logging.log4j.core.config.AppenderRef]. Searching for builder factory method...
+2026-11-05 07:01:04,491 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.AppenderRef. Going to try finding a factory method instead.
+2026-11-05 07:01:04,491 DEBUG Still building Plugin[name=AppenderRef, class=org.apache.logging.log4j.core.config.AppenderRef]. Searching for factory method...
+2026-11-05 07:01:04,492 DEBUG Found factory method [createAppenderRef]: public static org.apache.logging.log4j.core.config.AppenderRef org.apache.logging.log4j.core.config.AppenderRef.createAppenderRef(java.lang.String,org.apache.logging.log4j.Level,org.apache.logging.log4j.core.Filter).
+2026-11-05 07:01:04,492 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(name="FILE_APPENDER", name="null", null)
+2026-11-05 07:01:04,493 DEBUG Built Plugin[name=AppenderRef] OK from factory method.
+2026-11-05 07:01:04,493 DEBUG Building Plugin[name=asyncRoot, class=org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger]. Searching for builder factory method...
+2026-11-05 07:01:04,493 DEBUG No builder factory method found in class org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger. Going to try finding a factory method instead.
+2026-11-05 07:01:04,494 DEBUG Still building Plugin[name=asyncRoot, class=org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger]. Searching for factory method...
+2026-11-05 07:01:04,494 DEBUG Found factory method [createLogger]: public static org.apache.logging.log4j.core.config.LoggerConfig org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger.createLogger(java.lang.String,java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.AppenderRef[],org.apache.logging.log4j.core.config.Property[],org.apache.logging.log4j.core.config.Configuration,org.apache.logging.log4j.core.Filter).
+2026-11-05 07:01:04,495 DEBUG Calling createLogger on class org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger for element asyncRoot with params(name="null", name="debug", name="null", ={FILE_APPENDER}, ={}, Configuration(asynRootConfig), null)
+2026-11-05 07:01:04,495 DEBUG Built Plugin[name=asyncRoot] OK from factory method.
+2026-11-05 07:01:04,496 DEBUG Building Plugin[name=loggers, class=org.apache.logging.log4j.core.config.LoggersPlugin]. Searching for builder factory method...
+2026-11-05 07:01:04,502 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.LoggersPlugin. Going to try finding a factory method instead.
+2026-11-05 07:01:04,502 DEBUG Still building Plugin[name=loggers, class=org.apache.logging.log4j.core.config.LoggersPlugin]. Searching for factory method...
+2026-11-05 07:01:04,502 DEBUG Found factory method [createLoggers]: public static org.apache.logging.log4j.core.config.Loggers org.apache.logging.log4j.core.config.LoggersPlugin.createLoggers(org.apache.logging.log4j.core.config.LoggerConfig[]).
+2026-11-05 07:01:04,503 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.LoggersPlugin for element Loggers with params(={root})
+2026-11-05 07:01:04,503 DEBUG Built Plugin[name=loggers] OK from factory method.
+2026-11-05 07:01:04,518 DEBUG property AsyncLoggerConfig.WaitStrategy=null
+2026-11-05 07:01:04,519 DEBUG disruptor event handler uses BlockingWaitStrategy
+2026-11-05 07:01:04,585 DEBUG Starting AsyncLoggerConfig disruptor with ringbuffer size=262144, waitStrategy=BlockingWaitStrategy, exceptionHandler=null...
+2026-11-05 07:01:04,587 DEBUG Started configuration XmlConfiguration[location=E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes\LOG4J2-807.xml] OK.
+2026-11-05 07:01:04,589 DEBUG Shutting down OutputStreamManager SYSTEM_OUT
+2026-11-05 07:01:04,589 DEBUG Stopped org.apache.logging.log4j.core.config.DefaultConfiguration@2b4b96a4 OK
+2026-11-05 07:01:04,657 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378
+2026-11-05 07:01:04,663 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=StatusLogger
+2026-11-05 07:01:04,666 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=ContextSelector
+2026-11-05 07:01:04,669 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Loggers,name=
+2026-11-05 07:01:04,673 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Loggers,name=,subtype=RingBuffer
+2026-11-05 07:01:04,677 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Appenders,name=FILE_APPENDER
+2026-11-05 07:01:04,678 DEBUG LoggerContext[name=414493378, org.apache.logging.log4j.core.LoggerContext@5922d3e9] started OK with configuration XmlConfiguration[location=E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes\LOG4J2-807.xml].
+2026-11-05 07:01:04,695 DEBUG Using default SystemClock for timestamps
+2026-11-05 07:01:11,765 DEBUG Reconfiguration started for context 414493378 (org.apache.logging.log4j.core.LoggerContext@5922d3e9)
+2026-11-05 07:01:11,767 DEBUG Not in a ServletContext environment, thus not loading WebLookup plugin.
+2026-11-05 07:01:11,771 DEBUG Starting configuration XmlConfiguration[location=E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes\LOG4J2-807.xml]
+2026-11-05 07:01:11,772 DEBUG PluginManager 'Core' found 78 plugins
+2026-11-05 07:01:11,772 DEBUG PluginManager 'Level' found 1 plugins
+2026-11-05 07:01:11,772 DEBUG PluginManager 'Lookup' found 13 plugins
+2026-11-05 07:01:11,773 DEBUG Building Plugin[name=layout, class=org.apache.logging.log4j.core.layout.PatternLayout]. Searching for builder factory method...
+2026-11-05 07:01:11,773 DEBUG Found builder factory method [newBuilder]: public static org.apache.logging.log4j.core.layout.PatternLayout$Builder org.apache.logging.log4j.core.layout.PatternLayout.newBuilder().
+2026-11-05 07:01:11,773 DEBUG Calling build() on class class org.apache.logging.log4j.core.layout.PatternLayout$Builder for element PatternLayout with params(name="%d %-5p [%c{1.}] %m%n", Configuration(asynRootConfig), null, name="null", name="null", name="null", name="null", name="null", )
+2026-11-05 07:01:11,774 DEBUG PluginManager 'Converter' found 33 plugins
+2026-11-05 07:01:11,774 DEBUG Built Plugin[name=layout] OK from builder factory method.
+2026-11-05 07:01:11,774 DEBUG Building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for builder factory method...
+2026-11-05 07:01:11,775 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.RandomAccessFileAppender. Going to try finding a factory method instead.
+2026-11-05 07:01:11,775 DEBUG Still building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for factory method...
+2026-11-05 07:01:11,775 DEBUG Found factory method [createAppender]: public static org.apache.logging.log4j.core.appender.RandomAccessFileAppender org.apache.logging.log4j.core.appender.RandomAccessFileAppender.createAppender(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,org.apache.logging.log4j.core.Layout,org.apache.logging.log4j.core.Filter,java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.Configuration).
+2026-11-05 07:01:11,777 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.RandomAccessFileAppender for element RandomAccessFile with params(name="target/LOG4J2-807.log", name="true", name="FILE_APPENDER", name="false", name="null", name="null", PatternLayout(%d %-5p [%c{1.}] %m%n), null, name="null", name="null", Configuration(asynRootConfig))
+2026-11-05 07:01:11,777 DEBUG Built Plugin[name=appender] OK from factory method.
+2026-11-05 07:01:11,777 DEBUG Building Plugin[name=appenders, class=org.apache.logging.log4j.core.config.AppendersPlugin]. Searching for builder factory method...
+2026-11-05 07:01:11,777 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.AppendersPlugin. Going to try finding a factory method instead.
+2026-11-05 07:01:11,777 DEBUG Still building Plugin[name=appenders, class=org.apache.logging.log4j.core.config.AppendersPlugin]. Searching for factory method...
+2026-11-05 07:01:11,777 DEBUG Found factory method [createAppenders]: public static java.util.concurrent.ConcurrentMap org.apache.logging.log4j.core.config.AppendersPlugin.createAppenders(org.apache.logging.log4j.core.Appender[]).
+2026-11-05 07:01:11,778 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.AppendersPlugin for element Appenders with params(={FILE_APPENDER})
+2026-11-05 07:01:11,778 DEBUG Built Plugin[name=appenders] OK from factory method.
+2026-11-05 07:01:11,778 DEBUG Building Plugin[name=AppenderRef, class=org.apache.logging.log4j.core.config.AppenderRef]. Searching for builder factory method...
+2026-11-05 07:01:11,778 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.AppenderRef. Going to try finding a factory method instead.
+2026-11-05 07:01:11,779 DEBUG Still building Plugin[name=AppenderRef, class=org.apache.logging.log4j.core.config.AppenderRef]. Searching for factory method...
+2026-11-05 07:01:11,779 DEBUG Found factory method [createAppenderRef]: public static org.apache.logging.log4j.core.config.AppenderRef org.apache.logging.log4j.core.config.AppenderRef.createAppenderRef(java.lang.String,org.apache.logging.log4j.Level,org.apache.logging.log4j.core.Filter).
+2026-11-05 07:01:11,779 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(name="FILE_APPENDER", name="null", null)
+2026-11-05 07:01:11,779 DEBUG Built Plugin[name=AppenderRef] OK from factory method.
+2026-11-05 07:01:11,780 DEBUG Building Plugin[name=asyncRoot, class=org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger]. Searching for builder factory method...
+2026-11-05 07:01:11,780 DEBUG No builder factory method found in class org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger. Going to try finding a factory method instead.
+2026-11-05 07:01:11,780 DEBUG Still building Plugin[name=asyncRoot, class=org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger]. Searching for factory method...
+2026-11-05 07:01:11,780 DEBUG Found factory method [createLogger]: public static org.apache.logging.log4j.core.config.LoggerConfig org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger.createLogger(java.lang.String,java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.AppenderRef[],org.apache.logging.log4j.core.config.Property[],org.apache.logging.log4j.core.config.Configuration,org.apache.logging.log4j.core.Filter).
+2026-11-05 07:01:11,782 DEBUG Calling createLogger on class org.apache.logging.log4j.core.async.AsyncLoggerConfig$RootLogger for element asyncRoot with params(name="null", name="debug", name="null", ={FILE_APPENDER}, ={}, Configuration(asynRootConfig), null)
+2026-11-05 07:01:11,782 DEBUG Built Plugin[name=asyncRoot] OK from factory method.
+2026-11-05 07:01:11,782 DEBUG Building Plugin[name=loggers, class=org.apache.logging.log4j.core.config.LoggersPlugin]. Searching for builder factory method...
+2026-11-05 07:01:11,782 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.LoggersPlugin. Going to try finding a factory method instead.
+2026-11-05 07:01:11,782 DEBUG Still building Plugin[name=loggers, class=org.apache.logging.log4j.core.config.LoggersPlugin]. Searching for factory method...
+2026-11-05 07:01:11,783 DEBUG Found factory method [createLoggers]: public static org.apache.logging.log4j.core.config.Loggers org.apache.logging.log4j.core.config.LoggersPlugin.createLoggers(org.apache.logging.log4j.core.config.LoggerConfig[]).
+2026-11-05 07:01:11,783 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.LoggersPlugin for element Loggers with params(={root})
+2026-11-05 07:01:11,783 DEBUG Built Plugin[name=loggers] OK from factory method.
+2026-11-05 07:01:11,783 DEBUG Started configuration XmlConfiguration[location=E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes\LOG4J2-807.xml] OK.
+2026-11-05 07:01:11,784 DEBUG Stopped XmlConfiguration[location=E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes\LOG4J2-807.xml] OK
+2026-11-05 07:01:11,784 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378
+2026-11-05 07:01:11,785 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=StatusLogger
+2026-11-05 07:01:11,785 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=ContextSelector
+2026-11-05 07:01:11,786 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=Loggers,name=
+2026-11-05 07:01:11,786 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=Appenders,name=FILE_APPENDER
+2026-11-05 07:01:11,786 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=Loggers,name=,subtype=RingBuffer
+2026-11-05 07:01:11,787 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378
+2026-11-05 07:01:11,787 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=StatusLogger
+2026-11-05 07:01:11,787 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=ContextSelector
+2026-11-05 07:01:11,788 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Loggers,name=
+2026-11-05 07:01:11,788 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Loggers,name=,subtype=RingBuffer
+2026-11-05 07:01:11,788 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Appenders,name=FILE_APPENDER
+2026-11-05 07:01:11,788 DEBUG Reconfiguration completed for 414493378 (org.apache.logging.log4j.core.LoggerContext@5922d3e9)
+2026-11-05 07:01:14,791 DEBUG Stopping LoggerContext[name=414493378, org.apache.logging.log4j.core.LoggerContext@5922d3e9]...
+2026-11-05 07:01:14,791 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378
+2026-11-05 07:01:14,791 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=StatusLogger
+2026-11-05 07:01:14,792 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=ContextSelector
+2026-11-05 07:01:14,792 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=Loggers,name=
+2026-11-05 07:01:14,792 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=Appenders,name=FILE_APPENDER
+2026-11-05 07:01:14,793 DEBUG Unregistering MBean org.apache.logging.log4j2:type=414493378,component=Loggers,name=,subtype=RingBuffer
+2026-11-05 07:01:14,794 DEBUG Shutting down RandomAccessFileManager target/LOG4J2-807.log
+2026-11-05 07:01:14,795 DEBUG Stopped XmlConfiguration[location=E:\JFLP\cobertura\w\c024f5fe\log4j-core\target\test-classes\LOG4J2-807.xml] OK
+2026-11-05 07:01:14,795 DEBUG Stopped LoggerContext[name=414493378, org.apache.logging.log4j.core.LoggerContext@5922d3e9]...
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.64 s -- in org.apache.logging.log4j.core.async.AsyncRootReloadTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.async.RingBufferLogEventTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.242 s -- in org.apache.logging.log4j.core.async.RingBufferLogEventTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.BasicLoggingTest
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+07:01:20.144 [main] ERROR org.apache.logging.log4j.core.BasicLoggingTest - Test message
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.727 s -- in org.apache.logging.log4j.core.BasicLoggingTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.CollectionLoggingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.730 s -- in org.apache.logging.log4j.core.CollectionLoggingTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+ERROR StatusLogger TcpSocketManager (TCP:localhost:5560) java.net.ConnectException: Connection refused: connect
+[INFO] Running org.apache.logging.log4j.core.config.AdvertiserTest
+ERROR StatusLogger TcpSocketManager (TCP:localhost:5560) java.net.ConnectException: Connection refused: connect
+ERROR StatusLogger TcpSocketManager (TCP:localhost:5560) java.net.ConnectException: Connection refused: connect
+ERROR StatusLogger No log4j2 configuration file found. Using default configuration: logging only errors to the console.
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.249 s -- in org.apache.logging.log4j.core.config.AdvertiserTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.ConfigurationTest
+2026-11-05 07:01:42,168 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,170 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,172 WARN The bufferSize is set to 8192 but bufferedIO is not true: false
+2026-11-05 07:01:42,339 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,343 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,345 WARN The bufferSize is set to 8192 but bufferedIO is not true: false
+2026-11-05 07:01:42,424 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,425 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,426 WARN The bufferSize is set to 8192 but bufferedIO is not true: false
+2026-11-05 07:01:42,668 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,669 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,670 WARN The bufferSize is set to 8192 but bufferedIO is not true: false
+2026-11-05 07:01:42,758 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,759 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,760 WARN The bufferSize is set to 8192 but bufferedIO is not true: false
+2026-11-05 07:01:42,840 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,841 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:42,842 WARN The bufferSize is set to 8192 but bufferedIO is not true: false
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.675 s -- in org.apache.logging.log4j.core.config.ConfigurationTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.CustomConfigurationTest
+2026-11-05 07:01:47,422 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:47,451 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:47,671 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:47,672 WARN Unable to instantiate org.fusesource.jansi.WindowsAnsiOutputStream
+2026-11-05 07:01:47,707 WARN The bufferSize is set to 4000 but bufferedIO is not true: false
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.580 s -- in org.apache.logging.log4j.core.config.CustomConfigurationTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.FileOutputTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.003 s -- in org.apache.logging.log4j.core.config.FileOutputTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.MissingRootLoggerTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.691 s -- in org.apache.logging.log4j.core.config.MissingRootLoggerTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.plugins.convert.TypeConverterRegistryTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.001 s -- in org.apache.logging.log4j.core.config.plugins.convert.TypeConverterRegistryTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.plugins.convert.TypeConvertersTest
+[INFO] Tests run: 93, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.402 s -- in org.apache.logging.log4j.core.config.plugins.convert.TypeConvertersTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.plugins.processor.PluginProcessorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.092 s -- in org.apache.logging.log4j.core.config.plugins.processor.PluginProcessorTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.plugins.util.PluginManagerPackagesTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.211 s -- in org.apache.logging.log4j.core.config.plugins.util.PluginManagerPackagesTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.plugins.util.ResolverUtilTest
+[WARNING] Tests run: 16, Failures: 0, Errors: 0, Skipped: 4, Time elapsed: 0.259 s -- in org.apache.logging.log4j.core.config.plugins.util.ResolverUtilTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[INFO] Running org.apache.logging.log4j.core.config.plugins.validation.validators.RequiredValidatorTest
+ERROR StatusLogger The name given by the builder is null
+ERROR StatusLogger Unable to inject fields into builder class for plugin type class org.apache.logging.log4j.core.config.plugins.validation.ValidatingPlugin, element Validator.
+ org.apache.logging.log4j.core.config.ConfigurationException: Arguments given for element Validator are invalid
+	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.injectFields(PluginBuilder.java:212)
+	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.build(PluginBuilder.java:121)
+	at org.apache.logging.log4j.core.config.plugins.validation.validators.RequiredValidatorTest.testNullDefaultValue(RequiredValidatorTest.java:49)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+ERROR StatusLogger The name given by the factory is null
+ERROR StatusLogger Unable to invoke factory method in class class org.apache.logging.log4j.core.config.plugins.validation.ValidatingPlugin for element Validator.
+ org.apache.logging.log4j.core.config.ConfigurationException: Arguments given for element Validator are invalid
+	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.generateParameters(PluginBuilder.java:275)
+	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.build(PluginBuilder.java:135)
+	at org.apache.logging.log4j.core.config.plugins.validation.validators.RequiredValidatorTest.testNullDefaultValue(RequiredValidatorTest.java:49)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.junit.runners.Suite.runChild(Suite.java:127)
+	at org.junit.runners.Suite.runChild(Suite.java:26)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.764 s -- in org.apache.logging.log4j.core.config.plugins.validation.validators.RequiredValidatorTest
+[ERROR] class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US

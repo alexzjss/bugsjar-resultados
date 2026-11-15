@@ -1,0 +1,48 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.jackrabbit.oak.jcr.security.user.NestedGroupTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 2.166 s <<< FAILURE! -- in org.apache.jackrabbit.oak.jcr.security.user.NestedGroupTest
+org.apache.jackrabbit.oak.jcr.security.user.NestedGroupTest.testAddCircularMembers -- Time elapsed: 0.946 s <<< ERROR!
+javax.jcr.LoginException: 
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+	at org.apache.jackrabbit.oak.jcr.repository.RepositoryImpl.login(RepositoryImpl.java:213)
+	at org.apache.jackrabbit.oak.jcr.repository.RepositoryImpl.login(RepositoryImpl.java:149)
+	at org.apache.jackrabbit.test.RepositoryHelper.getSuperuserSession(RepositoryHelper.java:95)
+	at org.apache.jackrabbit.test.RepositoryHelper.getSuperuserSession(RepositoryHelper.java:84)
+	at org.apache.jackrabbit.test.AbstractJCRTest.setUp(AbstractJCRTest.java:351)
+	at org.apache.jackrabbit.oak.jcr.security.user.AbstractUserTest.setUp(AbstractUserTest.java:53)
+	at org.apache.jackrabbit.oak.jcr.security.user.NestedGroupTest.setUp(NestedGroupTest.java:37)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: javax.security.auth.login.LoginException: java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+	at javax.security.auth.login.LoginContext.invoke(LoginContext.java:856)
+	at javax.security.auth.login.LoginContext.access$000(LoginContext.java:195)
+	at javax.security.auth.login.LoginContext$4.run(LoginContext.java:682)
+	at javax.security.auth.login.LoginContext$4.run(LoginContext.java:680)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at javax.security.auth.login.LoginContext.invokePriv(LoginContext.java:680)
+	at javax.security.auth.login.LoginContext.login(LoginContext.java:587)
+	at org.apache.jackrabbit.oak.core.ContentRepositoryImpl.login(ContentRepositoryImpl.java:90)
+	at org.apache.jackrabbit.oak.jcr.repository.RepositoryImpl.login(RepositoryImpl.java:207)
+	... 23 more
+
+org.apache.jackrabbit.oak.jcr.security.user.NestedGroupTest -- Time elapsed: 1.959 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+

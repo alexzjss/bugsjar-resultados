@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.415" tests="9" errors="1" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="java.specification.version" value="11"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="jaguar2.classesDirs" value="E:\JFLP\cobertura\w\f6f345b7\core\target\classes"/>
+    <property name="java.class.path" value="E:\JFLP\cobertura\w\f6f345b7\core\target\test-classes;E:\JFLP\cobertura\w\f6f345b7\core\target\classes;E:\JFLP\home\m2\org\apache\accumulo\accumulo-start\1.5.0-SNAPSHOT\accumulo-start-1.5.0-SNAPSHOT.jar;E:\JFLP\home\m2\commons-io\commons-io\1.4\commons-io-1.4.jar;E:\JFLP\home\m2\org\apache\commons\commons-vfs2\2.0\commons-vfs2-2.0.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-api\1.4\maven-scm-api-1.4.jar;E:\JFLP\home\m2\org\codehaus\plexus\plexus-utils\1.5.6\plexus-utils-1.5.6.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-provider-svnexe\1.4\maven-scm-provider-svnexe-1.4.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-provider-svn-commons\1.4\maven-scm-provider-svn-commons-1.4.jar;E:\JFLP\home\m2\regexp\regexp\1.3\regexp-1.3.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-fate\1.5.0-SNAPSHOT\accumulo-fate-1.5.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-trace\1.5.0-SNAPSHOT\accumulo-trace-1.5.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\slf4j\slf4j-log4j12\1.4.3\slf4j-log4j12-1.4.3.jar;E:\JFLP\home\m2\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;E:\JFLP\home\m2\org\apache\zookeeper\zookeeper\3.3.1\zookeeper-3.3.1.jar;E:\JFLP\home\m2\log4j\log4j\1.2.16\log4j-1.2.16.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.4.3\slf4j-api-1.4.3.jar;E:\JFLP\home\m2\commons-cli\commons-cli\1.2\commons-cli-1.2.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.3\commons-codec-1.3.jar;E:\JFLP\home\m2\commons-collections\commons-collections\3.2\commons-collections-3.2.jar;E:\JFLP\home\m2\org\apache\thrift\libthrift\0.9.0\libthrift-0.9.0.jar;E:\JFLP\home\m2\org\apache\httpcomponents\httpclient\4.1.3\httpclient-4.1.3.jar;E:\JFLP\home\m2\org\apache\httpcomponents\httpcore\4.1.3\httpcore-4.1.3.jar;E:\JFLP\home\m2\jline\jline\0.9.94\jline-0.9.94.jar;E:\JFLP\home\m2\commons-lang\commons-lang\2.4\commons-lang-2.4.jar;E:\JFLP\home\m2\com\beust\jcommander\1.30\jcommander-1.30.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;E:\JFLP\home\m2\org\apache\hadoop\hadoop-core\1.0.4\hadoop-core-1.0.4.jar;E:\JFLP\home\m2\xmlenc\xmlenc\0.52\xmlenc-0.52.jar;E:\JFLP\home\m2\commons-httpclient\commons-httpclient\3.0.1\commons-httpclient-3.0.1.jar;E:\JFLP\home\m2\org\apache\commons\commons-math\2.2\commons-math-2.2.jar;E:\JFLP\home\m2\commons-configuration\commons-configuration\1.5\commons-configuration-1.5.jar;E:\JFLP\home\m2\commons-digester\commons-digester\1.8\commons-digester-1.8.jar;E:\JFLP\home\m2\commons-beanutils\commons-beanutils\1.7.0\commons-beanutils-1.7.0.jar;E:\JFLP\home\m2\commons-beanutils\commons-beanutils-core\1.7.0\commons-beanutils-core-1.7.0.jar;E:\JFLP\home\m2\commons-net\commons-net\1.4.1\commons-net-1.4.1.jar;E:\JFLP\home\m2\org\mortbay\jetty\jetty\6.1.26\jetty-6.1.26.jar;E:\JFLP\home\m2\org\mortbay\jetty\servlet-api\2.5-20081211\servlet-api-2.5-20081211.jar;E:\JFLP\home\m2\org\mortbay\jetty\jetty-util\6.1.26\jetty-util-6.1.26.jar;E:\JFLP\home\m2\tomcat\jasper-runtime\5.5.12\jasper-runtime-5.5.12.jar;E:\JFLP\home\m2\tomcat\jasper-compiler\5.5.12\jasper-compiler-5.5.12.jar;E:\JFLP\home\m2\org\mortbay\jetty\jsp-api-2.1\6.1.14\jsp-api-2.1-6.1.14.jar;E:\JFLP\home\m2\org\mortbay\jetty\servlet-api-2.5\6.1.14\servlet-api-2.5-6.1.14.jar;E:\JFLP\home\m2\org\mortbay\jetty\jsp-2.1\6.1.14\jsp-2.1-6.1.14.jar;E:\JFLP\home\m2\ant\ant\1.6.5\ant-1.6.5.jar;E:\JFLP\home\m2\commons-el\commons-el\1.0\commons-el-1.0.jar;E:\JFLP\home\m2\net\java\dev\jets3t\jets3t\0.7.1\jets3t-0.7.1.jar;E:\JFLP\home\m2\net\sf\kosmosfs\kfs\0.3\kfs-0.3.jar;E:\JFLP\home\m2\hsqldb\hsqldb\1.8.0.10\hsqldb-1.8.0.10.jar;E:\JFLP\home\m2\oro\oro\2.0.8\oro-2.0.8.jar;E:\JFLP\home\m2\org\eclipse\jdt\core\3.1.1\core-3.1.1.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-mapper-asl\1.0.1\jackson-mapper-asl-1.0.1.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-core-asl\1.0.1\jackson-core-asl-1.0.1.jar;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="maven.javadoc.skip" value="true"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="11"/>
+    <property name="rat.skip" value="true"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-11.0.32.1\bin"/>
+    <property name="sun.java.command" value="C:\Users\lex\AppData\Local\Temp\surefire11198037244867895426\surefirebooter-20261104224405784_3.jar C:\Users\lex\AppData\Local\Temp\surefire11198037244867895426 2026-11-04T22-44-04_702-jvmRun1 surefire-20261104224405784_1tmp surefire_0-20261104224405784_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\JFLP\cobertura\w\f6f345b7\core\target\test-classes;E:\JFLP\cobertura\w\f6f345b7\core\target\classes;E:\JFLP\home\m2\org\apache\accumulo\accumulo-start\1.5.0-SNAPSHOT\accumulo-start-1.5.0-SNAPSHOT.jar;E:\JFLP\home\m2\commons-io\commons-io\1.4\commons-io-1.4.jar;E:\JFLP\home\m2\org\apache\commons\commons-vfs2\2.0\commons-vfs2-2.0.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-api\1.4\maven-scm-api-1.4.jar;E:\JFLP\home\m2\org\codehaus\plexus\plexus-utils\1.5.6\plexus-utils-1.5.6.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-provider-svnexe\1.4\maven-scm-provider-svnexe-1.4.jar;E:\JFLP\home\m2\org\apache\maven\scm\maven-scm-provider-svn-commons\1.4\maven-scm-provider-svn-commons-1.4.jar;E:\JFLP\home\m2\regexp\regexp\1.3\regexp-1.3.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-fate\1.5.0-SNAPSHOT\accumulo-fate-1.5.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\apache\accumulo\accumulo-trace\1.5.0-SNAPSHOT\accumulo-trace-1.5.0-SNAPSHOT.jar;E:\JFLP\home\m2\org\slf4j\slf4j-log4j12\1.4.3\slf4j-log4j12-1.4.3.jar;E:\JFLP\home\m2\commons-logging\commons-logging\1.0.4\commons-logging-1.0.4.jar;E:\JFLP\home\m2\org\apache\zookeeper\zookeeper\3.3.1\zookeeper-3.3.1.jar;E:\JFLP\home\m2\log4j\log4j\1.2.16\log4j-1.2.16.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.4.3\slf4j-api-1.4.3.jar;E:\JFLP\home\m2\commons-cli\commons-cli\1.2\commons-cli-1.2.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.3\commons-codec-1.3.jar;E:\JFLP\home\m2\commons-collections\commons-collections\3.2\commons-collections-3.2.jar;E:\JFLP\home\m2\org\apache\thrift\libthrift\0.9.0\libthrift-0.9.0.jar;E:\JFLP\home\m2\org\apache\httpcomponents\httpclient\4.1.3\httpclient-4.1.3.jar;E:\JFLP\home\m2\org\apache\httpcomponents\httpcore\4.1.3\httpcore-4.1.3.jar;E:\JFLP\home\m2\jline\jline\0.9.94\jline-0.9.94.jar;E:\JFLP\home\m2\commons-lang\commons-lang\2.4\commons-lang-2.4.jar;E:\JFLP\home\m2\com\beust\jcommander\1.30\jcommander-1.30.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;E:\JFLP\home\m2\org\apache\hadoop\hadoop-core\1.0.4\hadoop-core-1.0.4.jar;E:\JFLP\home\m2\xmlenc\xmlenc\0.52\xmlenc-0.52.jar;E:\JFLP\home\m2\commons-httpclient\commons-httpclient\3.0.1\commons-httpclient-3.0.1.jar;E:\JFLP\home\m2\org\apache\commons\commons-math\2.2\commons-math-2.2.jar;E:\JFLP\home\m2\commons-configuration\commons-configuration\1.5\commons-configuration-1.5.jar;E:\JFLP\home\m2\commons-digester\commons-digester\1.8\commons-digester-1.8.jar;E:\JFLP\home\m2\commons-beanutils\commons-beanutils\1.7.0\commons-beanutils-1.7.0.jar;E:\JFLP\home\m2\commons-beanutils\commons-beanutils-core\1.7.0\commons-beanutils-core-1.7.0.jar;E:\JFLP\home\m2\commons-net\commons-net\1.4.1\commons-net-1.4.1.jar;E:\JFLP\home\m2\org\mortbay\jetty\jetty\6.1.26\jetty-6.1.26.jar;E:\JFLP\home\m2\org\mortbay\jetty\servlet-api\2.5-20081211\servlet-api-2.5-20081211.jar;E:\JFLP\home\m2\org\mortbay\jetty\jetty-util\6.1.26\jetty-util-6.1.26.jar;E:\JFLP\home\m2\tomcat\jasper-runtime\5.5.12\jasper-runtime-5.5.12.jar;E:\JFLP\home\m2\tomcat\jasper-compiler\5.5.12\jasper-compiler-5.5.12.jar;E:\JFLP\home\m2\org\mortbay\jetty\jsp-api-2.1\6.1.14\jsp-api-2.1-6.1.14.jar;E:\JFLP\home\m2\org\mortbay\jetty\servlet-api-2.5\6.1.14\servlet-api-2.5-6.1.14.jar;E:\JFLP\home\m2\org\mortbay\jetty\jsp-2.1\6.1.14\jsp-2.1-6.1.14.jar;E:\JFLP\home\m2\ant\ant\1.6.5\ant-1.6.5.jar;E:\JFLP\home\m2\commons-el\commons-el\1.0\commons-el-1.0.jar;E:\JFLP\home\m2\net\java\dev\jets3t\jets3t\0.7.1\jets3t-0.7.1.jar;E:\JFLP\home\m2\net\sf\kosmosfs\kfs\0.3\kfs-0.3.jar;E:\JFLP\home\m2\hsqldb\hsqldb\1.8.0.10\hsqldb-1.8.0.10.jar;E:\JFLP\home\m2\oro\oro\2.0.8\oro-2.0.8.jar;E:\JFLP\home\m2\org\eclipse\jdt\core\3.1.1\core-3.1.1.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-mapper-asl\1.0.1\jackson-mapper-asl-1.0.1.jar;E:\JFLP\home\m2\org\codehaus\jackson\jackson-core-asl\1.0.1\jackson-core-asl-1.0.1.jar;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\lex"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-11.0.32.1"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\JFLP\cobertura\w\f6f345b7\core"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="checkstyle.skip" value="true"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Users\lex\AppData\Local\Temp\surefire11198037244867895426\surefirebooter-20261104224405784_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="11.0.32.1+1-LTS-5"/>
+    <property name="user.name" value="lex"/>
+    <property name="findbugs.skip" value="true"/>
+    <property name="skip" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="18.9"/>
+    <property name="localRepository" value="E:\JFLP\home\m2"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\lex\AppData\Local\Temp\"/>
+    <property name="java.version" value="11.0.32.1"/>
+    <property name="user.dir" value="E:\JFLP\cobertura\w\f6f345b7\core"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="license.skip" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="animal.sniffer.skip" value="true"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="failIfNoTests" value="false"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-11.0.32.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-11.0.32.1\bin;C:\apache-maven\bin;C:\Users\lex\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\lex\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts;C:\Python314;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Git\cmd;C:\Program Files\dotnet;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;E:\Apps\IBM Bob\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;E:\Ollama;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\Program Files\GitHub CLI;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vm.version" value="11.0.32.1+1-LTS-5"/>
+    <property name="java.specification.maintenance.version" value="3"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="enforcer.skip" value="true"/>
+    <property name="maven.repo.local" value="E:\JFLP\home\m2"/>
+    <property name="java.class.version" value="55.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+  </properties>
+  <testcase name="testSetIterator" classname="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.0"/>
+  <testcase name="testMap" classname="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.039">
+    <error message="Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-1660930\.staging to 0700" type="java.io.IOException"><![CDATA[java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-1660930\.staging to 0700
+	at org.apache.hadoop.fs.FileUtil.checkReturnValue(FileUtil.java:689)
+	at org.apache.hadoop.fs.FileUtil.setPermission(FileUtil.java:662)
+	at org.apache.hadoop.fs.RawLocalFileSystem.setPermission(RawLocalFileSystem.java:509)
+	at org.apache.hadoop.fs.RawLocalFileSystem.mkdirs(RawLocalFileSystem.java:344)
+	at org.apache.hadoop.fs.FilterFileSystem.mkdirs(FilterFileSystem.java:189)
+	at org.apache.hadoop.mapreduce.JobSubmissionFiles.getStagingDir(JobSubmissionFiles.java:116)
+	at org.apache.hadoop.mapred.JobClient$2.run(JobClient.java:856)
+	at org.apache.hadoop.mapred.JobClient$2.run(JobClient.java:850)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:688)
+	at java.base/javax.security.auth.Subject.doAs(Subject.java:423)
+	at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1121)
+	at org.apache.hadoop.mapred.JobClient.submitJobInternal(JobClient.java:850)
+	at org.apache.hadoop.mapreduce.Job.submit(Job.java:500)
+	at org.apache.hadoop.mapreduce.Job.waitForCompletion(Job.java:530)
+	at org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest$MRTester.run(AccumuloInputFormatTest.java:295)
+	at org.apache.hadoop.util.ToolRunner.run(ToolRunner.java:65)
+	at org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest$MRTester.main(AccumuloInputFormatTest.java:301)
+	at org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest.testMap(AccumuloInputFormatTest.java:318)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></error>
+    <system-err><![CDATA[26/11/04 22:44:13 ERROR security.UserGroupInformation: PriviledgedActionException as:lex cause:java.io.IOException: Failed to set permissions of path: \tmp\hadoop-lex\mapred\staging\lex-1660930\.staging to 0700
+]]></system-err>
+  </testcase>
+  <testcase name="testMaxVersions" classname="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.035"/>
+  <testcase name="testAddIterator" classname="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.023"/>
+  <testcase name="testNoMaxVersion" classname="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.02"/>
+  <testcase name="testMaxVersionsLessThan1" classname="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.018"/>
+  <testcase name="testIteratorOptionEncoding" classname="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.021"/>
+  <testcase name="testSetRegex" classname="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.232"/>
+  <testcase name="testGetIteratorSettings" classname="org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest" time="0.024"/>
+</testsuite>

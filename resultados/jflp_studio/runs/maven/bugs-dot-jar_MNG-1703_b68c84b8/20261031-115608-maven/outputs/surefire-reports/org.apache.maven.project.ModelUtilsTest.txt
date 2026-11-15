@@ -1,0 +1,21 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.maven.project.ModelUtilsTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec <<< FAILURE!
+testShouldKeepOriginalPluginOrdering(org.apache.maven.project.ModelUtilsTest)  Time elapsed: 0.002 sec  <<< FAILURE!
+junit.framework.AssertionFailedError: expected same:<org.apache.maven.model.Plugin@701fc37a> was not:<org.apache.maven.model.Plugin@4148db48>
+	at junit.framework.Assert.fail(Assert.java:47)
+	at junit.framework.Assert.failNotSame(Assert.java:278)
+	at junit.framework.Assert.assertSame(Assert.java:242)
+	at junit.framework.Assert.assertSame(Assert.java:249)
+	at org.apache.maven.project.ModelUtilsTest.testShouldKeepOriginalPluginOrdering(ModelUtilsTest.java:164)
+
+testShouldKeepOriginalPluginExecutionOrdering(org.apache.maven.project.ModelUtilsTest)  Time elapsed: 0 sec  <<< FAILURE!
+junit.framework.AssertionFailedError: expected:<1> but was:<0>
+	at junit.framework.Assert.fail(Assert.java:47)
+	at junit.framework.Assert.failNotEquals(Assert.java:282)
+	at junit.framework.Assert.assertEquals(Assert.java:64)
+	at junit.framework.Assert.assertEquals(Assert.java:201)
+	at junit.framework.Assert.assertEquals(Assert.java:207)
+	at org.apache.maven.project.ModelUtilsTest.testShouldKeepOriginalPluginExecutionOrdering(ModelUtilsTest.java:215)
+

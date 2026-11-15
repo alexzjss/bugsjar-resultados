@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.flink.api.java.type.extractor.TypeExtractorTest
+-------------------------------------------------------------------------------
+Tests run: 51, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 2.294 sec <<< FAILURE! - in org.apache.flink.api.java.type.extractor.TypeExtractorTest
+testDuplicateValueNested(org.apache.flink.api.java.type.extractor.TypeExtractorTest)  Time elapsed: 0.132 sec  <<< ERROR!
+org.apache.flink.api.common.functions.InvalidTypesException: Type of TypeVariable 'T' in 'class org.apache.flink.api.java.type.extractor.TypeExtractorTest$DuplicateValueNested' could not be determined. This is most likely a type erasure problem. The type extraction currently supports types with generic variables only in cases where all variables in the return type can be deduced from the input type(s).
+	at org.apache.flink.api.java.typeutils.TypeExtractor.createTypeInfoWithTypeHierarchy(TypeExtractor.java:288)
+	at org.apache.flink.api.java.typeutils.TypeExtractor.privateCreateTypeInfo(TypeExtractor.java:212)
+	at org.apache.flink.api.java.typeutils.TypeExtractor.getUnaryOperatorReturnType(TypeExtractor.java:140)
+	at org.apache.flink.api.java.typeutils.TypeExtractor.getMapReturnTypes(TypeExtractor.java:71)
+	at org.apache.flink.api.java.type.extractor.TypeExtractorTest.testDuplicateValueNested(TypeExtractorTest.java:1486)
+

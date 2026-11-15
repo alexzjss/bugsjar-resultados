@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.apache.logging.log4j.core.lookup.MarkerLookupConfigTest" time="0.2" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="jaguar2.classesDirs" value="E:\JFLP\cobertura\w\134cf304\log4j-core\target\classes"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes;E:\JFLP\cobertura\w\134cf304\log4j-core\target\classes;E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.4-SNAPSHOT\log4j-api-2.4-SNAPSHOT.jar;E:\JFLP\home\m2\org\osgi\org.osgi.core\4.3.1\org.osgi.core-4.3.1.jar;E:\JFLP\home\m2\com\lmax\disruptor\3.3.2\disruptor-3.3.2.jar;E:\JFLP\home\m2\com\fasterxml\jackson\core\jackson-core\2.5.3\jackson-core-2.5.3.jar;E:\JFLP\home\m2\com\fasterxml\jackson\core\jackson-databind\2.5.3\jackson-databind-2.5.3.jar;E:\JFLP\home\m2\com\fasterxml\jackson\core\jackson-annotations\2.5.0\jackson-annotations-2.5.0.jar;E:\JFLP\home\m2\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.5.3\jackson-dataformat-yaml-2.5.3.jar;E:\JFLP\home\m2\org\yaml\snakeyaml\1.12\snakeyaml-1.12.jar;E:\JFLP\home\m2\com\fasterxml\jackson\dataformat\jackson-dataformat-xml\2.5.3\jackson-dataformat-xml-2.5.3.jar;E:\JFLP\home\m2\com\fasterxml\jackson\module\jackson-module-jaxb-annotations\2.5.3\jackson-module-jaxb-annotations-2.5.3.jar;E:\JFLP\home\m2\org\codehaus\woodstox\stax2-api\3.1.4\stax2-api-3.1.4.jar;E:\JFLP\home\m2\org\codehaus\woodstox\woodstox-core-asl\4.3.0\woodstox-core-asl-4.3.0.jar;E:\JFLP\home\m2\javax\xml\stream\stax-api\1.0-2\stax-api-1.0-2.jar;E:\JFLP\home\m2\org\fusesource\jansi\jansi\1.11\jansi-1.11.jar;E:\JFLP\home\m2\com\sun\mail\javax.mail\1.5.2\javax.mail-1.5.2.jar;E:\JFLP\home\m2\javax\activation\activation\1.1\activation-1.1.jar;E:\JFLP\home\m2\org\eclipse\persistence\javax.persistence\2.1.0\javax.persistence-2.1.0.jar;E:\JFLP\home\m2\org\jboss\spec\javax\jms\jboss-jms-api_1.1_spec\1.0.1.Final\jboss-jms-api_1.1_spec-1.0.1.Final.jar;E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.4-SNAPSHOT\log4j-api-2.4-SNAPSHOT-tests.jar;E:\JFLP\home\m2\javax\jmdns\jmdns\3.4.1\jmdns-3.4.1.jar;E:\JFLP\home\m2\log4j\log4j\1.2.17\log4j-1.2.17.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.7.12\slf4j-api-1.7.12.jar;E:\JFLP\home\m2\org\slf4j\slf4j-ext\1.7.12\slf4j-ext-1.7.12.jar;E:\JFLP\home\m2\ch\qos\cal10n\cal10n-api\0.8.1\cal10n-api-0.8.1.jar;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-all\1.3\hamcrest-all-1.3.jar;E:\JFLP\home\m2\org\easymock\easymock\3.2\easymock-3.2.jar;E:\JFLP\home\m2\cglib\cglib-nodep\2.2.2\cglib-nodep-2.2.2.jar;E:\JFLP\home\m2\org\objenesis\objenesis\1.3\objenesis-1.3.jar;E:\JFLP\home\m2\org\hsqldb\hsqldb\2.3.2\hsqldb-2.3.2.jar;E:\JFLP\home\m2\com\h2database\h2\1.3.176\h2-1.3.176.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.jpa\2.6.0\org.eclipse.persistence.jpa-2.6.0.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.asm\2.6.0\org.eclipse.persistence.asm-2.6.0.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.antlr\2.6.0\org.eclipse.persistence.antlr-2.6.0.jar;E:\JFLP\home\m2\org\glassfish\javax.json\1.0.4\javax.json-1.0.4.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.jpa.jpql\2.6.0\org.eclipse.persistence.jpa.jpql-2.6.0.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.core\2.6.0\org.eclipse.persistence.core-2.6.0.jar;E:\JFLP\home\m2\org\mockejb\mockejb\0.6-beta2\mockejb-0.6-beta2.jar;E:\JFLP\home\m2\oro\oro\2.0.8\oro-2.0.8.jar;E:\JFLP\home\m2\cglib\cglib-full\2.0.2\cglib-full-2.0.2.jar;E:\JFLP\home\m2\org\apache\activemq\activemq-broker\5.11.1\activemq-broker-5.11.1.jar;E:\JFLP\home\m2\org\apache\activemq\activemq-client\5.11.1\activemq-client-5.11.1.jar;E:\JFLP\home\m2\org\apache\geronimo\specs\geronimo-jms_1.1_spec\1.1.1\geronimo-jms_1.1_spec-1.1.1.jar;E:\JFLP\home\m2\org\fusesource\hawtbuf\hawtbuf\1.11\hawtbuf-1.11.jar;E:\JFLP\home\m2\org\apache\geronimo\specs\geronimo-j2ee-management_1.1_spec\1.0.1\geronimo-j2ee-management_1.1_spec-1.0.1.jar;E:\JFLP\home\m2\org\apache\activemq\activemq-openwire-legacy\5.11.1\activemq-openwire-legacy-5.11.1.jar;E:\JFLP\home\m2\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;E:\JFLP\home\m2\ch\qos\logback\logback-core\1.1.3\logback-core-1.1.3.jar;E:\JFLP\home\m2\ch\qos\logback\logback-classic\1.1.3\logback-classic-1.1.3.jar;E:\JFLP\home\m2\org\eclipse\osgi\org.eclipse.osgi\3.7.1\org.eclipse.osgi-3.7.1.jar;E:\JFLP\home\m2\org\apache\felix\org.apache.felix.framework\4.6.0\org.apache.felix.framework-4.6.0.jar;E:\JFLP\home\m2\net\javacrumbs\json-unit\json-unit\1.1.6\json-unit-1.1.6.jar;E:\JFLP\home\m2\net\javacrumbs\json-unit\json-unit-core\1.1.6\json-unit-core-1.1.6.jar;E:\JFLP\home\m2\commons-io\commons-io\2.4\commons-io-2.4.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.10\commons-codec-1.10.jar;E:\JFLP\home\m2\org\apache\commons\commons-lang3\3.4\commons-lang3-3.4.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="java.vm.vendor" value="Temurin"/>
+    <property name="maven.javadoc.skip" value="true"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="rat.skip" value="true"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\lex\AppData\Local\Temp\surefire3181987708826830225\surefirebooter-20261104230611833_512.jar C:\Users\lex\AppData\Local\Temp\surefire3181987708826830225 2026-11-04T23-06-10_608-jvmRun1 surefire-20261104230611833_510tmp surefire_143-20261104230611833_511tmp"/>
+    <property name="surefire.test.class.path" value="E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes;E:\JFLP\cobertura\w\134cf304\log4j-core\target\classes;E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.4-SNAPSHOT\log4j-api-2.4-SNAPSHOT.jar;E:\JFLP\home\m2\org\osgi\org.osgi.core\4.3.1\org.osgi.core-4.3.1.jar;E:\JFLP\home\m2\com\lmax\disruptor\3.3.2\disruptor-3.3.2.jar;E:\JFLP\home\m2\com\fasterxml\jackson\core\jackson-core\2.5.3\jackson-core-2.5.3.jar;E:\JFLP\home\m2\com\fasterxml\jackson\core\jackson-databind\2.5.3\jackson-databind-2.5.3.jar;E:\JFLP\home\m2\com\fasterxml\jackson\core\jackson-annotations\2.5.0\jackson-annotations-2.5.0.jar;E:\JFLP\home\m2\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.5.3\jackson-dataformat-yaml-2.5.3.jar;E:\JFLP\home\m2\org\yaml\snakeyaml\1.12\snakeyaml-1.12.jar;E:\JFLP\home\m2\com\fasterxml\jackson\dataformat\jackson-dataformat-xml\2.5.3\jackson-dataformat-xml-2.5.3.jar;E:\JFLP\home\m2\com\fasterxml\jackson\module\jackson-module-jaxb-annotations\2.5.3\jackson-module-jaxb-annotations-2.5.3.jar;E:\JFLP\home\m2\org\codehaus\woodstox\stax2-api\3.1.4\stax2-api-3.1.4.jar;E:\JFLP\home\m2\org\codehaus\woodstox\woodstox-core-asl\4.3.0\woodstox-core-asl-4.3.0.jar;E:\JFLP\home\m2\javax\xml\stream\stax-api\1.0-2\stax-api-1.0-2.jar;E:\JFLP\home\m2\org\fusesource\jansi\jansi\1.11\jansi-1.11.jar;E:\JFLP\home\m2\com\sun\mail\javax.mail\1.5.2\javax.mail-1.5.2.jar;E:\JFLP\home\m2\javax\activation\activation\1.1\activation-1.1.jar;E:\JFLP\home\m2\org\eclipse\persistence\javax.persistence\2.1.0\javax.persistence-2.1.0.jar;E:\JFLP\home\m2\org\jboss\spec\javax\jms\jboss-jms-api_1.1_spec\1.0.1.Final\jboss-jms-api_1.1_spec-1.0.1.Final.jar;E:\JFLP\home\m2\org\apache\logging\log4j\log4j-api\2.4-SNAPSHOT\log4j-api-2.4-SNAPSHOT-tests.jar;E:\JFLP\home\m2\javax\jmdns\jmdns\3.4.1\jmdns-3.4.1.jar;E:\JFLP\home\m2\log4j\log4j\1.2.17\log4j-1.2.17.jar;E:\JFLP\home\m2\org\slf4j\slf4j-api\1.7.12\slf4j-api-1.7.12.jar;E:\JFLP\home\m2\org\slf4j\slf4j-ext\1.7.12\slf4j-ext-1.7.12.jar;E:\JFLP\home\m2\ch\qos\cal10n\cal10n-api\0.8.1\cal10n-api-0.8.1.jar;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-all\1.3\hamcrest-all-1.3.jar;E:\JFLP\home\m2\org\easymock\easymock\3.2\easymock-3.2.jar;E:\JFLP\home\m2\cglib\cglib-nodep\2.2.2\cglib-nodep-2.2.2.jar;E:\JFLP\home\m2\org\objenesis\objenesis\1.3\objenesis-1.3.jar;E:\JFLP\home\m2\org\hsqldb\hsqldb\2.3.2\hsqldb-2.3.2.jar;E:\JFLP\home\m2\com\h2database\h2\1.3.176\h2-1.3.176.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.jpa\2.6.0\org.eclipse.persistence.jpa-2.6.0.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.asm\2.6.0\org.eclipse.persistence.asm-2.6.0.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.antlr\2.6.0\org.eclipse.persistence.antlr-2.6.0.jar;E:\JFLP\home\m2\org\glassfish\javax.json\1.0.4\javax.json-1.0.4.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.jpa.jpql\2.6.0\org.eclipse.persistence.jpa.jpql-2.6.0.jar;E:\JFLP\home\m2\org\eclipse\persistence\org.eclipse.persistence.core\2.6.0\org.eclipse.persistence.core-2.6.0.jar;E:\JFLP\home\m2\org\mockejb\mockejb\0.6-beta2\mockejb-0.6-beta2.jar;E:\JFLP\home\m2\oro\oro\2.0.8\oro-2.0.8.jar;E:\JFLP\home\m2\cglib\cglib-full\2.0.2\cglib-full-2.0.2.jar;E:\JFLP\home\m2\org\apache\activemq\activemq-broker\5.11.1\activemq-broker-5.11.1.jar;E:\JFLP\home\m2\org\apache\activemq\activemq-client\5.11.1\activemq-client-5.11.1.jar;E:\JFLP\home\m2\org\apache\geronimo\specs\geronimo-jms_1.1_spec\1.1.1\geronimo-jms_1.1_spec-1.1.1.jar;E:\JFLP\home\m2\org\fusesource\hawtbuf\hawtbuf\1.11\hawtbuf-1.11.jar;E:\JFLP\home\m2\org\apache\geronimo\specs\geronimo-j2ee-management_1.1_spec\1.0.1\geronimo-j2ee-management_1.1_spec-1.0.1.jar;E:\JFLP\home\m2\org\apache\activemq\activemq-openwire-legacy\5.11.1\activemq-openwire-legacy-5.11.1.jar;E:\JFLP\home\m2\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;E:\JFLP\home\m2\ch\qos\logback\logback-core\1.1.3\logback-core-1.1.3.jar;E:\JFLP\home\m2\ch\qos\logback\logback-classic\1.1.3\logback-classic-1.1.3.jar;E:\JFLP\home\m2\org\eclipse\osgi\org.eclipse.osgi\3.7.1\org.eclipse.osgi-3.7.1.jar;E:\JFLP\home\m2\org\apache\felix\org.apache.felix.framework\4.6.0\org.apache.felix.framework-4.6.0.jar;E:\JFLP\home\m2\net\javacrumbs\json-unit\json-unit\1.1.6\json-unit-1.1.6.jar;E:\JFLP\home\m2\net\javacrumbs\json-unit\json-unit-core\1.1.6\json-unit-core-1.1.6.jar;E:\JFLP\home\m2\commons-io\commons-io\2.4\commons-io-2.4.jar;E:\JFLP\home\m2\commons-codec\commons-codec\1.10\commons-codec-1.10.jar;E:\JFLP\home\m2\org\apache\commons\commons-lang3\3.4\commons-lang3-3.4.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\lex"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\JFLP\cobertura\w\134cf304\log4j-core"/>
+    <property name="checkstyle.skip" value="true"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\lex\AppData\Local\Temp\surefire3181987708826830225\surefirebooter-20261104230611833_512.jar;E:\\JFLP\\home\\m2\\org\\jacoco\\org.jacoco.agent\\0.8.7\\org.jacoco.agent-0.8.7-runtime.jar"/>
+    <property name="sun.boot.class.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="1.8.0_504-b01"/>
+    <property name="user.name" value="lex"/>
+    <property name="findbugs.skip" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.endorsed.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="E:\JFLP\home\m2"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\lex\AppData\Local\Temp\"/>
+    <property name="java.version" value="1.8.0_504"/>
+    <property name="user.dir" value="E:\JFLP\cobertura\w\134cf304\log4j-core"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="license.skip" value="true"/>
+    <property name="animal.sniffer.skip" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="failIfNoTests" value="false"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Users\lex\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\lex\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts;C:\Python314;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Git\cmd;C:\Program Files\dotnet;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;E:\Apps\IBM Bob\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;E:\Ollama;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\Program Files\GitHub CLI;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vendor" value="Temurin"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vm.version" value="25.504-b01"/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.ext.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/>
+    <property name="maven.repo.local" value="E:\JFLP\home\m2"/>
+    <property name="enforcer.skip" value="true"/>
+    <property name="java.class.version" value="52.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+  </properties>
+  <testcase name="test" classname="org.apache.logging.log4j.core.lookup.MarkerLookupConfigTest" time="0.173">
+    <system-out><![CDATA[2026-11-04 23:15:06,408 DEBUG Starting LoggerContext[name=414493378] from configuration at log4j-marker-lookup.yaml
+2026-11-04 23:15:06,411 DEBUG Starting LoggerContext[name=414493378, org.apache.logging.log4j.core.LoggerContext@514dc5f4] with configuration YamlConfiguration[location=E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml]...
+2026-11-04 23:15:06,413 DEBUG Shutdown hook enabled. Registering a new one.
+2026-11-04 23:15:06,418 DEBUG Starting configuration YamlConfiguration[location=E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml]
+2026-11-04 23:15:06,419 DEBUG PluginManager 'Core' found 78 plugins
+2026-11-04 23:15:06,419 DEBUG PluginManager 'Level' found 1 plugins
+2026-11-04 23:15:06,420 DEBUG Processing node for object Appenders
+2026-11-04 23:15:06,420 DEBUG Node Console is of type STRING
+2026-11-04 23:15:06,421 DEBUG Processing node for array RandomAccessFile
+2026-11-04 23:15:06,421 DEBUG Processing RandomAccessFile[0]
+2026-11-04 23:15:06,421 DEBUG Processing node for object PatternLayout
+2026-11-04 23:15:06,422 DEBUG Node Pattern is of type STRING
+2026-11-04 23:15:06,422 DEBUG Returning PatternLayout with parent RandomAccessFile of type layout:class org.apache.logging.log4j.core.layout.PatternLayout
+2026-11-04 23:15:06,422 DEBUG Processing RandomAccessFile[1]
+2026-11-04 23:15:06,423 DEBUG Processing node for object PatternLayout
+2026-11-04 23:15:06,423 DEBUG Node Pattern is of type STRING
+2026-11-04 23:15:06,423 DEBUG Returning PatternLayout with parent RandomAccessFile of type layout:class org.apache.logging.log4j.core.layout.PatternLayout
+2026-11-04 23:15:06,424 DEBUG Processing RandomAccessFile[2]
+2026-11-04 23:15:06,424 DEBUG Processing node for object PatternLayout
+2026-11-04 23:15:06,424 DEBUG Node Pattern is of type STRING
+2026-11-04 23:15:06,425 DEBUG Returning PatternLayout with parent RandomAccessFile of type layout:class org.apache.logging.log4j.core.layout.PatternLayout
+2026-11-04 23:15:06,425 DEBUG Processing node for object Routing
+2026-11-04 23:15:06,425 DEBUG Node name is of type STRING
+2026-11-04 23:15:06,426 DEBUG Processing node for object Routes
+2026-11-04 23:15:06,427 DEBUG Node pattern is of type STRING
+2026-11-04 23:15:06,427 DEBUG Processing node for array Route
+2026-11-04 23:15:06,428 DEBUG Processing Route[0]
+2026-11-04 23:15:06,428 DEBUG Processing Route[1]
+2026-11-04 23:15:06,428 DEBUG Processing Route[2]
+2026-11-04 23:15:06,428 DEBUG Returning Routes with parent Routing of type Routes:class org.apache.logging.log4j.core.appender.routing.Routes
+2026-11-04 23:15:06,428 DEBUG Returning Routing with parent Appenders of type appender:class org.apache.logging.log4j.core.appender.routing.RoutingAppender
+2026-11-04 23:15:06,429 DEBUG Returning Appenders with parent root of type appenders:class org.apache.logging.log4j.core.config.AppendersPlugin
+2026-11-04 23:15:06,429 DEBUG Processing node for object Loggers
+2026-11-04 23:15:06,429 DEBUG Processing node for object Root
+2026-11-04 23:15:06,429 DEBUG Node level is of type STRING
+2026-11-04 23:15:06,430 DEBUG Processing node for array AppenderRef
+2026-11-04 23:15:06,430 DEBUG Processing AppenderRef[0]
+2026-11-04 23:15:06,430 DEBUG Returning Root with parent Loggers of type root:class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger
+2026-11-04 23:15:06,430 DEBUG Returning Loggers with parent root of type loggers:class org.apache.logging.log4j.core.config.LoggersPlugin
+2026-11-04 23:15:06,430 DEBUG Completed parsing configuration
+2026-11-04 23:15:06,431 DEBUG PluginManager 'Lookup' found 12 plugins
+2026-11-04 23:15:06,436 DEBUG Building Plugin[name=layout, class=org.apache.logging.log4j.core.layout.PatternLayout]. Searching for builder factory method...
+2026-11-04 23:15:06,443 DEBUG Found builder factory method [newBuilder]: public static org.apache.logging.log4j.core.layout.PatternLayout$Builder org.apache.logging.log4j.core.layout.PatternLayout.newBuilder().
+2026-11-04 23:15:06,461 DEBUG TypeConverterRegistry initializing.
+2026-11-04 23:15:06,462 DEBUG PluginManager 'TypeConverter' found 21 plugins
+2026-11-04 23:15:06,481 DEBUG Calling build() on class class org.apache.logging.log4j.core.layout.PatternLayout$Builder for element PatternLayout with params(name="%d{ISO8601_BASIC} %-5level %logger{1} %X %msg%n", Configuration(E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml), null, name="null", name="null", name="null", name="null", name="null", )
+2026-11-04 23:15:06,481 DEBUG PluginManager 'Converter' found 33 plugins
+2026-11-04 23:15:06,482 DEBUG Built Plugin[name=layout] OK from builder factory method.
+2026-11-04 23:15:06,482 DEBUG Building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for builder factory method...
+2026-11-04 23:15:06,486 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.RandomAccessFileAppender. Going to try finding a factory method instead.
+2026-11-04 23:15:06,486 DEBUG Still building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for factory method...
+2026-11-04 23:15:06,486 DEBUG Found factory method [createAppender]: public static org.apache.logging.log4j.core.appender.RandomAccessFileAppender org.apache.logging.log4j.core.appender.RandomAccessFileAppender.createAppender(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,org.apache.logging.log4j.core.Layout,org.apache.logging.log4j.core.Filter,java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.Configuration).
+2026-11-04 23:15:06,494 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.RandomAccessFileAppender for element RandomAccessFile with params(name="target/logs/sql.log", name="false", name="SQL_APPENDER", name="null", name="null", name="null", PatternLayout(%d{ISO8601_BASIC} %-5level %logger{1} %X %msg%n), null, name="null", name="null", Configuration(E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml))
+2026-11-04 23:15:06,504 DEBUG Starting RandomAccessFileManager target/logs/sql.log
+2026-11-04 23:15:06,504 DEBUG Built Plugin[name=appender] OK from factory method.
+2026-11-04 23:15:06,505 DEBUG Building Plugin[name=layout, class=org.apache.logging.log4j.core.layout.PatternLayout]. Searching for builder factory method...
+2026-11-04 23:15:06,505 DEBUG Found builder factory method [newBuilder]: public static org.apache.logging.log4j.core.layout.PatternLayout$Builder org.apache.logging.log4j.core.layout.PatternLayout.newBuilder().
+2026-11-04 23:15:06,506 DEBUG Calling build() on class class org.apache.logging.log4j.core.layout.PatternLayout$Builder for element PatternLayout with params(name="%d{ISO8601_BASIC} %-5level %logger{1} %X %msg%n", Configuration(E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml), null, name="null", name="null", name="null", name="null", name="null", )
+2026-11-04 23:15:06,506 DEBUG Built Plugin[name=layout] OK from builder factory method.
+2026-11-04 23:15:06,507 DEBUG Building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for builder factory method...
+2026-11-04 23:15:06,507 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.RandomAccessFileAppender. Going to try finding a factory method instead.
+2026-11-04 23:15:06,507 DEBUG Still building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for factory method...
+2026-11-04 23:15:06,508 DEBUG Found factory method [createAppender]: public static org.apache.logging.log4j.core.appender.RandomAccessFileAppender org.apache.logging.log4j.core.appender.RandomAccessFileAppender.createAppender(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,org.apache.logging.log4j.core.Layout,org.apache.logging.log4j.core.Filter,java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.Configuration).
+2026-11-04 23:15:06,510 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.RandomAccessFileAppender for element RandomAccessFile with params(name="target/logs/payload.log", name="false", name="PAYLOAD_APPENDER", name="null", name="null", name="null", PatternLayout(%d{ISO8601_BASIC} %-5level %logger{1} %X %msg%n), null, name="null", name="null", Configuration(E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml))
+2026-11-04 23:15:06,511 DEBUG Starting RandomAccessFileManager target/logs/payload.log
+2026-11-04 23:15:06,512 DEBUG Built Plugin[name=appender] OK from factory method.
+2026-11-04 23:15:06,512 DEBUG Building Plugin[name=layout, class=org.apache.logging.log4j.core.layout.PatternLayout]. Searching for builder factory method...
+2026-11-04 23:15:06,512 DEBUG Found builder factory method [newBuilder]: public static org.apache.logging.log4j.core.layout.PatternLayout$Builder org.apache.logging.log4j.core.layout.PatternLayout.newBuilder().
+2026-11-04 23:15:06,513 DEBUG Calling build() on class class org.apache.logging.log4j.core.layout.PatternLayout$Builder for element PatternLayout with params(name="%d{ISO8601_BASIC} %-5level %logger{1} %X %msg%n", Configuration(E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml), null, name="null", name="null", name="null", name="null", name="null", )
+2026-11-04 23:15:06,514 DEBUG Built Plugin[name=layout] OK from builder factory method.
+2026-11-04 23:15:06,514 DEBUG Building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for builder factory method...
+2026-11-04 23:15:06,514 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.RandomAccessFileAppender. Going to try finding a factory method instead.
+2026-11-04 23:15:06,514 DEBUG Still building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RandomAccessFileAppender]. Searching for factory method...
+2026-11-04 23:15:06,515 DEBUG Found factory method [createAppender]: public static org.apache.logging.log4j.core.appender.RandomAccessFileAppender org.apache.logging.log4j.core.appender.RandomAccessFileAppender.createAppender(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,org.apache.logging.log4j.core.Layout,org.apache.logging.log4j.core.Filter,java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.Configuration).
+2026-11-04 23:15:06,515 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.RandomAccessFileAppender for element RandomAccessFile with params(name="target/logs/performance.log", name="false", name="PERFORMANCE_APPENDER", name="null", name="null", name="null", PatternLayout(%d{ISO8601_BASIC} %-5level %logger{1} %X %msg%n), null, name="null", name="null", Configuration(E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml))
+2026-11-04 23:15:06,516 DEBUG Starting RandomAccessFileManager target/logs/performance.log
+2026-11-04 23:15:06,517 DEBUG Built Plugin[name=appender] OK from factory method.
+2026-11-04 23:15:06,517 DEBUG Building Plugin[name=Route, class=org.apache.logging.log4j.core.appender.routing.Route]. Searching for builder factory method...
+2026-11-04 23:15:06,518 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.routing.Route. Going to try finding a factory method instead.
+2026-11-04 23:15:06,518 DEBUG Still building Plugin[name=Route, class=org.apache.logging.log4j.core.appender.routing.Route]. Searching for factory method...
+2026-11-04 23:15:06,518 DEBUG Found factory method [createRoute]: public static org.apache.logging.log4j.core.appender.routing.Route org.apache.logging.log4j.core.appender.routing.Route.createRoute(java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.Node).
+2026-11-04 23:15:06,522 DEBUG Calling createRoute on class org.apache.logging.log4j.core.appender.routing.Route for element Route with params(name="PERFORMANCE_APPENDER", name="PERFORMANCE", Node=Route)
+2026-11-04 23:15:06,522 DEBUG Built Plugin[name=Route] OK from factory method.
+2026-11-04 23:15:06,522 DEBUG Building Plugin[name=Route, class=org.apache.logging.log4j.core.appender.routing.Route]. Searching for builder factory method...
+2026-11-04 23:15:06,523 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.routing.Route. Going to try finding a factory method instead.
+2026-11-04 23:15:06,523 DEBUG Still building Plugin[name=Route, class=org.apache.logging.log4j.core.appender.routing.Route]. Searching for factory method...
+2026-11-04 23:15:06,523 DEBUG Found factory method [createRoute]: public static org.apache.logging.log4j.core.appender.routing.Route org.apache.logging.log4j.core.appender.routing.Route.createRoute(java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.Node).
+2026-11-04 23:15:06,524 DEBUG Calling createRoute on class org.apache.logging.log4j.core.appender.routing.Route for element Route with params(name="PAYLOAD_APPENDER", name="PAYLOAD", Node=Route)
+2026-11-04 23:15:06,524 DEBUG Built Plugin[name=Route] OK from factory method.
+2026-11-04 23:15:06,524 DEBUG Building Plugin[name=Route, class=org.apache.logging.log4j.core.appender.routing.Route]. Searching for builder factory method...
+2026-11-04 23:15:06,524 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.routing.Route. Going to try finding a factory method instead.
+2026-11-04 23:15:06,525 DEBUG Still building Plugin[name=Route, class=org.apache.logging.log4j.core.appender.routing.Route]. Searching for factory method...
+2026-11-04 23:15:06,525 DEBUG Found factory method [createRoute]: public static org.apache.logging.log4j.core.appender.routing.Route org.apache.logging.log4j.core.appender.routing.Route.createRoute(java.lang.String,java.lang.String,org.apache.logging.log4j.core.config.Node).
+2026-11-04 23:15:06,525 DEBUG Calling createRoute on class org.apache.logging.log4j.core.appender.routing.Route for element Route with params(name="SQL_APPENDER", name="SQL", Node=Route)
+2026-11-04 23:15:06,525 DEBUG Built Plugin[name=Route] OK from factory method.
+2026-11-04 23:15:06,526 DEBUG Building Plugin[name=Routes, class=org.apache.logging.log4j.core.appender.routing.Routes]. Searching for builder factory method...
+2026-11-04 23:15:06,526 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.routing.Routes. Going to try finding a factory method instead.
+2026-11-04 23:15:06,526 DEBUG Still building Plugin[name=Routes, class=org.apache.logging.log4j.core.appender.routing.Routes]. Searching for factory method...
+2026-11-04 23:15:06,526 DEBUG Found factory method [createRoutes]: public static org.apache.logging.log4j.core.appender.routing.Routes org.apache.logging.log4j.core.appender.routing.Routes.createRoutes(java.lang.String,org.apache.logging.log4j.core.appender.routing.Route[]).
+2026-11-04 23:15:06,527 DEBUG Calling createRoutes on class org.apache.logging.log4j.core.appender.routing.Routes for element Routes with params(name="${marker:}", ={Route(type=static Reference=PERFORMANCE_APPENDER key='PERFORMANCE'), Route(type=static Reference=PAYLOAD_APPENDER key='PAYLOAD'), Route(type=static Reference=SQL_APPENDER key='SQL')})
+2026-11-04 23:15:06,527 DEBUG Built Plugin[name=Routes] OK from factory method.
+2026-11-04 23:15:06,528 DEBUG Building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.routing.RoutingAppender]. Searching for builder factory method...
+2026-11-04 23:15:06,528 DEBUG No builder factory method found in class org.apache.logging.log4j.core.appender.routing.RoutingAppender. Going to try finding a factory method instead.
+2026-11-04 23:15:06,528 DEBUG Still building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.routing.RoutingAppender]. Searching for factory method...
+2026-11-04 23:15:06,529 DEBUG Found factory method [createAppender]: public static org.apache.logging.log4j.core.appender.routing.RoutingAppender org.apache.logging.log4j.core.appender.routing.RoutingAppender.createAppender(java.lang.String,java.lang.String,org.apache.logging.log4j.core.appender.routing.Routes,org.apache.logging.log4j.core.config.Configuration,org.apache.logging.log4j.core.appender.rewrite.RewritePolicy,org.apache.logging.log4j.core.Filter).
+2026-11-04 23:15:06,529 DEBUG Calling createAppender on class org.apache.logging.log4j.core.appender.routing.RoutingAppender for element Routing with params(name="ROUTING_APPENDER", name="null", Routes({Route(type=static Reference=PERFORMANCE_APPENDER key='PERFORMANCE'),Route(type=static Reference=PAYLOAD_APPENDER key='PAYLOAD'),Route(type=static Reference=SQL_APPENDER key='SQL')}), Configuration(E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml), null, null)
+2026-11-04 23:15:06,529 DEBUG Built Plugin[name=appender] OK from factory method.
+2026-11-04 23:15:06,529 DEBUG Building Plugin[name=appenders, class=org.apache.logging.log4j.core.config.AppendersPlugin]. Searching for builder factory method...
+2026-11-04 23:15:06,530 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.AppendersPlugin. Going to try finding a factory method instead.
+2026-11-04 23:15:06,530 DEBUG Still building Plugin[name=appenders, class=org.apache.logging.log4j.core.config.AppendersPlugin]. Searching for factory method...
+2026-11-04 23:15:06,530 DEBUG Found factory method [createAppenders]: public static java.util.concurrent.ConcurrentMap org.apache.logging.log4j.core.config.AppendersPlugin.createAppenders(org.apache.logging.log4j.core.Appender[]).
+2026-11-04 23:15:06,531 ERROR Appenders contains an invalid element or attribute "Console"
+2026-11-04 23:15:06,531 DEBUG Calling createAppenders on class org.apache.logging.log4j.core.config.AppendersPlugin for element Appenders with params(={SQL_APPENDER, PAYLOAD_APPENDER, PERFORMANCE_APPENDER, ROUTING_APPENDER})
+2026-11-04 23:15:06,531 DEBUG Built Plugin[name=appenders] OK from factory method.
+2026-11-04 23:15:06,531 DEBUG Building Plugin[name=AppenderRef, class=org.apache.logging.log4j.core.config.AppenderRef]. Searching for builder factory method...
+2026-11-04 23:15:06,532 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.AppenderRef. Going to try finding a factory method instead.
+2026-11-04 23:15:06,532 DEBUG Still building Plugin[name=AppenderRef, class=org.apache.logging.log4j.core.config.AppenderRef]. Searching for factory method...
+2026-11-04 23:15:06,532 DEBUG Found factory method [createAppenderRef]: public static org.apache.logging.log4j.core.config.AppenderRef org.apache.logging.log4j.core.config.AppenderRef.createAppenderRef(java.lang.String,org.apache.logging.log4j.Level,org.apache.logging.log4j.core.Filter).
+2026-11-04 23:15:06,533 DEBUG Calling createAppenderRef on class org.apache.logging.log4j.core.config.AppenderRef for element AppenderRef with params(name="ROUTING_APPENDER", name="null", null)
+2026-11-04 23:15:06,533 DEBUG Built Plugin[name=AppenderRef] OK from factory method.
+2026-11-04 23:15:06,533 DEBUG Building Plugin[name=root, class=org.apache.logging.log4j.core.config.LoggerConfig$RootLogger]. Searching for builder factory method...
+2026-11-04 23:15:06,537 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger. Going to try finding a factory method instead.
+2026-11-04 23:15:06,538 DEBUG Still building Plugin[name=root, class=org.apache.logging.log4j.core.config.LoggerConfig$RootLogger]. Searching for factory method...
+2026-11-04 23:15:06,538 DEBUG Found factory method [createLogger]: public static org.apache.logging.log4j.core.config.LoggerConfig org.apache.logging.log4j.core.config.LoggerConfig$RootLogger.createLogger(java.lang.String,org.apache.logging.log4j.Level,java.lang.String,org.apache.logging.log4j.core.config.AppenderRef[],org.apache.logging.log4j.core.config.Property[],org.apache.logging.log4j.core.config.Configuration,org.apache.logging.log4j.core.Filter).
+2026-11-04 23:15:06,539 DEBUG Calling createLogger on class org.apache.logging.log4j.core.config.LoggerConfig$RootLogger for element Root with params(name="null", name="TRACE", name="null", ={ROUTING_APPENDER}, ={}, Configuration(E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml), null)
+2026-11-04 23:15:06,541 DEBUG Built Plugin[name=root] OK from factory method.
+2026-11-04 23:15:06,541 DEBUG Building Plugin[name=loggers, class=org.apache.logging.log4j.core.config.LoggersPlugin]. Searching for builder factory method...
+2026-11-04 23:15:06,544 DEBUG No builder factory method found in class org.apache.logging.log4j.core.config.LoggersPlugin. Going to try finding a factory method instead.
+2026-11-04 23:15:06,544 DEBUG Still building Plugin[name=loggers, class=org.apache.logging.log4j.core.config.LoggersPlugin]. Searching for factory method...
+2026-11-04 23:15:06,545 DEBUG Found factory method [createLoggers]: public static org.apache.logging.log4j.core.config.Loggers org.apache.logging.log4j.core.config.LoggersPlugin.createLoggers(org.apache.logging.log4j.core.config.LoggerConfig[]).
+2026-11-04 23:15:06,545 DEBUG Calling createLoggers on class org.apache.logging.log4j.core.config.LoggersPlugin for element Loggers with params(={root})
+2026-11-04 23:15:06,545 DEBUG Built Plugin[name=loggers] OK from factory method.
+2026-11-04 23:15:06,546 DEBUG Started configuration YamlConfiguration[location=E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml] OK.
+2026-11-04 23:15:06,546 DEBUG Shutting down OutputStreamManager SYSTEM_OUT
+2026-11-04 23:15:06,546 DEBUG Stopped org.apache.logging.log4j.core.config.DefaultConfiguration@31204303 OK
+2026-11-04 23:15:06,627 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378
+2026-11-04 23:15:06,633 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=StatusLogger
+2026-11-04 23:15:06,638 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=ContextSelector
+2026-11-04 23:15:06,642 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Loggers,name=
+2026-11-04 23:15:06,645 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Appenders,name=PAYLOAD_APPENDER
+2026-11-04 23:15:06,646 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Appenders,name=SQL_APPENDER
+2026-11-04 23:15:06,646 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Appenders,name=PERFORMANCE_APPENDER
+2026-11-04 23:15:06,647 DEBUG Registering MBean org.apache.logging.log4j2:type=414493378,component=Appenders,name=ROUTING_APPENDER
+2026-11-04 23:15:06,647 DEBUG LoggerContext[name=414493378, org.apache.logging.log4j.core.LoggerContext@514dc5f4] started OK with configuration YamlConfiguration[location=E:\JFLP\cobertura\w\134cf304\log4j-core\target\test-classes\log4j-marker-lookup.yaml].
+2026-11-04 23:15:06,747 DEBUG Using default SystemClock for timestamps
+]]></system-out>
+  </testcase>
+</testsuite>

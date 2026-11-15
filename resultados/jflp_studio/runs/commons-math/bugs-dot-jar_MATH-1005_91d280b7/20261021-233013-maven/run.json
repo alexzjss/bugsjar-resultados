@@ -1,0 +1,92 @@
+{
+  "kind": "maven",
+  "bug": "bugsjar/commons-math/bugs-dot-jar_MATH-1005_91d280b7",
+  "benchmark": "bugsjar",
+  "project": "commons-math",
+  "bug_id": "bugs-dot-jar_MATH-1005_91d280b7",
+  "status": "compilacao_falhou",
+  "started": "2026-10-21T23:30:13",
+  "finished": "2026-10-21T23:33:03",
+  "seconds": 169.834,
+  "attempts": 4,
+  "parent": null,
+  "diagnosis": {
+    "status": "compilacao_falhou",
+    "cause": "Erro de compilação",
+    "evidence": [
+      "[INFO] Changes detected - recompiling the module!",
+      "[INFO] Compiling 795 source files to C:\\Users\\lex\\AppData\\Local\\jflp\\work\\w\\291d2a52\\target\\classes",
+      "[INFO] -------------------------------------------------------------",
+      "[ERROR] COMPILATION ERROR : ",
+      "[INFO] -------------------------------------------------------------",
+      "[ERROR] Source option 5 is no longer supported. Use 6 or later.",
+      "[ERROR] Target option 1.5 is no longer supported. Use 1.6 or later.",
+      "[INFO] 2 errors "
+    ],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [
+    "tentativa 3 ignorada: JDK 17 não encontrado — baixe na tela Ambiente"
+  ],
+  "tests": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0
+  },
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {},
+      "jdk": null,
+      "maven": null,
+      "test_scope": "relevant"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {},
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "relevant"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {},
+      "jdk": 17,
+      "maven": null,
+      "test_scope": "relevant"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {},
+      "jdk": 11,
+      "maven": null,
+      "test_scope": "relevant"
+    }
+  ],
+  "test_scope": "relevant",
+  "relevant_tests": [
+    "org.apache.commons.math3.util.MathArraysTest"
+  ],
+  "module": ".",
+  "truth": [
+    {
+      "cls": "org.apache.commons.math3.util.MathArrays",
+      "line": 820,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.commons.math3.util.MathArrays",
+      "line": 821,
+      "kind": "anchor"
+    }
+  ],
+  "recipe": null,
+  "checkout": "checkout.zip"
+}

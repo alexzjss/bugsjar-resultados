@@ -1,0 +1,1439 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest
+-------------------------------------------------------------------------------
+Tests run: 36, Failures: 0, Errors: 35, Skipped: 0, Time elapsed: 0.350 s <<< FAILURE! -- in org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove8 -- Time elapsed: 0.008 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testReorder -- Time elapsed: 0.010 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove4 -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove5 -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove51 -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testReorder2 -- Time elapsed: 0.010 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testReorder3 -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove71 -- Time elapsed: 0.011 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove7 -- Time elapsed: 0.012 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove9 -- Time elapsed: 0.008 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove2 -- Time elapsed: 0.010 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove6 -- Time elapsed: 0.008 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove61 -- Time elapsed: 0.010 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemove3 -- Time elapsed: 0.010 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemoveNodeWithInvisibleProperty -- Time elapsed: 0.008 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemoveNodeWithInvisibleNonRemovableChild -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemoveNodeWithNonRemovableChild -- Time elapsed: 0.008 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemoveNodeWithNonRemovableProperty -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemoveIfReadingParentIsDenied -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemoveNodeWithInvisibleNonRemovableProperty -- Time elapsed: 0.010 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemoveNodeWithInvisibleChild -- Time elapsed: 0.010 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testEmptySaveNoRootAccess -- Time elapsed: 0.010 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemoveNodeWithPolicy -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testGlobRestriction -- Time elapsed: 0.011 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testGlobRestriction2 -- Time elapsed: 0.011 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testGlobRestriction4 -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testGlobRestriction3 -- Time elapsed: 0.008 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testMixedUserGroupPermissions -- Time elapsed: 0.008 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testAddChildNodePrivilege -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testSingleDenyAfterAllAllowed -- Time elapsed: 0.010 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testGroupPermissions -- Time elapsed: 0.011 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testRemovalJCR242 -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testWriteIfReadingParentIsDenied -- Time elapsed: 0.009 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+
+org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest.testAddChildNodeAndSetProperty -- Time elapsed: 0.008 s <<< ERROR!
+javax.jcr.RepositoryException: Failed to get Repository instance.
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:72)
+	at org.apache.jackrabbit.test.AbstractJCRTest.checkSupportedOption(AbstractJCRTest.java:705)
+	at org.apache.jackrabbit.test.api.security.AbstractAccessControlTest.setUp(AbstractAccessControlTest.java:37)
+	at org.apache.jackrabbit.oak.jcr.security.authorization.AbstractEvaluationTest.setUp(AbstractEvaluationTest.java:86)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.apache.jackrabbit.test.RepositoryStubException: java.lang.reflect.InvocationTargetException
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:219)
+	at org.apache.jackrabbit.test.RepositoryHelper.getRepository(RepositoryHelper.java:68)
+	... 20 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at sun.reflect.GeneratedConstructorAccessor13.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.apache.jackrabbit.test.RepositoryStub.getInstance(RepositoryStub.java:217)
+	... 21 more
+Caused by: java.lang.NoClassDefFoundError: org/apache/jackrabbit/mk/persistence/H2Persistence
+	at org.apache.jackrabbit.mk.core.Repository.init(Repository.java:94)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.init(MicroKernelImpl.java:85)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.<init>(MicroKernelImpl.java:54)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStubBase.<init>(OakRepositoryStubBase.java:49)
+	at org.apache.jackrabbit.oak.jcr.OakRepositoryStub.<init>(OakRepositoryStub.java:32)
+	... 25 more
+

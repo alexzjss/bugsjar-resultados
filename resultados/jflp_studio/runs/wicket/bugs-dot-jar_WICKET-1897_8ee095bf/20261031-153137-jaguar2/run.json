@@ -1,0 +1,1175 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/wicket/bugs-dot-jar_WICKET-1897_8ee095bf",
+  "benchmark": "bugsjar",
+  "project": "wicket",
+  "bug_id": "bugs-dot-jar_WICKET-1897_8ee095bf",
+  "status": "compilacao_falhou",
+  "started": "2026-10-31T15:31:37",
+  "finished": "2026-10-31T15:40:52",
+  "seconds": 555.836,
+  "attempts": 8,
+  "parent": null,
+  "diagnosis": {
+    "status": "compilacao_falhou",
+    "cause": "Erro de compilação",
+    "evidence": [
+      "[INFO] 1 warning",
+      "[INFO] -------------------------------------------------------------",
+      "[INFO] -------------------------------------------------------------",
+      "[ERROR] COMPILATION ERROR : ",
+      "[INFO] -------------------------------------------------------------",
+      "[ERROR] Source option 5 is no longer supported. Use 6 or later.",
+      "[ERROR] Target option 1.5 is no longer supported. Use 1.6 or later.",
+      "[INFO] 2 errors "
+    ],
+    "suggestions": [
+      {
+        "fix": "source-dirs",
+        "params": {},
+        "jdk": null,
+        "maven": null,
+        "label": "Ajustar diretórios de fontes"
+      },
+      {
+        "fix": "junit4",
+        "params": {},
+        "jdk": null,
+        "maven": null,
+        "label": "Adicionar JUnit 4"
+      }
+    ],
+    "warnings": []
+  },
+  "warnings": [
+    "tentativa 5 ignorada: JDK 17 não encontrado — baixe na tela Ambiente",
+    "tentativa 1 (JDK 11): compilacao_falhou",
+    "tentativa 2 (JDK 11): compilacao_falhou",
+    "tentativa 3 (JDK 11): compilacao_falhou",
+    "tentativa 4 (JDK 8): compilacao_falhou",
+    "tentativa 6 (JDK 11): compilacao_falhou",
+    "tentativa 7 (JDK 11): compilacao_falhou"
+  ],
+  "tests": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "junit4",
+        "source-dirs"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "junit4"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 17,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "junit4",
+        "override-version"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8,
+        "override-version": {
+          "plugins": {
+            "org.apache.maven.plugins:maven-surefire-plugin": "3.5.3"
+          }
+        }
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "junit4",
+        "override-version"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8,
+        "override-version": {
+          "plugins": {
+            "org.apache.maven.plugins:maven-surefire-plugin": "3.2.5"
+          }
+        }
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "junit4",
+        "override-version"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8,
+        "override-version": {
+          "plugins": {
+            "org.apache.maven.plugins:maven-surefire-plugin": "3.0.0-M5"
+          }
+        }
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.wicket.stateless.pages.Page1",
+    "org.apache.wicket.stateless.pages.Page2",
+    "org.apache.wicket.stateless.pages.StatelessFormTest"
+  ],
+  "module": "wicket",
+  "truth": [
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 1,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 2,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 3,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 4,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 5,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 6,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 7,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 8,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 9,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 10,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 11,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 12,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 13,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 14,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 15,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 16,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 17,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 18,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 19,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 20,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 21,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 22,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 23,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 24,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 25,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 26,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 27,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 28,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 29,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 30,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 31,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 32,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 33,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 34,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 35,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 36,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 37,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 38,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 39,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 40,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 41,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 42,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 43,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 44,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 45,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 46,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 47,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 48,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 49,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 50,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 51,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 52,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 53,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 54,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 55,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 56,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 57,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 58,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 59,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 60,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 61,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 62,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 63,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 64,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 65,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 66,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 67,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 68,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 69,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 70,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 71,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 72,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 73,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 74,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 75,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 76,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 77,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 78,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 79,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 80,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 81,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 82,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 83,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 84,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 85,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 86,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 87,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 88,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 89,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 90,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 91,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 92,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 93,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 94,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 95,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 96,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 97,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 98,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 99,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 100,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 101,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 102,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 103,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 104,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 105,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 106,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 107,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 108,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 109,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 110,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 111,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 112,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 113,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 114,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 115,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 116,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 117,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 118,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 119,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 120,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 121,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 122,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 123,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 124,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 125,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 126,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 127,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 128,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 129,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 130,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 131,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 132,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 133,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 134,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 135,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 136,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 137,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 138,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 139,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 140,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 141,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 142,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 143,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 144,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 145,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 146,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 147,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 148,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 149,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 150,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 151,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 152,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 153,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 154,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 155,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 156,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 157,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 158,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 159,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 160,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 161,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 162,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 163,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 164,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 165,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 166,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 167,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 168,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 169,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 170,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 171,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 172,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 173,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 174,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 175,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 176,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 177,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 178,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 179,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 180,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 181,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 182,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 183,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 184,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 185,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 186,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 187,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 188,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 189,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 190,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 191,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 192,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 193,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 194,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 195,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.wicket.request.target.component.BookmarkableListenerInterfaceRequestTarget",
+      "line": 196,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}

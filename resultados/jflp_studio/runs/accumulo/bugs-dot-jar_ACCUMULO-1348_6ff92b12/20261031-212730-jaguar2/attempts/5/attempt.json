@@ -1,0 +1,96 @@
+{
+  "config": {
+    "fixes_on": [
+      "compiler-java",
+      "override-version",
+      "skip-rat"
+    ],
+    "fixes_off": [],
+    "params": {
+      "cobertura": true,
+      "max_attempts": 8,
+      "override-version": {
+        "plugins": {
+          "org.apache.maven.plugins:maven-surefire-plugin": "3.2.5"
+        }
+      }
+    },
+    "jdk": null,
+    "maven": null,
+    "test_scope": "all"
+  },
+  "diagnosis": {
+    "status": "desconhecido",
+    "cause": "Falha não reconhecida; veja o log",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "command": [
+    "C:\\apache-maven\\bin\\mvn.cmd",
+    "-B",
+    "-Dmaven.repo.local=E:\\JFLP\\home\\m2",
+    "-s",
+    "E:\\JFLP\\home\\tools\\jflp-settings-mirror.xml",
+    "-f",
+    "jaguar2-pom.xml",
+    "clean",
+    "test",
+    "-Djaguar2.classesDirs=E:\\JFLP\\cobertura\\w\\38b30dcd\\core\\target\\classes",
+    "-Dmaven.test.failure.ignore=true",
+    "-DfailIfNoTests=false",
+    "-Dsurefire.failIfNoSpecifiedTests=false",
+    "-Drat.skip=true",
+    "-Denforcer.skip=true",
+    "-Dcheckstyle.skip=true",
+    "-Dlicense.skip=true",
+    "-Dmaven.javadoc.skip=true",
+    "-Danimal.sniffer.skip=true",
+    "-Dfindbugs.skip=true"
+  ],
+  "toolenv": {
+    "jdk": {
+      "home": "C:\\Program Files\\Java\\jdk-11.0.32.1",
+      "major": 11,
+      "version": "11.0.32.1",
+      "source": "system"
+    },
+    "maven": {
+      "home": "C:\\apache-maven",
+      "version": "3.9.16",
+      "source": "system"
+    },
+    "m2": "E:\\JFLP\\home\\m2"
+  },
+  "status": "desconhecido",
+  "rc": 1,
+  "timed_out": false,
+  "seconds": 113.4,
+  "extra": {
+    "pom_plan": {
+      "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd\">\n  <modelVersion>4.0.0</modelVersion>\n  <parent>\n    <groupId>org.apache.accumulo</groupId>\n    <artifactId>accumulo</artifactId>\n    <version>1.6.0-SNAPSHOT</version>\n  </parent>\n  <artifactId>accumulo-core</artifactId>\n  <name>Core</name>\n  <dependencies>\n    <dependency>\n      <groupId>com.beust</groupId>\n      <artifactId>jcommander</artifactId>\n    </dependency>\n    <dependency>\n      <groupId>jline</groupId>\n      <artifactId>jline</artifactId>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.thrift</groupId>\n      <artifactId>libthrift</artifactId>\n    </dependency>\n    <dependency>\n      <groupId>commons-cli</groupId>\n      <artifactId>commons-cli</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>commons-codec</groupId>\n      <artifactId>commons-codec</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>commons-collections</groupId>\n      <artifactId>commons-collections</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>commons-io</groupId>\n      <artifactId>commons-io</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>commons-lang</groupId>\n      <artifactId>commons-lang</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>commons-logging</groupId>\n      <artifactId>commons-logging</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>log4j</groupId>\n      <artifactId>log4j</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.accumulo</groupId>\n      <artifactId>accumulo-fate</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.accumulo</groupId>\n      <artifactId>accumulo-start</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.accumulo</groupId>\n      <artifactId>accumulo-trace</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.apache.zookeeper</groupId>\n      <artifactId>zookeeper</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.slf4j</groupId>\n      <artifactId>slf4j-api</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.slf4j</groupId>\n      <artifactId>slf4j-log4j12</artifactId>\n      <scope>provided</scope>\n    </dependency>\n    <dependency>\n      <groupId>junit</groupId>\n      <artifactId>junit</artifactId>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-junit4</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-jacoco-provider</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-core</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-xml-exporter</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>br.usp.each.saeg</groupId>\n      <artifactId>jaguar2-csv-exporter</artifactId>\n      <version>0.0.2</version>\n      <scope>test</scope>\n    </dependency>\n  </dependencies>\n  <build>\n    <pluginManagement>\n      <plugins>\n        <plugin>\n          <groupId>org.apache.rat</groupId>\n          <artifactId>apache-rat-plugin</artifactId>\n          <configuration>\n            <excludes>\n              <exclude>src/test/resources/shelltest.txt</exclude>\n            </excludes>\n          </configuration>\n        </plugin>\n      </plugins>\n    </pluginManagement>\n    <plugins>\n      <plugin>\n        <groupId>org.apache.maven.plugins</groupId>\n        <artifactId>maven-resources-plugin</artifactId>\n        <executions>\n          <execution>\n            <id>prepare-filtered-java-source</id>\n            <goals>\n              <goal>copy-resources</goal>\n            </goals>\n            <phase>generate-sources</phase>\n            <configuration>\n              <outputDirectory>${project.build.directory}/filtered-java-src</outputDirectory>\n              <resources>\n                <resource>\n                  <directory>src/main/java-filtered</directory>\n                  <filtering>true</filtering>\n                </resource>\n              </resources>\n            </configuration>\n          </execution>\n        </executions>\n      </plugin>\n      <plugin>\n        <groupId>org.codehaus.mojo</groupId>\n        <artifactId>build-helper-maven-plugin</artifactId>\n        <executions>\n          <execution>\n            <id>add-filtered-java-source</id>\n            <goals>\n              <goal>add-source</goal>\n            </goals>\n            <phase>generate-sources</phase>\n            <configuration>\n              <sources>\n                <source>${project.build.directory}/filtered-java-src</source>\n              </sources>\n            </configuration>\n          </execution>\n        </executions>\n      </plugin>\n      <plugin>\n        <groupId>org.jacoco</groupId>\n        <artifactId>jacoco-maven-plugin</artifactId>\n        <version>0.8.7</version>\n        <executions>\n          <execution>\n            <id>prepare-agent</id>\n            <goals>\n              <goal>prepare-agent</goal>\n            </goals>\n          </execution>\n        </executions>\n      </plugin>\n      <plugin>\n        <groupId>org.apache.maven.plugins</groupId>\n        <artifactId>maven-surefire-plugin</artifactId>\n        <version>3.2.5</version>\n        <configuration>\n          <properties combine.children=\"append\">\n            <property>\n              <name>listener</name>\n              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>\n            </property>\n          </properties>\n        </configuration>\n      </plugin>\n      <plugin>\n        <groupId>org.apache.maven.plugins</groupId>\n        <artifactId>maven-compiler-plugin</artifactId>\n        <version>3.8.0</version>\n        <configuration>\n          <source>1.8</source>\n          <target>1.8</target>\n          <encoding>UTF-8</encoding>\n        </configuration>\n      </plugin>\n      <plugin>\n        <groupId>org.apache.rat</groupId>\n        <artifactId>apache-rat-plugin</artifactId>\n        <configuration>\n          <skip>true</skip>\n          <numUnapprovedLicenses>999999</numUnapprovedLicenses>\n        </configuration>\n      </plugin>\n    </plugins>\n  </build>\n  <profiles>\n    <profile>\n      <id>thrift</id>\n      <build>\n        <plugins>\n          <plugin>\n            <groupId>org.codehaus.mojo</groupId>\n            <artifactId>exec-maven-plugin</artifactId>\n            <executions>\n              <execution>\n                <id>generate-thrift</id>\n                <goals>\n                  <goal>exec</goal>\n                </goals>\n                <phase>generate-sources</phase>\n                <configuration>\n                  <executable>${basedir}/src/main/scripts/generate-thrift.sh</executable>\n                </configuration>\n              </execution>\n            </executions>\n          </plugin>\n        </plugins>\n      </build>\n    </profile>\n    <profile>\n      <!-- profile for building against Hadoop 1.0.x\n      Activate by not specifying hadoop.profile -->\n      <id>hadoop-1.0</id>\n      <activation>\n        <property>\n          <name>!hadoop.profile</name>\n        </property>\n      </activation>\n      <dependencies>\n        <dependency>\n          <groupId>org.apache.hadoop</groupId>\n          <artifactId>hadoop-core</artifactId>\n          <scope>provided</scope>\n        </dependency>\n      </dependencies>\n    </profile>\n    <profile>\n      <!-- profile for building against Hadoop 2.0.x\n      Activate using: mvn -Dhadoop.profile=2.0 -->\n      <id>hadoop-2.0</id>\n      <activation>\n        <property>\n          <name>hadoop.profile</name>\n          <value>2.0</value>\n        </property>\n      </activation>\n      <dependencies>\n        <dependency>\n          <groupId>commons-httpclient</groupId>\n          <artifactId>commons-httpclient</artifactId>\n          <scope>provided</scope>\n        </dependency>\n        <dependency>\n          <groupId>org.apache.avro</groupId>\n          <artifactId>avro</artifactId>\n          <scope>provided</scope>\n        </dependency>\n        <dependency>\n          <groupId>org.apache.hadoop</groupId>\n          <artifactId>hadoop-client</artifactId>\n          <scope>provided</scope>\n        </dependency>\n        <dependency>\n          <groupId>org.apache.hadoop</groupId>\n          <artifactId>hadoop-common</artifactId>\n          <scope>provided</scope>\n        </dependency>\n        <dependency>\n          <groupId>org.apache.hadoop</groupId>\n          <artifactId>hadoop-mapreduce-client-core</artifactId>\n          <scope>provided</scope>\n        </dependency>\n      </dependencies>\n    </profile>\n  </profiles>\n</project>\n",
+      "diff": "--- pom.xml\n+++ jaguar2-pom.xml\n@@ -89,6 +89,36 @@\n     <dependency>\n       <groupId>junit</groupId>\n       <artifactId>junit</artifactId>\n+      <scope>test</scope>\n+    </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-junit4</artifactId>\n+      <version>0.0.2</version>\n+      <scope>test</scope>\n+    </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-jacoco-provider</artifactId>\n+      <version>0.0.2</version>\n+      <scope>test</scope>\n+    </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-core</artifactId>\n+      <version>0.0.2</version>\n+      <scope>test</scope>\n+    </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-xml-exporter</artifactId>\n+      <version>0.0.2</version>\n+      <scope>test</scope>\n+    </dependency>\n+    <dependency>\n+      <groupId>br.usp.each.saeg</groupId>\n+      <artifactId>jaguar2-csv-exporter</artifactId>\n+      <version>0.0.2</version>\n       <scope>test</scope>\n     </dependency>\n   </dependencies>\n@@ -146,6 +176,50 @@\n             </configuration>\n           </execution>\n         </executions>\n+      </plugin>\n+      <plugin>\n+        <groupId>org.jacoco</groupId>\n+        <artifactId>jacoco-maven-plugin</artifactId>\n+        <version>0.8.7</version>\n+        <executions>\n+          <execution>\n+            <id>prepare-agent</id>\n+            <goals>\n+              <goal>prepare-agent</goal>\n+            </goals>\n+          </execution>\n+        </executions>\n+      </plugin>\n+      <plugin>\n+        <groupId>org.apache.maven.plugins</groupId>\n+        <artifactId>maven-surefire-plugin</artifactId>\n+        <version>3.2.5</version>\n+        <configuration>\n+          <properties combine.children=\"append\">\n+            <property>\n+              <name>listener</name>\n+              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>\n+            </property>\n+          </properties>\n+        </configuration>\n+      </plugin>\n+      <plugin>\n+        <groupId>org.apache.maven.plugins</groupId>\n+        <artifactId>maven-compiler-plugin</artifactId>\n+        <version>3.8.0</version>\n+        <configuration>\n+          <source>1.8</source>\n+          <target>1.8</target>\n+          <encoding>UTF-8</encoding>\n+        </configuration>\n+      </plugin>\n+      <plugin>\n+        <groupId>org.apache.rat</groupId>\n+        <artifactId>apache-rat-plugin</artifactId>\n+        <configuration>\n+          <skip>true</skip>\n+          <numUnapprovedLicenses>999999</numUnapprovedLicenses>\n+        </configuration>\n       </plugin>\n     </plugins>\n   </build>",
+      "detected": [
+        "compiler-java",
+        "skip-rat"
+      ],
+      "applied": [
+        "compiler-java",
+        "override-version",
+        "skip-rat"
+      ],
+      "params": {
+        "compiler-java": {},
+        "override-version": {
+          "deps": {},
+          "plugins": {
+            "org.apache.maven.plugins:maven-surefire-plugin": "3.2.5"
+          }
+        },
+        "skip-rat": {}
+      },
+      "warnings": [],
+      "jaguar2_version": "0.0.2"
+    }
+  }
+}

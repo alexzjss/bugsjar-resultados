@@ -1,0 +1,95 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 0, Errors: 9, Skipped: 0, Time elapsed: 71.75 s <<< FAILURE! -- in org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterCustomPrivileges -- Time elapsed: 10.73 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+	at java.util.Arrays.copyOf(Arrays.java:3332)
+	at java.lang.AbstractStringBuilder.ensureCapacityInternal(AbstractStringBuilder.java:124)
+	at java.lang.AbstractStringBuilder.append(AbstractStringBuilder.java:448)
+	at java.lang.StringBuilder.append(StringBuilder.java:141)
+	at org.apache.jackrabbit.mk.json.JsopBuilder.encodedValue(JsopBuilder.java:198)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:62)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:48)
+	at org.apache.jackrabbit.mk.model.CommitBuilder$AddNode.asDiff(CommitBuilder.java:311)
+	at org.apache.jackrabbit.mk.model.CommitBuilder.doCommit(CommitBuilder.java:177)
+	at org.apache.jackrabbit.mk.model.CommitBuilder.doCommit(CommitBuilder.java:93)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.commit(MicroKernelImpl.java:514)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStore.commit(KernelNodeStore.java:250)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$Persisted.persistTransientHead(KernelNodeStoreBranch.java:395)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$Persisted.<init>(KernelNodeStoreBranch.java:326)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$BranchState.persist(KernelNodeStoreBranch.java:168)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$InMemory.setRoot(KernelNodeStoreBranch.java:268)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch.setRoot(KernelNodeStoreBranch.java:86)
+	at org.apache.jackrabbit.oak.kernel.KernelRootBuilder.purge(KernelRootBuilder.java:168)
+	at org.apache.jackrabbit.oak.kernel.KernelRootBuilder.merge(KernelRootBuilder.java:136)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStore.merge(KernelNodeStore.java:169)
+	at org.apache.jackrabbit.oak.spi.lifecycle.OakInitializer.initialize(OakInitializer.java:44)
+	at org.apache.jackrabbit.oak.Oak.createContentRepository(Oak.java:399)
+	at org.apache.jackrabbit.oak.jcr.Jcr.createRepository(Jcr.java:154)
+	at org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.setUp(PrivilegeRegistrationTest.java:59)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterReservedName -- Time elapsed: 9.061 s <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3332)
+	at java.lang.AbstractStringBuilder.ensureCapacityInternal(AbstractStringBuilder.java:124)
+	at java.lang.AbstractStringBuilder.append(AbstractStringBuilder.java:448)
+	at java.lang.StringBuilder.append(StringBuilder.java:141)
+	at org.apache.jackrabbit.mk.json.JsopBuilder.encodedValue(JsopBuilder.java:198)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:62)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:66)
+	at org.apache.jackrabbit.mk.json.JsonObject.toJson(JsonObject.java:48)
+	at org.apache.jackrabbit.mk.model.CommitBuilder$AddNode.asDiff(CommitBuilder.java:311)
+	at org.apache.jackrabbit.mk.model.CommitBuilder.doCommit(CommitBuilder.java:177)
+	at org.apache.jackrabbit.mk.model.CommitBuilder.doCommit(CommitBuilder.java:93)
+	at org.apache.jackrabbit.mk.core.MicroKernelImpl.commit(MicroKernelImpl.java:514)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStore.commit(KernelNodeStore.java:250)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$Persisted.persistTransientHead(KernelNodeStoreBranch.java:395)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$Persisted.<init>(KernelNodeStoreBranch.java:326)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$BranchState.persist(KernelNodeStoreBranch.java:168)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch$InMemory.setRoot(KernelNodeStoreBranch.java:268)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStoreBranch.setRoot(KernelNodeStoreBranch.java:86)
+	at org.apache.jackrabbit.oak.kernel.KernelRootBuilder.purge(KernelRootBuilder.java:168)
+	at org.apache.jackrabbit.oak.kernel.KernelRootBuilder.merge(KernelRootBuilder.java:136)
+	at org.apache.jackrabbit.oak.kernel.KernelNodeStore.merge(KernelNodeStore.java:169)
+	at org.apache.jackrabbit.oak.spi.lifecycle.OakInitializer.initialize(OakInitializer.java:44)
+	at org.apache.jackrabbit.oak.Oak.createContentRepository(Oak.java:399)
+	at org.apache.jackrabbit.oak.jcr.Jcr.createRepository(Jcr.java:154)
+	at org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.setUp(PrivilegeRegistrationTest.java:59)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomPrivilegeVisibleToNewSession -- Time elapsed: 3.750 s <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomDefinitionsWithCyclicReferences -- Time elapsed: 4.732 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomPrivilegeVisibleAfterRefresh -- Time elapsed: 3.830 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterPrivilegeWithPendingChanges -- Time elapsed: 4.971 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterPrivilegeWithIllegalName -- Time elapsed: 6.037 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterCustomPrivilegesVisibleInContent -- Time elapsed: 5.955 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterPrivilegeWithReadOnly -- Time elapsed: 11.09 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+

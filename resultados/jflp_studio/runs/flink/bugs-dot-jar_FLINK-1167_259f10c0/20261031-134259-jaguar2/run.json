@@ -1,0 +1,608 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/flink/bugs-dot-jar_FLINK-1167_259f10c0",
+  "benchmark": "bugsjar",
+  "project": "flink",
+  "bug_id": "bugs-dot-jar_FLINK-1167_259f10c0",
+  "status": "ok_testes_falhando",
+  "started": "2026-10-31T13:42:59",
+  "finished": "2026-10-31T13:47:01",
+  "seconds": 242.646,
+  "attempts": 1,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [],
+  "tests": {
+    "total": 93,
+    "passed": 91,
+    "failed": 2,
+    "error": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "test": "org.apache.flink.compiler.java.IterationCompilerTest#testIterationWithUnionRoot",
+      "message": "An error occurred while translating the optimized plan to a nephele JobGraph: Error translating node 'Union \"Union\" : UNION [[ GlobalProperties [partitioning=RANDOM] ]] [[ LocalProperties [ordering=null, grouped=null, unique=null] ]]': null",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.flink.compiler.java.IterationCompilerTest",
+        "method": "testIterationWithUnionRoot",
+        "file": "IterationCompilerTest.java",
+        "line": 106
+      }
+    },
+    {
+      "test": "org.apache.flink.compiler.java.IterationCompilerTest#testWorksetIterationWithUnionRoot",
+      "message": "An error occurred while translating the optimized plan to a nephele JobGraph: Error translating node 'Union \"Union\" : UNION [[ GlobalProperties [partitioning=RANDOM] ]] [[ LocalProperties [ordering=null, grouped=null, unique=null] ]]': null",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.flink.compiler.java.IterationCompilerTest",
+        "method": "testWorksetIterationWithUnionRoot",
+        "file": "IterationCompilerTest.java",
+        "line": 141
+      }
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.flink.compiler.java.IterationCompilerTest"
+  ],
+  "module": "flink-compiler",
+  "truth": [
+    {
+      "cls": "org.apache.flink.compiler.dag.BulkIterationNode",
+      "line": 135,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.dag.WorksetIterationNode",
+      "line": 163,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 19,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 29,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 50,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 268,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 272,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 273,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 274,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 275,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 276,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 278,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 279,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 282,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 283,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 286,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 287,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 288,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 289,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 290,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 291,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 292,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 293,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 294,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 295,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 296,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 297,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 298,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 299,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 300,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 301,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 302,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 303,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 304,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 305,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 306,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 307,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 308,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 309,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 310,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 311,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 312,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 313,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 314,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 315,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 316,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 317,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 318,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 319,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 320,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 321,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 322,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 323,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 324,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 325,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 326,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 327,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 328,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 329,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 330,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 331,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 332,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 333,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 334,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 335,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 336,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 339,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 340,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 341,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 342,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 343,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 344,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 345,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 346,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 349,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 350,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 351,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 352,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 353,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 354,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 355,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 356,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 357,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 358,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 359,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 360,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 361,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 362,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 363,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 364,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 365,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 366,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 367,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 368,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 369,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 370,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 371,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 372,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 373,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 374,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 375,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 376,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 377,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 380,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 381,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 382,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.flink.compiler.plandump.PlanJSONDumpGenerator",
+      "line": 383,
+      "kind": "anchor"
+    }
+  ],
+  "recipe": null
+}

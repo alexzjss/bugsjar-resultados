@@ -1,0 +1,92 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 0, Errors: 8, Skipped: 0, Time elapsed: 41.09 s <<< FAILURE! -- in org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterInvalidNewAggregate -- Time elapsed: 3.572 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+	at java.util.HashMap.newNode(HashMap.java:1774)
+	at java.util.HashMap.putVal(HashMap.java:632)
+	at java.util.HashMap.put(HashMap.java:613)
+	at org.apache.jackrabbit.oak.plugins.memory.ModifiedNodeState.squeeze(ModifiedNodeState.java:105)
+	at org.apache.jackrabbit.oak.plugins.memory.ModifiedNodeState.squeeze(ModifiedNodeState.java:110)
+	at org.apache.jackrabbit.oak.plugins.memory.ModifiedNodeState.squeeze(ModifiedNodeState.java:110)
+	at org.apache.jackrabbit.oak.plugins.memory.ModifiedNodeState.squeeze(ModifiedNodeState.java:110)
+	at org.apache.jackrabbit.oak.plugins.memory.ModifiedNodeState.squeeze(ModifiedNodeState.java:110)
+	at org.apache.jackrabbit.oak.plugins.memory.MemoryNodeStore$MemoryNodeStoreBranch.setRoot(MemoryNodeStore.java:197)
+	at org.apache.jackrabbit.oak.plugins.memory.MemoryNodeStore.merge(MemoryNodeStore.java:91)
+	at org.apache.jackrabbit.oak.core.AbstractRoot.commit(AbstractRoot.java:248)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.ReadWriteNodeTypeManager.registerNodeTypes(ReadWriteNodeTypeManager.java:147)
+	at org.apache.jackrabbit.commons.cnd.CndImporter.registerNodeTypes(CndImporter.java:162)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.BuiltInNodeTypes.registerBuiltinNodeTypes(BuiltInNodeTypes.java:103)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.BuiltInNodeTypes.register(BuiltInNodeTypes.java:95)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.InitialContent.initialize(InitialContent.java:87)
+	at org.apache.jackrabbit.oak.spi.lifecycle.CompositeInitializer.initialize(CompositeInitializer.java:49)
+	at org.apache.jackrabbit.oak.spi.lifecycle.OakInitializer.initialize(OakInitializer.java:43)
+	at org.apache.jackrabbit.oak.Oak.createContentRepository(Oak.java:399)
+	at org.apache.jackrabbit.oak.jcr.Jcr.createRepository(Jcr.java:154)
+	at org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.setUp(PrivilegeRegistrationTest.java:59)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterPrivilegeWithReadOnly -- Time elapsed: 1.622 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+	at org.apache.jackrabbit.oak.plugins.memory.MemoryNodeBuilder.setProperty(MemoryNodeBuilder.java:398)
+	at org.apache.jackrabbit.oak.plugins.memory.MemoryNodeBuilder.setProperty(MemoryNodeBuilder.java:406)
+	at org.apache.jackrabbit.oak.core.MutableTree.setProperty(MutableTree.java:348)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.PropertyDefinitionTemplateImpl.writeTo(PropertyDefinitionTemplateImpl.java:103)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.NodeTypeTemplateImpl.writeTo(NodeTypeTemplateImpl.java:173)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.ReadWriteNodeTypeManager.registerNodeTypes(ReadWriteNodeTypeManager.java:145)
+	at org.apache.jackrabbit.commons.cnd.CndImporter.registerNodeTypes(CndImporter.java:162)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.BuiltInNodeTypes.registerBuiltinNodeTypes(BuiltInNodeTypes.java:103)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.BuiltInNodeTypes.register(BuiltInNodeTypes.java:95)
+	at org.apache.jackrabbit.oak.plugins.nodetype.write.InitialContent.initialize(InitialContent.java:87)
+	at org.apache.jackrabbit.oak.spi.lifecycle.CompositeInitializer.initialize(CompositeInitializer.java:49)
+	at org.apache.jackrabbit.oak.spi.lifecycle.OakInitializer.initialize(OakInitializer.java:43)
+	at org.apache.jackrabbit.oak.Oak.createContentRepository(Oak.java:399)
+	at org.apache.jackrabbit.oak.jcr.Jcr.createRepository(Jcr.java:154)
+	at org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.setUp(PrivilegeRegistrationTest.java:59)
+	at junit.framework.TestCase.runBare(TestCase.java:132)
+	at junit.framework.TestResult$1.protect(TestResult.java:110)
+	at junit.framework.TestResult.runProtected(TestResult.java:128)
+	at junit.framework.TestResult.run(TestResult.java:113)
+	at junit.framework.TestCase.run(TestCase.java:124)
+	at org.apache.jackrabbit.test.AbstractJCRTest.run(AbstractJCRTest.java:464)
+	at junit.framework.TestSuite.runTest(TestSuite.java:243)
+	at junit.framework.TestSuite.run(TestSuite.java:238)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:83)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomDefinitionsWithCyclicReferences -- Time elapsed: 1.459 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterPrivilegeWithIllegalName -- Time elapsed: 2.047 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomPrivilegeVisibleToNewSession -- Time elapsed: 4.057 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterCustomPrivilegesVisibleInContent -- Time elapsed: 1.875 s <<< ERROR!
+java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomPrivilegeVisibleAfterRefresh -- Time elapsed: 1.374 s <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterPrivilegeWithPendingChanges -- Time elapsed: 1.538 s <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+

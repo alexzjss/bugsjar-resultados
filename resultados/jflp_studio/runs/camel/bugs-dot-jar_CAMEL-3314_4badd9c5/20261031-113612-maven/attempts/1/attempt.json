@@ -1,0 +1,69 @@
+{
+  "config": {
+    "fixes_on": [],
+    "fixes_off": [],
+    "params": {
+      "cobertura": true,
+      "max_attempts": 8
+    },
+    "jdk": null,
+    "maven": null,
+    "test_scope": "all"
+  },
+  "diagnosis": {
+    "status": "projeto_invalido",
+    "cause": "O pom.xml herda de um pom pai que não está na pasta escolhida (nem em repositório remoto): escolha a pasta raiz do projeto, que contém o pom pai, e informe esta subpasta como módulo",
+    "evidence": [
+      "[ERROR] The build could not read 10 projects -> [Help 1]",
+      "[ERROR]   ",
+      "[ERROR]   The project org.apache.camel:camel-xmlbeans:2.6-SNAPSHOT (E:\\JFLP\\cobertura\\w\\a90f7408\\components\\camel-xmlbeans\\pom.xml) has 1 error",
+      "[ERROR]     Non-resolvable parent POM for org.apache.camel:camel-xmlbeans:2.6-SNAPSHOT: Failure to find org.apache.camel:camel-parent:pom:2.6-SNAPSHOT in http://repo.fusesource.com/maven2-all was cached in the local repository, resolution will not be reattempted until the update interval of fusesour",
+      "[ERROR]   ",
+      "[ERROR]   The project org.apache.camel:camel-xmpp:2.6-SNAPSHOT (E:\\JFLP\\cobertura\\w\\a90f7408\\components\\camel-xmpp\\pom.xml) has 1 error",
+      "[ERROR]     Non-resolvable parent POM for org.apache.camel:camel-xmpp:2.6-SNAPSHOT: Could not find artifact org.apache.camel:camel-parent:pom:2.6-SNAPSHOT and 'parent.relativePath' points at wrong local POM @ line 22, column 11 -> [Help 2]",
+      "[ERROR]   "
+    ],
+    "suggestions": [],
+    "warnings": []
+  },
+  "command": [
+    "E:\\JFLP\\home\\tools\\apache-maven-3.6.3\\bin\\mvn.cmd",
+    "-B",
+    "-Dmaven.repo.local=E:\\JFLP\\home\\m2",
+    "-s",
+    "E:\\JFLP\\home\\tools\\jflp-settings-mirror.xml",
+    "install",
+    "-DskipTests",
+    "-pl",
+    "camel-core",
+    "-am",
+    "-Drat.skip=true",
+    "-Denforcer.skip=true",
+    "-Dcheckstyle.skip=true",
+    "-Dlicense.skip=true",
+    "-Dmaven.javadoc.skip=true",
+    "-Danimal.sniffer.skip=true",
+    "-Dfindbugs.skip=true"
+  ],
+  "toolenv": {
+    "jdk": {
+      "home": "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot",
+      "major": 8,
+      "version": "1.8.0_504",
+      "source": "system"
+    },
+    "maven": {
+      "home": "E:\\JFLP\\home\\tools\\apache-maven-3.6.3",
+      "version": "3.6.3",
+      "source": "managed"
+    },
+    "m2": "E:\\JFLP\\home\\m2"
+  },
+  "status": "projeto_invalido",
+  "rc": 1,
+  "timed_out": false,
+  "seconds": 8.4,
+  "extra": {
+    "fase": "reactor"
+  }
+}

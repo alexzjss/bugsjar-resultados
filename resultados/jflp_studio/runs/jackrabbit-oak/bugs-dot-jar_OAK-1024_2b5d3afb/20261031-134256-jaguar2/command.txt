@@ -1,0 +1,7 @@
+# fase: reactor
+set "JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot"
+C:\apache-maven\bin\mvn.cmd -B -Dmaven.repo.local=E:\JFLP\home\m2 -s E:\JFLP\home\tools\jflp-settings-mirror.xml install -DskipTests -pl oak-core -am -Drat.skip=true -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true
+# fase: jaguar2
+set "JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot"
+set "JAVA_TOOL_OPTIONS=-Duser.language=en -Duser.country=US"
+C:\apache-maven\bin\mvn.cmd -B -Dmaven.repo.local=E:\JFLP\home\m2 -s E:\JFLP\home\tools\jflp-settings-mirror.xml -f jaguar2-pom.xml clean test -Djaguar2.classesDirs=E:\JFLP\cobertura\w\257c538c\oak-core\target\classes -Dmaven.test.failure.ignore=true -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false -Drat.skip=true -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true

@@ -1,0 +1,52 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 4.479 s <<< FAILURE! - in org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest
+org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls  Time elapsed: 0.415 s  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls(TlsSyslogAppenderTest.java:79)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls(TlsSyslogAppenderTest.java:79)
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls(TlsSyslogAppenderTest.java:79)
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls(TlsSyslogAppenderTest.java:79)
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls(TlsSyslogAppenderTest.java:79)
+
+org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls  Time elapsed: 2.057 s  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls(TlsSyslogAppenderTest.java:71)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls(TlsSyslogAppenderTest.java:71)
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls(TlsSyslogAppenderTest.java:71)
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls(TlsSyslogAppenderTest.java:71)
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls(TlsSyslogAppenderTest.java:71)
+
+org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls  Time elapsed: 0.049 s  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls(TlsSyslogAppenderTest.java:64)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls(TlsSyslogAppenderTest.java:64)
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls(TlsSyslogAppenderTest.java:64)
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls(TlsSyslogAppenderTest.java:64)
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls(TlsSyslogAppenderTest.java:64)
+
+org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLargeLegacyBsdMessageOverTls  Time elapsed: 0.083 s  <<< ERROR!
+org.apache.logging.log4j.core.appender.AppenderLoggingException: Error writing to TLS:localhost:8199
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLargeLegacyBsdMessageOverTls(TlsSyslogAppenderTest.java:55)
+Caused by: javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLargeLegacyBsdMessageOverTls(TlsSyslogAppenderTest.java:55)
+Caused by: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLargeLegacyBsdMessageOverTls(TlsSyslogAppenderTest.java:55)
+Caused by: java.security.cert.CertPathValidatorException: validity check failed
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLargeLegacyBsdMessageOverTls(TlsSyslogAppenderTest.java:55)
+Caused by: java.security.cert.CertificateExpiredException: NotAfter: Fri Aug 05 12:00:53 BRT 2022
+	at org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLargeLegacyBsdMessageOverTls(TlsSyslogAppenderTest.java:55)
+

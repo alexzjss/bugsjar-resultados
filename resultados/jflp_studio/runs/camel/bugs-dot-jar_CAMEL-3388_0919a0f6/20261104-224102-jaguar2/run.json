@@ -1,0 +1,754 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/camel/bugs-dot-jar_CAMEL-3388_0919a0f6",
+  "benchmark": "bugsjar",
+  "project": "camel",
+  "bug_id": "bugs-dot-jar_CAMEL-3388_0919a0f6",
+  "status": "ok_testes_falhando",
+  "started": "2026-11-04T22:41:02",
+  "finished": "2026-11-04T23:25:15",
+  "seconds": 2652.783,
+  "attempts": 2,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [
+    "tentativa 1 (JDK 11): jdk_incompativel"
+  ],
+  "tests": {
+    "total": 3044,
+    "passed": 2973,
+    "failed": 17,
+    "error": 54,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "test": "org.apache.camel.component.bean.BeanWithHeadersAndBodyInject3Test#testInOnly",
+      "message": "mock://finish Body of message: 0. Expected: <Hello!> but was: <null>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileAbsoluteAndRelativeConsumerTest#testAbsolute",
+      "message": "Assertion error at index 0 on mock mock://absolute with predicate: header(CamelFileName) == test\\hello.txt evaluated as: E:\\JFLP\\cobertura\\w\\2a953751\\camel-core\\target\\fileabsolute\\test\\hello.txt == test\\hello.txt on Exchange[null]",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.util.PredicateAssertHelper",
+        "method": "assertMatches",
+        "file": "PredicateAssertHelper.java",
+        "line": 43
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConfigureTest#testUriConfigurations",
+      "message": "expected:<[]some\\nested\\filename...> but was:<[target\\foo\\bar\\]some\\nested\\filename...>",
+      "type": "junit.framework.ComparisonFailure",
+      "frame": {
+        "cls": "org.apache.camel.component.file.FileConfigureTest",
+        "method": "assertFileEndpoint",
+        "file": "FileConfigureTest.java",
+        "line": 104
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConsumePollEnrichFileTest#testPollEnrich",
+      "message": "mock://result The file should exists: target/enrich/.done/AAA.fin",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConsumePollEnrichFileUsingProcessorTest#testPollEnrich",
+      "message": "mock://result The file should exists: target/enrich/.done/AAA.fin",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConsumerDeleteAndMoveFailedTest#testMoveFailed",
+      "message": "mock://result The file should exists: target/failed/error/bye.txt",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConsumerMoveAndMoveFailureTest#testMoveAndMoveFailed",
+      "message": "mock://result The file should exists: target/failed/moved/hello.txt",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConsumerPreMoveDeleteTest#testPreMoveDeleteSameFileTwice",
+      "message": "mock://result Received message count. Expected: <2> but was: <0>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConsumerPreMoveDeleteTest#testPreMoveDelete",
+      "message": "mock://result Received message count. Expected: <1> but was: <0>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConsumerPreMoveNoopTest#testPreMoveNoopSameFileTwice",
+      "message": "mock://result Received message count. Expected: <2> but was: <0>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConsumerPreMoveNoopTest#testPreMoveNoop",
+      "message": "mock://result Received message count. Expected: <1> but was: <0>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileConsumeSimpleRelativeMoveToRelativeTest#testMoveToSubDir",
+      "message": "mock://result The file should exists: ./target/move/.done/bye.txt",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FilePollEnrichTest#testFilePollEnrich",
+      "message": "mock://result The file should exists: target/pollenrich/done/hello.txt",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileProduceTempFileNameTest#testTempFileName",
+      "message": "Exception occurred during execution on the exchange: Exchange[Message: Hello World]",
+      "type": "org.apache.camel.CamelExecutionException",
+      "frame": {
+        "cls": "org.apache.camel.util.ObjectHelper",
+        "method": "wrapCamelExecutionException",
+        "file": "ObjectHelper.java",
+        "line": 1157
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileProduceTempPrefixTest#testTempPrefix",
+      "message": "Exception occurred during execution on the exchange: Exchange[Message: Hello World]",
+      "type": "org.apache.camel.CamelExecutionException",
+      "frame": {
+        "cls": "org.apache.camel.util.ObjectHelper",
+        "method": "wrapCamelExecutionException",
+        "file": "ObjectHelper.java",
+        "line": 1157
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FileProduceTempPrefixTest#testTempPrefixUUIDFilename",
+      "message": "Exception occurred during execution on the exchange: Exchange[Message: Bye World]",
+      "type": "org.apache.camel.CamelExecutionException",
+      "frame": {
+        "cls": "org.apache.camel.util.ObjectHelper",
+        "method": "wrapCamelExecutionException",
+        "file": "ObjectHelper.java",
+        "line": 1157
+      }
+    },
+    {
+      "test": "org.apache.camel.component.file.FromFileMoveFileIfProcessFailsTest#testPollFileAndShouldNotBeMoved",
+      "message": "mock://foo The file should exists: target/movefile/error/hello.txt",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest#testAddRouteDefinitionsFromXmlIsPrepared",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest",
+        "method": "createJaxbContext",
+        "file": "CamelContextAddRouteDefinitionsFromXmlTest.java",
+        "line": 45
+      }
+    },
+    {
+      "test": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest#testRemoveRouteDefinitionsFromXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest",
+        "method": "createJaxbContext",
+        "file": "CamelContextAddRouteDefinitionsFromXmlTest.java",
+        "line": 45
+      }
+    },
+    {
+      "test": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest#testAddRouteDefinitionsFromXml2",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest",
+        "method": "createJaxbContext",
+        "file": "CamelContextAddRouteDefinitionsFromXmlTest.java",
+        "line": 45
+      }
+    },
+    {
+      "test": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest#testAddRouteDefinitionsFromXml3",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest",
+        "method": "createJaxbContext",
+        "file": "CamelContextAddRouteDefinitionsFromXmlTest.java",
+        "line": 45
+      }
+    },
+    {
+      "test": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest#testAddRouteDefinitionsFromXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.impl.CamelContextAddRouteDefinitionsFromXmlTest",
+        "method": "createJaxbContext",
+        "file": "CamelContextAddRouteDefinitionsFromXmlTest.java",
+        "line": 45
+      }
+    },
+    {
+      "test": "org.apache.camel.issues.SplitPropertiesFileIssueTest#testSplitPropertiesFileAndRoute",
+      "message": "mock://foo The file should exists: target/file/splitprop/done/myprop.txt",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.language.XPathRouteConcurrentBigTest#testConcurrent",
+      "message": "mock://result Received message count. Expected: <222> but was: <0>",
+      "type": "java.lang.AssertionError",
+      "frame": {
+        "cls": "org.apache.camel.component.mock.MockEndpoint",
+        "method": "fail",
+        "file": "MockEndpoint.java",
+        "line": 1003
+      }
+    },
+    {
+      "test": "org.apache.camel.model.GenerateXmFromCamelContextlTest#testCreateRouteFromCamelCOntext",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.GenerateXmlTest#testGroovyFilterXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.GenerateXmlTest#testCreateSimpleXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.LoadRouteFromXmlTest#testLoadRouteFromXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.impl.DefaultCamelContext",
+        "method": "loadRoutesDefinition",
+        "file": "DefaultCamelContext.java",
+        "line": 574
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseSetHeaderToConstantXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseSetOutHeaderXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseXMLBeansDataFormat",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseStreamResequencerXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseCvsDataFormat",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseRouteWithChoiceXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseBatchResequencerXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseJaxbDataFormat",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testLoop",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseRandomLoadBalance",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseStickyLoadBalance",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseTopicLoadBalance",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseSimpleRouteXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseProcessorWithFilterXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseXMLSecurityDataFormat",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseRecipientListXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseRSSDataFormat",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseCastorDataFormat",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseXStreamDataFormat",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseBindyDataFormat",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseFailoverLoadBalance",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseConvertBodyXml",
+      "message": "Provider com.sun.xml.internal.bind.v2.ContextFactory could not be instantiated: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 1 counts of IllegalAnnotationExceptions\nClass has two properties of the same name \"outputs\"\n this problem is related to the following location:\n  at public java.util.List org.apache.camel.model.ResequenceDefinition.getOutputs()\n  at org.apache.camel.model.ResequenceDefinition\n this problem is related to the following location:\n  at private java.util.Li",
+      "type": "javax.xml.bind.JAXBException",
+      "frame": {
+        "cls": "org.apache.camel.model.XmlTestSupport",
+        "method": "createJaxbContext",
+        "file": "XmlTestSupport.java",
+        "line": 58
+      }
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseFlatpackDataFormat",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseHL7DataFormat",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseJSonDataFormat",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseJibxDataFormat",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseLoadBalance",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseProcessorWithElFilterXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseProcessorWithGroovyFilterXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseProcessorWithHeaderFilterXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseProcessorXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseRoutingSlipWithHeaderAndDelimiterSetXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseRoutingSlipWithHeaderSetXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseRoutingSlipXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseSetBodyXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseSetHeaderXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseSetOutHeaderToConstantXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseSplitterXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseStaticRecipientListXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseTidyMarkupDataFormat",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.model.XmlParseTest#testParseTransformXml",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.processor.MulticastParallelTwoTimeoutTest#testMulticastParallelTwoTimeout",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.camel.view.ModelFileGeneratorTest#testGenerateModel",
+      "message": null,
+      "type": null,
+      "frame": null
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "javac7",
+        "junit4"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": 8,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.camel.component.bean.BeanWithHeadersAndBodyInject3Test"
+  ],
+  "module": "camel-core",
+  "truth": [
+    {
+      "cls": "org.apache.camel.builder.ExpressionBuilder",
+      "line": 257,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.camel.builder.ExpressionBuilder",
+      "line": 262,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}

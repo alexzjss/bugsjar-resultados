@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.logging.log4j.core.impl.ThrowableProxyTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 6.893 s <<< FAILURE! - in org.apache.logging.log4j.core.impl.ThrowableProxyTest
+org.apache.logging.log4j.core.impl.ThrowableProxyTest.testSerialization_getExtendedStackTraceAsStringWithNestedThrowableDepth1  Time elapsed: 0.175 s  <<< ERROR!
+java.lang.NullPointerException
+	at org.apache.logging.log4j.core.impl.ThrowableProxyTest.testSerialization_getExtendedStackTraceAsStringWithNestedThrowable(ThrowableProxyTest.java:174)
+	at org.apache.logging.log4j.core.impl.ThrowableProxyTest.testSerialization_getExtendedStackTraceAsStringWithNestedThrowableDepth1(ThrowableProxyTest.java:152)
+
+org.apache.logging.log4j.core.impl.ThrowableProxyTest.testSerialization_getExtendedStackTraceAsStringWithNestedThrowableDepth2  Time elapsed: 0.021 s  <<< ERROR!
+java.lang.NullPointerException
+	at org.apache.logging.log4j.core.impl.ThrowableProxyTest.testSerialization_getExtendedStackTraceAsStringWithNestedThrowable(ThrowableProxyTest.java:174)
+	at org.apache.logging.log4j.core.impl.ThrowableProxyTest.testSerialization_getExtendedStackTraceAsStringWithNestedThrowableDepth2(ThrowableProxyTest.java:159)
+
+org.apache.logging.log4j.core.impl.ThrowableProxyTest.testSerialization_getExtendedStackTraceAsStringWithNestedThrowableDepth3  Time elapsed: 0.016 s  <<< ERROR!
+java.lang.NullPointerException
+	at org.apache.logging.log4j.core.impl.ThrowableProxyTest.testSerialization_getExtendedStackTraceAsStringWithNestedThrowable(ThrowableProxyTest.java:174)
+	at org.apache.logging.log4j.core.impl.ThrowableProxyTest.testSerialization_getExtendedStackTraceAsStringWithNestedThrowableDepth3(ThrowableProxyTest.java:166)
+

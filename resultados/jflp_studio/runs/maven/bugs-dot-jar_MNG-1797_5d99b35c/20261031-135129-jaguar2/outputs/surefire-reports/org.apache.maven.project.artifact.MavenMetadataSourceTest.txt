@@ -1,0 +1,34 @@
+-------------------------------------------------------------------------------
+Test set: org.apache.maven.project.artifact.MavenMetadataSourceTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.186 s <<< FAILURE! -- in org.apache.maven.project.artifact.MavenMetadataSourceTest
+org.apache.maven.project.artifact.MavenMetadataSourceTest.testShouldNotCarryExclusionsOverFromDependencyToDependency -- Time elapsed: 0.070 s <<< FAILURE!
+junit.framework.AssertionFailedError: expected same:<org.apache.maven.artifact.resolver.filter.ScopeArtifactFilter@22ad1bae> was not:<org.apache.maven.artifact.resolver.filter.AndArtifactFilter@4116f66a>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotSame(Assert.java:325)
+	at junit.framework.Assert.assertSame(Assert.java:288)
+	at junit.framework.Assert.assertSame(Assert.java:296)
+	at junit.framework.TestCase.assertSame(TestCase.java:465)
+	at org.apache.maven.project.artifact.MavenMetadataSourceTest.testShouldNotCarryExclusionsOverFromDependencyToDependency(MavenMetadataSourceTest.java:67)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:176)
+	at junit.framework.TestCase.runBare(TestCase.java:141)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:129)
+	at junit.framework.TestSuite.runTest(TestSuite.java:252)
+	at junit.framework.TestSuite.run(TestSuite.java:247)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:86)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+

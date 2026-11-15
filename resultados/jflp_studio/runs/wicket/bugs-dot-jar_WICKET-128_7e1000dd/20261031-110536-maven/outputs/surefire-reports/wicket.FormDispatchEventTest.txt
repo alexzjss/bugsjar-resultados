@@ -1,0 +1,30 @@
+-------------------------------------------------------------------------------
+Test set: wicket.FormDispatchEventTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.039 sec <<< FAILURE!
+testDropDownEvent(wicket.FormDispatchEventTest)  Time elapsed: 0.033 sec  <<< ERROR!
+wicket.WicketRuntimeException: Internal error cloning object. Make sure all dependent objects implement Serializable. Class: wicket.protocol.http.SecondLevelCacheSessionStore$SecondLevelCachePageMap
+	at wicket.Session.setAttribute(Session.java:1049)
+	at wicket.Session.update(Session.java:1116)
+	at wicket.protocol.http.WebSession.update(WebSession.java:119)
+	at wicket.FormDispatchEventTest.testDropDownEvent(FormDispatchEventTest.java:103)
+Caused by: java.io.NotSerializableException: wicket.ajax.AjaxRequestTargetTest
+	at java.io.ObjectOutputStream.writeObject0(ObjectOutputStream.java:1184)
+	at java.io.ObjectOutputStream.defaultWriteFields(ObjectOutputStream.java:1548)
+	at java.io.ObjectOutputStream.writeSerialData(ObjectOutputStream.java:1509)
+	at java.io.ObjectOutputStream.writeOrdinaryObject(ObjectOutputStream.java:1432)
+	at java.io.ObjectOutputStream.writeObject0(ObjectOutputStream.java:1178)
+	at java.io.ObjectOutputStream.writeArray(ObjectOutputStream.java:1378)
+	at java.io.ObjectOutputStream.writeObject0(ObjectOutputStream.java:1174)
+	at java.io.ObjectOutputStream.defaultWriteFields(ObjectOutputStream.java:1548)
+	at java.io.ObjectOutputStream.writeSerialData(ObjectOutputStream.java:1509)
+	at java.io.ObjectOutputStream.writeOrdinaryObject(ObjectOutputStream.java:1432)
+	at java.io.ObjectOutputStream.writeObject0(ObjectOutputStream.java:1178)
+	at java.io.ObjectOutputStream.defaultWriteFields(ObjectOutputStream.java:1548)
+	at java.io.ObjectOutputStream.writeSerialData(ObjectOutputStream.java:1509)
+	at java.io.ObjectOutputStream.writeOrdinaryObject(ObjectOutputStream.java:1432)
+	at java.io.ObjectOutputStream.writeObject0(ObjectOutputStream.java:1178)
+	at java.io.ObjectOutputStream.writeObject(ObjectOutputStream.java:348)
+	at wicket.Session.setAttribute(Session.java:1043)
+	... 31 more
+

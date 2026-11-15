@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.apache.commons.math3.util.FastMathTest" time="12.749" tests="48" errors="0" skipped="1" failures="1">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="jaguar2.classesDirs" value="E:\JFLP\cobertura\w\0921e566\target\classes"/>
+    <property name="java.class.path" value="E:\JFLP\cobertura\w\0921e566\target\test-classes;E:\JFLP\cobertura\w\0921e566\target\classes;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="java.vm.vendor" value="Temurin"/>
+    <property name="maven.javadoc.skip" value="true"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="rat.skip" value="true"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\lex\AppData\Local\Temp\surefire864412089520588794\surefirebooter-20261031114300862_3.jar C:\Users\lex\AppData\Local\Temp\surefire864412089520588794 2026-10-31T11-42-56_809-jvmRun1 surefire-20261031114300862_1tmp surefire_0-20261031114300862_2tmp"/>
+    <property name="surefire.test.class.path" value="E:\JFLP\cobertura\w\0921e566\target\test-classes;E:\JFLP\cobertura\w\0921e566\target\classes;E:\JFLP\home\m2\junit\junit\4.11\junit-4.11.jar;E:\JFLP\home\m2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-junit4\0.0.2\jaguar2-junit4-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-jacoco-provider\0.0.2\jaguar2-jacoco-provider-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-api\0.0.2\jaguar2-api-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-commons\0.0.2\jaguar2-commons-0.0.2.jar;E:\JFLP\home\m2\org\jacoco\org.jacoco.core\0.8.7\org.jacoco.core-0.8.7.jar;E:\JFLP\home\m2\org\ow2\asm\asm\9.1\asm-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;E:\JFLP\home\m2\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-core\0.0.2\jaguar2-core-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-xml-exporter\0.0.2\jaguar2-xml-exporter-0.0.2.jar;E:\JFLP\home\m2\br\usp\each\saeg\jaguar2-csv-exporter\0.0.2\jaguar2-csv-exporter-0.0.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\lex"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre"/>
+    <property name="basedir" value="E:\JFLP\cobertura\w\0921e566"/>
+    <property name="file.separator" value="\"/>
+    <property name="checkstyle.skip" value="true"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Users\lex\AppData\Local\Temp\surefire864412089520588794\surefirebooter-20261031114300862_3.jar;E:\\JFLP\\home\\m2\\org\\jacoco\\org.jacoco.agent\\0.8.7\\org.jacoco.agent-0.8.7-runtime.jar"/>
+    <property name="sun.boot.class.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\classes"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="1.8.0_504-b01"/>
+    <property name="user.name" value="lex"/>
+    <property name="findbugs.skip" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.endorsed.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\endorsed"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="E:\JFLP\home\m2"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\lex\AppData\Local\Temp\"/>
+    <property name="java.version" value="1.8.0_504"/>
+    <property name="user.dir" value="E:\JFLP\cobertura\w\0921e566"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="license.skip" value="true"/>
+    <property name="animal.sniffer.skip" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="failIfNoTests" value="false"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\msys64\mingw64\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;;C:\caminho\para\apache-maven-3.x.x\bin;C:\apache-maven\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\bin;C:\apache-maven\bin;C:\Program Files\GitHub CLI\;C:\Users\lex\.cargo\bin;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\lex\AppData\Local\GitHubDesktop\bin;C:\Users\lex\AppData\Local\spicetify;C:\Users\lex\AppData\Roaming\npm;C:\Users\lex\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\lex\AppData\Local\Microsoft\WindowsApps;E:\Apps\IBM Bob\bin;C:\msys64\ucrt64\bin;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe;;C:\Users\lex\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\;C:\Users\lex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Temurin"/>
+    <property name="java.vm.version" value="25.504-b01"/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="java.ext.dirs" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-hotspot\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="maven.repo.local" value="E:\JFLP\home\m2"/>
+    <property name="enforcer.skip" value="true"/>
+    <property name="java.class.version" value="52.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+  </properties>
+  <testcase name="testLogSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.0"/>
+  <testcase name="testDoubleNextAfterSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.0"/>
+  <testcase name="testIndicatorDouble" classname="org.apache.commons.math3.util.FastMathTest" time="0.0"/>
+  <testcase name="testAtan2SpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.0"/>
+  <testcase name="testCbrtAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="1.322"/>
+  <testcase name="testAtan2" classname="org.apache.commons.math3.util.FastMathTest" time="0.021"/>
+  <testcase name="checkMissingFastMathClasses" classname="org.apache.commons.math3.util.FastMathTest" time="0.017">
+    <failure message="FastMath should implement all StrictMath methods" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: FastMath should implement all StrictMath methods
+	at org.junit.Assert.fail(Assert.java:88)
+	at org.junit.Assert.assertTrue(Assert.java:41)
+	at org.apache.commons.math3.util.FastMathTest.checkMissingFastMathClasses(FastMathTest.java:1109)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:309)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[FastMath does not implement: public static long java.lang.StrictMath.addExact(long,long)
+FastMath does not implement: public static int java.lang.StrictMath.addExact(int,int)
+FastMath does not implement: public static int java.lang.StrictMath.multiplyExact(int,int)
+FastMath does not implement: public static long java.lang.StrictMath.multiplyExact(long,long)
+FastMath does not implement: public static long java.lang.StrictMath.subtractExact(long,long)
+FastMath does not implement: public static int java.lang.StrictMath.subtractExact(int,int)
+FastMath does not implement: public static int java.lang.StrictMath.toIntExact(long)
+FastMath does not implement: public static int java.lang.StrictMath.floorDiv(int,int)
+FastMath does not implement: public static long java.lang.StrictMath.floorDiv(long,long)
+FastMath does not implement: public static int java.lang.StrictMath.floorMod(int,int)
+FastMath does not implement: public static long java.lang.StrictMath.floorMod(long,long)
+FastMath does not implement: public static double java.lang.StrictMath.nextDown(double)
+FastMath does not implement: public static float java.lang.StrictMath.nextDown(float)
+]]></system-out>
+  </testcase>
+  <testcase name="testLogAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.2"/>
+  <testcase name="testLog1pSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.012"/>
+  <testcase name="testAcosAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="1.466"/>
+  <testcase name="testMinMaxDouble" classname="org.apache.commons.math3.util.FastMathTest" time="0.015"/>
+  <testcase name="testAcosSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.014"/>
+  <testcase name="testPowSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.015"/>
+  <testcase name="testDoubleScalbSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.019"/>
+  <testcase name="testTanhAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="3.509"/>
+  <testcase name="testMath905LargePositive" classname="org.apache.commons.math3.util.FastMathTest" time="0.039"/>
+  <testcase name="testMath905LargeNegative" classname="org.apache.commons.math3.util.FastMathTest" time="0.014"/>
+  <testcase name="testToRadians" classname="org.apache.commons.math3.util.FastMathTest" time="0.07"/>
+  <testcase name="testLogWithBase" classname="org.apache.commons.math3.util.FastMathTest" time="0.015"/>
+  <testcase name="testConstants" classname="org.apache.commons.math3.util.FastMathTest" time="0.015"/>
+  <testcase name="testTanAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.191"/>
+  <testcase name="testMath904" classname="org.apache.commons.math3.util.FastMathTest" time="0.015"/>
+  <testcase name="testFloatScalbSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.01"/>
+  <testcase name="testToDegrees" classname="org.apache.commons.math3.util.FastMathTest" time="0.04"/>
+  <testcase name="testSignumFloat" classname="org.apache.commons.math3.util.FastMathTest" time="0.011"/>
+  <testcase name="testSinAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.093"/>
+  <testcase name="testAtan2Accuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.102"/>
+  <testcase name="testFloatNextAfterSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.01"/>
+  <testcase name="testExpm1Accuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.072"/>
+  <testcase name="testSignumDouble" classname="org.apache.commons.math3.util.FastMathTest" time="0.079"/>
+  <testcase name="testMinMaxFloat" classname="org.apache.commons.math3.util.FastMathTest" time="0.011"/>
+  <testcase name="testHyperbolic" classname="org.apache.commons.math3.util.FastMathTest" time="0.049"/>
+  <testcase name="testCoshAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="1.007"/>
+  <testcase name="testIntPow" classname="org.apache.commons.math3.util.FastMathTest" time="0.022"/>
+  <testcase name="testIndicatorFloat" classname="org.apache.commons.math3.util.FastMathTest" time="0.013"/>
+  <testcase name="testPowAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.19"/>
+  <testcase name="testExpSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.031"/>
+  <testcase name="testLog10Accuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.151"/>
+  <testcase name="testAtanAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.083"/>
+  <testcase name="testNextAfter" classname="org.apache.commons.math3.util.FastMathTest" time="0.01"/>
+  <testcase name="testLog1pAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.073"/>
+  <testcase name="testHyperbolicInverses" classname="org.apache.commons.math3.util.FastMathTest" time="0.024"/>
+  <testcase name="checkExtraFastMathClasses" classname="org.apache.commons.math3.util.FastMathTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="testAsinSpecialCases" classname="org.apache.commons.math3.util.FastMathTest" time="0.01"/>
+  <testcase name="testAsinAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="1.332"/>
+  <testcase name="testCosAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.086"/>
+  <testcase name="testExpAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="0.189"/>
+  <testcase name="testSinhAccuracy" classname="org.apache.commons.math3.util.FastMathTest" time="2.054"/>
+</testsuite>

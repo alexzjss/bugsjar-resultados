@@ -1,0 +1,889 @@
+{
+  "kind": "jaguar2",
+  "bug": "bugsjar/accumulo/bugs-dot-jar_ACCUMULO-1312_d9ab8449",
+  "benchmark": "bugsjar",
+  "project": "accumulo",
+  "bug_id": "bugs-dot-jar_ACCUMULO-1312_d9ab8449",
+  "status": "ok_testes_falhando",
+  "started": "2026-11-05T06:43:46",
+  "finished": "2026-11-05T06:48:53",
+  "seconds": 307.92,
+  "attempts": 2,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [
+    "tentativa 1 (JDK 11): plugin_incompativel"
+  ],
+  "tests": {
+    "total": 434,
+    "passed": 354,
+    "failed": 11,
+    "error": 69,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "test": "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest#testEmptyWrite",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex-2085289989\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest#testRealWrite",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex-1776716378\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest#writeBadVisibility",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex1209533208\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapred.AccumuloInputFormatTest#testMap",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex-197097091\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapred.AccumuloOutputFormatTest#testMR",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex-1513896682\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapred.AccumuloRowInputFormatTest#test",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex-754793230\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapred.TokenFileTest#testMR",
+      "message": "Unable to add tokenFile \"C:\\Users\\lex\\AppData\\Local\\Temp\\root_test.pw3911378929108165276\" to distributed cache.",
+      "type": "java.lang.IllegalStateException",
+      "frame": {
+        "cls": "org.apache.accumulo.core.client.mapreduce.lib.util.ConfiguratorBase",
+        "method": "setConnectorInfo",
+        "file": "ConfiguratorBase.java",
+        "line": 145
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest#testEmptyWrite",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex-1605593569\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest#testRealWrite",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex-422983078\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest#writeBadVisibility",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex989883466\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest#testMap",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex-531071074\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapreduce.AccumuloOutputFormatTest#testMR",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex1325875812\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapreduce.AccumuloRowInputFormatTest#test",
+      "message": "Failed to set permissions of path: \\tmp\\hadoop-lex\\mapred\\staging\\lex-373622016\\.staging to 0700",
+      "type": "java.io.IOException",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.FileUtil",
+        "method": "checkReturnValue",
+        "file": "FileUtil.java",
+        "line": 689
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mapreduce.TokenFileTest#testMR",
+      "message": "Unable to add tokenFile \"C:\\Users\\lex\\AppData\\Local\\Temp\\root_test.pw16763743751372136038\" to distributed cache.",
+      "type": "java.lang.IllegalStateException",
+      "frame": {
+        "cls": "org.apache.accumulo.core.client.mapreduce.lib.util.ConfiguratorBase",
+        "method": "setConnectorInfo",
+        "file": "ConfiguratorBase.java",
+        "line": 145
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.client.mock.MockTableOperationsTest#testFailsWithNoTable",
+      "message": "Unexpected exception, expected<org.apache.accumulo.core.client.TableNotFoundException> but was<java.io.IOException>",
+      "type": "java.lang.Exception",
+      "frame": {
+        "cls": "org.apache.hadoop.fs.RawLocalFileSystem",
+        "method": "create",
+        "file": "RawLocalFileSystem.java",
+        "line": 244
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testRootTabletEncryption",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile10",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile11",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile12",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile13",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile17",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile18",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile19",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test10",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test11",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test12",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test13",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test17",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test18",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test19",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test1",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test2",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test3",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test5",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test6",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test7",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test8",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#test9",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testReseekUnconsumed",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile1",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile2",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile3",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile5",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile6",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile7",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile8",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.file.rfile.RFileTest#testEncRFile9",
+      "message": "Unexpected end of input stream",
+      "type": "java.io.EOFException",
+      "frame": {
+        "cls": "org.apache.hadoop.io.compress.DecompressorStream",
+        "method": "decompress",
+        "file": "DecompressorStream.java",
+        "line": 136
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.AggregatingIteratorTest#test2",
+      "message": "java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator",
+      "type": "java.lang.IllegalArgumentException",
+      "frame": {
+        "cls": "org.apache.accumulo.core.iterators.AggregatingIterator",
+        "method": "init",
+        "file": "AggregatingIterator.java",
+        "line": 173
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.AggregatingIteratorTest#test3",
+      "message": "java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator",
+      "type": "java.lang.IllegalArgumentException",
+      "frame": {
+        "cls": "org.apache.accumulo.core.iterators.AggregatingIterator",
+        "method": "init",
+        "file": "AggregatingIterator.java",
+        "line": 173
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.AggregatingIteratorTest#test4",
+      "message": "java.lang.ClassNotFoundException: IO Error loading class org.apache.accumulo.core.iterators.AggregatingIteratorTest$SummationAggregator",
+      "type": "java.lang.IllegalArgumentException",
+      "frame": {
+        "cls": "org.apache.accumulo.core.iterators.AggregatingIterator",
+        "method": "init",
+        "file": "AggregatingIterator.java",
+        "line": 173
+      }
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.AggregatingIteratorTest#test5",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.AggregatingIteratorTest#test6",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.AggregatingIteratorTest#test7",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.IterUtilTest#test1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.IterUtilTest#test2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.IterUtilTest#test3",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.IterUtilTest#test5",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.CombinerTest#sumAllColumns",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.CombinerTest#sumArrayTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.CombinerTest#test2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.CombinerTest#test3",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.CombinerTest#test5",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.CombinerTest#test6",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.CombinerTest#testDeepCopy",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.IndexedDocIteratorTest#test1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.IndexedDocIteratorTest#test2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.IndexedDocIteratorTest#test3",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.iterators.user.IndexedDocIteratorTest#test4",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.security.CredentialsTest#testMockConnector",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.security.CredentialsTest#testToThrift",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.security.crypto.CryptoTest#testChangingCryptoParamsAndCanStillDecryptPreviouslyEncryptedFiles",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.security.crypto.CryptoTest#testCryptoModuleBasicReadWrite",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.security.crypto.CryptoTest#testCryptoModuleParamsValidation1",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.security.crypto.CryptoTest#testCryptoModuleParamsValidation2",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.security.crypto.CryptoTest#testKeyEncryptionAndCheckThatFileCannotBeReadWithoutKEK",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.security.crypto.CryptoTest#testKeyEncryptionNormalPath",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.util.shell.ShellTest#addGetSplitsTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.util.shell.ShellTest#duContextTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.util.shell.ShellTest#scanDateStringFormatterTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    },
+    {
+      "test": "org.apache.accumulo.core.util.shell.ShellTest#setIterTest",
+      "message": null,
+      "type": null,
+      "frame": null
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    },
+    {
+      "fixes_on": [
+        "compiler-java",
+        "skip-rat",
+        "sortpom-warn"
+      ],
+      "fixes_off": [],
+      "params": {
+        "cobertura": true,
+        "max_attempts": 8
+      },
+      "jdk": null,
+      "maven": null,
+      "test_scope": "all"
+    }
+  ],
+  "test_scope": "all",
+  "relevant_tests": [
+    "org.apache.accumulo.core.security.CredentialsTest",
+    "org.apache.accumulo.test.functional.CredentialsIT"
+  ],
+  "module": "core",
+  "truth": [
+    {
+      "cls": "org.apache.accumulo.core.client.impl.ConnectorImpl",
+      "line": 57,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.impl.ConnectorImpl",
+      "line": 58,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockConnector",
+      "line": 20,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockConnector",
+      "line": 21,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockConnector",
+      "line": 34,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockConnector",
+      "line": 35,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockConnector",
+      "line": 36,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockConnector",
+      "line": 43,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockConnector",
+      "line": 44,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockConnector",
+      "line": 47,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockConnector",
+      "line": 48,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockInstance",
+      "line": 33,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockInstance",
+      "line": 34,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.mock.MockInstance",
+      "line": 153,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.core.client.security.tokens.PasswordToken",
+      "line": 49,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.accumulo.core.security.Credentials",
+      "line": 24,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.security.Credentials",
+      "line": 25,
+      "kind": "anchor"
+    },
+    {
+      "cls": "org.apache.accumulo.core.security.Credentials",
+      "line": 61,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}

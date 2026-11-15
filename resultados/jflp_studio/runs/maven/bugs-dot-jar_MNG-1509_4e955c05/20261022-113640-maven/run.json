@@ -1,0 +1,119 @@
+{
+  "kind": "maven",
+  "bug": "bugsjar/maven/bugs-dot-jar_MNG-1509_4e955c05",
+  "benchmark": "bugsjar",
+  "project": "maven",
+  "bug_id": "bugs-dot-jar_MNG-1509_4e955c05",
+  "status": "ok_testes_falhando",
+  "started": "2026-10-22T11:36:40",
+  "finished": "2026-10-22T11:37:35",
+  "seconds": 54.475,
+  "attempts": 1,
+  "parent": null,
+  "diagnosis": {
+    "status": "ok_testes_falhando",
+    "cause": "",
+    "evidence": [],
+    "suggestions": [],
+    "warnings": []
+  },
+  "warnings": [],
+  "tests": {
+    "total": 6,
+    "passed": 5,
+    "failed": 0,
+    "error": 1,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "test": "org.apache.maven.profiles.DefaultProfileManagerTest#testOsActivationProfile",
+      "message": "java.lang.NullPointerException",
+      "type": "java.lang.NullPointerException",
+      "frame": {
+        "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+        "method": "determineFamilyMatch",
+        "file": "OperatingSystemProfileActivator.java",
+        "line": 128
+      }
+    }
+  ],
+  "attempt_configs": [
+    {
+      "fixes_on": [],
+      "fixes_off": [],
+      "params": {},
+      "jdk": null,
+      "maven": null,
+      "test_scope": "relevant"
+    }
+  ],
+  "test_scope": "relevant",
+  "relevant_tests": [
+    "org.apache.maven.profiles.DefaultProfileManagerTest"
+  ],
+  "module": "maven-project",
+  "truth": [
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 38,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 39,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 40,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 41,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 42,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 43,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 44,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 45,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 46,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 48,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 110,
+      "kind": "removed"
+    },
+    {
+      "cls": "org.apache.maven.profiles.activation.OperatingSystemProfileActivator",
+      "line": 112,
+      "kind": "removed"
+    }
+  ],
+  "recipe": null
+}
