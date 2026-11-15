@@ -187,3 +187,18 @@ Tests run: 227, Failures: 0, Errors: 0, Skipped: 3
 [WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
 [INFO] Changes detected - recompiling the module!
 [INFO] Compiling 412 source files to /tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-core/target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.7
+/tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-core/src/main/java/org/apache/logging/log4j/core/config/plugins/util/ResolverUtil.java:[252,36] [cast] redundant cast to BundleWiring
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-core/src/main/java/org/apache/logging/log4j/core/config/plugins/util/ResolverUtil.java:[255,40] [cast] redundant cast to Collection<String>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-core/src/main/java/org/apache/logging/log4j/core/lookup/MainMapLookup.java:[63,23] [deprecation] setMainArguments(String[]) in MapLookup has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-core/src/main/java/org/apache/logging/log4j/core/async/AsyncLogger.java:[128,34] [unchecked] unchecked generic array creation for varargs parameter of type EventHandler<? super RingBufferLogEvent>[]
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-core/src/main/java/org/apache/logging/log4j/core/async/AsyncLogger.java:[193,91] [unchecked] unchecked conversion
+[WARNING]   required: ExceptionHandler<RingBufferLogEvent>
+  found:    ExceptionHandler
+/tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-core/src/main/java/org/apache/logging/log4j/core/jackson/ListOfMapEntrySerializer.java:[35,7] [serial] serializable class ListOfMapEntrySerializer has no definition of serialVersionUID
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-core/src/main/java/org/apache/logging/log4j/core/jackson/MessageSerializer.java:[33,6] [serial] serializable class MessageSerializer has no definition of serialVersionUID
+[INFO] 
+[INFO] --- compiler:3.3:compile (process-plugins) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 412 source files to /tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-core/target/classes
