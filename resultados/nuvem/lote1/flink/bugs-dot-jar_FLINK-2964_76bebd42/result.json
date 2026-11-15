@@ -1,0 +1,52 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-2964_76bebd42",
+ "modulos": "flink-runtime",
+ "status": "timeout",
+ "rc": "124",
+ "segundos_total": 1504,
+ "segundos_maven": 1500,
+ "testes": 3203,
+ "passaram": 3184,
+ "falhas": 6,
+ "erros": 12,
+ "pulados": 1,
+ "tests_run_final": [
+  1063,
+  0,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  892,
+  0,
+  1,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.blob.BlobServerDeleteTest.testDeleteFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutBufferFails",
+  "org.apache.flink.runtime.blob.BlobServerPutTest.testPutNamedBufferFails",
+  "org.apache.flink.runtime.blob.BlobUtilsTest.testExceptionOnCreateStorageDirectoryFailure",
+  "org.apache.flink.runtime.execution.librarycache.BlobLibraryCacheManagerTest.testRegisterAndDownload",
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderElection",
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testEphemeralZooKeeperNodes",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testExceptionForwarding",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testMultipleLeaders",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperLeaderElectionRetrieval",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelectionWithReplacement",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testConnectingAddressRetrievalWithDelayedLeaderElection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testTimeoutOfFindConnectingAddress",
+  "org.apache.flink.runtime.operators.hash.HashTableTest.testSpillingWhenBuildingTableWithoutOverflow",
+  "org.apache.flink.runtime.util.ZooKeeperUtilTest.testZooKeeperEnsembleConnectStringConfiguration"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "primeiro_erro": "",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
