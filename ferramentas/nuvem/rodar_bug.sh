@@ -36,9 +36,20 @@ else
   # (declarados como http:// nos poms antigos) para https://repository.apache.org/snapshots
   SETTINGS="$REPO/ferramentas/nuvem/settings_nuvem.xml"
   J7="${J7:-/opt/jdk7/usr/lib/jvm/java-7-openjdk-amd64}"
+  # BUILD_USER=<usuário>: roda o Maven como usuário comum. Como root, testes que dependem de permissão de arquivo
+  # (ex.: flink TaskManagerStartupTest.testIODirectoryNotWritable) não falham como esperado e travam até o timeout.
+  RUNAS=()
+  : > "$OUT/tentativas.txt"
+  if [ -n "${BUILD_USER:-}" ] && [ "$(id -u)" = 0 ] && id "$BUILD_USER" >/dev/null 2>&1; then
+    M2="${M2}_${BUILD_USER}"; mkdir -p "$M2"; chown "$BUILD_USER" "$M2"
+    chown -R "$BUILD_USER" "$WT"
+    RUNAS=(runuser -u "$BUILD_USER" -- env HOME="$(getent passwd "$BUILD_USER" | cut -d: -f6)" PATH="$PATH" \
+           JAVA_HOME="${JAVA_HOME:-}" JAVA_TOOL_OPTIONS="$JAVA_TOOL_OPTIONS" MAVEN_OPTS="$MAVEN_OPTS")
+    echo "0 Maven como o usuário $BUILD_USER (não root)" > "$OUT/tentativas.txt"
+  fi
   rodar_mvn() {  # rodar_mvn <mvn> [args extras...]
     local m="$1"; shift
-    timeout "$TIMEOUT_S" "$m" -B -V -s "$SETTINGS" -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true \
+    timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" -B -V -s "$SETTINGS" -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true \
       -Drat.skip=true -Drat.ignoreErrors=true -Drat.numUnapprovedLicenses=100000 -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true \
       -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Djacoco.skip=true -Dclirr.skip=true -Dmaven.yuicompressor.skip=true \
       "$@" "${ESC[@]}" test > "$OUT/maven.log" 2>&1
@@ -47,7 +58,7 @@ else
     pkill -9 -f "$WT/" 2>/dev/null; sleep 1
   }
   falhou() { [ $rc -ne 124 ] && ! grep -q "BUILD SUCCESS" "$OUT/maven.log"; }
-  echo "1 mvn3.9 javac8" > "$OUT/tentativas.txt"
+  echo "1 mvn3.9 javac8" >> "$OUT/tentativas.txt"
   rodar_mvn mvn
   # plugins antigos (ex.: yuicompressor 1.4.0 no wicket 6/7) dependem do plexus-utils que o Maven 3.9 não injeta
   # mais; nesse caso repete com o Maven 3.8 (MVN38), guardando o log da 1a tentativa em maven_mvn39.log.gz
