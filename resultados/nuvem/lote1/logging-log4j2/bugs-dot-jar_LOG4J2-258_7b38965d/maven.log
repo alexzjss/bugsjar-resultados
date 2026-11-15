@@ -1,0 +1,606 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/maven
+Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.18.44-fc-v470", arch: "amd64", family: "unix"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.apache.logging.log4j:log4j-jmx-gui:jar:2.0-beta7-SNAPSHOT
+[WARNING] 'dependencies.dependency.systemPath' for com.sun:jconsole:jar refers to a non-existing file /usr/lib/jvm/java-8-openjdk-amd64/jre/../lib/jconsole.jar. Please verify that you run Maven using a JDK and not just a JRE. @ line 198, column 23
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Apache Log4j 2                                                     [pom]
+[INFO] Apache Log4j API                                                   [jar]
+[INFO] Apache Log4J Core                                                  [jar]
+[INFO] 
+[INFO] -------------------< org.apache.logging.log4j:log4j >-------------------
+[INFO] Building Apache Log4j 2 2.0-beta7-SNAPSHOT                         [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j ---
+[WARNING] Ignoring project type pom - supportedProjectTypes = [jar, bundle]
+[INFO] 
+[INFO] -----------------< org.apache.logging.log4j:log4j-api >-----------------
+[INFO] Building Apache Log4j API 2.0-beta7-SNAPSHOT                       [2/3]
+[INFO]   from api/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-api ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/api/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.1:compile (default-compile) @ log4j-api ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 56 source files to /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/api/target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.6
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-api ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 7 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.1:testCompile (default-testCompile) @ log4j-api ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 20 source files to /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/api/target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.6
+[INFO] 
+[INFO] --- surefire:2.14.1:test (default-test) @ log4j-api ---
+[WARNING] The parameter forkMode is deprecated since version 2.14. Use forkCount and reuseForks instead.
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/api/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.EventLoggerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.ThreadContextTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.07 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.LoggerTest
+Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.109 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.NoopThreadContextTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.05 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.MessageFormatMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.056 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.StructuredDataMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.ParameterizedMessageTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.056 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.ObjectMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.MessageFormatsPerfTest
+Timer MessageFormat stopped. Elapsed time: 0.025603683 seconds Average per iteration: 0.000051207 seconds
+Timer StringFormat stopped. Elapsed time: 0.016311706 seconds Average per iteration: 0.000032623 seconds
+Timer Parameterized stopped. Elapsed time: 0.002233717 seconds Average per iteration: 0.000004467 seconds
+Timer FormattedParameterized stopped. Elapsed time: 0.012309971 seconds Average per iteration: 0.000024619 seconds
+Parameterized is 7.30 times faster than StringFormat.
+Parameterized is 11.46 times faster than MessageFormat.
+Parameterized is 5.51 times faster than Formatted.
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.114 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.LocalizedMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.04 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.ThreadDumpMessageTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.25 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.MapMessageTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.FormattedMessageTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.074 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.message.StringFormattedMessageTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.LevelTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.AbstractLoggerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 sec
+
+Results :
+
+Tests run: 75, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] ----------------< org.apache.logging.log4j:log4j-core >-----------------
+[INFO] Building Apache Log4J Core 2.0-beta7-SNAPSHOT                      [3/3]
+[INFO]   from core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.1/jackson-core-2.2.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.1/jackson-core-2.2.1.pom (6.0 kB at 17 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/10/oss-parent-10.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/10/oss-parent-10.pom (23 kB at 751 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.2.1/jackson-databind-2.2.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.2.1/jackson-databind-2.2.1.pom (6.0 kB at 206 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.1/jackson-annotations-2.2.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.1/jackson-annotations-2.2.1.pom (1.9 kB at 72 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-ext/1.7.5/slf4j-ext-1.7.5.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-ext/1.7.5/slf4j-ext-1.7.5.pom (3.4 kB at 112 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hsqldb/hsqldb/2.2.9/hsqldb-2.2.9.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hsqldb/hsqldb/2.2.9/hsqldb-2.2.9.pom (1.3 kB at 42 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/h2database/h2/1.3.171/h2-1.3.171.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/h2database/h2/1.3.171/h2-1.3.171.pom (973 B at 29 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/hibernate-entitymanager/4.3.0.Beta2/hibernate-entitymanager-4.3.0.Beta2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/hibernate-entitymanager/4.3.0.Beta2/hibernate-entitymanager-4.3.0.Beta2.pom (3.0 kB at 36 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.1.0.GA/jboss-logging-3.1.0.GA.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.1.0.GA/jboss-logging-3.1.0.GA.pom (6.1 kB at 203 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/7/jboss-parent-7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/7/jboss-parent-7.pom (22 kB at 712 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/hibernate-core/4.3.0.Beta2/hibernate-core-4.3.0.Beta2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/hibernate-core/4.3.0.Beta2/hibernate-core-4.3.0.Beta2.pom (3.1 kB at 112 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/spec/javax/transaction/jboss-transaction-api_1.2_spec/1.0.0.Alpha1/jboss-transaction-api_1.2_spec-1.0.0.Alpha1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/spec/javax/transaction/jboss-transaction-api_1.2_spec/1.0.0.Alpha1/jboss-transaction-api_1.2_spec-1.0.0.Alpha1.pom (4.6 kB at 124 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/10/jboss-parent-10.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/10/jboss-parent-10.pom (30 kB at 940 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/common/hibernate-commons-annotations/4.0.1.Final/hibernate-commons-annotations-4.0.1.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/common/hibernate-commons-annotations/4.0.1.Final/hibernate-commons-annotations-4.0.1.Final.pom (14 kB at 411 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.1.0.CR2/jboss-logging-3.1.0.CR2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.1.0.CR2/jboss-logging-3.1.0.CR2.pom (6.1 kB at 203 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/6/jboss-parent-6.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/6/jboss-parent-6.pom (23 kB at 718 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/javax/persistence/hibernate-jpa-2.1-api/1.0.0.Draft-16/hibernate-jpa-2.1-api-1.0.0.Draft-16.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/javax/persistence/hibernate-jpa-2.1-api/1.0.0.Draft-16/hibernate-jpa-2.1-api-1.0.0.Draft-16.pom (2.3 kB at 35 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/javassist/javassist/3.15.0-GA/javassist-3.15.0-GA.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/javassist/javassist/3.15.0-GA/javassist-3.15.0-GA.pom (8.1 kB at 262 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/jandex/1.1.0.Alpha1/jandex-1.1.0.Alpha1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/jandex/1.1.0.Alpha1/jandex-1.1.0.Alpha1.pom (2.1 kB at 78 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/5/jboss-parent-5.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/5/jboss-parent-5.pom (19 kB at 626 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.0.13/logback-core-1.0.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.0.13/logback-core-1.0.13.pom (5.0 kB at 193 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-parent/1.0.13/logback-parent-1.0.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-parent/1.0.13/logback-parent-1.0.13.pom (15 kB at 526 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.0.13/logback-classic-1.0.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.0.13/logback-classic-1.0.13.pom (12 kB at 396 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/mail/mail/1.4.7/mail-1.4.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/mail/mail/1.4.7/mail-1.4.7.pom (5.3 kB at 177 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/sun/mail/all/1.4.7/all-1.4.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/sun/mail/all/1.4.7/all-1.4.7.pom (20 kB at 681 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.11.1/mongo-java-driver-2.11.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.11.1/mongo-java-driver-2.11.1.pom (869 B at 29 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/lightcouch/lightcouch/0.0.5/lightcouch-0.0.5.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/lightcouch/lightcouch/0.0.5/lightcouch-0.0.5.pom (2.6 kB at 22 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.2.2/httpclient-4.2.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.2.2/httpclient-4.2.2.pom (5.9 kB at 185 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.2.2/httpcomponents-client-4.2.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.2.2/httpcomponents-client-4.2.2.pom (15 kB at 395 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.2.2/httpcore-4.2.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.2.2/httpcore-4.2.2.pom (5.7 kB at 211 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.2.2/httpcomponents-core-4.2.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.2.2/httpcomponents-core-4.2.2.pom (11 kB at 370 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.1/jackson-core-2.2.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.1/jackson-core-2.2.1.jar (192 kB at 2.0 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.2.1/jackson-databind-2.2.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.1/jackson-annotations-2.2.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-ext/1.7.5/slf4j-ext-1.7.5.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hsqldb/hsqldb/2.2.9/hsqldb-2.2.9.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/h2database/h2/1.3.171/h2-1.3.171.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.1/jackson-annotations-2.2.1.jar (34 kB at 845 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/hibernate-entitymanager/4.3.0.Beta2/hibernate-entitymanager-4.3.0.Beta2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-ext/1.7.5/slf4j-ext-1.7.5.jar (42 kB at 190 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.1.0.GA/jboss-logging-3.1.0.GA.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/hibernate-entitymanager/4.3.0.Beta2/hibernate-entitymanager-4.3.0.Beta2.jar (636 kB at 2.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/hibernate-core/4.3.0.Beta2/hibernate-core-4.3.0.Beta2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.1.0.GA/jboss-logging-3.1.0.GA.jar (61 kB at 223 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/jandex/1.1.0.Alpha1/jandex-1.1.0.Alpha1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/jandex/1.1.0.Alpha1/jandex-1.1.0.Alpha1.jar (76 kB at 233 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/common/hibernate-commons-annotations/4.0.1.Final/hibernate-commons-annotations-4.0.1.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.2.1/jackson-databind-2.2.1.jar (865 kB at 2.4 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/spec/javax/transaction/jboss-transaction-api_1.2_spec/1.0.0.Alpha1/jboss-transaction-api_1.2_spec-1.0.0.Alpha1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/common/hibernate-commons-annotations/4.0.1.Final/hibernate-commons-annotations-4.0.1.Final.jar (81 kB at 225 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/javassist/javassist/3.15.0-GA/javassist-3.15.0-GA.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hsqldb/hsqldb/2.2.9/hsqldb-2.2.9.jar (1.4 MB at 3.7 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/spec/javax/transaction/jboss-transaction-api_1.2_spec/1.0.0.Alpha1/jboss-transaction-api_1.2_spec-1.0.0.Alpha1.jar (28 kB at 73 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.0.13/logback-core-1.0.13.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.0.13/logback-classic-1.0.13.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/h2database/h2/1.3.171/h2-1.3.171.jar (1.5 MB at 3.9 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/mail/mail/1.4.7/mail-1.4.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/javassist/javassist/3.15.0-GA/javassist-3.15.0-GA.jar (648 kB at 1.4 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/javax/persistence/hibernate-jpa-2.1-api/1.0.0.Draft-16/hibernate-jpa-2.1-api-1.0.0.Draft-16.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.0.13/logback-classic-1.0.13.jar (265 kB at 564 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.11.1/mongo-java-driver-2.11.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.0.13/logback-core-1.0.13.jar (419 kB at 857 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/lightcouch/lightcouch/0.0.5/lightcouch-0.0.5.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/mail/mail/1.4.7/mail-1.4.7.jar (521 kB at 991 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.2.2/httpclient-4.2.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/javax/persistence/hibernate-jpa-2.1-api/1.0.0.Draft-16/hibernate-jpa-2.1-api-1.0.0.Draft-16.jar (113 kB at 212 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.2.2/httpcore-4.2.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/mongodb/mongo-java-driver/2.11.1/mongo-java-driver-2.11.1.jar (417 kB at 750 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.2.2/httpclient-4.2.2.jar (428 kB at 741 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.2.2/httpcore-4.2.2.jar (224 kB at 382 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/lightcouch/lightcouch/0.0.5/lightcouch-0.0.5.jar (63 kB at 100 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/hibernate-core/4.3.0.Beta2/hibernate-core-4.3.0.Beta2.jar (4.9 MB at 7.6 MB/s)
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (default) @ log4j-core ---
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ log4j-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.1:compile (default-compile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 293 source files to /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.6
+[WARNING] Signature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+[WARNING] Signature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/LoggerConfig.java:[179,15] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/LoggerConfig.java:[214,38] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/LoggerConfig.java:[403,20] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/Node.java:[34,19] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/Node.java:[48,61] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/Node.java:[112,12] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/pattern/PatternParser.java:[116,27] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/pattern/PatternParser.java:[119,20] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/OutputStreamManager.java:[35,89] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FileManager.java:[45,60] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FileManager.java:[63,52] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FileManager.java:[145,23] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FileManager.java:[155,61] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rolling/RollingFileManager.java:[50,100] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rolling/RollingFileManager.java:[75,59] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rolling/RollingFileManager.java:[240,23] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rolling/RollingFileManager.java:[252,34] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/db/nosql/NoSQLDatabaseManager.java:[199,24] found raw type: org.apache.logging.log4j.core.appender.db.nosql.NoSQLDatabaseManager
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.db.nosql.NoSQLDatabaseManager<W>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FailoverAppender.java:[79,27] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FailoverAppender.java:[86,43] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FailoverAppender.java:[136,20] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[127,20] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[140,15] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[140,65] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[217,23] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[313,35] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[428,15] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[516,15] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[549,45] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[551,15] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[594,15] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[656,35] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/BaseConfiguration.java:[700,35] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/ConfigurationFactory.java:[110,39] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/ConfigurationFactory.java:[112,32] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[47,64] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[48,61] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[59,25] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[59,67] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[113,12] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[121,24] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[151,63] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[179,85] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[181,31] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[183,54] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[200,64] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[208,59] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[209,65] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[222,43] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[224,63] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[233,44] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[251,82] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[261,64] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[264,46] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/PluginManager.java:[266,27] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] Signature attribute introduced in version 49.0 class files is ignored in version 48.0 class files
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/config/plugins/ResolverUtil.java:[282,61] unchecked conversion
+  required: java.util.Collection<java.lang.String>
+  found:    java.util.Collection
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/MulticastDNSAdvertiser.java:[99,77] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/MulticastDNSAdvertiser.java:[125,79] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/MulticastDNSAdvertiser.java:[168,13] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/MulticastDNSAdvertiser.java:[168,32] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/MulticastDNSAdvertiser.java:[198,13] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/MulticastDNSAdvertiser.java:[198,32] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/ConsoleAppender.java:[101,100] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/ConsoleAppender.java:[215,23] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/ConsoleAppender.java:[222,76] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/routing/RoutingAppender.java:[85,44] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/AbstractSocketManager.java:[55,56] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/DatagramSocketManager.java:[46,59] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/DatagramSocketManager.java:[57,99] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/DatagramSocketManager.java:[90,23] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/DatagramSocketManager.java:[92,69] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/SocketAppender.java:[131,70] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rolling/FastRollingFileManager.java:[49,46] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rolling/FastRollingFileManager.java:[61,79] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rolling/FastRollingFileManager.java:[176,23] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rolling/FastRollingFileManager.java:[187,34] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/DefaultErrorHandler.java:[40,19] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/DefaultErrorHandler.java:[42,38] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FastFileManager.java:[47,19] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FastFileManager.java:[70,56] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FastFileManager.java:[160,23] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/FastFileManager.java:[168,34] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/AsyncAppender.java:[84,35] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/AsyncAppender.java:[92,37] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/TCPSocketManager.java:[75,35] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/TCPSocketManager.java:[97,88] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/TCPSocketManager.java:[231,23] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/net/TCPSocketManager.java:[234,34] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rewrite/RewriteAppender.java:[43,41] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rewrite/RewriteAppender.java:[43,100] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rewrite/RewriteAppender.java:[62,19] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rewrite/RewriteAppender.java:[66,41] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/appender/rewrite/RewriteAppender.java:[88,20] found raw type: org.apache.logging.log4j.core.config.AppenderControl
+  missing type arguments for generic class org.apache.logging.log4j.core.config.AppenderControl<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/lookup/Interpolator.java:[46,27] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/lookup/Interpolator.java:[48,38] found raw type: org.apache.logging.log4j.core.config.plugins.PluginType
+  missing type arguments for generic class org.apache.logging.log4j.core.config.plugins.PluginType<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/selector/ClassLoaderContextSelector.java:[84,21] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/selector/ClassLoaderContextSelector.java:[109,23] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/selector/ClassLoaderContextSelector.java:[225,19] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/selector/ClassLoaderContextSelector.java:[259,16] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/selector/ClassLoaderContextSelector.java:[260,19] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/main/java/org/apache/logging/log4j/core/selector/ClassLoaderContextSelector.java:[262,24] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[INFO] 
+[INFO] >>> exec:1.2.1:java (default) > validate @ log4j-core >>>
+[INFO] 
+[INFO] <<< exec:1.2.1:java (default) < validate @ log4j-core <<<
+[INFO] 
+[INFO] 
+[INFO] --- exec:1.2.1:java (default) @ log4j-core ---
+[INFO] 
+[INFO] --- bundle:2.3.7:manifest (bundle-manifest) @ log4j-core ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ log4j-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 91 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.1:testCompile (default-testCompile) @ log4j-core ---
+[WARNING]  Parameter 'compilerArguments' is deprecated: use {@link #compilerArgs} instead.
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 179 source files to /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 1.6
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/ReflectionComparison.java:[25,19] sun.reflect.Reflection is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/test/appender/ListAppender.java:[74,15] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/test/appender/ListAppender.java:[129,15] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/util/Profiler.java:[26,20] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/util/Profiler.java:[58,23] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/util/Profiler.java:[58,43] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/util/Profiler.java:[74,23] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/util/Profiler.java:[74,43] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/config/TestConfigurator.java:[205,9] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/net/JMSQueueTest.java:[99,15] found raw type: org.apache.logging.log4j.core.appender.JMSQueueAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.JMSQueueAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/net/JMSQueueTest.java:[106,15] found raw type: org.apache.logging.log4j.core.appender.ConsoleAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.ConsoleAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/layout/SyslogLayoutTest.java:[75,20] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/net/JMSTopicTest.java:[100,15] found raw type: org.apache.logging.log4j.core.appender.JMSTopicAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.JMSTopicAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/layout/RFC5424LayoutTest.java:[79,20] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/layout/RFC5424LayoutTest.java:[143,20] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/layout/RFC5424LayoutTest.java:[206,20] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SyslogAppenderTest.java:[99,15] found raw type: org.apache.logging.log4j.core.appender.SyslogAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SyslogAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SyslogAppenderTest.java:[121,15] found raw type: org.apache.logging.log4j.core.appender.SyslogAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SyslogAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SyslogAppenderTest.java:[144,15] found raw type: org.apache.logging.log4j.core.appender.SyslogAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SyslogAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SyslogAppenderTest.java:[169,15] found raw type: org.apache.logging.log4j.core.appender.SyslogAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SyslogAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SyslogAppenderTest.java:[188,15] found raw type: org.apache.logging.log4j.core.appender.SyslogAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SyslogAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SyslogAppenderTest.java:[211,13] found raw type: org.apache.logging.log4j.core.appender.SyslogAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SyslogAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/FileConfigTest.java:[42,20] found raw type: org.apache.logging.log4j.test.appender.ListAppender
+  missing type arguments for generic class org.apache.logging.log4j.test.appender.ListAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/test/appender/InMemoryAppender.java:[44,57] found raw type: org.apache.logging.log4j.core.Layout
+  missing type arguments for generic class org.apache.logging.log4j.core.Layout<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/layout/PatternLayoutTest.java:[79,15] found raw type: org.apache.logging.log4j.core.appender.FileAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.FileAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SocketAppenderTest.java:[102,15] found raw type: org.apache.logging.log4j.core.appender.SocketAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SocketAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SocketAppenderTest.java:[129,15] found raw type: org.apache.logging.log4j.core.appender.SocketAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SocketAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SocketAppenderTest.java:[147,15] found raw type: org.apache.logging.log4j.core.appender.SocketAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SocketAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SocketAppenderTest.java:[166,15] found raw type: org.apache.logging.log4j.core.appender.SocketAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SocketAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/FileAppenderTest.java:[151,18] static method should be qualified by type name, java.lang.Thread, instead of by an expression
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/config/XMLConfigurationTest.java:[85,15] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/dumbster/smtp/SmtpMessage.java:[73,12] found raw type: java.util.Iterator
+  missing type arguments for generic class java.util.Iterator<E>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/dumbster/smtp/SmtpMessage.java:[74,15] found raw type: java.util.Set
+  missing type arguments for generic class java.util.Set<E>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/dumbster/smtp/SimpleSmtpServer.java:[232,25] found raw type: java.util.Iterator
+  missing type arguments for generic class java.util.Iterator<E>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/filter/MapFilterTest.java:[100,15] found raw type: org.apache.logging.log4j.core.Appender
+  missing type arguments for generic class org.apache.logging.log4j.core.Appender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/appender/SMTPAppenderTest.java:[131,15] found raw type: org.apache.logging.log4j.core.appender.SMTPAppender
+  missing type arguments for generic class org.apache.logging.log4j.core.appender.SMTPAppender<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/util/Compare.java:[34,15] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/util/Compare.java:[56,41] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/util/Compare.java:[72,15] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/core/util/Compare.java:[111,42] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/ReflectionComparison.java:[42,20] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/ReflectionComparison.java:[42,45] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/ReflectionComparison.java:[48,19] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/ReflectionComparison.java:[83,13] sun.reflect.Reflection is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/ReflectionComparison.java:[83,23] getCallerClass(int) in sun.reflect.Reflection has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/src/test/java/org/apache/logging/log4j/ReflectionComparison.java:[112,13] found raw type: java.lang.Class
+  missing type arguments for generic class java.lang.Class<T>
+[INFO] 
+[INFO] --- surefire:2.14.1:test (default-test) @ log4j-core ---
+[WARNING] The parameter forkMode is deprecated since version 2.14. Use forkCount and reuseForks instead.
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_LOG4J2-258_7b38965d/core/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.FileConfigTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.717 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.helpers.UUIDTest
+Elapsed for 2000 UUIDS = 352781205 Average = 176390 ns
+Elapsed for 200 UUIDS = 17958 Average = 89 ns
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.108 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.helpers.CharsetsTest
+ERROR StatusLogger Charset INeedMoreSupport is not supported for layout, using UTF-8
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.05 sec
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.logging.log4j.core.helpers.SystemClockTest
