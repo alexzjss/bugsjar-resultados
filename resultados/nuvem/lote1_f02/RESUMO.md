@@ -19,7 +19,7 @@ Tempo de relógio: 1.24 h; 58 bugs; 46.8 bugs/hora
 | flink | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1505 | 0.42 |
 | jackrabbit-oak | 20 | 16 | 4 | 0 | 0 | 0 | 6 | 279 | 1.55 |
 | maven | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 46 | 0.01 |
-| wicket | 28 | 2 | 26 | 0 | 0 | 0 | 0 | 17 | 0.14 |
+| wicket | 28 | 6 | 22 | 0 | 0 | 0 | 2 | 33 | 0.26 |
 
 ## Bugs que não deram ok
 
@@ -50,10 +50,6 @@ Tempo de relógio: 1.24 h; 58 bugs; 46.8 bugs/hora
 - `bugs-dot-jar_WICKET-5112_ed780cc7` (falha_build): [ERROR] COMPILATION ERROR :
 - `bugs-dot-jar_WICKET-5209_55eb5212` (falha_build): [ERROR] COMPILATION ERROR :
 - `bugs-dot-jar_WICKET-5319_c863b032` (falha_build): [ERROR] COMPILATION ERROR :
-- `bugs-dot-jar_WICKET-5518_c2e12216` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.3.2:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5582_1fb66533` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.4.0:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5711_5837817c` (falha_build): [ERROR] Failed to execute goal net.alchim31.maven:yuicompressor-maven-plugin:1.4.0:compress (default) on project wicket-core: Execution default of goal net.alchim31.maven:yuicompressor-maven-plugin:1.
-- `bugs-dot-jar_WICKET-5960_03663750` (falha_build): [ERROR] Failed to execute goal org.codehaus.mojo:clirr-maven-plugin:2.6.1:check (clirr-check) on project wicket-util: Execution clirr-check of goal org.codehaus.mojo:clirr-maven-plugin:2.6.1:check fai
 
 ## Bugs ok com falhas diferentes da referência
 
