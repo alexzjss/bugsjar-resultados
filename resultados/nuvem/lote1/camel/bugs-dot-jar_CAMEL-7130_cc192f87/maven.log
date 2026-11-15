@@ -1,0 +1,116 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39351 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/maven
+Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.18.44-fc-v470", arch: "amd64", family: "unix"
+[INFO] Scanning for projects...
+[WARNING] The project org.apache.camel:camel:pom:2.13-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Camel                                                              [pom]
+[INFO] Camel :: Parent                                                    [pom]
+[INFO] Camel :: Tooling                                                   [pom]
+[INFO] Camel :: SPI Annotations                                           [jar]
+[INFO] Camel :: Annotation Processor                                      [jar]
+[INFO] Camel :: Maven Plugins                                             [pom]
+[INFO] Camel :: Maven Plugins :: Camel Package                   [maven-plugin]
+[INFO] Camel :: Core                                                   [bundle]
+[INFO] 
+[INFO] -----------------------< org.apache.camel:camel >-----------------------
+[INFO] Building Camel 2.13-SNAPSHOT                                       [1/8]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel ---
+[INFO] 
+[INFO] -------------------< org.apache.camel:camel-parent >--------------------
+[INFO] Building Camel :: Parent 2.13-SNAPSHOT                             [2/8]
+[INFO]   from parent/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-parent ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel-parent ---
+[INFO] 
+[INFO] ----------------------< org.apache.camel:tooling >----------------------
+[INFO] Building Camel :: Tooling 2.13-SNAPSHOT                            [3/8]
+[INFO]   from tooling/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ tooling ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ tooling ---
+[INFO] 
+[INFO] ------------------< org.apache.camel:spi-annotations >------------------
+[INFO] Building Camel :: SPI Annotations 2.13-SNAPSHOT                    [4/8]
+[INFO]   from tooling/spi-annotations/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ spi-annotations ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ spi-annotations ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ spi-annotations ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_CAMEL-7130_cc192f87/tooling/spi-annotations/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ spi-annotations ---
+[INFO] Compiling 4 source files to /tmp/w/bugs-dot-jar_CAMEL-7130_cc192f87/tooling/spi-annotations/target/classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ spi-annotations ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_CAMEL-7130_cc192f87/tooling/spi-annotations/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ spi-annotations ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.16:test (default-test) @ spi-annotations ---
+[INFO] 
+[INFO] ------------------------< org.apache.camel:apt >------------------------
+[INFO] Building Camel :: Annotation Processor 2.13-SNAPSHOT               [5/8]
+[INFO]   from tooling/apt/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ apt ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ apt ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ apt ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ apt ---
+[INFO] Compiling 3 source files to /tmp/w/bugs-dot-jar_CAMEL-7130_cc192f87/tooling/apt/target/classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ apt ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_CAMEL-7130_cc192f87/tooling/apt/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ apt ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.16:test (default-test) @ apt ---
+[INFO] 
+[INFO] -------------------< org.apache.camel:maven-plugins >-------------------
+[INFO] Building Camel :: Maven Plugins 2.13-SNAPSHOT                      [6/8]
+[INFO]   from tooling/maven/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ maven-plugins ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ maven-plugins ---
+[INFO] 
+[INFO] ------------< org.apache.camel:camel-package-maven-plugin >-------------
+[INFO] Building Camel :: Maven Plugins :: Camel Package 2.13-SNAPSHOT     [7/8]
+[INFO]   from tooling/maven/camel-package-maven-plugin/pom.xml
+[INFO] ----------------------------[ maven-plugin ]----------------------------
+[INFO] 
+[INFO] --- bundle:2.3.7:cleanVersions (versions) @ camel-package-maven-plugin ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ camel-package-maven-plugin ---
