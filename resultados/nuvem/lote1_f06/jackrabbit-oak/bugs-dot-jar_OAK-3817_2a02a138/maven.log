@@ -1248,3 +1248,301 @@ Tests run: 3005, Failures: 0, Errors: 0, Skipped: 115
 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi-commons/2.11.3/jackrabbit-spi-commons-2.11.3.jar
 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/1.7/tika-core-1.7.jar
 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi/2.11.3/jackrabbit-spi-2.11.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-dbcp/commons-dbcp/1.3/commons-dbcp-1.3.jar (149 kB at 4.4 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-core/2.11.3/jackrabbit-core-2.11.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/1.7/tika-core-1.7.jar (526 kB at 5.0 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-server/2.11.3/jackrabbit-jcr-server-2.11.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi/2.11.3/jackrabbit-spi-2.11.3.jar (28 kB at 114 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-webdav/2.11.3/jackrabbit-webdav-2.11.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-webdav/2.11.3/jackrabbit-webdav-2.11.3.jar (330 kB at 939 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-spi-commons/2.11.3/jackrabbit-spi-commons-2.11.3.jar (800 kB at 1.8 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-core/2.11.3/jackrabbit-core-2.11.3-tests.jar (1.2 MB at 2.7 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-core/2.11.3/jackrabbit-core-2.11.3.jar (2.4 MB at 5.2 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/jackrabbit/jackrabbit-jcr-server/2.11.3/jackrabbit-jcr-server-2.11.3.jar (368 kB at 802 kB/s)
+[INFO] 
+[INFO] --- jacoco:0.7.1.201405082137:prepare-agent (pre-unit-test) @ oak-jcr ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] test.opts.coverage set to empty
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ oak-jcr ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ oak-jcr ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ oak-jcr ---
+[INFO] Compiling 104 source files to /tmp/w/bugs-dot-jar_OAK-3817_2a02a138/oak-jcr/target/classes
+[INFO] 
+[INFO] --- scr:1.16.0:scr (generate-scr-scrdescriptor) @ oak-jcr ---
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-3817_2a02a138/oak-jcr/target/classes/OSGI-INF/org.apache.jackrabbit.oak.jcr.observation.ConsolidatedListenerMBeanImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-3817_2a02a138/oak-jcr/target/classes/OSGI-INF/org.apache.jackrabbit.oak.jcr.osgi.RepositoryManager.xml
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ oak-jcr ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 8 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ oak-jcr ---
+[INFO] Compiling 171 source files to /tmp/w/bugs-dot-jar_OAK-3817_2a02a138/oak-jcr/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ oak-jcr ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_OAK-3817_2a02a138/oak-jcr/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33801 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.jackrabbit.oak.jcr.MoveRemoveTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.26 sec
+Running org.apache.jackrabbit.oak.jcr.observation.ObservationRefreshTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.38 sec
+Running org.apache.jackrabbit.oak.jcr.observation.ObservationJcrTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.411 sec
+Running org.apache.jackrabbit.oak.jcr.observation.ObservationTest
+Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.34 sec
+Running org.apache.jackrabbit.oak.jcr.SameNameSiblingTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.182 sec
+Running org.apache.jackrabbit.oak.jcr.ConcurrentAddReferenceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.646 sec
+Running org.apache.jackrabbit.oak.jcr.ValueJcrTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.209 sec
+Running org.apache.jackrabbit.oak.jcr.LongPathTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 sec
+Running org.apache.jackrabbit.oak.jcr.xml.ImportTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.139 sec
+Running org.apache.jackrabbit.oak.jcr.RepositoryTest
+Tests run: 118, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 6.198 sec
+Running org.apache.jackrabbit.oak.jcr.MoveTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 sec
+Running org.apache.jackrabbit.oak.jcr.random.RandomizedReadTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.714 sec
+Running org.apache.jackrabbit.oak.jcr.JackrabbitNodeTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 sec
+Running org.apache.jackrabbit.oak.jcr.NameAndPathPropertyTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.241 sec
+Running org.apache.jackrabbit.oak.jcr.ItemSaveTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 4, Time elapsed: 0.482 sec
+Running org.apache.jackrabbit.oak.jcr.ConcurrentFileOperationsTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.52 sec
+Running org.apache.jackrabbit.oak.jcr.nodetype.MixinTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 sec
+Running org.apache.jackrabbit.oak.jcr.nodetype.NodeTypeDefinitionTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec
+Running org.apache.jackrabbit.oak.jcr.nodetype.NodeDefinitionTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec
+Running org.apache.jackrabbit.oak.jcr.nodetype.NodeTypeTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.626 sec
+Running org.apache.jackrabbit.oak.jcr.nodetype.NodeTypeEqualsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec
+Running org.apache.jackrabbit.oak.jcr.OrderableNodesTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.563 sec
+Running org.apache.jackrabbit.oak.jcr.CopyTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.461 sec
+Running org.apache.jackrabbit.oak.jcr.query.qom.QomTest
+Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.545 sec
+Running org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.343 sec
+Running org.apache.jackrabbit.oak.jcr.query.QueryPlanTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.477 sec
+Running org.apache.jackrabbit.oak.jcr.query.QueryTest
+Tests run: 26, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 2.303 sec
+Running org.apache.jackrabbit.oak.jcr.query.RemappingTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec
+Running org.apache.jackrabbit.oak.jcr.query.PrefetchIteratorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.109 sec
+Running org.apache.jackrabbit.oak.jcr.ValueFactoryTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.075 sec
+Running org.apache.jackrabbit.oak.jcr.CompatibilityIssuesTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.587 sec
+Running org.apache.jackrabbit.oak.jcr.ReferencesTest
+Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.242 sec
+Running org.apache.jackrabbit.oak.jcr.AtomicCounterTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.136 sec
+Running org.apache.jackrabbit.oak.jcr.session.SessionStatsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.87 sec
+Running org.apache.jackrabbit.oak.jcr.version.VersionTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 sec
+Running org.apache.jackrabbit.oak.jcr.version.RestoreTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.jackrabbit.oak.jcr.version.VersionablePathsTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec
+Running org.apache.jackrabbit.oak.jcr.version.VersionablePathNodeStoreTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.163 sec
+Running org.apache.jackrabbit.oak.jcr.version.OpvVersionTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec
+Running org.apache.jackrabbit.oak.jcr.version.HiddenNodeTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.315 sec
+Running org.apache.jackrabbit.oak.jcr.version.OpvIgnoreTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec
+Running org.apache.jackrabbit.oak.jcr.version.OpvCopyTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec
+Running org.apache.jackrabbit.oak.jcr.version.VersionableTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.074 sec
+Running org.apache.jackrabbit.oak.jcr.version.OpvAbortTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 sec
+Running org.apache.jackrabbit.oak.jcr.version.VersionHistoryTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 sec
+Running org.apache.jackrabbit.oak.jcr.ConflictResolutionTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.07 sec
+Running org.apache.jackrabbit.oak.jcr.osgi.RepositoryManagerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.197 sec
+Running org.apache.jackrabbit.oak.jcr.CRUDTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.73 sec
+Running org.apache.jackrabbit.oak.jcr.SameNamePropertyNodeTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.187 sec
+Running org.apache.jackrabbit.oak.jcr.AutoCreatedItemsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.14 sec
+Running org.apache.jackrabbit.oak.jcr.cluster.FailoverTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.jcr.cluster.ManyChildrenTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.281 sec
+Running org.apache.jackrabbit.oak.jcr.cluster.ObservationTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 sec
+Running org.apache.jackrabbit.oak.jcr.NamePathTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.857 sec
+Running org.apache.jackrabbit.oak.jcr.PropertyTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.175 sec
+Running org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.219 sec
+Running org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeManagerTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.05 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserImportPwExpiryTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.345 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserImportAbortTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.179 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.AuthorizableByTypeTestTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportBestEffortTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.377 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.RefreshTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserImportIgnoreTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserImportTest
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.773 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserImportCacheTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.CreateUserTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.NestedGroupTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.GroupTest
+Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.935 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.SystemUserImportTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.37 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserImportBestEffortTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.394 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.EveryoneGroupTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserQueryTest
+Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.063 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportWithPoliciesTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.AdministratorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportIgnoreTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.102 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.ImpersonationTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.AuthorizablePropertyTest
+Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.267 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.823 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserImportWithActionsTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.344 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.RemappingTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.199 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserManagerTest
+Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.233 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.SystemUserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserTest
+Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.208 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.UserImportHistoryTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.08 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.CreateGroupTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.173 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.FindAuthorizablesTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.358 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.168 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportWithoutAdminTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.859 sec
+Running org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 sec
+Running org.apache.jackrabbit.oak.jcr.security.principal.PrincipalManagerTest
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.116 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ReadPropertyTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.109 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.UserManagementTest
+Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.369 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest
+Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.528 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.WriteRestrictionTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.131 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.MiscTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.158 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlImporterTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.VersionTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.138 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlWorkspaceImporterTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ImportBesteffortTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.045 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlManagementTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.212 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ImportAbortTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.05 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ReadWithGlobRestrictionTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.197 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.PrivilegeManagementTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.SessionMoveReferenceableTest
+Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.814 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.NamespaceManagementTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.MixCreatedTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.07 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.SessionMoveTest
+Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.578 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ReadVersionContentTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.587 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.HasPermissionTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.JackrabbitAccessControlListTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.WritePropertyTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.03 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.MixReferenceableTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.444 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ReadTest
+Tests run: 32, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.407 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.NodeTypeManagementTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.211 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ItemModifiedTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.RenameTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.QueryTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.IndexManagementTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.222 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ReadNodeTypeTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.InheritanceTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.093 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.NodeTypeDefinitionManagementTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.477 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.132 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.WorkspaceMoveTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ImportIgnoreTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.045 sec
+Running org.apache.jackrabbit.oak.jcr.security.authorization.ObservationTest
