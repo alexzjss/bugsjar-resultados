@@ -1022,3 +1022,1083 @@ OS name: "linux", version: "6.18.44-fc-v470", arch: "amd64", family: "unix"
 [INFO] --- compiler:3.1:compile (default-compile) @ flink-core ---
 [INFO] Changes detected - recompiling the module!
 [INFO] Compiling 322 source files to /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/target/classes
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/core/memory/MemorySegment.java:[97,40] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/typeutils/base/array/PrimitiveArrayComparator.java:[54,66] unchecked cast
+  required: org.apache.flink.api.common.typeutils.base.array.PrimitiveArrayComparator<T,C>
+  found:    org.apache.flink.api.common.typeutils.TypeComparator<T>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/Operator.java:[216,73] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<T>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/Operator.java:[229,70] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<T>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/SingleInputOperator.java:[117,46] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<IN>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/SingleInputOperator.java:[140,46] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<IN>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/distributions/CommonRangeBoundaries.java:[69,64] unchecked call to compare(T,T) as a member of the raw type org.apache.flink.api.common.typeutils.TypeComparator
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/base/GroupReduceOperatorBase.java:[157,50] unchecked cast
+  required: org.apache.flink.api.common.typeinfo.AtomicType<IN>
+  found:    org.apache.flink.api.common.typeinfo.TypeInformation<IN>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/GenericDataSinkBase.java:[112,47] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<IN>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/GenericDataSinkBase.java:[136,46] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<IN>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/DualInputOperator.java:[161,52] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<IN1>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/DualInputOperator.java:[172,53] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<IN2>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/DualInputOperator.java:[205,52] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<IN1>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/DualInputOperator.java:[216,53] Possible heap pollution from parameterized vararg type org.apache.flink.api.common.operators.Operator<IN2>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/functions/util/AbstractRuntimeUDFContext.java:[134,47] getAllAccumulators() in org.apache.flink.api.common.functions.RuntimeContext has been deprecated
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/GenericDataSourceBase.java:[186,28] unchecked conversion
+  required: org.apache.flink.api.common.operators.GenericDataSourceBase.SplitDataProperties<OUT>
+  found:    org.apache.flink.api.common.operators.GenericDataSourceBase.SplitDataProperties
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/types/Record.java:[1789,46] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/base/GroupCombineOperatorBase.java:[85,50] unchecked cast
+  required: org.apache.flink.api.common.typeinfo.AtomicType<IN>
+  found:    org.apache.flink.api.common.typeinfo.TypeInformation<IN>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/api/common/operators/base/SortPartitionOperatorBase.java:[74,83] unchecked conversion
+  required: org.apache.flink.api.common.typeutils.TypeComparator<IN>
+  found:    org.apache.flink.api.common.typeutils.TypeComparator
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/core/memory/MemoryUtils.java:[31,37] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/core/memory/MemoryUtils.java:[37,32] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/core/memory/MemoryUtils.java:[39,53] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/main/java/org/apache/flink/core/memory/MemoryUtils.java:[41,41] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ flink-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.1:testCompile (default-testCompile) @ flink-core ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 150 source files to /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/target/test-classes
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/src/test/java/org/apache/flink/api/common/typeutils/SerializerTestInstance.java:[34,57] Possible heap pollution from parameterized vararg type T
+[INFO] 
+[INFO] --- surefire:2.18.1:test (default-test) @ flink-core ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-core/target/surefire-reports
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/2.18.1/surefire-junit4-2.18.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/2.18.1/surefire-junit4-2.18.1.pom (2.5 kB at 58 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/2.18.1/surefire-providers-2.18.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/2.18.1/surefire-providers-2.18.1.pom (2.5 kB at 73 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/2.18.1/surefire-junit4-2.18.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/2.18.1/surefire-junit4-2.18.1.jar (68 kB at 2.0 MB/s)
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.flink.types.JavaToValueConverterTest
+Running org.apache.flink.api.common.typeutils.base.StringValueSerializerTest
+Running org.apache.flink.types.parser.DoubleValueParserTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.flink.types.JavaToValueConverterTest
+Running org.apache.flink.util.NumberSequenceIteratorTest
+Running org.apache.flink.api.common.operators.base.MapOperatorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.187 sec - in org.apache.flink.util.NumberSequenceIteratorTest
+Running org.apache.flink.util.NetUtilsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.184 sec - in org.apache.flink.api.common.operators.base.MapOperatorTest
+Running org.apache.flink.api.common.operators.base.OuterJoinOperatorBaseTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.237 sec - in org.apache.flink.types.parser.DoubleValueParserTest
+Running org.apache.flink.types.parser.ShortParserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.flink.types.parser.ShortParserTest
+Running org.apache.flink.types.parser.IntValueParserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.types.parser.IntValueParserTest
+Running org.apache.flink.types.parser.UnquotedStringValueParserTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 sec - in org.apache.flink.util.NetUtilsTest
+Running org.apache.flink.util.InstantiationUtilTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec - in org.apache.flink.api.common.operators.base.OuterJoinOperatorBaseTest
+Running org.apache.flink.api.common.typeutils.base.ByteComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.flink.api.common.typeutils.base.ByteComparatorTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec - in org.apache.flink.types.parser.UnquotedStringValueParserTest
+Running org.apache.flink.types.parser.BooleanValueParserTest
+Running org.apache.flink.api.common.typeutils.base.array.DoublePrimitiveArrayComparatorTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.flink.types.parser.BooleanValueParserTest
+Running org.apache.flink.types.parser.ByteParserTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec - in org.apache.flink.api.common.typeutils.base.array.DoublePrimitiveArrayComparatorTest
+Running org.apache.flink.api.common.typeutils.base.array.DoublePrimitiveArraySerializerTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec - in org.apache.flink.types.parser.ByteParserTest
+Running org.apache.flink.types.parser.BooleanParserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.flink.types.parser.BooleanParserTest
+Running org.apache.flink.types.parser.ShortValueParserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec - in org.apache.flink.types.parser.ShortValueParserTest
+Running org.apache.flink.types.parser.QuotedStringParserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.flink.types.parser.QuotedStringParserTest
+Running org.apache.flink.types.parser.LongParserTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.359 sec - in org.apache.flink.api.common.typeutils.base.StringValueSerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.BytePrimitiveArrayComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 sec - in org.apache.flink.api.common.typeutils.base.array.BytePrimitiveArrayComparatorTest
+Running org.apache.flink.api.common.typeutils.base.DoubleValueSerializerTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.03 sec - in org.apache.flink.types.parser.LongParserTest
+Running org.apache.flink.types.parser.UnquotedStringParserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.types.parser.UnquotedStringParserTest
+Running org.apache.flink.types.parser.IntParserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec - in org.apache.flink.types.parser.IntParserTest
+Running org.apache.flink.types.parser.FloatValueParserTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.DoubleValueSerializerTest
+Running org.apache.flink.api.common.typeutils.base.CharSerializerTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.types.parser.FloatValueParserTest
+Running org.apache.flink.types.parser.ByteValueParserTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.CharSerializerTest
+Running org.apache.flink.api.distributions.SimpleDataDistributionTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.flink.api.distributions.SimpleDataDistributionTest
+Running org.apache.flink.testutils.junit.RetryOnFailureTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec - in org.apache.flink.types.parser.ByteValueParserTest
+Running org.apache.flink.types.parser.DoubleParserTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.flink.testutils.junit.RetryOnFailureTest
+Running org.apache.flink.core.fs.PathTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec - in org.apache.flink.types.parser.DoubleParserTest
+Running org.apache.flink.types.parser.FloatParserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.flink.types.parser.FloatParserTest
+Running org.apache.flink.types.parser.QuotedStringValueParserTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.198 sec - in org.apache.flink.util.InstantiationUtilTest
+Running org.apache.flink.api.common.operators.util.FieldSetTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.operators.util.FieldSetTest
+Running org.apache.flink.api.common.operators.DualInputSemanticPropertiesTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 sec - in org.apache.flink.types.parser.QuotedStringValueParserTest
+Running org.apache.flink.types.parser.LongValueParserTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.types.parser.LongValueParserTest
+Running org.apache.flink.types.parser.VarLengthStringParserTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.types.parser.VarLengthStringParserTest
+Running org.apache.flink.types.CollectionsDataTypeTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.operators.DualInputSemanticPropertiesTest
+Running org.apache.flink.api.common.operators.base.FlatMapOperatorCollectionTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.172 sec - in org.apache.flink.api.common.typeutils.base.array.DoublePrimitiveArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.CharPrimitiveArraySerializerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 sec - in org.apache.flink.types.CollectionsDataTypeTest
+Running org.apache.flink.types.StringSerializationTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 sec - in org.apache.flink.core.fs.PathTest
+Running org.apache.flink.core.fs.local.LocalFileSystemTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.flink.api.common.typeutils.base.array.CharPrimitiveArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.CharValueSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 sec - in org.apache.flink.api.common.typeutils.base.CharValueSerializerTest
+Running org.apache.flink.api.common.typeutils.base.BooleanSerializerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 sec - in org.apache.flink.core.fs.local.LocalFileSystemTest
+Running org.apache.flink.core.memory.HeapMemorySegmentTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.07 sec - in org.apache.flink.api.common.operators.base.FlatMapOperatorCollectionTest
+Running org.apache.flink.api.common.typeutils.base.FloatSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.flink.api.common.typeutils.base.BooleanSerializerTest
+Running org.apache.flink.api.common.typeutils.base.LongComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.LongComparatorTest
+Running org.apache.flink.api.common.typeutils.base.LongSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.LongSerializerTest
+Running org.apache.flink.api.common.typeutils.base.CharComparatorTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 sec - in org.apache.flink.api.common.typeutils.base.FloatSerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.BooleanPrimitiveArrayComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.CharComparatorTest
+Running org.apache.flink.api.common.typeutils.base.ByteValueSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.ByteValueSerializerTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 sec - in org.apache.flink.api.common.typeutils.base.array.BooleanPrimitiveArrayComparatorTest
+Running org.apache.flink.api.common.typeutils.base.array.LongPrimitiveArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.DateComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.DateComparatorTest
+Running org.apache.flink.api.common.typeutils.base.IntSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.array.LongPrimitiveArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.FloatPrimitiveArraySerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec - in org.apache.flink.api.common.typeutils.base.array.FloatPrimitiveArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.BooleanPrimitiveArraySerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.flink.api.common.typeutils.base.IntSerializerTest
+Running org.apache.flink.api.common.typeutils.base.FloatValueSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.array.BooleanPrimitiveArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.IntPrimitiveArraySerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.array.IntPrimitiveArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.ShortPrimitiveArrayComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.array.ShortPrimitiveArrayComparatorTest
+Running org.apache.flink.api.common.typeutils.base.array.IntPrimitiveArrayComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.array.IntPrimitiveArrayComparatorTest
+Running org.apache.flink.api.common.typeutils.base.array.BytePrimitiveArraySerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec - in org.apache.flink.api.common.typeutils.base.FloatValueSerializerTest
+Running org.apache.flink.api.common.typeutils.base.ShortComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.ShortComparatorTest
+Running org.apache.flink.api.common.typeutils.base.DoubleComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.flink.api.common.typeutils.base.DoubleComparatorTest
+Running org.apache.flink.api.common.typeutils.base.FloatComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.FloatComparatorTest
+Running org.apache.flink.api.common.io.FileOutputFormatTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.107 sec - in org.apache.flink.api.common.io.FileOutputFormatTest
+Running org.apache.flink.api.common.io.DelimitedInputFormatSamplingTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.167 sec - in org.apache.flink.api.common.io.DelimitedInputFormatSamplingTest
+Running org.apache.flink.api.common.io.EnumerateNestedFilesTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.16 sec - in org.apache.flink.api.common.io.EnumerateNestedFilesTest
+Running org.apache.flink.api.common.io.GenericCsvInputFormatTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.278 sec - in org.apache.flink.api.common.io.GenericCsvInputFormatTest
+Running org.apache.flink.configuration.UnmodifiableConfigurationTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec - in org.apache.flink.configuration.UnmodifiableConfigurationTest
+Running org.apache.flink.core.fs.FileSystemTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.core.fs.FileSystemTest
+Running org.apache.flink.core.io.LocatableSplitAssignerTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.236 sec - in org.apache.flink.types.StringSerializationTest
+Running org.apache.flink.types.CopyableValueTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.flink.types.CopyableValueTest
+Running org.apache.flink.types.BasicTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 sec - in org.apache.flink.types.BasicTypeInfoTest
+Running org.apache.flink.types.NothingTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.types.NothingTypeInfoTest
+Running org.apache.flink.types.BasicArrayTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.types.BasicArrayTypeInfoTest
+Running org.apache.flink.types.PrimitiveArrayTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.types.PrimitiveArrayTypeInfoTest
+Running org.apache.flink.types.StringValueSerializationTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.25 sec - in org.apache.flink.types.StringValueSerializationTest
+Running org.apache.flink.types.RecordTest
+Tests run: 81, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.967 sec - in org.apache.flink.core.memory.HeapMemorySegmentTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.2 sec - in org.apache.flink.types.RecordTest
+Running org.apache.flink.types.NormalizableKeyTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.types.NormalizableKeyTest
+Running org.apache.flink.types.PrimitiveDataTypeTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.types.PrimitiveDataTypeTest
+Running org.apache.flink.util.SimpleStringUtilsTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.util.SimpleStringUtilsTest
+Running org.apache.flink.util.SerializedValueTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 sec - in org.apache.flink.util.SerializedValueTest
+Running org.apache.flink.util.StringUtilsTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.util.StringUtilsTest
+Running org.apache.flink.util.AbstractIDTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.util.AbstractIDTest
+Running org.apache.flink.api.common.operators.util.FieldListTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.operators.util.FieldListTest
+Running org.apache.flink.api.common.operators.GenericDataSinkBaseTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec - in org.apache.flink.api.common.operators.GenericDataSinkBaseTest
+Running org.apache.flink.api.common.operators.SingleInputSemanticPropertiesTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.flink.api.common.operators.SingleInputSemanticPropertiesTest
+Running org.apache.flink.api.common.operators.GenericDataSourceBaseTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.operators.GenericDataSourceBaseTest
+Running org.apache.flink.api.common.operators.base.InnerJoinOperatorBaseTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec - in org.apache.flink.api.common.operators.base.InnerJoinOperatorBaseTest
+Running org.apache.flink.api.common.operators.base.PartitionMapOperatorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.operators.base.PartitionMapOperatorTest
+Running org.apache.flink.api.common.typeutils.base.BooleanValueSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.BooleanValueSerializerTest
+Running org.apache.flink.api.common.typeutils.base.DateSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec - in org.apache.flink.api.common.typeutils.base.DateSerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.ShortPrimitiveArraySerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.flink.api.common.typeutils.base.array.ShortPrimitiveArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.LongPrimitiveArrayComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.array.LongPrimitiveArrayComparatorTest
+Running org.apache.flink.api.common.typeutils.base.array.CharPrimitiveArrayComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.array.CharPrimitiveArrayComparatorTest
+Running org.apache.flink.api.common.typeutils.base.array.FloatPrimitiveArrayComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.array.FloatPrimitiveArrayComparatorTest
+Running org.apache.flink.api.common.typeutils.base.StringComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec - in org.apache.flink.api.common.typeutils.base.StringComparatorTest
+Running org.apache.flink.api.common.typeutils.base.StringSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.StringSerializerTest
+Running org.apache.flink.api.common.typeutils.base.ShortValueSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.common.typeutils.base.ShortValueSerializerTest
+Running org.apache.flink.api.common.typeutils.base.DoubleSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.flink.api.common.typeutils.base.DoubleSerializerTest
+Running org.apache.flink.api.common.io.RichInputFormatTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec - in org.apache.flink.api.common.io.RichInputFormatTest
+Running org.apache.flink.configuration.GlobalConfigurationTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 sec - in org.apache.flink.configuration.GlobalConfigurationTest
+Running org.apache.flink.configuration.ConfigurationTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.configuration.ConfigurationTest
+Running org.apache.flink.testutils.junit.RetryOnExceptionTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.testutils.junit.RetryOnExceptionTest
+Running org.apache.flink.core.io.DefaultSplitAssignerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 sec - in org.apache.flink.core.io.DefaultSplitAssignerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.816 sec - in org.apache.flink.api.common.typeutils.base.array.BytePrimitiveArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.array.StringArraySerializerTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.619 sec - in org.apache.flink.core.io.LocatableSplitAssignerTest
+Running org.apache.flink.core.memory.OperationsOnFreedSegmentTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.148 sec - in org.apache.flink.core.memory.OperationsOnFreedSegmentTest
+Running org.apache.flink.core.memory.HybridOnHeapMemorySegmentTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.307 sec - in org.apache.flink.api.common.typeutils.base.array.StringArraySerializerTest
+Running org.apache.flink.api.common.typeutils.base.ByteSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.flink.api.common.typeutils.base.ByteSerializerTest
+Running org.apache.flink.api.common.typeutils.base.ShortSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.flink.api.common.typeutils.base.ShortSerializerTest
+Running org.apache.flink.api.common.typeutils.base.BooleanComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.flink.api.common.typeutils.base.BooleanComparatorTest
+Running org.apache.flink.api.common.typeutils.base.IntValueSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.IntValueSerializerTest
+Running org.apache.flink.api.common.typeutils.base.LongValueSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.typeutils.base.LongValueSerializerTest
+Running org.apache.flink.api.common.typeutils.base.IntComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.flink.api.common.typeutils.base.IntComparatorTest
+Running org.apache.flink.api.common.ExecutionConfigTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.ExecutionConfigTest
+Running org.apache.flink.api.common.functions.util.RuntimeUDFContextTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.flink.api.common.functions.util.RuntimeUDFContextTest
+Running org.apache.flink.api.common.io.FileInputFormatTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.066 sec - in org.apache.flink.api.common.io.FileInputFormatTest
+Running org.apache.flink.api.common.io.BinaryInputFormatTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.io.BinaryInputFormatTest
+Running org.apache.flink.api.common.io.SerializedFormatTest
+Tests run: 81, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.3 sec - in org.apache.flink.core.memory.HybridOnHeapMemorySegmentTest
+Running org.apache.flink.core.memory.CrossSegmentTypeTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.07 sec - in org.apache.flink.core.memory.CrossSegmentTypeTest
+Running org.apache.flink.core.memory.HybridOffHeapMemorySegmentTest
+Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.601 sec - in org.apache.flink.api.common.io.SerializedFormatTest
+Running org.apache.flink.api.common.io.RichOutputFormatTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.io.RichOutputFormatTest
+Running org.apache.flink.api.common.io.DelimitedInputFormatTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 sec - in org.apache.flink.api.common.io.DelimitedInputFormatTest
+Running org.apache.flink.api.common.accumulators.AverageAccumulatorTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.flink.api.common.accumulators.AverageAccumulatorTest
+Running org.apache.flink.core.memory.MemorySegmentUndersizedTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.flink.core.memory.MemorySegmentUndersizedTest
+Running org.apache.flink.core.memory.MemorySegmentChecksTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.flink.core.memory.MemorySegmentChecksTest
+Tests run: 81, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.699 sec - in org.apache.flink.core.memory.HybridOffHeapMemorySegmentTest
+
+Results :
+
+Tests run: 1253, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] --------------------< org.apache.flink:flink-java >---------------------
+[INFO] Building flink-java 1.0-SNAPSHOT                                   [8/9]
+[INFO]   from flink-java/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-all/5.0.4/asm-all-5.0.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-all/5.0.4/asm-all-5.0.4.pom (2.0 kB at 29 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-parent/5.0.4/asm-parent-5.0.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-parent/5.0.4/asm-parent-5.0.4.pom (5.5 kB at 122 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.3/ow2-1.3.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.3/ow2-1.3.pom (9.5 kB at 264 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/de/javakaffee/kryo-serializers/0.27/kryo-serializers-0.27.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/de/javakaffee/kryo-serializers/0.27/kryo-serializers-0.27.pom (6.5 kB at 141 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-all/5.0.4/asm-all-5.0.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-all/5.0.4/asm-all-5.0.4.jar (242 kB at 3.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/de/javakaffee/kryo-serializers/0.27/kryo-serializers-0.27.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/de/javakaffee/kryo-serializers/0.27/kryo-serializers-0.27.jar (70 kB at 1.8 MB/s)
+[INFO] 
+[INFO] --- checkstyle:2.16:check (validate) @ flink-java ---
+[INFO] 
+[INFO] --- enforcer:1.3.1:enforce (enforce-maven) @ flink-java ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ flink-java ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ flink-java ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.1:compile (default-compile) @ flink-java ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 243 source files to /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/target/classes
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple2.java:[161,30] copy() in org.apache.flink.api.java.tuple.Tuple2 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple2<T0,T1> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/operators/translation/PlanUnwrappingSortedReduceGroupOperator.java:[75,77] unchecked call to combine(java.lang.Iterable<IN>,org.apache.flink.util.Collector<OUT>) as a member of the raw type org.apache.flink.api.common.functions.GroupCombineFunction
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple3.java:[167,33] copy() in org.apache.flink.api.java.tuple.Tuple3 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple3<T0,T1,T2> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple1.java:[139,27] copy() in org.apache.flink.api.java.tuple.Tuple1 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple1<T0> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple4.java:[181,36] copy() in org.apache.flink.api.java.tuple.Tuple4 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple4<T0,T1,T2,T3> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple5.java:[195,39] copy() in org.apache.flink.api.java.tuple.Tuple5 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple5<T0,T1,T2,T3,T4> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple6.java:[209,42] copy() in org.apache.flink.api.java.tuple.Tuple6 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple6<T0,T1,T2,T3,T4,T5> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple7.java:[223,45] copy() in org.apache.flink.api.java.tuple.Tuple7 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple7<T0,T1,T2,T3,T4,T5,T6> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple8.java:[237,48] copy() in org.apache.flink.api.java.tuple.Tuple8 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple8<T0,T1,T2,T3,T4,T5,T6,T7> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple9.java:[251,51] copy() in org.apache.flink.api.java.tuple.Tuple9 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple9<T0,T1,T2,T3,T4,T5,T6,T7,T8> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple10.java:[265,55] copy() in org.apache.flink.api.java.tuple.Tuple10 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple10<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple11.java:[279,59] copy() in org.apache.flink.api.java.tuple.Tuple11 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple11<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple12.java:[293,63] copy() in org.apache.flink.api.java.tuple.Tuple12 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple12<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple13.java:[307,67] copy() in org.apache.flink.api.java.tuple.Tuple13 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple13<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple14.java:[321,71] copy() in org.apache.flink.api.java.tuple.Tuple14 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple14<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple15.java:[335,75] copy() in org.apache.flink.api.java.tuple.Tuple15 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple15<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple16.java:[349,79] copy() in org.apache.flink.api.java.tuple.Tuple16 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple16<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple17.java:[363,83] copy() in org.apache.flink.api.java.tuple.Tuple17 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple17<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15,T16> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple18.java:[377,87] copy() in org.apache.flink.api.java.tuple.Tuple18 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple18<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15,T16,T17> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple19.java:[391,91] copy() in org.apache.flink.api.java.tuple.Tuple19 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple19<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15,T16,T17,T18> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple20.java:[405,95] copy() in org.apache.flink.api.java.tuple.Tuple20 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple20<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15,T16,T17,T18,T19> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple21.java:[419,99] copy() in org.apache.flink.api.java.tuple.Tuple21 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple21<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple22.java:[433,103] copy() in org.apache.flink.api.java.tuple.Tuple22 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple22<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple23.java:[447,107] copy() in org.apache.flink.api.java.tuple.Tuple23 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple23<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple24.java:[461,111] copy() in org.apache.flink.api.java.tuple.Tuple24 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple24<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple25.java:[475,115] copy() in org.apache.flink.api.java.tuple.Tuple25 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple25<T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/utils/ParameterTool.java:[158,31] unchecked method invocation: method fromMap in class org.apache.flink.api.java.utils.ParameterTool is applied to given types
+  required: java.util.Map<java.lang.String,java.lang.String>
+  found: java.util.Map
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/utils/ParameterTool.java:[158,32] unchecked conversion
+  required: java.util.Map<java.lang.String,java.lang.String>
+  found:    java.util.Map
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/utils/ParameterTool.java:[180,31] unchecked method invocation: method fromMap in class org.apache.flink.api.java.utils.ParameterTool is applied to given types
+  required: java.util.Map<java.lang.String,java.lang.String>
+  found: java.util.Map
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/utils/ParameterTool.java:[180,32] unchecked conversion
+  required: java.util.Map<java.lang.String,java.lang.String>
+  found:    java.util.Map
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/utils/DataSetUtils.java:[248,24] unchecked method invocation: constructor <init> in class org.apache.flink.api.java.operators.GroupReduceOperator is applied to given types
+  required: org.apache.flink.api.java.DataSet<IN>,org.apache.flink.api.common.typeinfo.TypeInformation<OUT>,org.apache.flink.api.common.functions.GroupReduceFunction<IN,OUT>,java.lang.String
+  found: org.apache.flink.api.java.operators.MapPartitionOperator,org.apache.flink.api.common.typeinfo.TypeInformation<T>,org.apache.flink.api.java.functions.SampleInCoordinator<T>,java.lang.String
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/utils/DataSetUtils.java:[248,50] unchecked conversion
+  required: org.apache.flink.api.java.DataSet<IN>
+  found:    org.apache.flink.api.java.operators.MapPartitionOperator
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/utils/DataSetUtils.java:[248,24] unchecked conversion
+  required: org.apache.flink.api.java.DataSet<T>
+  found:    org.apache.flink.api.java.operators.GroupReduceOperator
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/tuple/Tuple0.java:[59,23] copy() in org.apache.flink.api.java.tuple.Tuple0 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple0 to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/typeutils/runtime/kryo/Serializers.java:[102,89] unchecked cast
+  required: java.lang.Class<? extends org.apache.avro.specific.SpecificRecordBase>
+  found:    java.lang.Class<capture#1 of ?>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/main/java/org/apache/flink/api/java/typeutils/AvroTypeInfo.java:[64,51] unchecked call to GenericTypeInfo(java.lang.Class<T>) as a member of the raw type org.apache.flink.api.java.typeutils.GenericTypeInfo
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ flink-java ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.1:testCompile (default-testCompile) @ flink-java ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 119 source files to /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/target/test-classes
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/typeutils/runtime/AbstractGenericTypeComparatorTest.java:[101,40] Possible heap pollution from parameterized vararg type T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/PojoTypeExtractionTest.java:[113,23] copy() in org.apache.flink.api.java.tuple.Tuple3 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple3<java.lang.String,java.lang.String,java.lang.Long> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/PojoTypeExtractionTest.java:[657,23] copy() in org.apache.flink.api.java.tuple.Tuple3 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple3<B,C,java.lang.Long> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/PojoTypeExtractionTest.java:[870,72] unchecked method invocation: method getMapReturnTypes in class org.apache.flink.api.java.typeutils.TypeExtractor is applied to given types
+  required: org.apache.flink.api.common.functions.MapFunction<IN,OUT>,org.apache.flink.api.common.typeinfo.TypeInformation<IN>
+  found: org.apache.flink.api.common.functions.MapFunction<capture#1 of ?,capture#2 of ?>,org.apache.flink.api.common.typeinfo.TypeInformation
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/PojoTypeExtractionTest.java:[870,83] unchecked conversion
+  required: org.apache.flink.api.common.typeinfo.TypeInformation<IN>
+  found:    org.apache.flink.api.common.typeinfo.TypeInformation
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/typeutils/runtime/AbstractGenericTypeSerializerTest.java:[145,48] Possible heap pollution from parameterized vararg type T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[325,23] copy() in org.apache.flink.api.java.tuple.Tuple2 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple2<java.lang.String,java.lang.Integer> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[515,23] copy() in org.apache.flink.api.java.tuple.Tuple2 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple2<java.lang.Long,V> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[549,23] copy() in org.apache.flink.api.java.tuple.Tuple3 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple3<X,java.lang.Long,Y> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[559,23] copy() in org.apache.flink.api.java.tuple.Tuple3 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple3<java.lang.String,java.lang.Long,V> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[593,23] copy() in org.apache.flink.api.java.tuple.Tuple3 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple3<java.lang.String,java.lang.Long,java.lang.String> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[601,23] copy() in org.apache.flink.api.java.tuple.Tuple3 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple3<java.lang.String,java.lang.Long,java.lang.String> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[709,23] copy() in org.apache.flink.api.java.tuple.Tuple2 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple2<X,X> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[741,23] copy() in org.apache.flink.api.java.tuple.Tuple2 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple2<V,org.apache.flink.api.java.tuple.Tuple2<T,T>> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[780,23] copy() in org.apache.flink.api.java.tuple.Tuple2 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple2<T,org.apache.flink.api.java.tuple.Tuple2<org.apache.flink.api.java.type.extractor.TypeExtractorTest.Nested<java.lang.Integer,T>,org.apache.flink.api.java.type.extractor.TypeExtractorTest.Nested<java.lang.Integer,T>>> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1287,16] copy() in org.apache.flink.api.java.tuple.Tuple1 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple1<F> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1650,23] copy() in org.apache.flink.api.java.tuple.Tuple3 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple3<K,K,V> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1900,47] unchecked call to EitherTypeInfo(org.apache.flink.api.common.typeinfo.TypeInformation<L>,org.apache.flink.api.common.typeinfo.TypeInformation<R>) as a member of the raw type org.apache.flink.api.java.typeutils.EitherTypeInfo
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1901,72] unchecked method invocation: method getMapReturnTypes in class org.apache.flink.api.java.typeutils.TypeExtractor is applied to given types
+  required: org.apache.flink.api.common.functions.MapFunction<IN,OUT>,org.apache.flink.api.common.typeinfo.TypeInformation<IN>
+  found: org.apache.flink.api.common.functions.MapFunction,org.apache.flink.api.common.typeinfo.TypeInformation<capture#3 of ?>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1901,73] unchecked conversion
+  required: org.apache.flink.api.common.functions.MapFunction<IN,OUT>
+  found:    org.apache.flink.api.common.functions.MapFunction
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1908,72] unchecked method invocation: method getMapReturnTypes in class org.apache.flink.api.java.typeutils.TypeExtractor is applied to given types
+  required: org.apache.flink.api.common.functions.MapFunction<IN,OUT>,org.apache.flink.api.common.typeinfo.TypeInformation<IN>
+  found: org.apache.flink.api.common.functions.MapFunction,org.apache.flink.api.common.typeinfo.BasicTypeInfo<java.lang.Boolean>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1908,73] unchecked conversion
+  required: org.apache.flink.api.common.functions.MapFunction<IN,OUT>
+  found:    org.apache.flink.api.common.functions.MapFunction
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1909,47] unchecked call to EitherTypeInfo(org.apache.flink.api.common.typeinfo.TypeInformation<L>,org.apache.flink.api.common.typeinfo.TypeInformation<R>) as a member of the raw type org.apache.flink.api.java.typeutils.EitherTypeInfo
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1913,53] unchecked method invocation: method getMapReturnTypes in class org.apache.flink.api.java.typeutils.TypeExtractor is applied to given types
+  required: org.apache.flink.api.common.functions.MapFunction<IN,OUT>,org.apache.flink.api.common.typeinfo.TypeInformation<IN>
+  found: org.apache.flink.api.common.functions.MapFunction,org.apache.flink.api.common.typeinfo.BasicTypeInfo<java.lang.String>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1913,54] unchecked conversion
+  required: org.apache.flink.api.common.functions.MapFunction<IN,OUT>
+  found:    org.apache.flink.api.common.functions.MapFunction
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1914,79] unchecked call to TupleTypeInfo(org.apache.flink.api.common.typeinfo.TypeInformation<?>...) as a member of the raw type org.apache.flink.api.java.typeutils.TupleTypeInfo
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1914,28] unchecked call to EitherTypeInfo(org.apache.flink.api.common.typeinfo.TypeInformation<L>,org.apache.flink.api.common.typeinfo.TypeInformation<R>) as a member of the raw type org.apache.flink.api.java.typeutils.EitherTypeInfo
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1918,53] unchecked method invocation: method getMapReturnTypes in class org.apache.flink.api.java.typeutils.TypeExtractor is applied to given types
+  required: org.apache.flink.api.common.functions.MapFunction<IN,OUT>,org.apache.flink.api.common.typeinfo.TypeInformation<IN>
+  found: org.apache.flink.api.common.functions.MapFunction,org.apache.flink.api.common.typeinfo.TypeInformation<capture#4 of ?>
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/type/extractor/TypeExtractorTest.java:[1918,54] unchecked conversion
+  required: org.apache.flink.api.common.functions.MapFunction<IN,OUT>
+  found:    org.apache.flink.api.common.functions.MapFunction
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/operator/GroupingTest.java:[132,40] unchecked call to Tuple2(T0,T1) as a member of the raw type org.apache.flink.api.java.tuple.Tuple2
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/operator/GroupingTest.java:[132,39] unchecked method invocation: method add in interface java.util.List is applied to given types
+  required: E
+  found: org.apache.flink.api.java.tuple.Tuple2
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/operator/GroupingTest.java:[132,40] unchecked conversion
+  required: E
+  found:    org.apache.flink.api.java.tuple.Tuple2
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sca/UdfAnalyzerTest.java:[1288,23] copy() in org.apache.flink.api.java.tuple.Tuple2 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple2<java.lang.String,java.lang.String> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/typeutils/runtime/TupleSerializerTest.java:[218,54] Possible heap pollution from parameterized vararg type T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/typeutils/PojoTypeInfoTest.java:[71,126] unchecked cast
+  required: org.apache.flink.api.java.typeutils.PojoTypeInfo<org.apache.flink.api.java.typeutils.PojoTypeInfoTest.TestPojo>
+  found:    java.lang.Object
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/utils/ParameterToolTest.java:[132,64] unchecked method invocation: method fromMap in class org.apache.flink.api.java.utils.ParameterTool is applied to given types
+  required: java.util.Map<java.lang.String,java.lang.String>
+  found: java.util.Map
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/utils/ParameterToolTest.java:[132,65] unchecked conversion
+  required: java.util.Map<java.lang.String,java.lang.String>
+  found:    java.util.Map
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/typeutils/runtime/TestDataOutputSerializer.java:[282,38] sun.misc.Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sampling/RandomSamplerTest.java:[58,51] unchecked conversion
+  required: java.util.List<java.lang.Double>[]
+  found:    java.util.List[]
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sampling/RandomSamplerTest.java:[338,52] unchecked method invocation: method getSampledOutput in class org.apache.flink.api.java.sampling.RandomSamplerTest is applied to given types
+  required: org.apache.flink.api.java.sampling.RandomSampler<java.lang.Double>,boolean
+  found: org.apache.flink.api.java.sampling.RandomSampler,boolean
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sampling/RandomSamplerTest.java:[338,53] unchecked conversion
+  required: org.apache.flink.api.java.sampling.RandomSampler<java.lang.Double>
+  found:    org.apache.flink.api.java.sampling.RandomSampler
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/typeutils/runtime/kryo/SerializersTest.java:[55,39] unchecked call to KryoSerializer(java.lang.Class<T>,org.apache.flink.api.common.ExecutionConfig) as a member of the raw type org.apache.flink.api.java.typeutils.runtime.kryo.KryoSerializer
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/io/CSVReaderTest.java:[299,23] copy() in org.apache.flink.api.java.tuple.Tuple4 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple4<java.lang.Integer,java.lang.String,java.lang.Double,java.lang.String> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/io/CSVReaderTest.java:[303,23] copy() in org.apache.flink.api.java.tuple.Tuple4 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple4<java.lang.Integer,java.lang.String,java.lang.Double,java.lang.String> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/io/CSVReaderTest.java:[307,23] copy() in org.apache.flink.api.java.tuple.Tuple5 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple5<java.lang.Integer,A,java.lang.Double,B,C> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/io/CSVReaderTest.java:[311,23] copy() in org.apache.flink.api.java.tuple.Tuple5 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple5<java.lang.Integer,java.lang.String,java.lang.Double,org.apache.flink.types.StringValue,org.apache.flink.types.LongValue> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sca/UdfAnalyzerExamplesTest.java:[62,23] copy() in org.apache.flink.api.java.tuple.Tuple2 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple2<java.lang.Integer,java.lang.Integer> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sca/UdfAnalyzerExamplesTest.java:[95,23] copy() in org.apache.flink.api.java.tuple.Tuple3 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple3<java.lang.Integer,java.lang.Integer,java.lang.Integer> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sca/UdfAnalyzerExamplesTest.java:[455,23] copy() in org.apache.flink.api.java.tuple.Tuple1 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple1<double[]> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sca/UdfAnalyzerExamplesTest.java:[485,23] copy() in org.apache.flink.api.java.tuple.Tuple1 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple1<double[]> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sca/UdfAnalyzerExamplesTest.java:[495,23] copy() in org.apache.flink.api.java.tuple.Tuple2 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple2<java.lang.Integer,double[]> to T
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/src/test/java/org/apache/flink/api/java/sca/UdfAnalyzerExamplesTest.java:[573,23] copy() in org.apache.flink.api.java.tuple.Tuple5 overrides <T>copy() in org.apache.flink.api.java.tuple.Tuple
+  return type requires unchecked conversion from org.apache.flink.api.java.tuple.Tuple5<java.lang.Integer,java.lang.Boolean,java.lang.Boolean,java.lang.String,java.lang.String> to T
+[INFO] 
+[INFO] --- surefire:2.18.1:test (default-test) @ flink-java ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-java/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDXC2Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.263 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDXC2Test
+Running org.apache.flink.api.java.typeutils.CompositeTypeTest
+Running org.apache.flink.api.java.operator.FirstNOperatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.156 sec - in org.apache.flink.api.java.typeutils.CompositeTypeTest
+Running org.apache.flink.api.java.typeutils.EitherTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.EitherTypeInfoTest
+Running org.apache.flink.api.java.sca.UdfAnalyzerExamplesTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.456 sec - in org.apache.flink.api.java.operator.FirstNOperatorTest
+Running org.apache.flink.api.java.operator.LeftOuterJoinOperatorTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.094 sec - in org.apache.flink.api.java.operator.LeftOuterJoinOperatorTest
+Running org.apache.flink.api.java.operator.GroupingTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.51 sec - in org.apache.flink.api.java.sca.UdfAnalyzerExamplesTest
+Running org.apache.flink.api.java.sca.UdfAnalyzerTest
+Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.144 sec - in org.apache.flink.api.java.operator.GroupingTest
+Running org.apache.flink.api.java.operator.CoGroupOperatorTest
+HERE
+Tests run: 63, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.189 sec - in org.apache.flink.api.java.sca.UdfAnalyzerTest
+Running org.apache.flink.api.java.tuple.Tuple2Test
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.tuple.Tuple2Test
+Running org.apache.flink.api.java.functions.SemanticPropertiesPrecedenceTest
+Tests run: 29, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 sec - in org.apache.flink.api.java.operator.CoGroupOperatorTest
+Running org.apache.flink.api.java.operator.AggregateOperatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec - in org.apache.flink.api.java.operator.AggregateOperatorTest
+Running org.apache.flink.api.java.operator.SortPartitionTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.operator.SortPartitionTest
+Running org.apache.flink.api.java.operator.JoinOperatorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 sec - in org.apache.flink.api.java.functions.SemanticPropertiesPrecedenceTest
+Running org.apache.flink.api.java.functions.SemanticPropertiesProjectionTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.03 sec - in org.apache.flink.api.java.functions.SemanticPropertiesProjectionTest
+Running org.apache.flink.api.java.functions.SemanticPropertiesTranslationTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 sec - in org.apache.flink.api.java.functions.SemanticPropertiesTranslationTest
+Running org.apache.flink.api.java.functions.SemanticPropUtilTest
+Tests run: 65, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec - in org.apache.flink.api.java.functions.SemanticPropUtilTest
+Running org.apache.flink.api.java.io.CollectionInputFormatTest
+Tests run: 63, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.192 sec - in org.apache.flink.api.java.operator.JoinOperatorTest
+Running org.apache.flink.api.java.operator.ProjectionOperatorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.operator.ProjectionOperatorTest
+Running org.apache.flink.api.java.operator.FullOuterJoinOperatorTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec - in org.apache.flink.api.java.operator.FullOuterJoinOperatorTest
+Running org.apache.flink.api.java.operator.GroupCombineOperatorTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.flink.api.java.operator.GroupCombineOperatorTest
+Running org.apache.flink.api.java.operator.ReduceOperatorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec - in org.apache.flink.api.java.operator.ReduceOperatorTest
+Running org.apache.flink.api.java.operator.CrossOperatorTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 sec - in org.apache.flink.api.java.operator.CrossOperatorTest
+Running org.apache.flink.api.java.operator.GroupReduceOperatorTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec - in org.apache.flink.api.java.operator.GroupReduceOperatorTest
+Running org.apache.flink.api.java.operator.RightOuterJoinOperatorTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec - in org.apache.flink.api.java.operator.RightOuterJoinOperatorTest
+Running org.apache.flink.api.java.operator.MaxByOperatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec - in org.apache.flink.api.java.operator.MaxByOperatorTest
+Running org.apache.flink.api.java.operator.MinByOperatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.operator.MinByOperatorTest
+Running org.apache.flink.api.java.operator.DistinctOperatorTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.operator.DistinctOperatorTest
+Running org.apache.flink.api.java.operator.DataSinkTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec - in org.apache.flink.api.java.operator.DataSinkTest
+Running org.apache.flink.api.java.operators.translation.DeltaIterationTranslationTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.274 sec - in org.apache.flink.api.java.io.CollectionInputFormatTest
+Running org.apache.flink.api.java.io.TypeSerializerFormatTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.07 sec - in org.apache.flink.api.java.operators.translation.DeltaIterationTranslationTest
+Running org.apache.flink.api.java.operators.translation.AggregateTranslationTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.operators.translation.AggregateTranslationTest
+Running org.apache.flink.api.java.operators.translation.DistinctTranslationTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.flink.api.java.operators.translation.DistinctTranslationTest
+Running org.apache.flink.api.java.operators.translation.CoGroupSortTranslationTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec - in org.apache.flink.api.java.operators.translation.CoGroupSortTranslationTest
+Running org.apache.flink.api.java.operators.NamesTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec - in org.apache.flink.api.java.operators.NamesTest
+Running org.apache.flink.api.java.operators.KeysTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 sec - in org.apache.flink.api.java.operators.KeysTest
+Running org.apache.flink.api.java.typeutils.GenericTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.flink.api.java.typeutils.GenericTypeInfoTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD1Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD1Test
+Running org.apache.flink.api.java.typeutils.runtime.PojoSubclassSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.112 sec - in org.apache.flink.api.java.typeutils.runtime.PojoSubclassSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.WritableComparatorUUIDTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.flink.api.java.typeutils.runtime.WritableComparatorUUIDTest
+Running org.apache.flink.api.java.typeutils.runtime.AvroGenericTypeComparatorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.312 sec - in org.apache.flink.api.java.typeutils.runtime.AvroGenericTypeComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.MultidimensionalArraySerializerTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.java.typeutils.runtime.MultidimensionalArraySerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILD2Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILD2Test
+Running org.apache.flink.api.java.typeutils.runtime.WritableSerializerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec - in org.apache.flink.api.java.typeutils.runtime.WritableSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.SubclassFromInterfaceSerializerTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec - in org.apache.flink.api.java.typeutils.runtime.SubclassFromInterfaceSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD2Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD2Test
+Running org.apache.flink.api.java.typeutils.runtime.WritableSerializerUUIDTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.flink.api.java.typeutils.runtime.WritableSerializerUUIDTest
+Running org.apache.flink.api.java.typeutils.runtime.ValueComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.flink.api.java.typeutils.runtime.ValueComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.CopyableValueComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.runtime.CopyableValueComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.WritableComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.flink.api.java.typeutils.runtime.WritableComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.KryoClearedBufferTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.KryoClearedBufferTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericTypeComparatorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.264 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericTypeComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericTypeSerializerTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.212 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericTypeSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.KryoWithCustomSerializersTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.KryoWithCustomSerializersTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericArraySerializerTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.216 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.KryoGenericArraySerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.kryo.SerializersTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec - in org.apache.flink.api.java.typeutils.runtime.kryo.SerializersTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleSerializerTest
+Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.858 sec - in org.apache.flink.api.java.io.TypeSerializerFormatTest
+Running org.apache.flink.api.java.hadoop.mapreduce.HadoopInputFormatTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.419 sec - in org.apache.flink.api.java.typeutils.runtime.TupleSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.AvroGenericTypeSerializerTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.106 sec - in org.apache.flink.api.java.typeutils.runtime.AvroGenericTypeSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.PojoSubclassComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 sec - in org.apache.flink.api.java.typeutils.runtime.PojoSubclassComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.AvroGenericArraySerializerTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 sec - in org.apache.flink.api.java.typeutils.runtime.AvroGenericArraySerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT3Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT3Test
+Running org.apache.flink.api.java.typeutils.runtime.EitherSerializerTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec - in org.apache.flink.api.java.typeutils.runtime.EitherSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.PojoComparatorTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.flink.api.java.typeutils.runtime.PojoComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD3Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorISD3Test
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILD3Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILD3Test
+Running org.apache.flink.api.java.typeutils.runtime.ValueSerializerUUIDTest
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec - in org.apache.flink.api.java.typeutils.runtime.ValueSerializerUUIDTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDC3Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDC3Test
+Running org.apache.flink.api.java.typeutils.runtime.PojoGenericTypeSerializerTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.081 sec - in org.apache.flink.api.java.typeutils.runtime.PojoGenericTypeSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT1Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT1Test
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT2Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorTTT2Test
+Running org.apache.flink.api.java.typeutils.runtime.GenericPairComparatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.runtime.GenericPairComparatorTest
+Running org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 sec - in org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest
+Running org.apache.flink.api.java.typeutils.runtime.AvroSerializerEmptyArrayTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec - in org.apache.flink.api.java.typeutils.runtime.AvroSerializerEmptyArrayTest
+Running org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDX1Test
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 sec - in org.apache.flink.api.java.typeutils.runtime.TupleComparatorILDX1Test
+Running org.apache.flink.api.java.typeutils.runtime.ValueComparatorUUIDTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec - in org.apache.flink.api.java.typeutils.runtime.ValueComparatorUUIDTest
+Running org.apache.flink.api.java.typeutils.WritableTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.WritableTypeInfoTest
+Running org.apache.flink.api.java.typeutils.PojoTypeInfoTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 sec - in org.apache.flink.api.java.typeutils.PojoTypeInfoTest
+Running org.apache.flink.api.java.typeutils.TypeInfoParserTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 sec - in org.apache.flink.api.java.typeutils.TypeInfoParserTest
+Running org.apache.flink.api.java.typeutils.MissingTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.MissingTypeInfoTest
+Running org.apache.flink.api.java.typeutils.TupleTypeInfoTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.TupleTypeInfoTest
+Running org.apache.flink.api.java.typeutils.EnumTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.EnumTypeInfoTest
+Running org.apache.flink.api.java.typeutils.ObjectArrayTypeInfoTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.typeutils.ObjectArrayTypeInfoTest
+Running org.apache.flink.api.java.typeutils.ValueTypeInfoTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.flink.api.java.typeutils.ValueTypeInfoTest
+Running org.apache.flink.api.java.MultipleInvokationsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.flink.api.java.MultipleInvokationsTest
+Running org.apache.flink.api.java.functions.ClosureCleanerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.511 sec - in org.apache.flink.api.java.hadoop.mapreduce.HadoopInputFormatTest
+Running org.apache.flink.api.java.utils.RequiredParametersTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 sec - in org.apache.flink.api.java.functions.ClosureCleanerTest
+Running org.apache.flink.api.java.functions.SelectByFunctionsTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.functions.SelectByFunctionsTest
+Running org.apache.flink.api.java.io.TextInputFormatTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 sec - in org.apache.flink.api.java.utils.RequiredParametersTest
+Running org.apache.flink.api.java.utils.OptionsTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.utils.OptionsTest
+Running org.apache.flink.api.java.utils.ParameterToolTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 sec - in org.apache.flink.api.java.io.TextInputFormatTest
+Running org.apache.flink.api.java.io.PrimitiveInputFormatTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 sec - in org.apache.flink.api.java.io.PrimitiveInputFormatTest
+Running org.apache.flink.api.java.io.CsvInputFormatTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.1 sec - in org.apache.flink.api.java.utils.ParameterToolTest
+Running org.apache.flink.api.java.type.extractor.PojoTypeInformationTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.type.extractor.PojoTypeInformationTest
+Running org.apache.flink.api.java.type.extractor.PojoTypeExtractionTest
+Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.03 sec - in org.apache.flink.api.java.type.extractor.PojoTypeExtractionTest
+Running org.apache.flink.api.java.type.extractor.TypeExtractorInputFormatsTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.type.extractor.TypeExtractorInputFormatsTest
+Running org.apache.flink.api.java.type.extractor.TypeExtractorTest
+Tests run: 64, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 sec - in org.apache.flink.api.java.type.extractor.TypeExtractorTest
+Running org.apache.flink.api.java.sampling.RandomSamplerTest
+Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.25 sec - in org.apache.flink.api.java.io.CsvInputFormatTest
+Running org.apache.flink.api.java.io.CSVReaderTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.java.io.CSVReaderTest
+Running org.apache.flink.api.java.hadoop.mapred.HadoopInputFormatTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.406 sec - in org.apache.flink.api.java.hadoop.mapred.HadoopInputFormatTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.514 sec - in org.apache.flink.api.java.sampling.RandomSamplerTest
+Running org.apache.flink.api.common.operators.CollectionExecutionIterationTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.flink.api.common.operators.CollectionExecutionIterationTest
+Running org.apache.flink.api.common.operators.CollectionExecutionAccumulatorsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 sec - in org.apache.flink.api.common.operators.CollectionExecutionAccumulatorsTest
+Running org.apache.flink.api.common.operators.CollectionExecutionWithBroadcastVariableTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.flink.api.common.operators.CollectionExecutionWithBroadcastVariableTest
+Running org.apache.flink.api.common.operators.base.InnerJoinOperatorBaseTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.flink.api.common.operators.base.InnerJoinOperatorBaseTest
+Running org.apache.flink.api.common.operators.base.ReduceOperatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.flink.api.common.operators.base.ReduceOperatorTest
+Running org.apache.flink.api.common.operators.base.GroupReduceOperatorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.flink.api.common.operators.base.GroupReduceOperatorTest
+Running org.apache.flink.api.common.operators.base.CoGroupOperatorCollectionTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.flink.api.common.operators.base.CoGroupOperatorCollectionTest
+
+Results :
+
+Tests run: 1100, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] 
+[INFO] -------------------< org.apache.flink:flink-runtime >-------------------
+[INFO] Building flink-runtime 1.0-SNAPSHOT                                [9/9]
+[INFO]   from flink-runtime/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.4.2/jackson-annotations-2.4.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.4.2/jackson-annotations-2.4.2.pom (1.2 kB at 38 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.4.2/jackson-core-2.4.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.4.2/jackson-core-2.4.2.pom (4.8 kB at 161 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/curator/curator-test/2.8.0/curator-test-2.8.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/curator/curator-test/2.8.0/curator-test-2.8.0.pom (2.0 kB at 53 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-math/2.2/commons-math-2.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-math/2.2/commons-math-2.2.pom (11 kB at 294 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/18/commons-parent-18.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/18/commons-parent-18.pom (34 kB at 1.0 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-all/4.0.27.Final/netty-all-4.0.27.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-all/4.0.27.Final/netty-all-4.0.27.Final.jar (1.9 MB at 24 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/akka/akka-actor_2.10/2.3.7/akka-actor_2.10-2.3.7.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/config/1.2.1/config-1.2.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/akka/akka-remote_2.10/2.3.7/akka-remote_2.10-2.3.7.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty/3.8.0.Final/netty-3.8.0.Final.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/uncommons/maths/uncommons-maths/1.2.2a/uncommons-maths-1.2.2a.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/uncommons/maths/uncommons-maths/1.2.2a/uncommons-maths-1.2.2a.jar (49 kB at 943 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/akka/akka-slf4j_2.10/2.3.7/akka-slf4j_2.10-2.3.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/akka/akka-remote_2.10/2.3.7/akka-remote_2.10-2.3.7.jar (1.3 MB at 16 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/akka/akka-testkit_2.10/2.3.7/akka-testkit_2.10-2.3.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/config/1.2.1/config-1.2.1.jar (220 kB at 2.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/clapper/grizzled-slf4j_2.10/1.0.2/grizzled-slf4j_2.10-1.0.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/akka/akka-testkit_2.10/2.3.7/akka-testkit_2.10-2.3.7.jar (248 kB at 2.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/scalatest/scalatest_2.10/2.2.2/scalatest_2.10-2.2.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/akka/akka-slf4j_2.10/2.3.7/akka-slf4j_2.10-2.3.7.jar (16 kB at 122 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-reflect/2.10.4/scala-reflect-2.10.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty/3.8.0.Final/netty-3.8.0.Final.jar (1.2 MB at 9.0 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/github/scopt/scopt_2.10/3.2.0/scopt_2.10-3.2.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/akka/akka-actor_2.10/2.3.7/akka-actor_2.10-2.3.7.jar (2.6 MB at 18 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/dropwizard/metrics/metrics-core/3.1.0/metrics-core-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/clapper/grizzled-slf4j_2.10/1.0.2/grizzled-slf4j_2.10-1.0.2.jar (6.4 kB at 43 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/dropwizard/metrics/metrics-jvm/3.1.0/metrics-jvm-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/github/scopt/scopt_2.10/3.2.0/scopt_2.10-3.2.0.jar (123 kB at 706 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/dropwizard/metrics/metrics-json/3.1.0/metrics-json-3.1.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/dropwizard/metrics/metrics-core/3.1.0/metrics-core-3.1.0.jar (112 kB at 618 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/dropwizard/metrics/metrics-jvm/3.1.0/metrics-jvm-3.1.0.jar (36 kB at 194 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.4.2/jackson-databind-2.4.2.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.4.2/jackson-annotations-2.4.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/dropwizard/metrics/metrics-json/3.1.0/metrics-json-3.1.0.jar (16 kB at 76 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.4.2/jackson-core-2.4.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.4.2/jackson-annotations-2.4.2.jar (39 kB at 174 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/curator/curator-test/2.8.0/curator-test-2.8.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.4.2/jackson-core-2.4.2.jar (225 kB at 898 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.4.2/jackson-databind-2.4.2.jar (1.1 MB at 4.1 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/curator/curator-test/2.8.0/curator-test-2.8.0.jar (40 kB at 152 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-math/2.2/commons-math-2.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/scalatest/scalatest_2.10/2.2.2/scalatest_2.10-2.2.2.jar (7.5 MB at 26 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-math/2.2/commons-math-2.2.jar (989 kB at 3.0 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-reflect/2.10.4/scala-reflect-2.10.4.jar (3.2 MB at 9.1 MB/s)
+[INFO] 
+[INFO] --- checkstyle:2.16:check (validate) @ flink-runtime ---
+[INFO] 
+[INFO] --- enforcer:1.3.1:enforce (enforce-maven) @ flink-runtime ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- git-commit-id:2.1.5:revision (default) @ flink-runtime ---
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/inject/guice/2.0/guice-2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/inject/guice/2.0/guice-2.0.pom (771 B at 26 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/inject/guice-parent/2.0/guice-parent-2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/inject/guice-parent/2.0/guice-parent-2.0.pom (2.6 kB at 76 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/joda-time/joda-time/2.0/joda-time-2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/joda-time/joda-time/2.0/joda-time-2.0.pom (15 kB at 478 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/13.0/guava-13.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/13.0/guava-13.0.pom (5.3 kB at 172 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/13.0/guava-parent-13.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/13.0/guava-parent-13.0.pom (2.6 kB at 53 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/jgit/org.eclipse.jgit/2.0.0.201206130900-r/org.eclipse.jgit-2.0.0.201206130900-r.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/jgit/org.eclipse.jgit/2.0.0.201206130900-r/org.eclipse.jgit-2.0.0.201206130900-r.pom (6.0 kB at 166 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/jgit/org.eclipse.jgit-parent/2.0.0.201206130900-r/org.eclipse.jgit-parent-2.0.0.201206130900-r.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/jgit/org.eclipse.jgit-parent/2.0.0.201206130900-r/org.eclipse.jgit-parent-2.0.0.201206130900-r.pom (16 kB at 418 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/jcraft/jsch/0.1.44-1/jsch-0.1.44-1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/jcraft/jsch/0.1.44-1/jsch-0.1.44-1.pom (3.4 kB at 110 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/classworlds/classworlds/1.1-alpha-2/classworlds-1.1-alpha-2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/classworlds/classworlds/1.1-alpha-2/classworlds-1.1-alpha-2.jar (38 kB at 1.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/inject/guice/2.0/guice-2.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/joda-time/joda-time/2.0/joda-time-2.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/13.0/guava-13.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/intellij/annotations/9.0.4/annotations-9.0.4.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/jgit/org.eclipse.jgit/2.0.0.201206130900-r/org.eclipse.jgit-2.0.0.201206130900-r.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/intellij/annotations/9.0.4/annotations-9.0.4.jar (10.0 kB at 255 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/jcraft/jsch/0.1.44-1/jsch-0.1.44-1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/joda-time/joda-time/2.0/joda-time-2.0.jar (569 kB at 11 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/inject/guice/2.0/guice-2.0.jar (667 kB at 9.4 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/jcraft/jsch/0.1.44-1/jsch-0.1.44-1.jar (214 kB at 3.0 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/jgit/org.eclipse.jgit/2.0.0.201206130900-r/org.eclipse.jgit-2.0.0.201206130900-r.jar (1.6 MB at 19 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/13.0/guava-13.0.jar (1.9 MB at 19 MB/s)
+[info] 
+[info] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/.git
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[info] 
+[INFO] 
+[INFO] --- build-helper:1.7:add-source (add-source) @ flink-runtime ---
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/2.0/maven-plugin-api-2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/2.0/maven-plugin-api-2.0.pom (601 B at 19 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/2.0/maven-2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/2.0/maven-2.0.pom (8.8 kB at 237 kB/s)
+[INFO] Source directory: /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-runtime/src/main/scala added.
+[INFO] 
+[INFO] --- remote-resources:1.5:process (default) @ flink-runtime ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ flink-runtime ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- scala:3.1.4:compile (scala-compile-first) @ flink-runtime ---
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.0.4/maven-core-3.0.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.0.4/maven-core-3.0.4.pom (6.4 kB at 193 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/3.0.4/maven-3.0.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/3.0.4/maven-3.0.4.pom (22 kB at 532 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.0.4/maven-model-3.0.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.0.4/maven-model-3.0.4.pom (3.8 kB at 93 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/2.0.6/plexus-utils-2.0.6.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/2.0.6/plexus-utils-2.0.6.pom (2.9 kB at 74 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.0.4/maven-settings-3.0.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.0.4/maven-settings-3.0.4.pom (1.8 kB at 8.6 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guice-plexus/2.3.0/guice-plexus-2.3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guice-plexus/2.3.0/guice-plexus-2.3.0.pom (3.8 kB at 93 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guice-bean/2.3.0/guice-bean-2.3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guice-bean/2.3.0/guice-bean-2.3.0.pom (3.0 kB at 76 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/containers/2.3.0/containers-2.3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/containers/2.3.0/containers-2.3.0.pom (1.2 kB at 28 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-parent/2.3.0/sisu-parent-2.3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-parent/2.3.0/sisu-parent-2.3.0.pom (11 kB at 279 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.4/plexus-classworlds-2.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.4/plexus-classworlds-2.4.pom (3.9 kB at 100 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-bean/2.3.0/sisu-inject-bean-2.3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-bean/2.3.0/sisu-inject-bean-2.3.0.pom (7.1 kB at 170 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guice/3.1.0/sisu-guice-3.1.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guice/3.1.0/sisu-guice-3.1.0.pom (10 kB at 267 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guice-parent/3.1.0/guice-parent-3.1.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guice-parent/3.1.0/guice-parent-3.1.0.pom (11 kB at 304 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guava/0.9.9/sisu-guava-0.9.9.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guava/0.9.9/sisu-guava-0.9.9.pom (1.1 kB at 27 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guava-parent/0.9.9/guava-parent-0.9.9.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guava-parent/0.9.9/guava-parent-0.9.9.pom (11 kB at 234 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.0.4/maven-model-builder-3.0.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.0.4/maven-model-builder-3.0.4.pom (2.5 kB at 67 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.0.4/maven-aether-provider-3.0.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.0.4/maven-aether-provider-3.0.4.pom (2.8 kB at 66 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-api/1.13.1/aether-api-1.13.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-api/1.13.1/aether-api-1.13.1.pom (1.4 kB at 34 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether/1.13.1/aether-1.13.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether/1.13.1/aether-1.13.1.pom (10 kB at 199 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-spi/1.13.1/aether-spi-1.13.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-spi/1.13.1/aether-spi-1.13.1.pom (1.4 kB at 32 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-util/1.13.1/aether-util-1.13.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-util/1.13.1/aether-util-1.13.1.pom (1.7 kB at 45 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-tree/1.2/maven-dependency-tree-1.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-tree/1.2/maven-dependency-tree-1.2.pom (3.6 kB at 100 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/9/maven-shared-components-9.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/9/maven-shared-components-9.pom (3.5 kB at 88 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-exec/1.1/commons-exec-1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-exec/1.1/commons-exec-1.1.pom (11 kB at 280 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.pom (4.1 kB at 127 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/2.1/plexus-archiver-2.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/2.1/plexus-archiver-2.1.pom (2.8 kB at 56 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/2.0.2/plexus-io-2.0.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/2.0.2/plexus-io-2.0.2.pom (1.7 kB at 44 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/1.1.19/plexus-components-1.1.19.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/1.1.19/plexus-components-1.1.19.pom (2.7 kB at 79 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/3.0.1/plexus-3.0.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/3.0.1/plexus-3.0.1.pom (19 kB at 443 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/2.5/maven-archiver-2.5.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/2.5/maven-archiver-2.5.pom (4.5 kB at 123 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.15/plexus-interpolation-1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.15/plexus-interpolation-1.15.pom (1.0 kB at 27 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.1.2/doxia-sink-api-1.1.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.1.2/doxia-sink-api-1.1.2.pom (1.6 kB at 43 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.1.2/doxia-1.1.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.1.2/doxia-1.1.2.pom (18 kB at 534 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/15/maven-parent-15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/15/maven-parent-15.pom (24 kB at 546 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.1.2/doxia-logging-api-1.1.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.1.2/doxia-logging-api-1.1.2.pom (1.6 kB at 43 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-invoker/2.0.11/maven-invoker-2.0.11.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-invoker/2.0.11/maven-invoker-2.0.11.pom (5.1 kB at 137 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.5.6/plexus-utils-1.5.6.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.5.6/plexus-utils-1.5.6.pom (5.3 kB at 166 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/1.0.12/plexus-1.0.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/1.0.12/plexus-1.0.12.pom (9.8 kB at 265 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/zinc/zinc/0.2.0/zinc-0.2.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/zinc/zinc/0.2.0/zinc-0.2.0.pom (2.4 kB at 87 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-library/2.9.2/scala-library-2.9.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-library/2.9.2/scala-library-2.9.2.pom (1.7 kB at 48 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/incremental-compiler/0.12.1/incremental-compiler-0.12.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/incremental-compiler/0.12.1/incremental-compiler-0.12.1.pom (2.1 kB at 52 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/sbt-interface/0.12.1/sbt-interface-0.12.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/sbt-interface/0.12.1/sbt-interface-0.12.1.pom (1.7 kB at 40 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-compiler/2.9.2/scala-compiler-2.9.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-compiler/2.9.2/scala-compiler-2.9.2.pom (2.0 kB at 53 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/compiler-interface/0.12.1/compiler-interface-0.12.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/compiler-interface/0.12.1/compiler-interface-0.12.1.pom (1.7 kB at 55 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.0.4/maven-core-3.0.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.0.4/maven-core-3.0.4.jar (559 kB at 9.6 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.0.4/maven-settings-3.0.4.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.0.4/maven-settings-builder-3.0.4.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.0.4/maven-repository-metadata-3.0.4.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.0.4/maven-plugin-api-3.0.4.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.0.4/maven-model-builder-3.0.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.0.4/maven-settings-builder-3.0.4.jar (41 kB at 1.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.0.4/maven-aether-provider-3.0.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.0.4/maven-settings-3.0.4.jar (47 kB at 1.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-spi/1.13.1/aether-spi-1.13.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.0.4/maven-plugin-api-3.0.4.jar (49 kB at 1.3 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-impl/1.13.1/aether-impl-1.13.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.0.4/maven-model-builder-3.0.4.jar (151 kB at 3.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-api/1.13.1/aether-api-1.13.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.0.4/maven-repository-metadata-3.0.4.jar (30 kB at 519 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-util/1.13.1/aether-util-1.13.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.0.4/maven-aether-provider-3.0.4.jar (56 kB at 942 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-plexus/2.3.0/sisu-inject-plexus-2.3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-spi/1.13.1/aether-spi-1.13.1.jar (15 kB at 253 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-bean/2.3.0/sisu-inject-bean-2.3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-impl/1.13.1/aether-impl-1.13.1.jar (130 kB at 1.9 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guice/3.1.0/sisu-guice-3.1.0-no_aop.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-api/1.13.1/aether-api-1.13.1.jar (90 kB at 1.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guava/0.9.9/sisu-guava-0.9.9.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/aether/aether-util/1.13.1/aether-util-1.13.1.jar (130 kB at 1.5 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.14/plexus-interpolation-1.14.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-plexus/2.3.0/sisu-inject-plexus-2.3.0.jar (204 kB at 2.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-tree/1.2/maven-dependency-tree-1.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-inject-bean/2.3.0/sisu-inject-bean-2.3.0.jar (289 kB at 2.7 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-exec/1.1/commons-exec-1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.14/plexus-interpolation-1.14.jar (61 kB at 505 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guice/3.1.0/sisu-guice-3.1.0-no_aop.jar (357 kB at 2.9 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/2.1/plexus-archiver-2.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-tree/1.2/maven-dependency-tree-1.2.jar (35 kB at 260 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/2.0.2/plexus-io-2.0.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-exec/1.1/commons-exec-1.1.jar (53 kB at 353 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.4/plexus-classworlds-2.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.jar (226 kB at 1.4 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-project/2.0.8/maven-project-2.0.8.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/2.1/plexus-archiver-2.1.jar (184 kB at 1.1 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guava/0.9.9/sisu-guava-0.9.9.jar (1.5 MB at 9.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-profile/2.0.8/maven-profile-2.0.8.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact-manager/2.0.8/maven-artifact-manager-2.0.8.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/2.0.2/plexus-io-2.0.2.jar (58 kB at 345 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-registry/2.0.8/maven-plugin-registry-2.0.8.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.4/plexus-classworlds-2.4.jar (47 kB at 249 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/2.5/maven-archiver-2.5.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-project/2.0.8/maven-project-2.0.8.jar (117 kB at 589 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.1.2/doxia-sink-api-1.1.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-profile/2.0.8/maven-profile-2.0.8.jar (35 kB at 177 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.1.2/doxia-logging-api-1.1.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-registry/2.0.8/maven-plugin-registry-2.0.8.jar (29 kB at 137 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.0.4/maven-model-3.0.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact-manager/2.0.8/maven-artifact-manager-2.0.8.jar (57 kB at 250 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-invoker/2.0.11/maven-invoker-2.0.11.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.1.2/doxia-sink-api-1.1.2.jar (13 kB at 55 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/zinc/zinc/0.2.0/zinc-0.2.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/2.5/maven-archiver-2.5.jar (22 kB at 93 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-library/2.9.2/scala-library-2.9.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.1.2/doxia-logging-api-1.1.2.jar (11 kB at 48 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/compiler-interface/0.12.1/compiler-interface-0.12.1-sources.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.0.4/maven-model-3.0.4.jar (164 kB at 608 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/incremental-compiler/0.12.1/incremental-compiler-0.12.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/zinc/zinc/0.2.0/zinc-0.2.0.jar (307 kB at 1.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/sbt-interface/0.12.1/sbt-interface-0.12.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/compiler-interface/0.12.1/compiler-interface-0.12.1-sources.jar (20 kB at 74 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-compiler/2.9.2/scala-compiler-2.9.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-invoker/2.0.11/maven-invoker-2.0.11.jar (29 kB at 100 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/sbt-interface/0.12.1/sbt-interface-0.12.1.jar (42 kB at 132 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/typesafe/sbt/incremental-compiler/0.12.1/incremental-compiler-0.12.1.jar (2.0 MB at 4.8 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-library/2.9.2/scala-library-2.9.2.jar (8.9 MB at 14 MB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-compiler/2.9.2/scala-compiler-2.9.2.jar (11 MB at 15 MB/s)
+[INFO] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-runtime/src/main/java:-1: info: compiling
+[INFO] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-runtime/src/main/scala:-1: info: compiling
+[INFO] Compiling 544 source files to /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-runtime/target/classes at 1794760798473
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-compiler/2.10.4/scala-compiler-2.10.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/scala-lang/scala-compiler/2.10.4/scala-compiler-2.10.4.jar (14 MB at 32 MB/s)
+[INFO] Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=40661 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+[WARNING] /tmp/w/bugs-dot-jar_FLINK-3256_44061882/flink-runtime/src/main/scala/org/apache/flink/runtime/jobmanager/JobManager.scala:1693: warning: match may not be exhaustive.
+[WARNING] It would fail on the following input: Success(_)
+[WARNING]     result match {
+[WARNING]     ^
