@@ -12,6 +12,8 @@ TIMEOUT_S="${TIMEOUT_S:-1500}"
 OUT="$REPO/resultados/nuvem/$LOTE/$P/$B"
 CSV="$REPO/resultados/nuvem/$LOTE/resultados.csv"
 WT="$WORK/$B"
+# usa o JDK 8 se estiver instalado
+if [ -d /usr/lib/jvm/java-8-openjdk-amd64 ]; then export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64; export PATH="$JAVA_HOME/bin:$PATH"; fi
 
 mkdir -p "$OUT"
 [ -f "$OUT/result.json" ] && exit 0            # já feito (retomável)
@@ -35,6 +37,8 @@ else
     -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true \
     "${ESC[@]}" test > "$OUT/maven.log" 2>&1
   rc=$?
+  # o timeout só mata o mvn; as JVMs forkadas do Surefire ficariam órfãs consumindo RAM
+  pkill -9 -f "$WT/" 2>/dev/null; sleep 1
   mvn_s=$(( $(date +%s) - t0 ))
   if [ $rc -eq 124 ]; then st=timeout
   elif grep -q "BUILD SUCCESS" "$OUT/maven.log"; then st=ok
