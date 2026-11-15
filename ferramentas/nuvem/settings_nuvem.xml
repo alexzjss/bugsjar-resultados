@@ -1,19 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Settings usados pelo rodar_bug.sh na nuvem.
      O Maven 3.8.1+ bloqueia repositórios http:// (mirror maven-default-http-blocker). Os poms antigos do
-     Bugs.jar declaram os snapshots da Apache como http://; aqui eles são espelhados para https. -->
+     Bugs.jar declaram os snapshots da Apache como http://; aqui só eles são espelhados para https.
+     O bloqueio dos demais http:// fica LIGADO de propósito: desligá-lo faz o Maven tentar repositórios mortos
+     (fusesource, codehaus, java.net) e quebra a leitura dos poms do camel antes da compilação. -->
 <settings>
   <mirrors>
     <mirror>
       <id>apache-snapshots-https</id>
       <mirrorOf>apache.snapshots,apache-snapshots,apache.snapshots.https,apache-snapshot,snapshots-apache,apache.org</mirrorOf>
       <url>https://repository.apache.org/snapshots</url>
-    </mirror>
-    <mirror>
-      <id>maven-default-http-blocker</id>
-      <mirrorOf>external:dummy:*</mirrorOf>
-      <url>http://0.0.0.0/</url>
-      <blocked>true</blocked>
     </mirror>
   </mirrors>
 </settings>
