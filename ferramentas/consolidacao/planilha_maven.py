@@ -21,7 +21,8 @@ SAIDA = sys.argv[1] if len(sys.argv) > 1 else os.path.join(REPO, 'resultados/nuv
 
 
 def prioridade(lote):
-    # repetições valem mais que as frentes, que valem mais que a sessão principal e o piloto
+    # flink sem root > repetições > frentes > sessão principal > piloto
+    if lote.startswith('lote1_s'): return 4
     if lote.startswith('lote1_r'): return 3
     if lote.startswith('lote1_f'): return 2
     if lote == 'lote1': return 1
@@ -116,7 +117,7 @@ ws.title = 'Resumo'
 ws.append(['Resultados Maven puro (nuvem) — resultado final por bug'])
 ws['A1'].font = Font(name='Arial', size=12, bold=True)
 ws.append(['Fonte: resultados/nuvem/*/<projeto>/<bug>/result.json. A aba Bugs tem a execução que vale para cada bug '
-           '(repetição > frente > sessão principal); a aba Execuções tem todas.'])
+           '(flink sem root > repetição > frente > sessão principal); a aba Execuções tem todas.'])
 ws['A2'].font = Font(name='Arial', size=9, italic=True)
 ws.append([])
 cab = ['projeto', 'bugs', 'ok', 'falha_build', 'timeout', 'outros', '% ok', 'testes executados']
