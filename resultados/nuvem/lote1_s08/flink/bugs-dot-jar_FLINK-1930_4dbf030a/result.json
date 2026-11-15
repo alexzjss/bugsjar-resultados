@@ -1,0 +1,49 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-1930_4dbf030a",
+ "modulos": "flink-runtime",
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 343,
+ "segundos_maven": 341,
+ "testes": 2283,
+ "passaram": 2276,
+ "falhas": 6,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  608,
+  6,
+  1,
+  0
+ ],
+ "ref_tests_run_final": [
+  608,
+  3,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.io.network.buffer.LocalBufferPoolTest.testDestroyDuringBlockingRequest",
+  "org.apache.flink.runtime.io.network.buffer.LocalBufferPoolTest.testRequestAfterDestroy",
+  "org.apache.flink.runtime.io.network.buffer.NetworkBufferPoolTest.testDestroyAll",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testDataSinkTask",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testUnionDataSinkTask",
+  "org.apache.flink.runtime.operators.DataSourceTaskTest.testFailingDataSourceTask"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.flink.runtime.io.network.buffer.LocalBufferPoolTest.testDestroyDuringBlockingRequest",
+  "org.apache.flink.runtime.io.network.buffer.LocalBufferPoolTest.testRequestAfterDestroy"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.flink.runtime.io.network.buffer.NetworkBufferPoolTest.testDestroyAll",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testDataSinkTask",
+  "org.apache.flink.runtime.operators.DataSinkTaskTest.testUnionDataSinkTask",
+  "org.apache.flink.runtime.operators.DataSourceTaskTest.testFailingDataSourceTask"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

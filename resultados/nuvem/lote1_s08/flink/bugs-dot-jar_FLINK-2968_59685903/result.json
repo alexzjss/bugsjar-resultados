@@ -1,0 +1,47 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-2968_59685903",
+ "modulos": "flink-streaming-java",
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 430,
+ "segundos_maven": 427,
+ "testes": 3808,
+ "passaram": 3791,
+ "falhas": 0,
+ "erros": 12,
+ "pulados": 5,
+ "tests_run_final": [
+  232,
+  0,
+  1,
+  4
+ ],
+ "ref_tests_run_final": [
+  232,
+  0,
+  1,
+  4
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderElection",
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testEphemeralZooKeeperNodes",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testExceptionForwarding",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testMultipleLeaders",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperLeaderElectionRetrieval",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelectionWithReplacement",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testConnectingAddressRetrievalWithDelayedLeaderElection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testTimeoutOfFindConnectingAddress",
+  "org.apache.flink.runtime.util.ZooKeeperUtilTest.testZooKeeperEnsembleConnectStringConfiguration",
+  "org.apache.flink.streaming.api.operators.FoldWindowFunctionTest.testFoldWindowFunctionOutputTypeConfigurable"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_512, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
