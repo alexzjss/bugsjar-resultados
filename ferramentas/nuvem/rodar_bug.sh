@@ -34,7 +34,7 @@ else
   t0=$(date +%s)
   timeout "$TIMEOUT_S" mvn -B -V -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true \
     -Drat.skip=true -Drat.ignoreErrors=true -Drat.numUnapprovedLicenses=100000 -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true \
-    -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true \
+    -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Dclirr.skip=true -Dmaven.yuicompressor.skip=true \
     "${ESC[@]}" test > "$OUT/maven.log" 2>&1
   rc=$?
   # o timeout só mata o mvn; as JVMs forkadas do Surefire ficariam órfãs consumindo RAM
