@@ -1,30 +1,30 @@
 # Lote jaguar_k10 - resumo (Jaguar 2 + Jaguar 1)
 
 ```
-inicio=2026-11-20T22:55:40+00:00
+inicio=2026-11-20T23:07:32+00:00
 workers=3
 nproc=4
-Mem:              15           0          14           0           1          15
+Mem:              15           0          13           0           1          15
 Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39963 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
 Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39963 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-11-20T23:07:21+00:00
+fim=2026-11-20T23:09:17+00:00
 ```
 
-Tempo de relógio: 0.19 h; 8 bugs; 41.1 bugs/hora
+Tempo de relógio: 0.03 h; 8 bugs; 274.3 bugs/hora
 
 | projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | commons-math | 2 | 2 | 2 | 2 | 2 | 2 | 4.9 | 0.16 |
 | maven | 1 | 1 | 1 | 1 | 1 | 0 | 1.4 | 0.02 |
-| wicket | 5 | 4 | 4 | 4 | 4 | 3 | 3.1 | 0.26 |
-| **total** | **8** | **7** | **7** | **7** | **7** | **5** | **3.3** | **0.44** |
+| wicket | 5 | 5 | 4 | 5 | 4 | 4 | 3.3 | 0.27 |
+| **total** | **8** | **8** | **7** | **8** | **7** | **6** | **3.5** | **0.46** |
 
 ## Status por ferramenta
 
-- status: ok 7, falha_build 1
-- jaguar2: ok 7, falha_build 1
-- jaguar1: ok 7, sem_classes 1
+- status: ok 8
+- jaguar2: ok 7, sem_saida 1
+- jaguar1: ok 8
 
 ## Bugs em que algum Jaguar não deu ok
 
-- `bugs-dot-jar_WICKET-1619_b154d12f` maven=falha_build jaguar2=falha_build jaguar1=sem_classes: [ERROR] COMPILATION ERROR :
+- `bugs-dot-jar_WICKET-1619_b154d12f` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.326 s <<< FAILURE! - in org.apache.wicket.util.license.ApacheLicenceHeaderTest
