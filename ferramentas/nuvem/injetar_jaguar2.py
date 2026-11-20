@@ -61,7 +61,7 @@ def ga(el, g, art, qq=q):
 
 
 # ---------- pom efetivo ----------
-ef_plugin = None; ef_props = None; ef_junit = None
+ef_plugin = None; ef_props = None; ef_junit = None; ef_junit_escopo = None
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
@@ -80,6 +80,7 @@ if a.efetivo:
             for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
                 if ga(dp, 'junit', 'junit', eq):
                     ef_junit = (dp.findtext(eq('version')) or '').strip()
+                    ef_junit_escopo = (dp.findtext(eq('scope')) or 'compile').strip()
             if ef_plugin is not None and ens != ns:   # normaliza o namespace do trecho copiado
                 for x in ef_plugin.iter():
                     if isinstance(x.tag, str):
@@ -107,7 +108,11 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
 info['junit_efetivo'] = ef_junit
-if ef_junit and vtuple(ef_junit) < (4,):
+if ef_junit and vtuple(ef_junit) < (4,) and ef_junit_escopo not in (None, 'test'):
+    # junit 3 com escopo compile/provided: o código principal usa junit.framework (ex.: WicketTester),
+    # que o junit 4.12 não tem. Trocar quebra o build; então o junit fica como está (o listener não roda).
+    info['junit_mantido'] = f'escopo {ef_junit_escopo}: código principal usa junit.framework'
+elif ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
     if jd is None:
         jd = ET.SubElement(deps, q('dependency'))
