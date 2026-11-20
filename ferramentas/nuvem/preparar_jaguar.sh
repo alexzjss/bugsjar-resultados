@@ -5,6 +5,12 @@
 # - javac do JDK 7 (fallback de compilação do código antigo, como no Maven puro) e Maven 3.8.8 (fallback de plexus-utils).
 # Não mexe no JAVA_TOOL_OPTIONS do ambiente (tem o proxy e o truststore).
 set -u
+[ "$(id -u)" = 0 ] || { echo "rode como root"; exit 1; }
+faltam=""; for c in git python3 curl gzip tar runuser; do command -v $c >/dev/null || faltam="$faltam $c"; done
+command -v mvn >/dev/null || faltam="$faltam maven"
+if [ -n "$faltam" ]; then
+  apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq git python3 curl gzip tar util-linux maven >/dev/null
+fi
 id builder >/dev/null 2>&1 || useradd -m -s /bin/bash builder
 if [ ! -x /usr/lib/jvm/java-8-openjdk-amd64/bin/javac ] || [ ! -f /usr/lib/jvm/java-8-openjdk-amd64/lib/jconsole.jar ]; then
   apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq openjdk-8-jdk-headless openjdk-8-jdk >/dev/null

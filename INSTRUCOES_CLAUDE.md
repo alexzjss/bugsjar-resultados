@@ -70,7 +70,8 @@ Status: `ok` (BUILD SUCCESS e testes rodaram), `sem_testes`, `falha_build`, `tim
 
 ## Rodada Jaguar (Jaguar 2 + Jaguar 1): lotes `jaguar_jNN`
 
-Prompt: [prompts/jaguar_frentes.md](prompts/jaguar_frentes.md). Resumo: `bash ferramentas/nuvem/preparar_jaguar.sh` e
+Prompt: [prompts/jaguar_frentes.md](prompts/jaguar_frentes.md) (branch `jaguar-jNN`, grava só em
+`resultados/nuvem/jaguar_jNN/`); no fim, [prompts/jaguar_consolidar.md](prompts/jaguar_consolidar.md). Resumo: `bash ferramentas/nuvem/preparar_jaguar.sh` e
 `nohup bash ferramentas/nuvem/rodar_lote_jaguar.sh jaguar_jNN 3 > /tmp/jaguar_jNN.out 2>&1 &`.
 
 Por bug (`ferramentas/nuvem/rodar_bug_jaguar.sh`), um clone e uma compilação:

@@ -6,6 +6,7 @@ lotes/prompts para continuar as execuções numa sessão de nuvem do Claude.
 
 - Para o Claude: comece pelo [CLAUDE.md](CLAUDE.md) e pelo [INSTRUCOES_CLAUDE.md](INSTRUCOES_CLAUDE.md).
 - Para disparar um lote pelo celular: crie uma sessão de nuvem neste repositório e cole um prompt de [prompts/](prompts/).
+- Outros agentes (Codex etc.): [AGENTS.md](AGENTS.md).
 
 ## Estado (2026-11-15)
 
@@ -42,7 +43,9 @@ Jaguar 1 e Jaguar 2 (catálogo de 2026-11-11, ver [resultados/matrizes_consolida
 Nuvem: [piloto de 6 bugs](resultados/nuvem/piloto/RESULTADO.md) (1,5 a 5 vezes mais rápido que o PC em 5 dos 6).
 Maven puro na nuvem concluído (lote1 e repetições, ver [resultados/nuvem/lote1_CONSOLIDADO.md](resultados/nuvem/lote1_CONSOLIDADO.md)).
 Próximo: rodada **Jaguar 2 + Jaguar 1** nos 1071 bugs com Maven ok, em 20 frentes `lotes/jaguar_j01.txt` … `j20.txt`,
-prompt em [prompts/jaguar_frentes.md](prompts/jaguar_frentes.md), validação em `resultados/nuvem/teste_jaguar/`.
+prompt em [prompts/jaguar_frentes.md](prompts/jaguar_frentes.md) (uma sessão por frente, branch `jaguar-jNN`),
+depois [prompts/jaguar_consolidar.md](prompts/jaguar_consolidar.md). Validação em `resultados/nuvem/teste_jaguar/`.
+Outras IAs: [AGENTS.md](AGENTS.md).
 
 ## Organização
 

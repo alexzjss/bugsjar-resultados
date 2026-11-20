@@ -26,10 +26,10 @@ if [ -d /usr/lib/jvm/java-8-openjdk-amd64 ]; then export JAVA_HOME=/usr/lib/jvm/
 
 # ferramentas copiadas para um lugar que o BUILD_USER consegue ler
 TOOLS=/tmp/jaguar_tools
-if [ ! -f "$TOOLS/ok" ]; then
+if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ]; then
   mkdir -p "$TOOLS"
   cp "$REPO/ferramentas/jaguar2/org.jacoco.agent-0.8.7-runtime.jar" "$REPO/ferramentas/jaguar1/jacocoagent.jar" \
-     "$REPO/ferramentas/jaguar1/jaguar-core-1.0.0-jar-with-dependencies.jar" "$TOOLS/"
+     "$REPO/ferramentas/jaguar1/jaguar-core-1.0.0-jar-with-dependencies.jar" "$REPO/ferramentas/nuvem/settings_nuvem.xml" "$TOOLS/"
   chmod -R a+rX "$TOOLS"; touch "$TOOLS/ok"
 fi
 AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar"; AG1="$TOOLS/jacocoagent.jar"; JAG1="$TOOLS/jaguar-core-1.0.0-jar-with-dependencies.jar"
@@ -51,7 +51,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   if [ "$MODS" != "." ]; then ESC=(-pl "$MODS" -am -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false -DskipTests=true); SKIPF=(--skiptests-false); fi
   export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:-} -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US"
   export MAVEN_OPTS="${MAVEN_OPTS:--Xmx2g}"
-  SETTINGS="$REPO/ferramentas/nuvem/settings_nuvem.xml"
+  SETTINGS="$TOOLS/settings_nuvem.xml"   # cópia legível pelo BUILD_USER (o repositório pode estar em /root)
   J7="${J7:-/opt/jdk7/usr/lib/jvm/java-7-openjdk-amd64}"
   MVN38="${MVN38:-/opt/mvn38/apache-maven-3.8.8/bin/mvn}"
   RUNAS=()
