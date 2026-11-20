@@ -13,10 +13,19 @@ cat = {}
 for l in abrir(J('resultados', 'matrizes_consolidadas', 'catalogo_bugs.jsonl')):
     r = json.loads(l); cat[r['bug']] = r
 lot = {r['bug']: r for r in csv.DictReader(abrir(J('resultados', 'maven_lotes', 'resultados.csv')), delimiter=';')}
-nuvem = {}
+nuvem = {}; jag = {}
 for p in glob.glob(J('resultados', 'nuvem', '*', '*', '*', 'result.json')):
     r = json.load(open(p, encoding='utf-8'))
     r['lote'] = p.split(os.sep)[-4]
+    if r['lote'].startswith('teste'):
+        continue
+    if r['lote'].startswith('jaguar_'):
+        # rodada Jaguar (rodar_bug_jaguar.sh): o Maven dela tem o agente do JaCoCo, não entra como Maven puro.
+        # Vale a execução com mais ferramentas ok; empate: a mais recente (nome de lote maior).
+        nota = lambda x: ((x.get('jaguar2') == 'ok') + (x.get('jaguar1') == 'ok'), x['lote'])
+        if r['bug'] not in jag or nota(r) > nota(jag[r['bug']]):
+            jag[r['bug']] = r
+        continue
     # vale a execução mais recente: repetição (lote1_rNN) > frente (lote1_fNN) > sessão principal > demais
     pr = lambda l: 4 if l.startswith('lote1_s') else 3 if l.startswith('lote1_r') else 2 if l.startswith('lote1_f') else 1 if l == 'lote1' else 0
     if r['bug'] not in nuvem or pr(r['lote']) > pr(nuvem[r['bug']]['lote']):
@@ -28,16 +37,18 @@ def tool(r, k):
 
 bugs = sorted(set(cat) | set(lot))
 campos = ['projeto', 'bug', 'maven_lotes', 'maven_lotes_causa', 'maven_catalogo', 'jaguar1', 'jaguar2', 'jaguar2_tem_matriz',
-          'nuvem_status', 'nuvem_lote', 'maven_melhor', 'precisa_maven', 'precisa_jaguar1', 'precisa_jaguar2', 'modulos', 'ref_segundos']
+          'nuvem_status', 'nuvem_lote', 'maven_melhor', 'precisa_maven', 'precisa_jaguar1', 'precisa_jaguar2', 'modulos', 'ref_segundos',
+          'jaguar2_nuvem', 'jaguar1_nuvem', 'jaguar_lote']
 with open(J('dados', 'estado_bugs.csv'), 'w', encoding='utf-8', newline='') as f:
     w = csv.writer(f, delimiter=';'); w.writerow(campos)
     for b in bugs:
-        c, l, n = cat.get(b), lot.get(b, {}), nuvem.get(b, {})
+        c, l, n, jg = cat.get(b), lot.get(b, {}), nuvem.get(b, {}), jag.get(b, {})
         proj = (c or {}).get('projeto') or l.get('projeto')
         m_cat = tool(c, 'maven')
         st = [l.get('status', ''), m_cat, n.get('status', '')]
         melhor = 'ok' if 'ok' in st or l.get('status') == 'testado_antes' else next((s for s in st if s and s != 'pendente'), 'nunca')
         w.writerow([proj, b, l.get('status', ''), l.get('causa', ''), m_cat, tool(c, 'jaguar1'), tool(c, 'jaguar2'),
                     (c or {}).get('jaguar2_tem_matriz', ''), n.get('status', ''), n.get('lote', ''), melhor,
-                    melhor != 'ok', tool(c, 'jaguar1') != 'ok', tool(c, 'jaguar2') != 'ok', l.get('modulos', ''), l.get('ref_segundos', '')])
+                    melhor != 'ok', tool(c, 'jaguar1') != 'ok', tool(c, 'jaguar2') != 'ok', l.get('modulos', ''), l.get('ref_segundos', ''),
+                    jg.get('jaguar2', ''), jg.get('jaguar1', ''), jg.get('lote', '')])
 print('ok', len(bugs), 'bugs')

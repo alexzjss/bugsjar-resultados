@@ -68,15 +68,43 @@ Status: `ok` (BUILD SUCCESS e testes rodaram), `sem_testes`, `falha_build`, `tim
 4. Mensagem final ao usuário: a tabela do `RESUMO.md`, tempo de relógio, bugs/hora, a lista de falhas com a causa,
    e um parágrafo comparando com a estimativa local que estiver no prompt. Diga o nome da branch.
 
-## Jaguar (opcional, só se o prompt pedir)
+## Rodada Jaguar (Jaguar 2 + Jaguar 1): lotes `jaguar_jNN`
 
-- **Jaguar 2** está no Maven Central (`br.usp.each.saeg:jaguar2-*:0.0.2`). O JFLP Studio rodava assim: injeta as
-  dependências e a configuração do Surefire no `pom.xml` e roda `mvn clean test -Dtest=<testes>`. Exemplos reais do
-  pom modificado e do comando em `resultados/jflp_studio/runs/<projeto>/<bug>/<data>-jaguar2/{pom/jaguar2-pom.diff,command.txt}`.
-  Saídas esperadas: `jaguar2.csv`, `jaguar2.xml`, `jacoco.exec`.
-- **Jaguar 1**: jars em `ferramentas/jaguar1/`. O comando que o pipeline PowerShell usava está em
-  `ferramentas/pipeline_powershell/run_bug2.ps1` (`JaguarRunner` com o agente `jacocoagent.jar` em modo `tcpserver`).
-- Grave as saídas do Jaguar junto do bug: `resultados/nuvem/<lote>/<projeto>/<bug>/jaguar2/`.
+Prompt: [prompts/jaguar_frentes.md](prompts/jaguar_frentes.md). Resumo: `bash ferramentas/nuvem/preparar_jaguar.sh` e
+`nohup bash ferramentas/nuvem/rodar_lote_jaguar.sh jaguar_jNN 3 > /tmp/jaguar_jNN.out 2>&1 &`.
+
+Por bug (`ferramentas/nuvem/rodar_bug_jaguar.sh`), um clone e uma compilação:
+1. `help:effective-pom` do módulo e `injetar_jaguar2.py` no `pom.xml` do módulo (diff em `jaguar2/pom.diff`):
+   dependências `br.usp.each.saeg:jaguar2-*:0.0.2`; agente `ferramentas/jaguar2/org.jacoco.agent-0.8.7-runtime.jar`
+   direto no `argLine` (mais o `argLine` efetivo do projeto) com `-Djaguar2.classesDirs=<módulo>/target/classes`
+   (sem essa propriedade o Jaguar 2 não analisa nenhuma classe); listener `JaguarJUnitRunListener`; configuração
+   efetiva do Surefire copiada com `combine.self="override"` e forçada para **uma JVM, testes em sequência**
+   (com vários forks cada JVM sobrescreve o `target/jaguar2.csv` da outra); JUnit < 4 vira 4.12 (o provider junit3
+   ignora listeners); Surefire < 2.9 vira 2.22.2 (o 2.7.2 ignora o listener).
+2. `mvn test dependency:build-classpath` no JDK 8, com as mesmas flags e fallbacks do Maven puro (Maven 3.8, javac 7)
+   e `-pl <mod> -am -DskipTests` (o pom do módulo tem `skipTests=false`: só o módulo-alvo roda testes). Se os testes
+   rodaram e não saiu `jaguar2.csv`, ou o Surefire quebrou com o listener, repete com o Surefire 2.22.2.
+3. Jaguar 1: `ferramentas/jaguar1/jaguar-core-1.0.0-jar-with-dependencies.jar` (`JaguarRunner`) com o
+   `jacocoagent.jar` (0.7.6) em `tcpserver`, porta própria por worker (`-Djaguar.port`), sobre `target/classes` e
+   `target/test-classes`, rodando as classes de teste que o Surefire executou, com o classpath do
+   `dependency:build-classpath`. Heurística padrão (Tarantula), saída `.jaguar/control-flow-N.xml`.
+
+Os dois Jaguars são bytecode Java 6/7: tudo roda no JDK 8, como o Maven puro (não use o JDK 11 do artigo, que quebra
+os projetos antigos). Maven e Jaguar 1 rodam como o usuário `builder` (`BUILD_USER`).
+
+`resultados/nuvem/jaguar_jNN/<projeto>/<bug>/`: `result.json` (`status` do Maven, `jaguar2`, `jaguar1`, testes,
+falhas, linhas do CSV, requisitos do XML, injeção), `maven.log.gz`, `tests.tsv`, `surefire-reports.tar.gz`,
+`tentativas.txt`, `jaguar2/{jaguar2.csv,jaguar2.xml,jacoco.exec,pom.diff,injecao.jsonl,effective-pom.xml.gz}`,
+`jaguar1/{control-flow-1.xml,jaguar1_1.log.gz,testes1.txt,classpath1.txt,comando1.txt}`; arquivos de 1 MB ou mais
+vão em `.gz`. Status do Jaguar: `ok`, `sem_saida` (testes rodaram, nada gravado), `falha_build`, `timeout`,
+`sem_testes`, `sem_classes`, `sem_saida_rcN` (Jaguar 1 saiu com código N sem XML).
+
+O Maven desta rodada tem o agente do JaCoCo e uma JVM só: as contagens de testes falhando servem para conferir a
+rodada, a comparação oficial é com o Maven puro (`dados/estado_bugs.csv`, colunas `jaguar2_nuvem`, `jaguar1_nuvem`).
+Lotes gerados por `ferramentas/consolidacao/gerar_lotes_jaguar.py 20` (bugs com `maven_melhor=ok`).
+
+Referências antigas: JFLP Studio em `resultados/jflp_studio/runs/<projeto>/<bug>/<data>-jaguar2/`, pipeline
+PowerShell em `ferramentas/pipeline_powershell/run_bug2.ps1`.
 
 ## Mapa do repositório
 

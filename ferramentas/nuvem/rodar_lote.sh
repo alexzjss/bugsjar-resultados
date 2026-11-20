@@ -4,12 +4,16 @@
 #   lê lotes/<lote>.txt (linhas "projeto bug modulos"; '#' = comentário)
 #   grava em resultados/nuvem/<lote>/ e faz push na branch atual a cada SALVAR_S segundos.
 # Retomável: bugs com result.json já existente são pulados.
+# BUG_SCRIPT=rodar_bug_jaguar.sh RESUMO_SCRIPT=resumo_lote_jaguar.py: rodada Jaguar 1 + Jaguar 2 (padrão: Maven puro).
 set -u
 LOTE="$1"
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
 LISTA="$REPO/lotes/$LOTE.txt"
 DIR="$REPO/resultados/nuvem/$LOTE"
 SALVAR_S="${SALVAR_S:-600}"
+BUG_SCRIPT="${BUG_SCRIPT:-rodar_bug.sh}"
+RESUMO_SCRIPT="${RESUMO_SCRIPT:-resumo_lote.py}"
+export BUG_SCRIPT
 [ -f "$LISTA" ] || { echo "lista não encontrada: $LISTA"; exit 1; }
 mkdir -p "$DIR"
 
@@ -36,10 +40,10 @@ salvar() {
 SALVADOR=$!
 
 grep -vE '^\s*(#|$)' "$LISTA" | \
-  xargs -P "$W" -L 1 bash -c 'bash "$0/ferramentas/nuvem/rodar_bug.sh" "$1" "$2" "$3" "${4:-.}"' "$REPO" "$LOTE"
+  xargs -P "$W" -L 1 bash -c 'bash "$0/ferramentas/nuvem/$BUG_SCRIPT" "$1" "$2" "$3" "${4:-.}"' "$REPO" "$LOTE"
 
 kill "$SALVADOR" 2>/dev/null
 echo "fim=$(date -Is)" >> "$DIR/ambiente.txt"
-python3 "$REPO/ferramentas/nuvem/resumo_lote.py" "$DIR" > "$DIR/RESUMO.md"
+python3 "$REPO/ferramentas/nuvem/$RESUMO_SCRIPT" "$DIR" > "$DIR/RESUMO.md"
 salvar
 echo "lote $LOTE concluído: $(ls "$DIR"/*/*/result.json | wc -l) bugs"

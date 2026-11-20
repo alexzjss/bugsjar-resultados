@@ -40,7 +40,9 @@ Jaguar 1 e Jaguar 2 (catálogo de 2026-11-11, ver [resultados/matrizes_consolida
 | wicket | 3 | 4 |
 
 Nuvem: [piloto de 6 bugs](resultados/nuvem/piloto/RESULTADO.md) (1,5 a 5 vezes mais rápido que o PC em 5 dos 6).
-Próximo: [lote1](lotes/lote1.txt), 191 bugs, prompt em [prompts/lote1.md](prompts/lote1.md).
+Maven puro na nuvem concluído (lote1 e repetições, ver [resultados/nuvem/lote1_CONSOLIDADO.md](resultados/nuvem/lote1_CONSOLIDADO.md)).
+Próximo: rodada **Jaguar 2 + Jaguar 1** nos 1071 bugs com Maven ok, em 20 frentes `lotes/jaguar_j01.txt` … `j20.txt`,
+prompt em [prompts/jaguar_frentes.md](prompts/jaguar_frentes.md), validação em `resultados/nuvem/teste_jaguar/`.
 
 ## Organização
 
@@ -50,7 +52,9 @@ prompts/                          prompts prontos (lote1.md) e histórico (pilot
 lotes/                            listas de bugs para rodar (projeto bug modulos)
 dados/                            índices: estado_bugs.csv, catalogo_bugs.jsonl, indice.csv
 ferramentas/
-  nuvem/                          scripts Linux: rodar_lote.sh, rodar_bug.sh, resumo_*.py, surefire_tsv.py
+  nuvem/                          scripts Linux: rodar_lote.sh, rodar_bug.sh, resumo_*.py, surefire_tsv.py,
+                                  rodada Jaguar: preparar_jaguar.sh, rodar_lote_jaguar.sh, rodar_bug_jaguar.sh, injetar_jaguar2.py
+  jaguar2/                        agente JaCoCo 0.8.7 (runtime) usado pelo Jaguar 2
   maven_lotes/                    mvnlote.py + painel.py (rodador em lotes do PC, Windows)
   pipeline_powershell/            run_bug*.ps1, run_batch.ps1 (Maven + Jaguar 1, primeira fase)
   consolidacao/                   consolidar*.py, catalogo.py, estado_bugs.py
