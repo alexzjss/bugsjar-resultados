@@ -1,0 +1,93 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-7456_02da984a",
+ "modulos": "camel-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 3300,
+ "segundos_maven_jaguar2": 1483,
+ "segundos_jaguar1": 1807,
+ "testes": 5021,
+ "passaram": 5001,
+ "falhas": 10,
+ "erros": 7,
+ "pulados": 3,
+ "tests_run_final": [
+  5021,
+  10,
+  7,
+  3
+ ],
+ "ref_tests_run_final": [
+  5030,
+  3,
+  5,
+  3
+ ],
+ "testes_falhando": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest.testUnitOfWorkSync",
+  "org.apache.camel.component.properties.PropertiesComponentLoadPropertiesFromFileTest.testPropertiesComponentParameterizedPropertyPrefix",
+  "org.apache.camel.component.properties.PropertiesComponentTest.testPropertiesComponentParameterizedPropertyPrefix",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlSimple",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithPath",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnNoQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnWithQuery",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.language.tokenizer.XMLTokenizeLanguageTest.testSendMoreParentsMessageToTokenize",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractChildInjected",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractChildNSMixedInjected",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractCxxxd",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractSomeQualifiedChildInjected",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractSomeUnqualifiedChildInjected",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractWithNullNamespaceMap",
+  "org.apache.camel.util.component.ApiMethodPropertiesHelperTest.testGetValidEndpointProperties"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.camel.component.vm.VmMultipleConsumersMultipleContextTest.testVmMultipleConsumersMultipleContext"
+ ],
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.camel.component.vm.VmMultipleConsumersMultipleContextTest.testVmMultipleConsumersMultipleContext"
+ ],
+ "falhas_extras": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest.testUnitOfWorkSync",
+  "org.apache.camel.component.properties.PropertiesComponentLoadPropertiesFromFileTest.testPropertiesComponentParameterizedPropertyPrefix",
+  "org.apache.camel.component.properties.PropertiesComponentTest.testPropertiesComponentParameterizedPropertyPrefix",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlSimple",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithPath",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnNoQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnWithQuery",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.language.tokenizer.XMLTokenizeLanguageTest.testSendMoreParentsMessageToTokenize",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractChildInjected",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractChildNSMixedInjected",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractCxxxd",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractSomeQualifiedChildInjected",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractSomeUnqualifiedChildInjected",
+  "org.apache.camel.support.XMLTokenExpressionIteratorTest.testExtractWithNullNamespaceMap",
+  "org.apache.camel.util.component.ApiMethodPropertiesHelperTest.testGetValidEndpointProperties"
+ ],
+ "jaguar2_linhas_csv": 8011,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.16",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_CAMEL-7456_02da984a/camel-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_CAMEL-7456_02da984a/camel-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 36431,
+ "jaguar1_primeiro_erro": "22:19:53.778 [main] DEBUG JaguarLogger - Added org/apache/camel/RuntimeCamelException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
