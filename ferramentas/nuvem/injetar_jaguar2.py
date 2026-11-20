@@ -102,10 +102,23 @@ LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 
 # ---------- dependências ----------
 deps = filho(root, 'dependencies')
+def insere_ordenado(pai, el):
+    # o maven-sortpom-plugin (verify, no build do projeto) recusa o pom se as dependências não estiverem
+    # ordenadas por groupId e artifactId (ACCUMULO-1514): insere na posição certa, não no fim
+    k = ((filho(el, 'groupId').text or ''), (filho(el, 'artifactId').text or ''))
+    for dp in pai.findall(q('dependency')):
+        g, a_ = dp.find(q('groupId')), dp.find(q('artifactId'))   # find: não cria o elemento se faltar
+        kd = ((g.text or '') if g is not None else '', (a_.text or '') if a_ is not None else '')
+        if kd > k:
+            pai.insert(list(pai).index(dp), el)
+            return
+    pai.append(el)
+
 for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar2-csv-exporter', 'jaguar2-xml-exporter'):
-    d = ET.SubElement(deps, q('dependency'))
+    d = ET.Element(q('dependency'))
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
+    insere_ordenado(deps, d)
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
