@@ -1,5 +1,5 @@
---- start/pom.xml.orig	2026-11-20 22:56:39.864624289 +0000
-+++ start/pom.xml	2026-11-20 22:56:39.890682574 +0000
+--- start/pom.xml.orig	2026-11-20 23:58:24.156996809 +0000
++++ start/pom.xml	2026-11-20 23:58:24.229163034 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -22,25 +22,12 @@
  <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
    <modelVersion>4.0.0</modelVersion>
    <parent>
-@@ -94,6 +78,36 @@
-       <artifactId>powermock-reflect</artifactId>
-       <scope>test</scope>
-     </dependency>
-+    <dependency>
+@@ -26,6 +10,36 @@
+   <name>Start</name>
+   <dependencies>
+     <dependency>
 +      <groupId>br.usp.each.saeg</groupId>
 +      <artifactId>jaguar2-core</artifactId>
-+      <version>0.0.2</version>
-+      <scope>test</scope>
-+    </dependency>
-+    <dependency>
-+      <groupId>br.usp.each.saeg</groupId>
-+      <artifactId>jaguar2-junit4</artifactId>
-+      <version>0.0.2</version>
-+      <scope>test</scope>
-+    </dependency>
-+    <dependency>
-+      <groupId>br.usp.each.saeg</groupId>
-+      <artifactId>jaguar2-jacoco-provider</artifactId>
 +      <version>0.0.2</version>
 +      <scope>test</scope>
 +    </dependency>
@@ -52,13 +39,26 @@
 +    </dependency>
 +    <dependency>
 +      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
 +      <artifactId>jaguar2-xml-exporter</artifactId>
 +      <version>0.0.2</version>
 +      <scope>test</scope>
 +    </dependency>
-   </dependencies>
-   <build>
-     <pluginManagement>
++    <dependency>
+       <groupId>org.apache.commons</groupId>
+       <artifactId>commons-vfs2</artifactId>
+     </dependency>
 @@ -106,5 +120,48 @@
          </plugin>
        </plugins>
