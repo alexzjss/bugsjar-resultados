@@ -61,7 +61,7 @@ def ga(el, g, art, qq=q):
 
 
 # ---------- pom efetivo ----------
-ef_plugin = None; ef_props = None; ef_junit = None
+ef_plugin = None; ef_props = None; ef_junit = None; ef_junit_scope = None
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
@@ -80,6 +80,7 @@ if a.efetivo:
             for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
                 if ga(dp, 'junit', 'junit', eq):
                     ef_junit = (dp.findtext(eq('version')) or '').strip()
+                    ef_junit_scope = (dp.findtext(eq('scope')) or 'compile').strip()
             if ef_plugin is not None and ens != ns:   # normaliza o namespace do trecho copiado
                 for x in ef_plugin.iter():
                     if isinstance(x.tag, str):
@@ -107,7 +108,13 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
 info['junit_efetivo'] = ef_junit
-if ef_junit and vtuple(ef_junit) < (4,):
+info['junit_escopo_efetivo'] = ef_junit_scope
+# Correção (jaguar_k10): junit < 4 com escopo compile é usado pelo código de src/main (ex.: junit.framework
+# em WicketTester). Trocar por junit 4.12 de escopo test (ou criar a dependência de teste, que sobrescreve a
+# herdada) quebra a compilação do main. Nesse caso mantém o junit original: o Jaguar 2 não grava saída, mas o Maven sai.
+if ef_junit and vtuple(ef_junit) < (4,) and ef_junit_scope not in (None, 'test'):
+    info['junit_troca_pulada'] = f'escopo {ef_junit_scope}: junit {ef_junit} é usado pelo main'
+elif ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
     if jd is None:
         jd = ET.SubElement(deps, q('dependency'))
