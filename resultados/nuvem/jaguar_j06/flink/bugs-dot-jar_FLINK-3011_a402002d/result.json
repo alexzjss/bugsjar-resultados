@@ -1,0 +1,75 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-3011_a402002d",
+ "modulos": "flink-runtime",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 1234,
+ "segundos_maven_jaguar2": 760,
+ "segundos_jaguar1": 467,
+ "testes": 892,
+ "passaram": 879,
+ "falhas": 0,
+ "erros": 12,
+ "pulados": 1,
+ "tests_run_final": [
+  892,
+  0,
+  12,
+  1
+ ],
+ "ref_tests_run_final": [
+  892,
+  0,
+  1,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.executiongraph.ExecutionGraphRestartTest.The execution graph must not be manually restartable",
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderElection",
+  "org.apache.flink.runtime.leaderelection.JobManagerLeaderElectionTest.testLeaderReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testEphemeralZooKeeperNodes",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testExceptionForwarding",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testMultipleLeaders",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperLeaderElectionRetrieval",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderElectionTest.testZooKeeperReelectionWithReplacement",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testConnectingAddressRetrievalWithDelayedLeaderElection",
+  "org.apache.flink.runtime.leaderelection.ZooKeeperLeaderRetrievalTest.testTimeoutOfFindConnectingAddress",
+  "org.apache.flink.runtime.util.ZooKeeperUtilTest.testZooKeeperEnsembleConnectStringConfiguration"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.18.1",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "plugin.forkCount": "1.5C",
+    "plugin.reuseForks": "false",
+    "execution:default-test.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "execution:default-test.forkCount": "1.5C",
+    "execution:default-test.reuseForks": "false"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-3011_a402002d/flink-runtime/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-3011_a402002d/flink-runtime/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 15773,
+ "jaguar1_primeiro_erro": "akka.actor.ActorKilledException: Kill",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.01 s <<< FAILURE! - in org.apache.flink.runtime.util.ZooKeeperUtilTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
