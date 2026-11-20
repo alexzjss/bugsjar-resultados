@@ -92,7 +92,9 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   # ---- 2. Maven com Jaguar 2 ----
   rodar_mvn() {  # rodar_mvn <mvn> [args extras...]
     local m="$1"; shift
-    timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" "${FLAGS[@]}" "$@" "${ESC[@]}" \
+    # -Dsort.skip=true: o injetor põe as dependências jaguar2 no fim do <dependencies>; o maven-sortpom-plugin
+    # do projeto (accumulo) falharia no verify por ordem. Só pula essa checagem; testes e relatórios não mudam.
+    timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" "${FLAGS[@]}" -Dsort.skip=true "$@" "${ESC[@]}" \
       test dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt > "$OUT/maven.log" 2>&1
     rc=$?
     pkill -9 -f "$WT/" 2>/dev/null; sleep 1   # JVMs do Surefire órfãs
