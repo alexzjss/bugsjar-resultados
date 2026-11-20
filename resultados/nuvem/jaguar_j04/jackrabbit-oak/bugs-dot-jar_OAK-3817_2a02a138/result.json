@@ -1,0 +1,60 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-3817_2a02a138",
+ "modulos": "oak-lucene",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 237,
+ "segundos_maven_jaguar2": 150,
+ "segundos_jaguar1": 80,
+ "testes": 308,
+ "passaram": 304,
+ "falhas": 1,
+ "erros": 0,
+ "pulados": 3,
+ "tests_run_final": [
+  308,
+  1,
+  0,
+  3
+ ],
+ "ref_tests_run_final": [
+  308,
+  1,
+  0,
+  3
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.index.lucene.NodeStateAnalyzerFactoryTest.nodeStateAsMap"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.12",
+   "surefire_versao_efetiva": "2.12.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-3817_2a02a138/oak-lucene/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-3817_2a02a138/oak-lucene/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 4150,
+ "jaguar1_primeiro_erro": "Exception in thread \"pool-80-thread-1\" java.util.concurrent.RejectedExecutionException: Task org.apache.jackrabbit.oak.commons.concurrent.NotifyingFutureTask@5419810e rejected from java.util.concurrent.ThreadPoolExecutor@5ade65fd[Shutting down, pool size = 1, active threads = 1, queued tasks = 0, co",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 7, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.047 s <<< FAILURE! - in org.apache.jackrabbit.oak.plugins.index.lucene.NodeStateAnalyzerFactoryTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
