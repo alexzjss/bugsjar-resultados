@@ -1,0 +1,66 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-9444_baece126",
+ "modulos": "camel-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 3673,
+ "segundos_maven_jaguar2": 1669,
+ "segundos_jaguar1": 1988,
+ "testes": 5519,
+ "passaram": 5503,
+ "falhas": 7,
+ "erros": 5,
+ "pulados": 4,
+ "tests_run_final": [
+  5519,
+  7,
+  5,
+  4
+ ],
+ "ref_tests_run_final": [
+  5519,
+  4,
+  0,
+  4
+ ],
+ "testes_falhando": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest.testUnitOfWorkSync",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlSimple",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithPath",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnNoQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnWithQuery",
+  "org.apache.camel.issues.RecipientListShareUnitOfWorkOnExceptionHandledFalseIssueTest.testRecipientList",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.processor.SplitSubUnitOfWorkTest.testError",
+  "org.apache.camel.processor.SplitSubUnitOfWorkWithMDCLoggingTest.testError",
+  "org.apache.camel.processor.SplitTwoSubUnitOfWorkTest.testError",
+  "org.apache.camel.util.component.ApiMethodPropertiesHelperTest.testGetValidEndpointProperties"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 10060,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.19.1",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_CAMEL-9444_baece126/camel-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_CAMEL-9444_baece126/camel-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 42263,
+ "jaguar1_primeiro_erro": "22:25:43.559 [main] DEBUG JaguarLogger - Added org/apache/camel/RuntimeCamelException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
