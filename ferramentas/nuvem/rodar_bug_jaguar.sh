@@ -12,6 +12,9 @@
 #   3. Jaguar 1 (JaguarRunner + jacocoagent 0.7.6 em tcpserver, porta própria) sobre target/classes e
 #      target/test-classes do módulo, com o classpath do dependency:build-classpath. Saída .jaguar/control-flow.xml.
 # Saída completa em $REPO/resultados/nuvem/<lote>/<projeto>/<bug>/ e uma linha em resultados.csv do lote.
+# Durante a execução tudo é gravado em $WORK/saida_<bug> (fora do repositório) e só vai para resultados/ no fim, já
+# comprimido: o commit periódico do rodar_lote.sh nunca pega arquivo parcial (o log do Jaguar 1 em DEBUG passa de
+# 100 MB no camel-core, acima do limite do GitHub, antes do gzip).
 set -u
 LOTE="$1"; P="$2"; B="$3"; MODS="${4:-.}"
 REPO="${REPO:-$(cd "$(dirname "$0")/../.." && pwd)}"
@@ -19,7 +22,8 @@ WORK="${WORK:-/tmp/w}"
 M2="${M2:-/tmp/m2}"
 TIMEOUT_S="${TIMEOUT_S:-3600}"        # mvn com Jaguar 2 (cada tentativa)
 J1_TIMEOUT_S="${J1_TIMEOUT_S:-3600}"  # Jaguar 1 (cada módulo)
-OUT="$REPO/resultados/nuvem/$LOTE/$P/$B"
+FINAL="$REPO/resultados/nuvem/$LOTE/$P/$B"
+OUT="$WORK/saida_$B"
 CSV="$REPO/resultados/nuvem/$LOTE/resultados.csv"
 WT="$WORK/$B"
 if [ -d /usr/lib/jvm/java-8-openjdk-amd64 ]; then export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64; export PATH="$JAVA_HOME/bin:$PATH"; fi
@@ -34,11 +38,10 @@ if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ]; then
 fi
 AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar"; AG1="$TOOLS/jacocoagent.jar"; JAG1="$TOOLS/jaguar-core-1.0.0-jar-with-dependencies.jar"
 
-mkdir -p "$OUT"
-[ -f "$OUT/result.json" ] && exit 0            # já feito (retomável)
-mkdir "$OUT/.claim" 2>/dev/null || exit 0       # reserva atômica
-mkdir -p "$OUT/jaguar2" "$OUT/jaguar1"
-
+mkdir -p "$FINAL"
+[ -f "$FINAL/result.json" ] && exit 0          # já feito (retomável)
+mkdir "$FINAL/.claim" 2>/dev/null || exit 0     # reserva atômica (diretório vazio: o git ignora)
+rm -rf "$OUT"; mkdir -p "$OUT/jaguar2" "$OUT/jaguar1"
 inicio=$(date +%s)
 rm -rf "$WT"
 st=checkout_falhou; j2=nao_rodou; j1=nao_rodou
@@ -192,6 +195,12 @@ segundos=$(( fim - inicio ))
 python3 "$REPO/ferramentas/nuvem/resumo_bug_jaguar.py" "$OUT" "$P" "$B" "$MODS" "$st" "${rc:-}" "$segundos" "${mvn_s:-}" \
   "${j2}" "${j1}" "${j1_s:-}" "$CSV"
 [ -f "$OUT/maven.log" ] && gzip -f "$OUT/maven.log"
-rmdir "$OUT/.claim" 2>/dev/null
+# convenção do repositório: arquivo de 1 MB ou mais vai em .gz (conteúdo original, byte a byte)
+find "$OUT" -type f -size +1023k ! -name '*.gz' -exec gzip -f {} \;
+# move para o repositório; result.json por último (ele marca o bug como concluído)
+mv "$OUT/result.json" "$WORK/result_$B.json" 2>/dev/null
+cp -r "$OUT/." "$FINAL/" && mv "$WORK/result_$B.json" "$FINAL/result.json" 2>/dev/null
+rm -rf "$OUT"
+rmdir "$FINAL/.claim" 2>/dev/null
 cd / && rm -rf "$WT"
 exit 0
