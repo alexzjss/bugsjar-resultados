@@ -101,7 +101,7 @@ def ga(el, g, art, qq=q):
 
 
 # ---------- pom efetivo ----------
-ef_plugin = None; ef_props = None; ef_junit = None
+ef_plugin = None; ef_props = None; ef_junit = None; ef_junit_escopo = None
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
@@ -120,6 +120,7 @@ if a.efetivo:
             for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
                 if ga(dp, 'junit', 'junit', eq):
                     ef_junit = (dp.findtext(eq('version')) or '').strip()
+                    ef_junit_escopo = (dp.findtext(eq('scope')) or '').strip() or None
             if ef_plugin is not None and ens != ns:   # normaliza o namespace do trecho copiado
                 for x in ef_plugin.iter():
                     if isinstance(x.tag, str):
@@ -176,7 +177,9 @@ if ef_junit and vtuple(ef_junit) < (4,):
     if jd is None:
         jd = ET.Element(q('dependency'))
         ET.SubElement(jd, q('groupId')).text = 'junit'; ET.SubElement(jd, q('artifactId')).text = 'junit'
-        ET.SubElement(jd, q('scope')).text = 'test'
+        # o escopo do JUnit herdado do pai (ex.: provided, quando o código principal usa junit.framework) é mantido:
+        # um junit 'test' no módulo tirava as classes do classpath de compilação (erro em wicket-2172/2065)
+        ET.SubElement(jd, q('scope')).text = ef_junit_escopo or 'test'
         insere_dep_ordenado(deps, jd)
     filho(jd, 'version').text = '4.12'
     ordena_filhos(jd, ORDEM_DEPENDENCY)
