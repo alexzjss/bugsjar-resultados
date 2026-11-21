@@ -26,3 +26,12 @@ Tempo de relógio: 0.81 h; 1 bugs; 1.2 bugs/hora
 ## Bugs em que algum Jaguar não deu ok
 
 - `bugs-dot-jar_LOG4J2-1402_7792679c` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.055 s <<< FAILURE! - in org.apache.logging.log4j.core.util.ShutdownCallbackRegistryTest
+
+## Bugs sem resultado nesta frente (interrompidos)
+
+Os 5 bugs da lista eram para reexecução com 2 h. Só o LOG4J2-1402 concluiu. Os outros 4 não têm `result.json`:
+
+- `bugs-dot-jar_ACCUMULO-189_cd7feb4d`: Maven terminou às 12:56 UTC. O Jaguar 1 parou em 12:57 (exceção no log, ver `interrompidos/accumulo_*/jaguar1_1.log.gz`) e o processo do bug foi encerrado às ~14:22 por causa do encerramento da sessão/lote, sem gravar o resultado. Não reexecutado: não cabia no prazo (~1 h).
+- `bugs-dot-jar_LOG4J2-385_7c2ce5cf`, `bugs-dot-jar_LOG4J2-139_50e19247`, `bugs-dot-jar_LOG4J2-310_3f1e0fdc`: o Surefire travou em `SMTPAppenderTest` (porta 8199 ocupada dentro da mesma JVM, sob o modo de JVM única desta rodada). Nas tentativas, o teste ficou esperando até ser encerrado manualmente. Causa do travamento: a porta SMTP de teste não é liberada entre testes na JVM única. Não reexecutado: a rodada precisaria de Surefire com mais de uma JVM, o que muda o protocolo.
+
+Ver `interrompidos/` (logs parciais comprimidos). Logs de 385/139/310 foram removidos antes de serem copiados; só os `tentativas.txt` e o status ficam registrados aqui.
