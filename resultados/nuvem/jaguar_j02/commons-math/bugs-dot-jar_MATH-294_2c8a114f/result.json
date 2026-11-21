@@ -1,0 +1,62 @@
+{
+ "projeto": "commons-math",
+ "bug": "bugs-dot-jar_MATH-294_2c8a114f",
+ "modulos": ".",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 215,
+ "segundos_maven_jaguar2": 21,
+ "segundos_jaguar1": 191,
+ "testes": 2081,
+ "passaram": 2078,
+ "falhas": 0,
+ "erros": 3,
+ "pulados": 0,
+ "tests_run_final": [
+  2081,
+  0,
+  3,
+  0
+ ],
+ "ref_tests_run_final": [
+  2081,
+  0,
+  3,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.commons.math.random.AbstractRandomGeneratorTest.testNextPoissionConistency",
+  "org.apache.commons.math.random.RandomAdaptorTest.testNextPoissionConistency",
+  "org.apache.commons.math.random.RandomDataTest.testNextPoissionConistency"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.commons.math.random.AbstractRandomGeneratorTest.testNextPoissionConistency",
+  "org.apache.commons.math.random.RandomAdaptorTest.testNextPoissionConistency",
+  "org.apache.commons.math.random.RandomDataTest.testNextPoissionConistency"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 301,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.4",
+   "surefire_versao_efetiva": "2.4.3",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MATH-294_2c8a114f/./target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MATH-294_2c8a114f/./target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 18834,
+ "jaguar1_primeiro_erro": "01:14:38.981 [main] DEBUG JaguarLogger - Added org/apache/commons/math/optimization/OptimizationException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 17, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.085 s <<< FAILURE! - in org.apache.commons.math.random.RandomDataTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
