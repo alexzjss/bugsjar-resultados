@@ -101,18 +101,43 @@ agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classe
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 
 # ---------- dependências ----------
+# O plugin sortpom do projeto (verify no validate, comum nos projetos do Bugs.jar) exige as dependências ordenadas
+# por escopo, groupId, artifactId (ex.: <sortDependencies>scope,groupId,artifactId</sortDependencies>). Um elemento
+# acrescentado no fim quebra o build ("should be placed before ..."). Por isso cada dependência entra na posição
+# que mantém essa ordem.
+ESCOPO_ORDEM = {'': 0, 'compile': 0, 'provided': 1, 'runtime': 2, 'test': 3, 'system': 4, 'import': 5}
+
+
+def chave_dep(e):
+    g = (e.findtext(q('groupId')) or '').strip()
+    a_ = (e.findtext(q('artifactId')) or '').strip()
+    s = (e.findtext(q('scope')) or '').strip()
+    return (ESCOPO_ORDEM.get(s, 6), g, a_)
+
+
+def insere_dep_ordenado(pai, el):
+    nova = chave_dep(el)
+    for i, c in enumerate(list(pai)):
+        if c.tag == q('dependency') and chave_dep(c) > nova:
+            pai.insert(i, el)
+            return
+    pai.append(el)
+
+
 deps = filho(root, 'dependencies')
 for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar2-csv-exporter', 'jaguar2-xml-exporter'):
-    d = ET.SubElement(deps, q('dependency'))
+    d = ET.Element(q('dependency'))
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
+    insere_dep_ordenado(deps, d)
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
     if jd is None:
-        jd = ET.SubElement(deps, q('dependency'))
+        jd = ET.Element(q('dependency'))
         ET.SubElement(jd, q('groupId')).text = 'junit'; ET.SubElement(jd, q('artifactId')).text = 'junit'
         ET.SubElement(jd, q('scope')).text = 'test'
+        insere_dep_ordenado(deps, jd)
     filho(jd, 'version').text = '4.12'
     info['junit_trocado'] = '4.12'
 
