@@ -1,5 +1,5 @@
---- core/pom.xml.orig	2026-11-21 00:28:04.294140405 +0000
-+++ core/pom.xml	2026-11-21 00:28:04.368293877 +0000
+--- core/pom.xml.orig	2026-11-21 01:00:11.509515863 +0000
++++ core/pom.xml	2026-11-21 01:00:11.540937400 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -66,15 +66,6 @@
 +      <plugin>
 +        <artifactId>maven-surefire-plugin</artifactId>
 +        <version>2.16</version>
-+        <executions>
-+          <execution>
-+            <id>default-test</id>
-+            <phase>test</phase>
-+            <goals>
-+              <goal>test</goal>
-+            </goals>
-+          </execution>
-+        </executions>
 +        <configuration combine.self="override">
 +          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-2713_6138a80f/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-2713_6138a80f/core/target/classes -Djaguar2.noDump=true</argLine>
 +          <properties>
@@ -89,6 +80,15 @@
 +          <skipTests>false</skipTests>
 +          <skip>false</skip>
 +        </configuration>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <phase>test</phase>
++            <goals>
++              <goal>test</goal>
++            </goals>
++          </execution>
++        </executions>
 +      </plugin>
      </plugins>
    </build>

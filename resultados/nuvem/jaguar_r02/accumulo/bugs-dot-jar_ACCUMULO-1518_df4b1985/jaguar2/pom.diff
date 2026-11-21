@@ -1,5 +1,5 @@
---- core/pom.xml.orig	2026-11-21 00:28:23.054873055 +0000
-+++ core/pom.xml	2026-11-21 00:28:23.095685439 +0000
+--- core/pom.xml.orig	2026-11-21 01:00:11.529188456 +0000
++++ core/pom.xml	2026-11-21 01:00:11.559299817 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -66,6 +66,20 @@
 +      <plugin>
 +        <artifactId>maven-surefire-plugin</artifactId>
 +        <version>2.12.4</version>
++        <configuration combine.self="override">
++          <redirectTestOutputToFile>true</redirectTestOutputToFile>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-1518_df4b1985/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-1518_df4b1985/core/target/classes -Djaguar2.noDump=true</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++            </property>
++          </properties>
++          <forkMode>once</forkMode>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
 +        <executions>
 +          <execution>
 +            <id>default-test</id>
@@ -89,20 +103,6 @@
 +            </configuration>
 +          </execution>
 +        </executions>
-+        <configuration combine.self="override">
-+          <redirectTestOutputToFile>true</redirectTestOutputToFile>
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-1518_df4b1985/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-1518_df4b1985/core/target/classes -Djaguar2.noDump=true</argLine>
-+          <properties>
-+            <property>
-+              <name>listener</name>
-+              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
-+            </property>
-+          </properties>
-+          <forkMode>once</forkMode>
-+          <testFailureIgnore>true</testFailureIgnore>
-+          <skipTests>false</skipTests>
-+          <skip>false</skip>
-+        </configuration>
 +      </plugin>
      </plugins>
    </build>

@@ -1,5 +1,5 @@
---- core/pom.xml.orig	2026-11-21 00:27:15.470421597 +0000
-+++ core/pom.xml	2026-11-21 00:27:15.517691261 +0000
+--- core/pom.xml.orig	2026-11-21 00:59:50.170469193 +0000
++++ core/pom.xml	2026-11-21 00:59:50.201945743 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -66,6 +66,20 @@
 +      <plugin>
 +        <artifactId>maven-surefire-plugin</artifactId>
 +        <version>2.16</version>
++        <configuration combine.self="override">
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3385_a3267d3e/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3385_a3267d3e/core/target/classes -Djaguar2.noDump=true -Xmx1G</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++            </property>
++          </properties>
++          <forkCount>1</forkCount>
++          <reuseForks>true</reuseForks>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
 +        <executions>
 +          <execution>
 +            <id>default-test</id>
@@ -89,20 +103,6 @@
 +            </configuration>
 +          </execution>
 +        </executions>
-+        <configuration combine.self="override">
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3385_a3267d3e/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3385_a3267d3e/core/target/classes -Djaguar2.noDump=true -Xmx1G</argLine>
-+          <properties>
-+            <property>
-+              <name>listener</name>
-+              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
-+            </property>
-+          </properties>
-+          <forkCount>1</forkCount>
-+          <reuseForks>true</reuseForks>
-+          <testFailureIgnore>true</testFailureIgnore>
-+          <skipTests>false</skipTests>
-+          <skip>false</skip>
-+        </configuration>
 +      </plugin>
      </plugins>
    </build>
