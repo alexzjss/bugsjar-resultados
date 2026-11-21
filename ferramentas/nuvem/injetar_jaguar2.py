@@ -101,7 +101,7 @@ def ga(el, g, art, qq=q):
 
 
 # ---------- pom efetivo ----------
-ef_plugin = None; ef_props = None; ef_junit = None
+ef_plugin = None; ef_props = None; ef_junit = None; ef_junit_escopo = None
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
@@ -120,6 +120,7 @@ if a.efetivo:
             for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
                 if ga(dp, 'junit', 'junit', eq):
                     ef_junit = (dp.findtext(eq('version')) or '').strip()
+                    ef_junit_escopo = (dp.findtext(eq('scope')) or '').strip()
             if ef_plugin is not None and ens != ns:   # normaliza o namespace do trecho copiado
                 for x in ef_plugin.iter():
                     if isinstance(x.tag, str):
@@ -171,7 +172,13 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
 info['junit_efetivo'] = ef_junit
-if ef_junit and vtuple(ef_junit) < (4,):
+if ef_junit and vtuple(ef_junit) < (4,) and ef_junit_escopo in ('provided', 'compile'):
+    # JUnit 3 em escopo de produção (provided/compile): o código principal usa junit.framework (ex.: WICKET-2057,
+    # WicketTester/DiffUtil em src/main). Trocar por 4.12 no escopo test deixa src/main sem junit.framework e o
+    # build falha na compilação. Mantém o JUnit 3: o provider junit3 do Surefire ignora o listener do Jaguar 2,
+    # então esse bug fica com Jaguar 2 sem saída (sem_saida), mas compila e roda o Maven como no Maven puro.
+    info['junit_mantido'] = f'{ef_junit} ({ef_junit_escopo})'
+elif ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
     if jd is None:
         jd = ET.Element(q('dependency'))
