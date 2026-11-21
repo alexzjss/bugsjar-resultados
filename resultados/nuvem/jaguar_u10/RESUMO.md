@@ -30,7 +30,7 @@ gravar o jaguar2 no fim dos testes, a JVM do Surefire morre com
 Os relatórios do Surefire existem porque os testes rodaram antes da queda.
 
 Correções testadas (no `injetar_jaguar2.py` e no `rodar_bug_jaguar.sh` desta branch; não mexi na `main`):
-1. Tentativa 1 (commit `59c927c44`, só o diagnóstico): nenhuma correção, o erro reproduziu.
+1. Tentativa 1 (sem commit, só o diagnóstico com a configuração de origin/main): o erro reproduziu.
 2. Tentativa 2 (commit `e60986ed1`): ASM 9.1 como dependência direta de teste. Não bastou: o `asm:asm 3.1` continua
    antes no classpath do fork, e o erro reproduziu.
 3. Tentativa 3 (commit `22ea4c765`, com os jars em `ferramentas/nuvem/asm9/`, commit `4a7acf4e6` corrige o gitattributes):
