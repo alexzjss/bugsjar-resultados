@@ -22,7 +22,7 @@ adaptada para os projetos do Bugs.jar:
   o listener; o 2.9 do accumulo e do oak funciona); --surefire-versao força uma versão (2ª tentativa do rodar_bug_jaguar.sh).
 Imprime um JSON com o que foi feito e o que foi alterado em relação ao projeto.
 """
-import sys, re, json, copy, argparse
+import sys, os, re, json, copy, argparse
 import xml.etree.ElementTree as ET
 
 ap = argparse.ArgumentParser()
@@ -171,7 +171,28 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
 info['junit_efetivo'] = ef_junit
-if ef_junit and vtuple(ef_junit) < (4,):
+
+
+def usa_junit_framework(pom):
+    # junit 3 (junit.framework) nas fontes do módulo: trocar por junit 4.12 tira essas classes do classpath
+    # (JUnit 4 não as tem) e a compilação quebra (ex.: WICKET-1931/2079: src/main/.../DiffUtil.java). Nesse caso
+    # o junit fica como está; o listener do Jaguar 2 não roda (provider junit3), e isso aparece no resultado.
+    base = os.path.join(os.path.dirname(os.path.abspath(pom)), 'src')
+    for raiz, _, arquivos in os.walk(base):
+        for f in arquivos:
+            if f.endswith('.java'):
+                try:
+                    with open(os.path.join(raiz, f), encoding='utf-8', errors='replace') as fh:
+                        if 'junit.framework' in fh.read():
+                            return True
+                except OSError:
+                    pass
+    return False
+
+
+if ef_junit and vtuple(ef_junit) < (4,) and usa_junit_framework(a.pom):
+    info['junit_mantido'] = 'junit 3 (junit.framework nas fontes): troca por 4.12 quebraria a compilação'
+elif ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
     if jd is None:
         jd = ET.Element(q('dependency'))
