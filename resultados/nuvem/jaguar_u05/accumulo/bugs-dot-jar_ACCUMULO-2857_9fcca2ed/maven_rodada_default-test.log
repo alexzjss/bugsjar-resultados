@@ -1,0 +1,439 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=36325 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/maven
+Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.18.44-fc-v726", arch: "amd64", family: "unix"
+[INFO] Scanning for projects...
+[WARNING] The project org.apache.accumulo:accumulo-project:pom:1.5.2-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Apache Accumulo Project                                            [pom]
+[INFO] Trace                                                              [jar]
+[INFO] Fate                                                               [jar]
+[INFO] Start                                                              [jar]
+[INFO] Core                                                               [jar]
+[INFO] 
+[INFO] ----------------< org.apache.accumulo:accumulo-project >----------------
+[INFO] Building Apache Accumulo Project 1.5.2-SNAPSHOT                    [1/5]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- sortpom:2.1.0:verify (verify-sorted-pom) @ accumulo-project ---
+[INFO] Verifying file /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/pom.xml
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-project ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- mavanagaiata:0.6.1:commit (git-commit) @ accumulo-project ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ accumulo-project ---
+[INFO] 
+[INFO] --- dependency:2.8:build-classpath (default-cli) @ accumulo-project ---
+[INFO] No dependencies found.
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-trace >-----------------
+[INFO] Building Trace 1.5.2-SNAPSHOT                                      [2/5]
+[INFO]   from trace/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- sortpom:2.1.0:verify (verify-sorted-pom) @ accumulo-trace ---
+[INFO] Verifying file /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/trace/pom.xml
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-trace ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- mavanagaiata:0.6.1:commit (git-commit) @ accumulo-trace ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ accumulo-trace ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ accumulo-trace ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/trace/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ accumulo-trace ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ accumulo-trace ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/trace/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ accumulo-trace ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ accumulo-trace ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- dependency:2.8:build-classpath (default-cli) @ accumulo-trace ---
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/trace/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-fate >------------------
+[INFO] Building Fate 1.5.2-SNAPSHOT                                       [3/5]
+[INFO]   from fate/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- sortpom:2.1.0:verify (verify-sorted-pom) @ accumulo-fate ---
+[INFO] Verifying file /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/fate/pom.xml
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-fate ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- mavanagaiata:0.6.1:commit (git-commit) @ accumulo-fate ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ accumulo-fate ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ accumulo-fate ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/fate/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ accumulo-fate ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ accumulo-fate ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ accumulo-fate ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ accumulo-fate ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- dependency:2.8:build-classpath (default-cli) @ accumulo-fate ---
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/fate/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-start >-----------------
+[INFO] Building Start 1.5.2-SNAPSHOT                                      [4/5]
+[INFO]   from start/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- sortpom:2.1.0:verify (verify-sorted-pom) @ accumulo-start ---
+[INFO] Verifying file /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/start/pom.xml
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-start ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- mavanagaiata:0.6.1:commit (git-commit) @ accumulo-start ---
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ accumulo-start ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ accumulo-start ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/start/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ accumulo-start ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ accumulo-start ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 6 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ accumulo-start ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.12.4:test (default-test) @ accumulo-start ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- dependency:2.8:build-classpath (default-cli) @ accumulo-start ---
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/start/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] -----------------< org.apache.accumulo:accumulo-core >------------------
+[INFO] Building Core 1.5.2-SNAPSHOT                                       [5/5]
+[INFO]   from core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- sortpom:2.1.0:verify (verify-sorted-pom) @ accumulo-core ---
+[INFO] Verifying file /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/core/pom.xml
+[INFO] 
+[INFO] --- enforcer:1.0.1:enforce (enforce-mvn) @ accumulo-core ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- mavanagaiata:0.6.1:commit (git-commit) @ accumulo-core ---
+[INFO] 
+[INFO] --- resources:2.6:copy-resources (prepare-filtered-java-source) @ accumulo-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- build-helper:1.8:add-source (add-filtered-java-source) @ accumulo-core ---
+[INFO] Source directory: /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/core/target/filtered-java-src added.
+[INFO] 
+[INFO] --- remote-resources:1.4:process (default) @ accumulo-core ---
+[INFO] 
+[INFO] --- resources:2.6:resources (default-resources) @ accumulo-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:compile (default-compile) @ accumulo-core ---
+[INFO] Compiling 2 source files to /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/core/target/classes
+[INFO] 
+[INFO] --- resources:2.6:testResources (default-testResources) @ accumulo-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 6 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.5.1:testCompile (default-testCompile) @ accumulo-core ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ accumulo-core ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.accumulo.core.file.rfile.RFileTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.061 s - in org.apache.accumulo.core.file.rfile.RFileTest
+[INFO] Running org.apache.accumulo.core.file.rfile.BlockIndexTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.file.rfile.BlockIndexTest
+[INFO] Running org.apache.accumulo.core.file.rfile.MultiLevelIndexTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.381 s - in org.apache.accumulo.core.file.rfile.MultiLevelIndexTest
+[INFO] Running org.apache.accumulo.core.file.rfile.RelativeKeyTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s - in org.apache.accumulo.core.file.rfile.RelativeKeyTest
+[INFO] Running org.apache.accumulo.core.file.FileOperationsTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.154 s - in org.apache.accumulo.core.file.FileOperationsTest
+[INFO] Running org.apache.accumulo.core.file.blockfile.cache.TestCachedBlockQueue
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.file.blockfile.cache.TestCachedBlockQueue
+[INFO] Running org.apache.accumulo.core.file.blockfile.cache.TestLruBlockCache
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.033 s - in org.apache.accumulo.core.file.blockfile.cache.TestLruBlockCache
+[INFO] Running org.apache.accumulo.core.util.TextUtilTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s - in org.apache.accumulo.core.util.TextUtilTest
+[INFO] Running org.apache.accumulo.core.util.TestStringUtil
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in org.apache.accumulo.core.util.TestStringUtil
+[INFO] Running org.apache.accumulo.core.util.AddressUtilTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s - in org.apache.accumulo.core.util.AddressUtilTest
+[INFO] Running org.apache.accumulo.core.util.StatTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 s - in org.apache.accumulo.core.util.StatTest
+[INFO] Running org.apache.accumulo.core.util.MergeTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s - in org.apache.accumulo.core.util.MergeTest
+[INFO] Running org.apache.accumulo.core.util.TestVersion
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s - in org.apache.accumulo.core.util.TestVersion
+[INFO] Running org.apache.accumulo.core.util.shell.TableDiskUsageTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s - in org.apache.accumulo.core.util.shell.TableDiskUsageTest
+[INFO] Running org.apache.accumulo.core.util.shell.command.FormatterCommandTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.378 s - in org.apache.accumulo.core.util.shell.command.FormatterCommandTest
+[INFO] Running org.apache.accumulo.core.util.shell.ShellTest
+[ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.151 s <<< FAILURE! - in org.apache.accumulo.core.util.shell.ShellTest
+[ERROR] authsTest(org.apache.accumulo.core.util.shell.ShellTest)  Time elapsed: 0.011 s  <<< FAILURE!
+java.lang.AssertionError: 
+y,z,x present in test@fake> getauths
+x,y,z
+ was not true expected:<true> but was:<false>
+	at org.apache.accumulo.core.util.shell.ShellTest.assertGoodExit(ShellTest.java:95)
+	at org.apache.accumulo.core.util.shell.ShellTest.exec(ShellTest.java:76)
+	at org.apache.accumulo.core.util.shell.ShellTest.exec(ShellTest.java:70)
+	at org.apache.accumulo.core.util.shell.ShellTest.authsTest(ShellTest.java:156)
+
+[INFO] Running org.apache.accumulo.core.util.MetadataTableTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s - in org.apache.accumulo.core.util.MetadataTableTest
+[INFO] Running org.apache.accumulo.core.util.LocalityGroupUtilTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s - in org.apache.accumulo.core.util.LocalityGroupUtilTest
+[INFO] Running org.apache.accumulo.core.iterators.user.RowFilterTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s - in org.apache.accumulo.core.iterators.user.RowFilterTest
+[INFO] Running org.apache.accumulo.core.iterators.user.RegExFilterTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s - in org.apache.accumulo.core.iterators.user.RegExFilterTest
+[INFO] Running org.apache.accumulo.core.iterators.user.TransformingIteratorTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.118 s - in org.apache.accumulo.core.iterators.user.TransformingIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.user.RowDeletingIteratorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.iterators.user.RowDeletingIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.user.WholeRowIteratorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s - in org.apache.accumulo.core.iterators.user.WholeRowIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.user.FilterTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.08 s - in org.apache.accumulo.core.iterators.user.FilterTest
+[INFO] Running org.apache.accumulo.core.iterators.user.VisibilityFilterTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 s - in org.apache.accumulo.core.iterators.user.VisibilityFilterTest
+[INFO] Running org.apache.accumulo.core.iterators.user.IntersectingIteratorTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.689 s - in org.apache.accumulo.core.iterators.user.IntersectingIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.user.IndexedDocIteratorTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.576 s - in org.apache.accumulo.core.iterators.user.IndexedDocIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.user.ColumnSliceFilterTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s - in org.apache.accumulo.core.iterators.user.ColumnSliceFilterTest
+[INFO] Running org.apache.accumulo.core.iterators.user.LargeRowFilterTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.054 s - in org.apache.accumulo.core.iterators.user.LargeRowFilterTest
+[INFO] Running org.apache.accumulo.core.iterators.user.VersioningIteratorTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s - in org.apache.accumulo.core.iterators.user.VersioningIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.user.BigDecimalCombinerTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s - in org.apache.accumulo.core.iterators.user.BigDecimalCombinerTest
+[INFO] Running org.apache.accumulo.core.iterators.user.CombinerTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s - in org.apache.accumulo.core.iterators.user.CombinerTest
+[INFO] Running org.apache.accumulo.core.iterators.user.GrepIteratorTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.iterators.user.GrepIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.aggregation.NumSummationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 s - in org.apache.accumulo.core.iterators.aggregation.NumSummationTest
+[INFO] Running org.apache.accumulo.core.iterators.aggregation.conf.AggregatorConfigurationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.iterators.aggregation.conf.AggregatorConfigurationTest
+[INFO] Running org.apache.accumulo.core.iterators.FirstEntryInRowTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s - in org.apache.accumulo.core.iterators.FirstEntryInRowTest
+[INFO] Running org.apache.accumulo.core.iterators.IterUtilTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s - in org.apache.accumulo.core.iterators.IterUtilTest
+[INFO] Running org.apache.accumulo.core.iterators.FirstEntryInRowIteratorTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s - in org.apache.accumulo.core.iterators.FirstEntryInRowIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.AggregatingIteratorTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s - in org.apache.accumulo.core.iterators.AggregatingIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.system.DeletingIteratorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s - in org.apache.accumulo.core.iterators.system.DeletingIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.system.TimeSettingIteratorTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.iterators.system.TimeSettingIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.system.SourceSwitchingIteratorTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 s - in org.apache.accumulo.core.iterators.system.SourceSwitchingIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.system.VisibilityFilterTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.iterators.system.VisibilityFilterTest
+[INFO] Running org.apache.accumulo.core.iterators.system.ColumnFilterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in org.apache.accumulo.core.iterators.system.ColumnFilterTest
+[INFO] Running org.apache.accumulo.core.iterators.system.MultiIteratorTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 s - in org.apache.accumulo.core.iterators.system.MultiIteratorTest
+[INFO] Running org.apache.accumulo.core.iterators.system.ColumnFamilySkippingIteratorTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.354 s - in org.apache.accumulo.core.iterators.system.ColumnFamilySkippingIteratorTest
+[INFO] Running org.apache.accumulo.core.cli.TestClientOpts
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s - in org.apache.accumulo.core.cli.TestClientOpts
+[INFO] Running org.apache.accumulo.core.cli.TestHelp
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in org.apache.accumulo.core.cli.TestHelp
+[INFO] Running org.apache.accumulo.core.data.MutationTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s - in org.apache.accumulo.core.data.MutationTest
+[INFO] Running org.apache.accumulo.core.data.ColumnTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.data.ColumnTest
+[INFO] Running org.apache.accumulo.core.data.KeyTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s - in org.apache.accumulo.core.data.KeyTest
+[INFO] Running org.apache.accumulo.core.data.KeyExtentTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.data.KeyExtentTest
+[INFO] Running org.apache.accumulo.core.data.RangeTest
+[INFO] Tests run: 47, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s - in org.apache.accumulo.core.data.RangeTest
+[INFO] Running org.apache.accumulo.core.conf.PropertyTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s - in org.apache.accumulo.core.conf.PropertyTest
+[INFO] Running org.apache.accumulo.core.conf.AccumuloConfigurationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s - in org.apache.accumulo.core.conf.AccumuloConfigurationTest
+[INFO] Running org.apache.accumulo.core.client.mock.MockTableOperationsTest
+[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.091 s <<< FAILURE! - in org.apache.accumulo.core.client.mock.MockTableOperationsTest
+[ERROR] testTableIdMap(org.apache.accumulo.core.client.mock.MockTableOperationsTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: Values should be different. Actual: foo
+	at org.apache.accumulo.core.client.mock.MockTableOperationsTest.testTableIdMap(MockTableOperationsTest.java:345)
+
+[INFO] Running org.apache.accumulo.core.client.mock.MockConnectorTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.045 s - in org.apache.accumulo.core.client.mock.MockConnectorTest
+[INFO] Running org.apache.accumulo.core.client.mock.TestBatchScanner821
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.client.mock.TestBatchScanner821
+[INFO] Running org.apache.accumulo.core.client.admin.FindMaxTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.636 s - in org.apache.accumulo.core.client.admin.FindMaxTest
+[INFO] Running org.apache.accumulo.core.client.admin.TableOperationsHelperTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s - in org.apache.accumulo.core.client.admin.TableOperationsHelperTest
+[INFO] Running org.apache.accumulo.core.client.RowIteratorTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s - in org.apache.accumulo.core.client.RowIteratorTest
+[INFO] Running org.apache.accumulo.core.client.TestThrift1474
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 s - in org.apache.accumulo.core.client.TestThrift1474
+[INFO] Running org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.594 s - in org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest
+[INFO] Running org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.124 s - in org.apache.accumulo.core.client.mapreduce.AccumuloFileOutputFormatTest
+[INFO] Running org.apache.accumulo.core.client.mapreduce.AccumuloRowInputFormatTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.033 s - in org.apache.accumulo.core.client.mapreduce.AccumuloRowInputFormatTest
+[INFO] Running org.apache.accumulo.core.client.mapreduce.AccumuloOutputFormatTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.063 s - in org.apache.accumulo.core.client.mapreduce.AccumuloOutputFormatTest
+[INFO] Running org.apache.accumulo.core.client.mapreduce.lib.partition.RangePartitionerTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.312 s - in org.apache.accumulo.core.client.mapreduce.lib.partition.RangePartitionerTest
+[INFO] Running org.apache.accumulo.core.client.mapreduce.RangeInputSplitTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s - in org.apache.accumulo.core.client.mapreduce.RangeInputSplitTest
+[INFO] Running org.apache.accumulo.core.client.BatchWriterConfigTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s - in org.apache.accumulo.core.client.BatchWriterConfigTest
+[INFO] Running org.apache.accumulo.core.client.impl.TabletLocatorImplTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 s - in org.apache.accumulo.core.client.impl.TabletLocatorImplTest
+[INFO] Running org.apache.accumulo.core.client.impl.ScannerOptionsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in org.apache.accumulo.core.client.impl.ScannerOptionsTest
+[INFO] Running org.apache.accumulo.core.client.IteratorSettingTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s - in org.apache.accumulo.core.client.IteratorSettingTest
+[INFO] Running org.apache.accumulo.core.client.mapred.AccumuloInputFormatTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.073 s - in org.apache.accumulo.core.client.mapred.AccumuloInputFormatTest
+[INFO] Running org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.12 s - in org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest
+[INFO] Running org.apache.accumulo.core.client.mapred.AccumuloRowInputFormatTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.026 s - in org.apache.accumulo.core.client.mapred.AccumuloRowInputFormatTest
+[INFO] Running org.apache.accumulo.core.client.mapred.AccumuloOutputFormatTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.035 s - in org.apache.accumulo.core.client.mapred.AccumuloOutputFormatTest
+[INFO] Running org.apache.accumulo.core.client.ClientSideIteratorTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s - in org.apache.accumulo.core.client.ClientSideIteratorTest
+[INFO] Running org.apache.accumulo.core.client.security.SecurityErrorCodeTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s - in org.apache.accumulo.core.client.security.SecurityErrorCodeTest
+[INFO] Running org.apache.accumulo.core.client.security.tokens.PasswordTokenTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s - in org.apache.accumulo.core.client.security.tokens.PasswordTokenTest
+[INFO] Running org.apache.accumulo.core.security.AuthorizationsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s - in org.apache.accumulo.core.security.AuthorizationsTest
+[INFO] Running org.apache.accumulo.core.security.ColumnVisibilityTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s - in org.apache.accumulo.core.security.ColumnVisibilityTest
+[INFO] Running org.apache.accumulo.core.security.VisibilityEvaluatorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in org.apache.accumulo.core.security.VisibilityEvaluatorTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   MockTableOperationsTest.testTableIdMap:345 Values should be different. Actual: foo
+[ERROR]   ShellTest.authsTest:156->exec:70->exec:76->assertGoodExit:95 y,z,x present in test@fake> getauths
+x,y,z
+ was not true expected:<true> but was:<false>
+[INFO] 
+[ERROR] Tests run: 413, Failures: 2, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+Please refer to /tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/core/target/surefire-reports for the individual test results.
+Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+There was an error in the forked process
+class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+org.apache.maven.surefire.booter.SurefireBooterForkException: There was an error in the forked process
+class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class
+	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.fork(ForkStarter.java:656)
+	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.run(ForkStarter.java:282)
+	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.run(ForkStarter.java:245)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeProvider(AbstractSurefireMojo.java:1183)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeAfterPreconditionsChecked(AbstractSurefireMojo.java:1011)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.execute(AbstractSurefireMojo.java:857)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:126)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2(MojoExecutor.java:328)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute(MojoExecutor.java:316)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:212)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:174)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.access$000(MojoExecutor.java:75)
+	at org.apache.maven.lifecycle.internal.MojoExecutor$1.run(MojoExecutor.java:162)
+	at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute(DefaultMojosExecutionStrategy.java:39)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:159)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:105)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:73)
+	at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:53)
+	at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:118)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:261)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:173)
+	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:101)
+	at org.apache.maven.cli.MavenCli.execute(MavenCli.java:906)
+	at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:283)
+	at org.apache.maven.cli.MavenCli.main(MavenCli.java:206)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:255)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:201)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:361)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:314)
+
+[INFO] 
+[INFO] --- dependency:2.8:build-classpath (default-cli) @ accumulo-core ---
+[INFO] Wrote classpath file '/tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/core/target/jaguar-cp.txt'.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Apache Accumulo Project 1.5.2-SNAPSHOT:
+[INFO] 
+[INFO] Apache Accumulo Project ............................ SUCCESS [  1.853 s]
+[INFO] Trace .............................................. SUCCESS [  0.369 s]
+[INFO] Fate ............................................... SUCCESS [  0.068 s]
+[INFO] Start .............................................. SUCCESS [  0.479 s]
+[INFO] Core ............................................... SUCCESS [ 25.650 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  28.926 s
+[INFO] Finished at: 2026-11-21T11:51:26Z
+[INFO] ------------------------------------------------------------------------
