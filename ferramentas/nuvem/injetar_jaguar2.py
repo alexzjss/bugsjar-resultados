@@ -221,7 +221,9 @@ def ajusta(cfg, onde):
     al = cfg.find(q('argLine'))
     orig = al.text if al is not None else arg_padrao
     alteracoes[f'{onde}.argLine_original'] = orig
-    filho(cfg, 'argLine').text = (agente + ' ' + limpa_argline(orig)).strip()
+    # -Xmx2g no fim: o último -Xmx vence. Com o -Xmx do projeto (512m), a análise do JaCoCo no fim da JVM
+    # estoura o heap (OAK-1225: 'Java heap space') e o listener não grava o jaguar2.csv.
+    filho(cfg, 'argLine').text = (agente + ' ' + limpa_argline(orig) + ' -Xmx2g').strip()
     props = filho(cfg, 'properties')
     lp = None
     for pr in props.findall(q('property')):
