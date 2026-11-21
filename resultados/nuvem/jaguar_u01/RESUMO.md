@@ -27,3 +27,29 @@ Tempo de relógio: 0.29 h; 9 bugs; 31.3 bugs/hora
 
 ## Bugs em que algum Jaguar não deu ok
 
+
+## Diagnóstico do sem_saida (Jaguar 2) e correção aplicada
+
+**Causa.** Nas execuções anteriores, o Jaguar 2 analisava as classes em `testRunFinished`, dentro da JVM de teste do
+Surefire, e falhava com `IllegalArgumentException` em `ClassVisitor.<init>` (ASM). O classpath de teste do projeto
+trazia `org.ow2.asm:asm-all:5.0.4`, que vinha antes do `asm:9.1` que o JaCoCo 0.8.7 do Jaguar 2 precisa. Com o ASM
+antigo na frente, o analisador do JaCoCo estourava com `Error while analyzing ...HDFSCopyFromLocal.class`, a JVM do
+Surefire morria ("There was an error in the forked process"), e o listener não gravava `jaguar2.csv`. Os testes
+rodaram normalmente (274 no FLINK-3513); só a gravação da saída falhava. Evidência: `surefire-reports/*.dump` e o
+`classpath1.txt` do bug FLINK-3513 na branch `jaguar-j01`.
+
+**Correção (commit `19a544f44` em `jaguar-u01`).** Os quatro jars do ASM 9.1 (`asm`, `asm-commons`, `asm-tree`,
+`asm-analysis`) ficam em `ferramentas/jaguar2/asm/` e vão para o **bootclasspath** da JVM de teste, via `argLine`
+(`-Xbootclasspath/p:...`), gerado por `injetar_jaguar2.py` (opção nova `--bootcp`). O `rodar_bug_jaguar.sh` copia os
+jars para `/tmp/jaguar_tools/asm/`. A configuração do Surefire não mudou (uma JVM, testes em sequência, mesmo listener).
+Não foi alterado o injetor de `origin/main`.
+
+**Teste.** FLINK-3513 (flink-streaming-java), antes com `sem_saida`: agora Maven ok, jaguar2 ok, jaguar1 ok, 274 testes,
+2 falhas, 210 s.
+
+**Lote.** Os 9 bugs da frente rodaram com a correção: 9 ok nos três. A correção só afeta a rodada jaguar_u01 nesta
+branch. Os lotes jaguar_j* e os outros não foram refeitos.
+
+**Incidente operacional, sem efeito nos dados.** Um monitor de acompanhamento saiu cedo por causa de um padrão de
+`pgrep` errado (`rodar_lote_jaguar.sh` em vez do processo `rodar_lote.sh`). O lote continuou normalmente; o monitor
+foi rearmado com o padrão certo e não houve bug perdido nem repetido.
