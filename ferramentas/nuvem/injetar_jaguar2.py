@@ -103,13 +103,17 @@ LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 # ---------- dependências ----------
 deps = filho(root, 'dependencies')
 def insere_ordenado(pai, el):
-    # o maven-sortpom-plugin (verify, no build do projeto) recusa o pom se as dependências não estiverem
-    # ordenadas por groupId e artifactId (ACCUMULO-1514): insere na posição certa, não no fim
-    k = ((filho(el, 'groupId').text or ''), (filho(el, 'artifactId').text or ''))
+    # o maven-sortpom-plugin (verify, no build do projeto) recusa o pom se as dependências não estiverem na ordem
+    # do projeto (sortDependencies = scope,groupId,artifactId, ACCUMULO-1514): escopo primeiro, depois groupId e artifactId
+    ESCOPOS = {'compile': 0, 'provided': 1, 'runtime': 2, 'test': 3, 'system': 4}
+    def chave(dp):
+        def txt(tag, default=''):
+            e = dp.find(q(tag))
+            return (e.text or '').strip() if e is not None and e.text else default
+        return (ESCOPOS.get(txt('scope', 'compile'), 9), txt('groupId'), txt('artifactId'))
+    k = chave(el)
     for dp in pai.findall(q('dependency')):
-        g, a_ = dp.find(q('groupId')), dp.find(q('artifactId'))   # find: não cria o elemento se faltar
-        kd = ((g.text or '') if g is not None else '', (a_.text or '') if a_ is not None else '')
-        if kd > k:
+        if chave(dp) > k:
             pai.insert(list(pai).index(dp), el)
             return
     pai.append(el)
