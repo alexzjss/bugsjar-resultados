@@ -31,6 +31,7 @@ ap.add_argument('--efetivo'); ap.add_argument('--destfile')
 ap.add_argument('--skiptests-false', action='store_true')
 ap.add_argument('--surefire-versao')
 ap.add_argument('--antigo-abaixo', default='2.9')
+ap.add_argument('--asm-bootcp', default='')   # jars do ASM 9.1 que vão antes do bootclasspath do fork (ver abaixo)
 a = ap.parse_args()
 
 NS = 'http://maven.apache.org/POM/4.0.0'
@@ -138,6 +139,8 @@ def limpa_argline(s):
 
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
 agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
+if a.asm_bootcp:   # o ASM 9.1 à frente do ASM do projeto: sem isso o classpath de teste (asm:asm 3.1) ganha
+    agente = f'-Xbootclasspath/p:{a.asm_bootcp} ' + agente
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 
 # ---------- dependências ----------

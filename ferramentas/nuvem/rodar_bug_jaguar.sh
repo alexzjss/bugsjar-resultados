@@ -37,6 +37,10 @@ if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ]; then
   chmod -R a+rX "$TOOLS"; touch "$TOOLS/ok"
 fi
 AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar"; AG1="$TOOLS/jacocoagent.jar"; JAG1="$TOOLS/jaguar-core-1.0.0-jar-with-dependencies.jar"
+# ASM 9.1 para o fork do Surefire (-Xbootclasspath/p): o listener do Jaguar 2 precisa dele, e um ASM velho do projeto
+# (asm:asm 3.1 do accumulo) no classpath de teste derrubava a JVM do fork ao gravar o jaguar2.csv
+mkdir -p "$TOOLS/asm9"; cp -n "$REPO/ferramentas/nuvem/asm9/"*.jar "$TOOLS/asm9/" 2>/dev/null; chmod -R a+rX "$TOOLS"
+ASM_BOOT=$(ls "$TOOLS"/asm9/*.jar | paste -sd:)
 
 mkdir -p "$FINAL"
 [ -f "$FINAL/result.json" ] && exit 0          # já feito (retomável)
@@ -82,7 +86,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
-        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" --asm-bootcp "$ASM_BOOT" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
     done
