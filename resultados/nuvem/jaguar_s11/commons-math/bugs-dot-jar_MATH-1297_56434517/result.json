@@ -1,0 +1,62 @@
+{
+ "projeto": "commons-math",
+ "bug": "bugs-dot-jar_MATH-1297_56434517",
+ "modulos": ".",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 803,
+ "segundos_maven_jaguar2": 162,
+ "segundos_jaguar1": 634,
+ "testes": 6018,
+ "passaram": 5972,
+ "falhas": 2,
+ "erros": 1,
+ "pulados": 43,
+ "tests_run_final": [
+  6018,
+  2,
+  1,
+  43
+ ],
+ "ref_tests_run_final": [
+  6005,
+  2,
+  1,
+  43
+ ],
+ "testes_falhando": [
+  "org.apache.commons.math4.exception.util.LocalizedFormatsTest.testAllPropertiesCorrespondToKeys",
+  "org.apache.commons.math4.exception.util.LocalizedFormatsTest.testMessageNumber",
+  "org.apache.commons.math4.ode.nonstiff.AdamsBashforthIntegratorTest.testStartFailure"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.commons.math4.exception.util.LocalizedFormatsTest.testAllPropertiesCorrespondToKeys"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.commons.math4.exception.util.LocalizedFormatsTest.testMessageNumber",
+  "org.apache.commons.math4.ode.nonstiff.AdamsBashforthIntegratorTest.testStartFailure"
+ ],
+ "jaguar2_linhas_csv": 724,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.18.1",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MATH-1297_56434517/./target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MATH-1297_56434517/./target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 38850,
+ "jaguar1_primeiro_erro": "04:26:47.378 [main] DEBUG JaguarLogger - Added org/apache/commons/math4/optim/nonlinear/scalar/noderiv/BOBYQAOptimizer$PathIsExploredException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR]",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
