@@ -1,0 +1,68 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-523_837dcd89",
+ "modulos": "log4j-api",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 45,
+ "segundos_maven_jaguar2": 16,
+ "segundos_jaguar1": 23,
+ "testes": 214,
+ "passaram": 208,
+ "falhas": 2,
+ "erros": 2,
+ "pulados": 2,
+ "tests_run_final": [
+  214,
+  2,
+  2,
+  2
+ ],
+ "ref_tests_run_final": [
+  214,
+  0,
+  2,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.logging.log4j.NoopThreadContextTest.testNoop",
+  "org.apache.logging.log4j.ThreadContextInheritanceTest.testInheritanceSwitchedOn",
+  "org.apache.logging.log4j.message.LocalizedMessageTest.testSerializationMessageFormat",
+  "org.apache.logging.log4j.message.LocalizedMessageTest.testSerializationStringFormat"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.logging.log4j.message.LocalizedMessageTest.testSerializationStringFormat"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.logging.log4j.NoopThreadContextTest.testNoop",
+  "org.apache.logging.log4j.ThreadContextInheritanceTest.testInheritanceSwitchedOn",
+  "org.apache.logging.log4j.message.LocalizedMessageTest.testSerializationMessageFormat"
+ ],
+ "jaguar2_linhas_csv": 106,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "asm_direto": [],
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.16",
+   "alterado_no_surefire": {
+    "plugin.forkMode": "always",
+    "execution:default-test.forkMode": "always"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-523_837dcd89/log4j-api/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-523_837dcd89/log4j-api/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 1334,
+ "jaguar1_primeiro_erro": "11:59:56.929 [main] DEBUG JaguarLogger - Added org/apache/logging/log4j/LoggingException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
