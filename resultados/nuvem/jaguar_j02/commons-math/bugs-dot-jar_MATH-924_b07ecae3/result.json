@@ -1,0 +1,60 @@
+{
+ "projeto": "commons-math",
+ "bug": "bugs-dot-jar_MATH-924_b07ecae3",
+ "modulos": ".",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 762,
+ "segundos_maven_jaguar2": 113,
+ "segundos_jaguar1": 644,
+ "testes": 4501,
+ "passaram": 4456,
+ "falhas": 1,
+ "erros": 1,
+ "pulados": 43,
+ "tests_run_final": [
+  4501,
+  1,
+  1,
+  43
+ ],
+ "ref_tests_run_final": [
+  4501,
+  0,
+  1,
+  43
+ ],
+ "testes_falhando": [
+  "org.apache.commons.math3.fitting.PolynomialFitterTest.testLargeSample",
+  "org.apache.commons.math3.util.FastMathTest.checkMissingFastMathClasses"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.commons.math3.fitting.PolynomialFitterTest.testLargeSample"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.commons.math3.util.FastMathTest.checkMissingFastMathClasses"
+ ],
+ "jaguar2_linhas_csv": 333,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.12",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MATH-924_b07ecae3/./target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MATH-924_b07ecae3/./target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 35573,
+ "jaguar1_primeiro_erro": "00:01:43.900 [main] DEBUG JaguarLogger - Added org/apache/commons/math3/optimization/direct/BOBYQAOptimizer$PathIsExploredException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
