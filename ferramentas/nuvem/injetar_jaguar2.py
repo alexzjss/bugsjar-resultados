@@ -175,6 +175,16 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
 # org.objectweb.asm.ClassVisitor as super class) e nenhum jaguar2.csv é gravado. Fixa o ASM 9.1 em escopo de teste:
 # se o projeto já declara um asm direto, troca a versão; senão, acrescenta os três artefatos que o JaCoCo usa (asm, asm-commons, asm-tree).
 ASM_VERSAO = '9.1'
+# asm:asm (groupId antigo, até a 3.x) traz as mesmas classes org.objectweb.asm e costuma vir antes no classpath:
+# se estiver declarado direto no módulo, vira org.ow2.asm:asm 9.1 (mesmo escopo)
+for dp in list(deps.findall(q('dependency'))):
+    if ga(dp, 'asm', 'asm'):
+        deps.remove(dp)                       # reinsere na posição que o sortpom aceita (grupo mudou)
+        filho(dp, 'groupId').text = 'org.ow2.asm'
+        filho(dp, 'version').text = ASM_VERSAO
+        ordena_filhos(dp, ORDEM_DEPENDENCY)
+        insere_dep_ordenado(deps, dp)
+        info.setdefault('asm_renomeado', []).append('asm:asm -> org.ow2.asm:asm')
 for art_asm in ('asm', 'asm-commons', 'asm-tree'):
     existente = next((dp for dp in deps.findall(q('dependency'))
                       if ga(dp, 'org.ow2.asm', art_asm)), None)
