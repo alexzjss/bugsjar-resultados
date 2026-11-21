@@ -76,13 +76,14 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     -Doutput="$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.log" 2>&1
   [ -f "$WT/.jaguar-effective-pom.xml" ] && gzip -c "$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.xml.gz"
   gzip -f "$OUT/jaguar2/effective-pom.log"
+  XMXF=(); [ -n "${JAGUAR_XMX:-}" ] && XMXF=(--xmx "$JAGUAR_XMX")   # heap maior só para o Jaguar 2 (ver RESUMO)
   injetar() {  # injetar [--surefire-versao X]
     : > "$OUT/jaguar2/injecao.jsonl"; : > "$OUT/jaguar2/pom.diff"
     for m in "${MODLIST[@]}"; do
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
-        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "${XMXF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
     done

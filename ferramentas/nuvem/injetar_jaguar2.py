@@ -31,6 +31,7 @@ ap.add_argument('--efetivo'); ap.add_argument('--destfile')
 ap.add_argument('--skiptests-false', action='store_true')
 ap.add_argument('--surefire-versao')
 ap.add_argument('--antigo-abaixo', default='2.9')
+ap.add_argument('--xmx', help='heap extra no argLine (vai depois do original: o último -Xmx vale)')
 a = ap.parse_args()
 
 NS = 'http://maven.apache.org/POM/4.0.0'
@@ -215,7 +216,8 @@ def ajusta(cfg, onde, skip_id=None):
     al = cfg.find(q('argLine'))
     orig = al.text if al is not None else arg_padrao
     alteracoes[f'{onde}.argLine_original'] = orig
-    filho(cfg, 'argLine').text = (agente + ' ' + limpa_argline(orig)).strip()
+    extra = (' -Xmx' + a.xmx) if a.xmx else ''
+    filho(cfg, 'argLine').text = (agente + ' ' + limpa_argline(orig) + extra).strip()
     props = filho(cfg, 'properties')
     lp = None
     for pr in props.findall(q('property')):
