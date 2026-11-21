@@ -101,7 +101,7 @@ def ga(el, g, art, qq=q):
 
 
 # ---------- pom efetivo ----------
-ef_plugin = None; ef_props = None; ef_junit = None
+ef_plugin = None; ef_props = None; ef_junit = None; ef_junit_scope = None
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
@@ -120,6 +120,7 @@ if a.efetivo:
             for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
                 if ga(dp, 'junit', 'junit', eq):
                     ef_junit = (dp.findtext(eq('version')) or '').strip()
+                    ef_junit_scope = (dp.findtext(eq('scope')) or 'compile').strip()
             if ef_plugin is not None and ens != ns:   # normaliza o namespace do trecho copiado
                 for x in ef_plugin.iter():
                     if isinstance(x.tag, str):
@@ -171,7 +172,10 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
 info['junit_efetivo'] = ef_junit
-if ef_junit and vtuple(ef_junit) < (4,):
+info['junit_escopo_efetivo'] = ef_junit_scope
+# junit de escopo compile (ex.: WICKET-2060, src/main usa junit.framework): o JUnit 4.12 não tem junit.framework,
+# e a troca quebra a compilação do módulo. Nesses casos mantém o junit original (o listener pode não rodar: sem_saida).
+if ef_junit and vtuple(ef_junit) < (4,) and ef_junit_scope == 'test':
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
     if jd is None:
         jd = ET.Element(q('dependency'))
