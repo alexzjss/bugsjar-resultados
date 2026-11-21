@@ -1,0 +1,74 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-3077_17654199",
+ "modulos": "server/base,server/tserver,test",
+ "status": "falha_build",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "1",
+ "segundos_total": 136,
+ "segundos_maven_jaguar2": 92,
+ "segundos_jaguar1": 39,
+ "testes": 280,
+ "passaram": 277,
+ "falhas": 0,
+ "erros": 0,
+ "pulados": 3,
+ "tests_run_final": [
+  64,
+  0,
+  0,
+  1
+ ],
+ "ref_tests_run_final": [
+  17,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "efetivo_erro": "projeto accumulo-server-base não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/base/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/base/target/classes -Djaguar2.noDump=true"
+  },
+  {
+   "efetivo_erro": "projeto accumulo-tserver não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/tserver/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/tserver/target/classes -Djaguar2.noDump=true"
+  },
+  {
+   "efetivo_erro": "projeto accumulo-test não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/test/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/test/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 2858,
+ "jaguar1_primeiro_erro": "00:29:26.493 [main] DEBUG JaguarLogger - Added org/apache/accumulo/server/master/state/DistributedStoreException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
