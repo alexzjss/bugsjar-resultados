@@ -88,14 +88,45 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     done
   }
   injetar
+  # ids das execuções do Surefire nos poms injetados (união dos módulos): uma rodada do Maven por id
+  EXEC_IDS=()
+  while IFS= read -r eid; do [ -n "$eid" ] && EXEC_IDS+=("$eid"); done < <(python3 "$REPO/ferramentas/nuvem/surefire_execucoes.py" $(for m in "${MODLIST[@]}"; do echo "$m/pom.xml"; done))
+  [ ${#EXEC_IDS[@]} -eq 0 ] && EXEC_IDS=(default)
+  echo "execuções do Surefire (uma rodada cada): ${EXEC_IDS[*]}" >> "$OUT/tentativas.txt"
 
   # ---- 2. Maven com Jaguar 2 ----
+  # Cada execução do Surefire (ex.: default-test, default-tests, test-optional) é uma rodada do Maven com só ela
+  # ligada (-Djaguar2.skip.<id>=false; as outras =true). Assim cada JVM grava o seu jaguar2.csv antes da próxima,
+  # e os espectros são somados no fim (merge_jaguar2_csv.py). Com uma execução só, é uma rodada, como antes.
   rodar_mvn() {  # rodar_mvn <mvn> [args extras...]
     local m="$1"; shift
-    timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" "${FLAGS[@]}" "$@" "${ESC[@]}" \
-      test dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt > "$OUT/maven.log" 2>&1
-    rc=$?
-    pkill -9 -f "$WT/" 2>/dev/null; sleep 1   # JVMs do Surefire órfãs
+    local k id ok=1 t124=0 rci
+    local rodadas=("${EXEC_IDS[@]}")
+    for mm in "${MODLIST[@]}"; do rm -f "$mm"/target/jaguar2-run-*.csv "$mm"/target/jaguar2-run-*.xml "$mm"/target/jaguar2.csv "$mm"/target/jaguar2.xml; done
+    for id in "${rodadas[@]}"; do
+      local sk=()
+      for k in "${EXEC_IDS[@]}"; do if [ "$k" = "$id" ]; then sk+=("-Djaguar2.skip.$k=false"); else sk+=("-Djaguar2.skip.$k=true"); fi; done
+      timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" "${FLAGS[@]}" "$@" "${sk[@]}" "${ESC[@]}" \
+        test dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt > "$OUT/maven_rodada_$id.log" 2>&1
+      rci=$?; [ $rci -eq 124 ] && t124=1
+      grep -q "BUILD SUCCESS" "$OUT/maven_rodada_$id.log" || ok=0
+      if [ ${#rodadas[@]} -gt 1 ]; then
+        for mm in "${MODLIST[@]}"; do for f in jaguar2.csv jaguar2.xml; do
+          [ -f "$mm/target/$f" ] && mv "$mm/target/$f" "$mm/target/${f%.*}-run-$id.${f##*.}"; done; done
+      fi
+      pkill -9 -f "$WT/" 2>/dev/null; sleep 1   # JVMs do Surefire órfãs
+    done
+    : > "$OUT/maven.log"
+    for id in "${rodadas[@]}"; do echo "=== rodada Surefire: $id ===" >> "$OUT/maven.log"; cat "$OUT/maven_rodada_$id.log" >> "$OUT/maven.log"; done
+    if [ ${#rodadas[@]} -gt 1 ]; then
+      for mm in "${MODLIST[@]}"; do
+        runs=(); for id in "${rodadas[@]}"; do [ -f "$mm/target/jaguar2-run-$id.csv" ] && runs+=("$mm/target/jaguar2-run-$id.csv"); done
+        [ ${#runs[@]} -gt 0 ] && python3 "$REPO/ferramentas/nuvem/merge_jaguar2_csv.py" "$mm/target/jaguar2.csv" "${runs[@]}"
+      done
+      [ $ok -eq 1 ] && echo "BUILD SUCCESS (todas as rodadas Surefire)" >> "$OUT/maven.log" || echo "BUILD FAILURE (alguma rodada Surefire falhou)" >> "$OUT/maven.log"
+    fi
+    rc=$t124; [ $t124 -eq 1 ] && rc=124
+    [ $t124 -eq 0 ] && [ $ok -eq 0 ] && rc=1
   }
   falhou() { [ $rc -ne 124 ] && ! grep -q "BUILD SUCCESS" "$OUT/maven.log"; }
   guarda_log() { gzip -c "$OUT/maven.log" > "$OUT/$1"; }
@@ -145,6 +176,9 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     guarda "$m/target/jaguar2.csv" "$OUT/jaguar2/jaguar2$suf.csv"
     guarda "$m/target/jaguar2.xml" "$OUT/jaguar2/jaguar2$suf.xml"
     guarda "$m/target/jacoco.exec" "$OUT/jaguar2/jacoco$suf.exec"
+    for x in "$m"/target/jaguar2-run-*.csv "$m"/target/jaguar2-run-*.xml; do   # saída de cada rodada do Surefire
+      [ -f "$x" ] && guarda "$x" "$OUT/jaguar2/$(basename "$x")"
+    done
   done
   if tem_j2; then j2=ok
   elif [ "$st" = timeout ]; then j2=timeout

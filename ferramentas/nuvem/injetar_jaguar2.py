@@ -210,7 +210,7 @@ arg_padrao = (ef_props or {}).get('argLine')   # sem argLine na configuração, 
 alteracoes = {}
 
 
-def ajusta(cfg, onde):
+def ajusta(cfg, onde, skip_id=None):
     cfg.set('combine.self', 'override')
     al = cfg.find(q('argLine'))
     orig = al.text if al is not None else arg_padrao
@@ -240,19 +240,32 @@ def ajusta(cfg, onde):
         filho(cfg, 'forkMode').text = 'once'
     filho(cfg, 'testFailureIgnore').text = 'true'
     if a.skiptests_false:
-        filho(cfg, 'skipTests').text = 'false'; filho(cfg, 'skip').text = 'false'
+        filho(cfg, 'skipTests').text = 'false'
+    if skip_id:
+        # cada execução do Surefire vira uma rodada própria (rodar_bug_jaguar.sh liga uma por vez, por
+        # -Djaguar2.skip.<id>=false): sem isso, a JVM de cada execução sobrescreve target/jaguar2.csv
+        filho(cfg, 'skip').text = '${jaguar2.skip.%s}' % skip_id
+    elif a.skiptests_false:
+        filho(cfg, 'skip').text = 'false'
 
 
 ajusta(filho(sp, 'configuration'), 'plugin')
 ordena_filhos(sp, ORDEM_PLUGIN)
+execucoes_ids = []
 for ex in sp.findall(f"{q('executions')}/{q('execution')}"):
     for x in ex.findall(q('inherited')):
         ex.remove(x)
+    eid = (ex.findtext(q('id')) or '').strip() or 'default'   # sem <id>, o Maven usa "default"
+    execucoes_ids.append(eid)
     c = ex.find(q('configuration'))
     if c is not None:
-        ajusta(c, 'execution:' + (ex.findtext(q('id')) or '').strip())
+        ajusta(c, 'execution:' + eid, skip_id=eid)
+    else:   # sem configuração própria: só o skip (sem combine.self, herda o argLine e o listener do plugin)
+        c = filho(ex, 'configuration')
+        filho(c, 'skip').text = '${jaguar2.skip.%s}' % eid
     ordena_filhos(ex, ORDEM_EXECUTION)
 info['alterado_no_surefire'] = {k: v for k, v in alteracoes.items() if v is not None}
+info['surefire_execucoes'] = execucoes_ids
 
 ET.indent(tree, space='  ')
 tree.write(a.pom, encoding='UTF-8', xml_declaration=True)
