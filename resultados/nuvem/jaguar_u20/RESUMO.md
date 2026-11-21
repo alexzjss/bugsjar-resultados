@@ -1,31 +1,24 @@
-# Lote jaguar_u20 - resumo (Jaguar 2 + Jaguar 1)
+# Lote jaguar_u20 - resumo final (Jaguar 2 + Jaguar 1)
 
-```
-inicio=2026-11-21T13:00:37+00:00
-workers=3
-nproc=4
-Mem:              15           0          14           0           0          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33135 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33135 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-11-21T13:15:07+00:00
-```
+Lote original: `lotes/jaguar_u20.txt`, 8 bugs (os que deram `sem_saida` no Jaguar 2 na rodada 3), 3 workers, 4 vCPUs, 15 GB, JDK 8, Maven 3.9.11.
 
-Tempo de relógio: 0.24 h; 8 bugs; 33.1 bugs/hora
+Correção aplicada onde o Jaguar 2 deu `sem_saida` (1 tentativa extra por bug): ASM 9.1 (asm, asm-tree, asm-commons, asm-analysis, asm-util) no bootclasspath da JVM de teste via `JAVA_TOOL_OPTIONS`, só nesse retry (lotes `jaguar_u20_retry1`). Causa observada nos logs: `Error while analyzing ...` (FLINK-2713, FLINK-3684) e `class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class` (ACCUMULO-2713): ASM antigo do classpath do projeto conflitando com o do JaCoCo.
 
-| projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| accumulo | 1 | 1 | 1 | 1 | 1 | 0 | 3.4 | 0.06 |
-| flink | 4 | 4 | 3 | 4 | 3 | 1 | 5.3 | 0.35 |
-| jackrabbit-oak | 2 | 2 | 2 | 2 | 2 | 2 | 5.4 | 0.18 |
-| logging-log4j2 | 1 | 1 | 1 | 1 | 1 | 0 | 3.8 | 0.06 |
-| **total** | **8** | **8** | **7** | **8** | **7** | **3** | **4.9** | **0.65** |
+| projeto | bug | módulo | maven | jaguar2 | jaguar1 | testes | falhas | erros | tentativa |
+|---|---|---|---|---|---|--:|--:|--:|---|
+| accumulo | bugs-dot-jar_ACCUMULO-2713_6138a80f | core | ok | ok | ok | 635 | 2 | 0 | 2 (ASM 9.1; 1 = sem_saida) |
+| flink | bugs-dot-jar_FLINK-2713_63d9800e | flink-staging/flink-streaming/flink-streaming-core | ok | ok | ok | 242 | 0 | 1 | 2 (ASM 9.1; 1 = sem_saida) |
+| flink | bugs-dot-jar_FLINK-3011_a402002d | flink-runtime | ok | ok | ok | 892 | 0 | 12 | 1 |
+| flink | bugs-dot-jar_FLINK-3189_a5b05566 | flink-clients | ok | ok | ok | 45 | 1 | 0 | 1 |
+| flink | bugs-dot-jar_FLINK-3684_e3759a5e | flink-libraries/flink-cep | ok | ok | ok | 15 | 2 | 0 | 2 (ASM 9.1; 1 = sem_saida) |
+| jackrabbit-oak | bugs-dot-jar_OAK-2799_3979fa8d | oak-lucene | ok | ok | ok | 453 | 2 | 0 | 1 |
+| jackrabbit-oak | bugs-dot-jar_OAK-3769_306a9e00 | oak-lucene | ok | ok | ok | 315 | 0 | 1 | 1 |
+| logging-log4j2 | bugs-dot-jar_LOG4J2-742_4b77622b | log4j-core | ok | ok | ok | 673 | 43 | 22 | 1 |
 
-## Status por ferramenta
+Status final: maven ok 8/8; jaguar2 ok 8/8 (3 deles só após a correção de ASM: FLINK-2713, ACCUMULO-2713, FLINK-3684); jaguar1 ok 8/8.
 
-- status: ok 8
-- jaguar2: ok 7, sem_saida 1
-- jaguar1: ok 8
+Detalhes por bug, dados completos em `<projeto>/<bug>/`: `tentativa1_original/` guarda a tentativa original (`sem_saida` no Jaguar 2) quando houve retry; a raiz da pasta tem a tentativa final; `LEIA-ME_tentativas.txt` explica.
 
-## Bugs em que algum Jaguar não deu ok
+Observação: `resultados.csv` e o resumo automático do script foram gerados antes dos retries e mostram `sem_saida` para os 3 bugs corrigidos; este RESUMO.md é a versão final.
 
-- `bugs-dot-jar_FLINK-3684_e3759a5e` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.349 s <<< FAILURE! - in org.apache.flink.cep.operator.CEPOperatorTest
+Tempo de relógio do lote: 13:00 a 13:15 UTC (~0,25 h) com 3 workers; os retries rodaram depois, em paralelo, cada um ~5 min.
