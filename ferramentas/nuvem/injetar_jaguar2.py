@@ -205,6 +205,22 @@ for art_asm in ('asm', 'asm-commons', 'asm-tree'):
             ET.SubElement(d, q(t)).text = v
         insere_dep_ordenado(deps, d)
         info.setdefault('asm_adicionado', []).append(art_asm)
+# asm:asm 3.x também entra por dependência transitiva, e o Maven põe essa cópia antes do ASM 9.1 no classpath.
+# Exclui asm:asm de todas as dependências diretas do módulo: sobra só o ASM 9.1 (org.ow2.asm).
+excl_n = 0
+for dp in deps.findall(q('dependency')):
+    if ga(dp, 'org.ow2.asm', 'asm') or ga(dp, 'org.ow2.asm', 'asm-commons') or ga(dp, 'org.ow2.asm', 'asm-tree'):
+        continue
+    ex = dp.find(q('exclusions'))
+    if ex is None:
+        ex = ET.SubElement(dp, q('exclusions'))
+    if not any(ga(e, 'asm', 'asm') for e in ex.findall(q('exclusion'))):
+        e = ET.SubElement(ex, q('exclusion'))
+        ET.SubElement(e, q('groupId')).text = 'asm'
+        ET.SubElement(e, q('artifactId')).text = 'asm'
+        excl_n += 1
+    ordena_filhos(dp, ORDEM_DEPENDENCY)
+info['asm_excluido_de_dependencias_diretas'] = excl_n
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
