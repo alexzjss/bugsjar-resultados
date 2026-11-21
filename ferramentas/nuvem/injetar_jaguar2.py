@@ -105,9 +105,12 @@ ef_plugin = None; ef_props = None; ef_junit = None
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
-        ens = er.tag[1:].split('}')[0] if er.tag.startswith('{') else ''
+        # com -pl de vários módulos o help:effective-pom grava <projects> SEM namespace, e os <project> filhos com ele:
+        # o namespace vem do primeiro <project> (senão findall('project') não acha nada)
+        loc = lambda t: t.split('}')[-1] if isinstance(t, str) else ''
+        projetos = [er] if loc(er.tag) == 'project' else [c for c in er if loc(c.tag) == 'project']
+        ens = projetos[0].tag[1:].split('}')[0] if projetos and projetos[0].tag.startswith('{') else ''
         eq = (lambda t: f'{{{ens}}}{t}') if ens else (lambda t: t)
-        projetos = [er] if er.tag.endswith('project') else list(er.findall(eq('project')))
         art = (root.findtext(q('artifactId')) or '').strip()
         proj = next((p for p in projetos if (p.findtext(eq('artifactId')) or '').strip() == art),
                     projetos[0] if len(projetos) == 1 else None)
@@ -252,11 +255,14 @@ def ajusta(cfg, onde):
         if e is not None:
             alteracoes[f'{onde}.{k}'] = e.text
             cfg.remove(e)
-    # asm:asm 3.x (groupId "asm", não org.ow2.asm) ainda entra por dependência transitiva antiga: tira do classpath de
-    # teste (classpathDependencyExcludes, Surefire >= 2.6) para o ASM 9.1 do Jaguar 2 ser o que a JVM carrega.
+    # ASM antigo por dependência transitiva (asm:asm 3.x; org.ow2.asm:asm-all 5.x, que também traz org.objectweb.asm):
+    # tira do classpath de teste (classpathDependencyExcludes, Surefire >= 2.6) para o ASM 9.1 do Jaguar 2 ser o que
+    # a JVM carrega. Sem isso, ClassVisitor.<init> lança IllegalArgumentException (API ASM9 desconhecida) ou o
+    # ClassVisitor é interface, e o listener não grava o jaguar2.csv.
     ce = filho(cfg, 'classpathDependencyExcludes')
-    if not any((x.text or '').strip() == 'asm:asm' for x in ce.findall(q('classpathDependencyExclude'))):
-        ET.SubElement(ce, q('classpathDependencyExclude')).text = 'asm:asm'
+    for g_a in ('asm:asm', 'org.ow2.asm:asm-all'):
+        if not any((x.text or '').strip() == g_a for x in ce.findall(q('classpathDependencyExclude'))):
+            ET.SubElement(ce, q('classpathDependencyExclude')).text = g_a
     if moderno:
         filho(cfg, 'forkCount').text = '1'; filho(cfg, 'reuseForks').text = 'true'
     else:
