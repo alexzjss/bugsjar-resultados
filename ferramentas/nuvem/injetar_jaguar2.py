@@ -178,9 +178,16 @@ if ef_junit and vtuple(ef_junit) < (4,):
         ET.SubElement(jd, q('groupId')).text = 'junit'; ET.SubElement(jd, q('artifactId')).text = 'junit'
         ET.SubElement(jd, q('scope')).text = 'test'
         insere_dep_ordenado(deps, jd)
-    filho(jd, 'version').text = '4.12'
-    ordena_filhos(jd, ORDEM_DEPENDENCY)
-    info['junit_trocado'] = '4.12'
+    escopo_junit = (jd.findtext(q('scope')) or '').strip()
+    if escopo_junit not in ('', 'test'):
+        # junit com escopo provided/compile: o código de src/main usa junit.framework (ex.: WICKET-2337);
+        # o JUnit 4.12 não tem esse pacote e quebra a compilação. Mantém o JUnit 3 (o listener fica sem efeito).
+        info['junit_trocado'] = None
+        info['junit_motivo'] = 'escopo ' + escopo_junit + ': mantido JUnit ' + ef_junit
+    else:
+        filho(jd, 'version').text = '4.12'
+        ordena_filhos(jd, ORDEM_DEPENDENCY)
+        info['junit_trocado'] = '4.12'
 
 # ---------- Surefire ----------
 plugins = filho(filho_raiz('build', ['profiles', 'reporting']), 'plugins')
