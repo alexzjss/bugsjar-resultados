@@ -1,0 +1,84 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-7213_336663c9",
+ "modulos": "camel-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 3238,
+ "segundos_maven_jaguar2": 1464,
+ "segundos_jaguar1": 1763,
+ "testes": 4801,
+ "passaram": 4784,
+ "falhas": 4,
+ "erros": 10,
+ "pulados": 3,
+ "tests_run_final": [
+  4801,
+  4,
+  10,
+  3
+ ],
+ "ref_tests_run_final": [
+  4805,
+  0,
+  5,
+  3
+ ],
+ "testes_falhando": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest.testUnitOfWorkSync",
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferDouble",
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferFloat",
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferInteger",
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferLong",
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferShort",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlSimple",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithPath",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnNoQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnWithQuery",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest.testAggregateForceCompletion",
+  "org.apache.camel.processor.aggregator.AggregateTimeoutTest.testAggregateTimeout"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferDouble",
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferFloat",
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferLong",
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferShort"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest.testUnitOfWorkSync",
+  "org.apache.camel.converter.NIOConverterTest.testToByteBufferInteger",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlSimple",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithPath",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnNoQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnWithQuery",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest.testAggregateForceCompletion",
+  "org.apache.camel.processor.aggregator.AggregateTimeoutTest.testAggregateTimeout"
+ ],
+ "jaguar2_linhas_csv": 7595,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.16",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_CAMEL-7213_336663c9/camel-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_CAMEL-7213_336663c9/camel-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 34567,
+ "jaguar1_primeiro_erro": "12:07:22.546 [main] DEBUG JaguarLogger - Added org/apache/camel/RuntimeCamelException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
