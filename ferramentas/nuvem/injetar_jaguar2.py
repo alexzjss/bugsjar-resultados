@@ -48,6 +48,46 @@ ns = root.tag[1:].split('}')[0] if root.tag.startswith('{') else ''
 q = (lambda t: f'{{{ns}}}{t}') if ns else (lambda t: t)
 
 
+# ---------- ordem dos elementos (sortpom: recommended_2008_06) ----------
+# no sortpom deste projeto, <configuration> vem antes de <executions> (testado no accumulo)
+ORDEM_PLUGIN = ['groupId', 'artifactId', 'version', 'extensions', 'configuration', 'executions', 'dependencies',
+                'goals', 'inherited']
+ORDEM_EXECUTION = ['id', 'name', 'goals', 'phase', 'inherited', 'configuration']
+ORDEM_DEPENDENCY = ['groupId', 'artifactId', 'version', 'type', 'classifier', 'scope', 'systemPath',
+                    'exclusions', 'optional']
+
+
+def ordena_filhos(el, ordem):
+    """Reordena os filhos de um elemento que o script copiou/criou, na ordem que o sortpom aceita."""
+    def chave(c):
+        if not isinstance(c.tag, str):
+            return -1
+        nome = c.tag.split('}')[-1]
+        return ordem.index(nome) if nome in ordem else len(ordem)
+    filhos = list(el)
+    for c in filhos:
+        el.remove(c)
+    for c in sorted(filhos, key=chave):
+        el.append(c)
+
+
+def insere_antes_de(raiz, novo, irmaos):
+    """Insere `novo` antes do primeiro irmão existente em `irmaos` (ordem do pom); senão, no fim."""
+    for i, c in enumerate(list(raiz)):
+        if isinstance(c.tag, str) and c.tag.split('}')[-1] in irmaos:
+            raiz.insert(i, novo)
+            return novo
+    raiz.append(novo)
+    return novo
+
+
+def filho_raiz(tag, irmaos_depois):
+    c = root.find(q(tag))
+    if c is None:
+        c = insere_antes_de(root, ET.Element(q(tag)), irmaos_depois)
+    return c
+
+
 def filho(el, tag):
     c = el.find(q(tag))
     if c is None:
@@ -101,23 +141,49 @@ agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classe
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 
 # ---------- dependências ----------
-deps = filho(root, 'dependencies')
+# O plugin sortpom do projeto (verify no validate, comum nos projetos do Bugs.jar) exige as dependências ordenadas
+# por escopo, groupId, artifactId (ex.: <sortDependencies>scope,groupId,artifactId</sortDependencies>). Um elemento
+# acrescentado no fim quebra o build ("should be placed before ..."). Por isso cada dependência entra na posição
+# que mantém essa ordem.
+ESCOPO_ORDEM = {'': 0, 'compile': 0, 'provided': 1, 'runtime': 2, 'test': 3, 'system': 4, 'import': 5}
+
+
+def chave_dep(e):
+    g = (e.findtext(q('groupId')) or '').strip()
+    a_ = (e.findtext(q('artifactId')) or '').strip()
+    s = (e.findtext(q('scope')) or '').strip()
+    return (ESCOPO_ORDEM.get(s, 6), g, a_)
+
+
+def insere_dep_ordenado(pai, el):
+    nova = chave_dep(el)
+    for i, c in enumerate(list(pai)):
+        if c.tag == q('dependency') and chave_dep(c) > nova:
+            pai.insert(i, el)
+            return
+    pai.append(el)
+
+
+deps = filho_raiz('dependencies', ['build', 'profiles', 'reporting'])
 for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar2-csv-exporter', 'jaguar2-xml-exporter'):
-    d = ET.SubElement(deps, q('dependency'))
+    d = ET.Element(q('dependency'))
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
+    insere_dep_ordenado(deps, d)
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
     if jd is None:
-        jd = ET.SubElement(deps, q('dependency'))
+        jd = ET.Element(q('dependency'))
         ET.SubElement(jd, q('groupId')).text = 'junit'; ET.SubElement(jd, q('artifactId')).text = 'junit'
         ET.SubElement(jd, q('scope')).text = 'test'
+        insere_dep_ordenado(deps, jd)
     filho(jd, 'version').text = '4.12'
+    ordena_filhos(jd, ORDEM_DEPENDENCY)
     info['junit_trocado'] = '4.12'
 
 # ---------- Surefire ----------
-plugins = filho(filho(root, 'build'), 'plugins')
+plugins = filho(filho_raiz('build', ['profiles', 'reporting']), 'plugins')
 for p in plugins.findall(q('plugin')):
     if ga(p, 'org.apache.maven.plugins', 'maven-surefire-plugin'):
         plugins.remove(p)                                      # substituído pela configuração efetiva ajustada
@@ -178,12 +244,14 @@ def ajusta(cfg, onde):
 
 
 ajusta(filho(sp, 'configuration'), 'plugin')
+ordena_filhos(sp, ORDEM_PLUGIN)
 for ex in sp.findall(f"{q('executions')}/{q('execution')}"):
     for x in ex.findall(q('inherited')):
         ex.remove(x)
     c = ex.find(q('configuration'))
     if c is not None:
         ajusta(c, 'execution:' + (ex.findtext(q('id')) or '').strip())
+    ordena_filhos(ex, ORDEM_EXECUTION)
 info['alterado_no_surefire'] = {k: v for k, v in alteracoes.items() if v is not None}
 
 ET.indent(tree, space='  ')
