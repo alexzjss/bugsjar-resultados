@@ -170,6 +170,24 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
+# ASM: o Jaguar 2 (JaCoCo 0.8.7) precisa do ASM 9.x. Projetos antigos trazem asm 3.x transitivo (lá o ClassVisitor é
+# interface), que ganha no classpath de teste: a JVM do Surefire morre no fim com "class
+# org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class" e o
+# listener não grava o jaguar2.csv (sem_saida). Por isso asm/asm-commons/asm-tree/asm-analysis 9.1 entram como
+# dependências diretas de teste (a declaração direta vence a transitiva); se o projeto já declara algum, só troca a versão.
+ASM_VERSAO = '9.1'
+for art in ('asm', 'asm-commons', 'asm-tree', 'asm-analysis'):
+    dp = next((d for d in deps.findall(q('dependency')) if ga(d, 'org.ow2.asm', art)), None)
+    if dp is None:
+        dp = ET.Element(q('dependency'))
+        for t, v in (('groupId', 'org.ow2.asm'), ('artifactId', art), ('version', ASM_VERSAO), ('scope', 'test')):
+            ET.SubElement(dp, q(t)).text = v
+        insere_dep_ordenado(deps, dp)
+        info.setdefault('asm_acrescentado', []).append(art)
+    else:
+        info.setdefault('asm_trocado', []).append(f"{art}:{(dp.findtext(q('version')) or '').strip()}")
+        filho(dp, 'version').text = ASM_VERSAO
+        ordena_filhos(dp, ORDEM_DEPENDENCY)
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
@@ -234,6 +252,11 @@ def ajusta(cfg, onde):
         if e is not None:
             alteracoes[f'{onde}.{k}'] = e.text
             cfg.remove(e)
+    # asm:asm 3.x (groupId "asm", não org.ow2.asm) ainda entra por dependência transitiva antiga: tira do classpath de
+    # teste (classpathDependencyExcludes, Surefire >= 2.6) para o ASM 9.1 do Jaguar 2 ser o que a JVM carrega.
+    ce = filho(cfg, 'classpathDependencyExcludes')
+    if not any((x.text or '').strip() == 'asm:asm' for x in ce.findall(q('classpathDependencyExclude'))):
+        ET.SubElement(ce, q('classpathDependencyExclude')).text = 'asm:asm'
     if moderno:
         filho(cfg, 'forkCount').text = '1'; filho(cfg, 'reuseForks').text = 'true'
     else:
