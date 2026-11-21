@@ -173,19 +173,20 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     insere_dep_ordenado(deps, d)
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
-    jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
-    if jd is None:
-        jd = ET.Element(q('dependency'))
-        ET.SubElement(jd, q('groupId')).text = 'junit'; ET.SubElement(jd, q('artifactId')).text = 'junit'
-        ET.SubElement(jd, q('scope')).text = 'test'
-        insere_dep_ordenado(deps, jd)
     escopo_junit = ef_junit_escopo or ''   # escopo efetivo (o módulo costuma herdar o junit do pai)
     if escopo_junit not in ('', 'test'):
         # junit com escopo provided/compile: o código de src/main usa junit.framework (ex.: WICKET-2337);
-        # o JUnit 4.12 não tem esse pacote e quebra a compilação. Mantém o JUnit 3 (o listener fica sem efeito).
+        # o JUnit 4.12 não tem esse pacote e quebra a compilação. Não mexe no pom: mantém o JUnit 3
+        # (o listener fica sem efeito e a saída do Jaguar 2 não é gravada).
         info['junit_trocado'] = None
         info['junit_motivo'] = 'escopo ' + escopo_junit + ': mantido JUnit ' + ef_junit
     else:
+        jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
+        if jd is None:
+            jd = ET.Element(q('dependency'))
+            ET.SubElement(jd, q('groupId')).text = 'junit'; ET.SubElement(jd, q('artifactId')).text = 'junit'
+            ET.SubElement(jd, q('scope')).text = 'test'
+            insere_dep_ordenado(deps, jd)
         filho(jd, 'version').text = '4.12'
         ordena_filhos(jd, ORDEM_DEPENDENCY)
         info['junit_trocado'] = '4.12'
