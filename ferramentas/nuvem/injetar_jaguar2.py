@@ -211,6 +211,16 @@ for ex in sp.findall(f"{q('executions')}/{q('execution')}"):
         ajusta(c, 'execution:' + (ex.findtext(q('id')) or '').strip())
 info['alterado_no_surefire'] = {k: v for k, v in alteracoes.items() if v is not None}
 
+# O pom efetivo (help:effective-pom) escreve <executions> antes de <configuration> dentro do <plugin>, e o sortpom
+# exige <configuration> antes de <dependencies>/<goals>/<executions> ("should be placed before <executions>").
+# Reposiciona o <configuration> do plugin de Surefire logo antes desses elementos.
+cfg_plugin = sp.find(q('configuration'))
+if cfg_plugin is not None:
+    sp.remove(cfg_plugin)
+    pos = next((i for i, x in enumerate(list(sp))
+                if x.tag in (q('dependencies'), q('goals'), q('executions'))), len(list(sp)))
+    sp.insert(pos, cfg_plugin)
+
 ET.indent(tree, space='  ')
 tree.write(a.pom, encoding='UTF-8', xml_declaration=True)
 info['argline_jaguar'] = agente
