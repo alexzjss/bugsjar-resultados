@@ -211,6 +211,29 @@ for ex in sp.findall(f"{q('executions')}/{q('execution')}"):
         ajusta(c, 'execution:' + (ex.findtext(q('id')) or '').strip())
 info['alterado_no_surefire'] = {k: v for k, v in alteracoes.items() if v is not None}
 
+# Ordem dos filhos do plugin e da execução como o sortpom (recommended_2008_06, sortpom 2.1.0) exige. O pom efetivo traz
+# <executions> antes de <configuration> e <phase> antes de <goals>: o plugin sortpom do projeto recusa isso
+# ("The xml element <configuration> should be placed before <executions>").
+ORDEM_PLUGIN = ['groupId', 'artifactId', 'version', 'extensions', 'goals', 'inherited', 'configuration',
+                'dependencies', 'executions']
+ORDEM_EXECUCAO = ['id', 'goals', 'phase', 'inherited', 'configuration']
+
+
+def ordena(el, ordem):
+    def chave(e):
+        tag = e.tag.split('}')[-1] if isinstance(e.tag, str) else ''
+        return ordem.index(tag) if tag in ordem else len(ordem)
+    filhos = list(el)
+    for f in filhos:
+        el.remove(f)
+    for f in sorted(filhos, key=chave):                        # sorted é estável: o resto mantém a ordem
+        el.append(f)
+
+
+ordena(sp, ORDEM_PLUGIN)
+for ex in sp.findall(f"{q('executions')}/{q('execution')}"):
+    ordena(ex, ORDEM_EXECUCAO)
+
 ET.indent(tree, space='  ')
 tree.write(a.pom, encoding='UTF-8', xml_declaration=True)
 info['argline_jaguar'] = agente
