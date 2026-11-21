@@ -30,13 +30,15 @@ if [ -d /usr/lib/jvm/java-8-openjdk-amd64 ]; then export JAVA_HOME=/usr/lib/jvm/
 
 # ferramentas copiadas para um lugar que o BUILD_USER consegue ler
 TOOLS=/tmp/jaguar_tools
-if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ]; then
+if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ] || [ ! -f "$TOOLS/asm-analysis-9.1.jar" ]; then
   mkdir -p "$TOOLS"
   cp "$REPO/ferramentas/jaguar2/org.jacoco.agent-0.8.7-runtime.jar" "$REPO/ferramentas/jaguar1/jacocoagent.jar" \
      "$REPO/ferramentas/jaguar1/jaguar-core-1.0.0-jar-with-dependencies.jar" "$REPO/ferramentas/nuvem/settings_nuvem.xml" "$TOOLS/"
+  cp "$REPO"/ferramentas/jaguar2/asm-9.1/*.jar "$TOOLS/"   # ASM 9.1 para o bootclasspath do fork (ver injetar_jaguar2.py)
   chmod -R a+rX "$TOOLS"; touch "$TOOLS/ok"
 fi
 AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar"; AG1="$TOOLS/jacocoagent.jar"; JAG1="$TOOLS/jaguar-core-1.0.0-jar-with-dependencies.jar"
+BOOTCP="$TOOLS/asm-9.1.jar:$TOOLS/asm-commons-9.1.jar:$TOOLS/asm-tree-9.1.jar:$TOOLS/asm-analysis-9.1.jar"
 
 mkdir -p "$FINAL"
 [ -f "$FINAL/result.json" ] && exit 0          # já feito (retomável)
@@ -82,7 +84,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
-        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+        --destfile "$WT/$m/target/jacoco.exec" --bootcp "$BOOTCP" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
     done

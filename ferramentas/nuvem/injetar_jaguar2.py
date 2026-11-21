@@ -31,6 +31,8 @@ ap.add_argument('--efetivo'); ap.add_argument('--destfile')
 ap.add_argument('--skiptests-false', action='store_true')
 ap.add_argument('--surefire-versao')
 ap.add_argument('--antigo-abaixo', default='2.9')
+# jars do ASM 9.1 (separados por ':') postos no bootclasspath da JVM de teste: ver a nota em agente, abaixo
+ap.add_argument('--bootcp', default='')
 a = ap.parse_args()
 
 NS = 'http://maven.apache.org/POM/4.0.0'
@@ -137,7 +139,13 @@ def limpa_argline(s):
 
 
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
-agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
+# Nota (sem_saida da rodada Jaguar): o projeto pode trazer um ASM antigo no classpath de teste (asm 3.1, asm-debug-all 4.1,
+# org.eclipse.persistence.asm...). Com ele na frente, o fork do Surefire morre ao carregar o org.jacoco.core do listener:
+# "class org.jacoco.core.internal.flow.ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class".
+# Sem listener, o CSV do Jaguar 2 não é gravado. O bootclasspath é consultado antes do classpath da aplicação, então o
+# ASM 9.1 (o que o JaCoCo 0.8.7 usa) fica sempre à frente, qualquer que seja a ordem das dependências do projeto.
+boot = f'-Xbootclasspath/a:{a.bootcp} ' if a.bootcp else ''
+agente = boot + f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 
 # ---------- dependências ----------
