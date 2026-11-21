@@ -170,6 +170,26 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
+# ASM: o JaCoCo 0.8.7 (agente e jaguar2-core) precisa do ASM 9.1. Projetos antigos trazem ASM 3..6 no classpath de
+# teste; aí o analisador do Jaguar 2 quebra com IncompatibleClassChangeError (ClassProbesVisitor has interface
+# org.objectweb.asm.ClassVisitor as super class) e nenhum jaguar2.csv é gravado. Fixa o ASM 9.1 em escopo de teste:
+# se o projeto já declara um asm direto, troca a versão; senão, acrescenta os três artefatos que o JaCoCo usa (asm, asm-commons, asm-tree).
+ASM_VERSAO = '9.1'
+for art_asm in ('asm', 'asm-commons', 'asm-tree'):
+    existente = next((dp for dp in deps.findall(q('dependency'))
+                      if ga(dp, 'org.ow2.asm', art_asm)), None)
+    if existente is not None:
+        alteracoes_asm = info.setdefault('asm_trocado', {})
+        alteracoes_asm[art_asm] = (existente.findtext(q('version')) or '').strip() or None
+        filho(existente, 'version').text = ASM_VERSAO
+        filho(existente, 'scope').text = 'test'
+        ordena_filhos(existente, ORDEM_DEPENDENCY)
+    else:
+        d = ET.Element(q('dependency'))
+        for t, v in (('groupId', 'org.ow2.asm'), ('artifactId', art_asm), ('version', ASM_VERSAO), ('scope', 'test')):
+            ET.SubElement(d, q(t)).text = v
+        insere_dep_ordenado(deps, d)
+        info.setdefault('asm_adicionado', []).append(art_asm)
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
