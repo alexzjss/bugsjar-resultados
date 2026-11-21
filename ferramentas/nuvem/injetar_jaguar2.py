@@ -170,6 +170,22 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
+# ASM: o JaCoCo 0.8.7 do Jaguar 2 precisa de ASM 9.x. Projetos que trazem asm-all 5.x (ou asm 5.x) como dependência
+# transitiva têm essa classe na frente no classpath de teste e o Jaguar 2 quebra em testRunFinished
+# (IllegalArgumentException em ClassVisitor.<init>, nenhum jaguar2.csv). Dependência de teste direta em ASM 9.1
+# (ou versão atualizada, se o módulo já declara a dependência) resolve; é só para a medição.
+ASM_VERSAO = '9.1'
+for art in ('asm', 'asm-commons', 'asm-tree', 'asm-analysis'):
+    existente = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'org.ow2.asm', art)), None)
+    if existente is not None:
+        filho(existente, 'version').text = ASM_VERSAO
+        info.setdefault('asm_atualizado', []).append(art)
+        continue
+    d = ET.Element(q('dependency'))
+    for t, v in (('groupId', 'org.ow2.asm'), ('artifactId', art), ('version', ASM_VERSAO), ('scope', 'test')):
+        ET.SubElement(d, q(t)).text = v
+    insere_dep_ordenado(deps, d)
+    info.setdefault('asm_adicionado', []).append(art)
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
