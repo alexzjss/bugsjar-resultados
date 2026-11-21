@@ -51,7 +51,11 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   [ -f .bugs-dot-jar/developer-patch.diff ] && cp .bugs-dot-jar/developer-patch.diff "$OUT/"
   if [ "$MODS" = "." ]; then MODLIST=("."); else IFS=',' read -r -a MODLIST <<< "$MODS"; fi
   ESC=(); SKIPF=()
-  if [ "$MODS" != "." ]; then ESC=(-pl "$MODS" -am -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false -DskipTests=true); SKIPF=(--skiptests-false); fi
+  # Sem pom na raiz do clone (ex.: WICKET-128, o módulo wicket tem o pai fora do agregado): -pl falha com
+  # "Could not find the selected project in the reactor"; então o módulo é construído com -f <mod>/pom.xml.
+  NOROOT=0; [ "$MODS" != "." ] && [ ! -f pom.xml ] && NOROOT=1
+  if [ "$MODS" != "." ] && [ "$NOROOT" = 1 ]; then ESC=(-f "$MODS/pom.xml" -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false -DskipTests=true); SKIPF=(--skiptests-false)
+  elif [ "$MODS" != "." ]; then ESC=(-pl "$MODS" -am -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false -DskipTests=true); SKIPF=(--skiptests-false); fi
   export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:-} -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US"
   export MAVEN_OPTS="${MAVEN_OPTS:--Xmx2g}"
   SETTINGS="$TOOLS/settings_nuvem.xml"   # cópia legível pelo BUILD_USER (o repositório pode estar em /root)
@@ -72,6 +76,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
 
   # ---- 1. pom efetivo e injeção do Jaguar 2 ----
   PLARG=(); [ "$MODS" != "." ] && PLARG=(-pl "$MODS")
+  [ "$MODS" != "." ] && [ "$NOROOT" = 1 ] && PLARG=(-f "$MODS/pom.xml")
   timeout 600 "${RUNAS[@]}" mvn "${FLAGS[@]}" "${PLARG[@]}" org.apache.maven.plugins:maven-help-plugin:3.4.1:effective-pom \
     -Doutput="$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.log" 2>&1
   [ -f "$WT/.jaguar-effective-pom.xml" ] && gzip -c "$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.xml.gz"
