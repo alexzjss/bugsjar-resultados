@@ -14,3 +14,12 @@ Três bugs pararam sem nenhuma mensagem de erro nos logs (processo morto por for
 
 Saídas parciais: saida_tentativa2.tar.gz destes três bugs (logs e checkout da tentativa 2; as saídas da tentativa 1 foram apagadas por mim ao reiniciar o lote, antes da tentativa 2).
 Sem resultado: ver resultados.csv e RESUMO.md.
+
+Dois bugs a mais, mesmo padrão (sem erro de processo nos logs):
+
+- bugs-dot-jar_OAK-1178_f2bb1a17 (oak-core)
+  tentativa 1: Maven BUILD SUCCESS em 06:00:40 UTC; Jaguar 1 começou 06:00:41 e o log parou em 06:02 (sem exceção que encerre o processo; há stack trace de MongoDB 127.0.0.1:27017 recusado, que é do próprio teste). Saída: saida_tentativa1.tar.gz.
+  tentativa 2: reiniciada às 06:16 UTC (03:16 de Brasília) como última tentativa.
+- bugs-dot-jar_WICKET-5071_6e794ad0 (wicket-core)
+  tentativa 1: Maven concluiu em 06:00:29 UTC (teve de cair para javac7 após erro de compilação com javac8); Jaguar 1 gravou até 06:03 e parou. Saída: saida_tentativa1.tar.gz (1,2 MB comprimido, log do Jaguar 1 grande).
+  tentativa 2: reiniciada às 06:16 UTC como última tentativa.
