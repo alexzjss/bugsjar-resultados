@@ -1,5 +1,5 @@
---- flink-staging/flink-streaming/flink-streaming-core/pom.xml.orig	2026-11-21 13:00:45.244730280 +0000
-+++ flink-staging/flink-streaming/flink-streaming-core/pom.xml	2026-11-21 13:03:07.303147529 +0000
+--- flink-staging/flink-streaming/flink-streaming-core/pom.xml.orig	2026-11-21 13:06:17.040908393 +0000
++++ flink-staging/flink-streaming/flink-streaming-core/pom.xml	2026-11-21 13:06:17.079224539 +0000
 @@ -1,116 +1,150 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -218,12 +218,12 @@
 -</project>
 +      <plugin>
 +        <artifactId>maven-surefire-plugin</artifactId>
-+        <version>2.22.2</version>
++        <version>2.18.1</version>
 +        <configuration combine.self="override">
 +          <systemPropertyVariables>
 +            <forkNumber>0${surefire.forkNumber}</forkNumber>
 +          </systemPropertyVariables>
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-2713_63d9800e/flink-staging/flink-streaming/flink-streaming-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-2713_63d9800e/flink-staging/flink-streaming/flink-streaming-core/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w_retry/bugs-dot-jar_FLINK-2713_63d9800e/flink-staging/flink-streaming/flink-streaming-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w_retry/bugs-dot-jar_FLINK-2713_63d9800e/flink-staging/flink-streaming/flink-streaming-core/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
 +          <properties>
 +            <property>
 +              <name>listener</name>
@@ -247,7 +247,7 @@
 +              <systemPropertyVariables>
 +                <forkNumber>0${surefire.forkNumber}</forkNumber>
 +              </systemPropertyVariables>
-+              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-2713_63d9800e/flink-staging/flink-streaming/flink-streaming-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-2713_63d9800e/flink-staging/flink-streaming/flink-streaming-core/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
++              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w_retry/bugs-dot-jar_FLINK-2713_63d9800e/flink-staging/flink-streaming/flink-streaming-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w_retry/bugs-dot-jar_FLINK-2713_63d9800e/flink-staging/flink-streaming/flink-streaming-core/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
 +              <properties>
 +                <property>
 +                  <name>listener</name>
