@@ -175,16 +175,21 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
 # (IllegalArgumentException em ClassVisitor.<init>, nenhum jaguar2.csv). Dependência de teste direta em ASM 9.1
 # (ou versão atualizada, se o módulo já declara a dependência) resolve; é só para a medição.
 ASM_VERSAO = '9.1'
+# o Maven põe o classpath de teste na ordem da declaração: as dependências novas vão para o INÍCIO da lista
+# (ordenar pelo escopo jogava o asm 9.1 depois do asm-all 5.0.4 transitivo e não resolvia)
+posicao_asm = 0
 for art in ('asm', 'asm-commons', 'asm-tree', 'asm-analysis'):
     existente = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'org.ow2.asm', art)), None)
     if existente is not None:
         filho(existente, 'version').text = ASM_VERSAO
+        deps.remove(existente)
+        deps.insert(posicao_asm, existente); posicao_asm += 1
         info.setdefault('asm_atualizado', []).append(art)
         continue
     d = ET.Element(q('dependency'))
     for t, v in (('groupId', 'org.ow2.asm'), ('artifactId', art), ('version', ASM_VERSAO), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
-    insere_dep_ordenado(deps, d)
+    deps.insert(posicao_asm, d); posicao_asm += 1
     info.setdefault('asm_adicionado', []).append(art)
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
