@@ -202,6 +202,17 @@ def ajusta(cfg, onde):
         filho(cfg, 'skipTests').text = 'false'; filho(cfg, 'skip').text = 'false'
 
 
+# O sortpom também exige <configuration> antes de <executions> dentro do <plugin> ("should be placed before").
+# O pom efetivo traz <executions> antes de <configuration>, e filho() acrescentaria a configuração no fim quando
+# ela não existe. Então ela é criada ou movida para logo antes de <executions>.
+cfg_pl = sp.find(q('configuration'))
+ex_pl = sp.find(q('executions'))
+if cfg_pl is None:
+    cfg_pl = ET.Element(q('configuration'))
+    sp.insert(list(sp).index(ex_pl) if ex_pl is not None else len(sp), cfg_pl)
+elif ex_pl is not None and list(sp).index(cfg_pl) > list(sp).index(ex_pl):
+    sp.remove(cfg_pl)
+    sp.insert(list(sp).index(ex_pl), cfg_pl)
 ajusta(filho(sp, 'configuration'), 'plugin')
 for ex in sp.findall(f"{q('executions')}/{q('execution')}"):
     for x in ex.findall(q('inherited')):
