@@ -1,0 +1,682 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=36325 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/maven
+Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.18.44-fc-v726", arch: "amd64", family: "unix"
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Oak Parent POM                                                     [pom]
+[INFO] Oak Commons                                                     [bundle]
+[INFO] Oak MicroKernel API                                             [bundle]
+[INFO] Oak MicroKernel                                                 [bundle]
+[INFO] Oak MicroKernel Remoting                                        [bundle]
+[INFO] Oak Core                                                        [bundle]
+[INFO] Oak JCR Binding                                                 [bundle]
+[INFO] 
+[INFO] ------------------< org.apache.jackrabbit:oak-parent >------------------
+[INFO] Building Oak Parent POM 0.11-SNAPSHOT                              [1/7]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-parent ---
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ oak-parent ---
+[INFO] No dependencies found.
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-parent/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] -----------------< org.apache.jackrabbit:oak-commons >------------------
+[INFO] Building Oak Commons 0.11-SNAPSHOT                                 [2/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-commons/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-commons ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-commons ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-commons/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-commons ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-commons ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-commons/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-commons ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-commons ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ oak-commons ---
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-commons/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] ------------------< org.apache.jackrabbit:oak-mk-api >------------------
+[INFO] Building Oak MicroKernel API 0.11-SNAPSHOT                         [3/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk-api/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mk-api ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mk-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk-api/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mk-api ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mk-api ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mk-api ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk-api/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mk-api ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-mk-api ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ oak-mk-api ---
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk-api/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] --------------------< org.apache.jackrabbit:oak-mk >--------------------
+[INFO] Building Oak MicroKernel 0.11-SNAPSHOT                             [4/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mk ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mk ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk/src/main/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mk ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mk ---
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.mk.osgi.MicroKernelService.xml
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mk ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mk ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-mk ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ oak-mk ---
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] ----------------< org.apache.jackrabbit:oak-mk-remote >-----------------
+[INFO] Building Oak MicroKernel Remoting 0.11-SNAPSHOT                    [5/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk-remote/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-mk-remote ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-mk-remote ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 20 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-mk-remote ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-mk-remote ---
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-mk-remote ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk-remote/src/test/resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-mk-remote ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-mk-remote ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ oak-mk-remote ---
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-mk-remote/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-core >-------------------
+[INFO] Building Oak Core 0.11-SNAPSHOT                                    [6/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-core ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-core ---
+[INFO] Compiling 1 source file to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/classes
+[INFO] 
+[INFO] --- scr:1.9.0:scr (generate-scr-scrdescriptor) @ oak-core ---
+[INFO] Generating 1 MetaType Descriptor in /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/metatype/org.apache.jackrabbit.oak.plugins.mongomk.MongoMicroKernelService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.spi.security.user.action.DefaultAuthorizableActionProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.name.NameValidatorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.name.NamespaceValidatorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.mongomk.MongoMicroKernelService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.nodetype.TypeEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.nodetype.write.InitialContent.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.nodetype.RegistrationEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.commit.ConflictValidatorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.version.VersionEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexEditorProvider.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.plugins.segment.SegmentNodeStoreService.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.security.privilege.PrivilegeConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.security.user.UserConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.security.principal.PrincipalConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.security.authorization.restriction.RestrictionProviderImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.security.authorization.AuthorizationConfigurationImpl.xml
+[INFO] Writing 1 Service Component Descriptors to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/scr-plugin-generated/OSGI-INF/org.apache.jackrabbit.oak.security.authentication.AuthenticationConfigurationImpl.xml
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-core ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 9 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-core ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.9:test (default-test) @ oak-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ oak-core ---
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-core/target/jaguar-cp.txt'.  No changes found.
+[INFO] 
+[INFO] -------------------< org.apache.jackrabbit:oak-jcr >--------------------
+[INFO] Building Oak JCR Binding 0.11-SNAPSHOT                             [7/7]
+[INFO]   from /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-jcr/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.2.1:process (default) @ oak-jcr ---
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ oak-jcr ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ oak-jcr ---
+[INFO] Compiling 1 source file to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-jcr/target/classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ oak-jcr ---
+[debug] execute contextualize
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ oak-jcr ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ oak-jcr ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.jackrabbit.oak.jcr.MoveRemoveTest
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.882 s - in org.apache.jackrabbit.oak.jcr.MoveRemoveTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.observation.ObservationJcrTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.804 s - in org.apache.jackrabbit.oak.jcr.observation.ObservationJcrTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.observation.ObservationTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.068 s - in org.apache.jackrabbit.oak.jcr.observation.ObservationTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.RepositoryTest
+[WARNING] Tests run: 324, Failures: 0, Errors: 0, Skipped: 6, Time elapsed: 23.327 s - in org.apache.jackrabbit.oak.jcr.RepositoryTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.MoveTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.488 s - in org.apache.jackrabbit.oak.jcr.MoveTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.ItemSaveTest
+[WARNING] Tests run: 24, Failures: 0, Errors: 0, Skipped: 12, Time elapsed: 1.793 s - in org.apache.jackrabbit.oak.jcr.ItemSaveTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.ConcurrentFileOperationsTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.506 s - in org.apache.jackrabbit.oak.jcr.ConcurrentFileOperationsTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.nodetype.MixinTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s - in org.apache.jackrabbit.oak.jcr.nodetype.MixinTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.nodetype.NodeDefinitionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 s - in org.apache.jackrabbit.oak.jcr.nodetype.NodeDefinitionTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.nodetype.NodeTypeTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.498 s - in org.apache.jackrabbit.oak.jcr.nodetype.NodeTypeTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.OrderableNodesTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.86 s - in org.apache.jackrabbit.oak.jcr.OrderableNodesTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.CopyTest
+[WARNING] Tests run: 15, Failures: 0, Errors: 0, Skipped: 12, Time elapsed: 0.22 s - in org.apache.jackrabbit.oak.jcr.CopyTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.query.qom.QomTest
+[INFO] Tests run: 90, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.043 s - in org.apache.jackrabbit.oak.jcr.query.qom.QomTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.501 s - in org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.query.QueryPlanTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.238 s - in org.apache.jackrabbit.oak.jcr.query.QueryPlanTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.query.QueryTest
+[ERROR] Tests run: 30, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 3.524 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.query.QueryTest
+[ERROR] getValuesOnMvp[0](org.apache.jackrabbit.oak.jcr.query.QueryTest)  Time elapsed: 0.088 s  <<< ERROR!
+java.lang.IllegalArgumentException
+	at org.apache.jackrabbit.oak.jcr.query.QueryTest.getValuesOnMvp(QueryTest.java:371)
+
+[ERROR] getValuesOnMvp[2](org.apache.jackrabbit.oak.jcr.query.QueryTest)  Time elapsed: 0.028 s  <<< ERROR!
+java.lang.IllegalArgumentException
+	at org.apache.jackrabbit.oak.jcr.query.QueryTest.getValuesOnMvp(QueryTest.java:371)
+
+[ERROR] getValuesOnMvp[1](org.apache.jackrabbit.oak.jcr.query.QueryTest)  Time elapsed: 0.155 s  <<< ERROR!
+java.lang.IllegalArgumentException
+	at org.apache.jackrabbit.oak.jcr.query.QueryTest.getValuesOnMvp(QueryTest.java:371)
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.query.PrefetchIteratorTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.148 s - in org.apache.jackrabbit.oak.jcr.query.PrefetchIteratorTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.query.QueryJcrTest
+[INFO] Tests run: 440, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.614 s - in org.apache.jackrabbit.oak.jcr.query.QueryJcrTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.ValueFactoryTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.395 s - in org.apache.jackrabbit.oak.jcr.ValueFactoryTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.CompatibilityIssuesTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.867 s - in org.apache.jackrabbit.oak.jcr.CompatibilityIssuesTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.version.VersionTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.034 s - in org.apache.jackrabbit.oak.jcr.version.VersionTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.version.RestoreTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s - in org.apache.jackrabbit.oak.jcr.version.RestoreTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.version.VersionablePathsTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s - in org.apache.jackrabbit.oak.jcr.version.VersionablePathsTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.version.VersionableTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 s - in org.apache.jackrabbit.oak.jcr.version.VersionableTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.version.VersionHistoryTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.061 s - in org.apache.jackrabbit.oak.jcr.version.VersionHistoryTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.CRUDTest
+[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.432 s - in org.apache.jackrabbit.oak.jcr.CRUDTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.AutoCreatedItemsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.448 s - in org.apache.jackrabbit.oak.jcr.AutoCreatedItemsTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
+[ERROR] Tests run: 13, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 30.27 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
+[ERROR] testRegisterCustomPrivilegesVisibleInContent(org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest)  Time elapsed: 11.402 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+	at org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.setUp(PrivilegeRegistrationTest.java:59)
+
+[ERROR] testCustomPrivilegeVisibleToNewSession(org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest)  Time elapsed: 10.206 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+	at org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.setUp(PrivilegeRegistrationTest.java:59)
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeManagerTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.277 s - in org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeManagerTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.UserImportAbortTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.22 s - in org.apache.jackrabbit.oak.jcr.security.user.UserImportAbortTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportBestEffortTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.389 s - in org.apache.jackrabbit.oak.jcr.security.user.GroupImportBestEffortTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.MemberNodeImportTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.001 s - in org.apache.jackrabbit.oak.jcr.security.user.MemberNodeImportTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.UserImportIgnoreTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.103 s - in org.apache.jackrabbit.oak.jcr.security.user.UserImportIgnoreTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.UserImportTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.396 s - in org.apache.jackrabbit.oak.jcr.security.user.UserImportTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.CreateUserTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.31 s - in org.apache.jackrabbit.oak.jcr.security.user.CreateUserTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.NestedGroupTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.105 s - in org.apache.jackrabbit.oak.jcr.security.user.NestedGroupTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.GroupTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.662 s - in org.apache.jackrabbit.oak.jcr.security.user.GroupTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.UserImportBestEffortTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.845 s - in org.apache.jackrabbit.oak.jcr.security.user.UserImportBestEffortTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.EveryoneGroupTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.554 s - in org.apache.jackrabbit.oak.jcr.security.user.EveryoneGroupTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.UserQueryTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.388 s - in org.apache.jackrabbit.oak.jcr.security.user.UserQueryTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.AdministratorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.485 s - in org.apache.jackrabbit.oak.jcr.security.user.AdministratorTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportIgnoreTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.514 s - in org.apache.jackrabbit.oak.jcr.security.user.GroupImportIgnoreTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.ImpersonationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.888 s - in org.apache.jackrabbit.oak.jcr.security.user.ImpersonationTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.AuthorizablePropertyTest
+[INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.272 s - in org.apache.jackrabbit.oak.jcr.security.user.AuthorizablePropertyTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest
+[ERROR] Tests run: 18, Failures: 0, Errors: 18, Skipped: 0, Time elapsed: 36.081 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest
+[ERROR] testMultiValuedPrincipalName(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 6.232 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testMultiValuedPrincipalName(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 6.232 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] testIncompleteGroup(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.719 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testIncompleteGroup(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.719 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] testImportNewMembers(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.171 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testImportNewMembers(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.171 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] testImportNewMembersReverseOrder(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.13 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testImportNewMembersReverseOrder(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.13 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] testImportMembers(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.874 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testImportMembers(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.874 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] testImportGroupMembersFromNodes(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.412 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testImportGroupMembersFromNodes(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.412 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] testImportGroupWithAuthorizableId(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 4.636 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testImportGroupWithAuthorizableId(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 4.637 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] testConflictingPrincipalsWithinImport(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.645 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testConflictingPrincipalsWithinImport(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.646 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] testImportGroup(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.964 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testImportGroup(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)  Time elapsed: 3.964 s  <<< ERROR!
+java.lang.NullPointerException
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.UserImportWithActionsTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s - in org.apache.jackrabbit.oak.jcr.security.user.UserImportWithActionsTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.UserManagerTest
+[ERROR] Tests run: 15, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 204.968 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.user.UserManagerTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.UserManagerTest  Time elapsed: 191.824 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.UserTest
+[ERROR] Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 91.063 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.user.UserTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.UserTest  Time elapsed: 90.552 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.CreateGroupTest
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 283.008 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.user.CreateGroupTest
+[ERROR] testCreateGroupWithAbsolutePath2(org.apache.jackrabbit.oak.jcr.security.user.CreateGroupTest)  Time elapsed: 280.056 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.CreateGroupTest  Time elapsed: 282.295 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.FindAuthorizablesTest
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 155.068 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.user.FindAuthorizablesTest
+[ERROR] testFindAuthorizable(org.apache.jackrabbit.oak.jcr.security.user.FindAuthorizablesTest)  Time elapsed: 152.033 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.FindAuthorizablesTest  Time elapsed: 153.007 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest
+[ERROR] Tests run: 5, Failures: 0, Errors: 5, Skipped: 0, Time elapsed: 7.204 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest
+[ERROR] testImportSelfAsGroupAbort(org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest)  Time elapsed: 1.381 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testImportSelfAsGroupAbort(org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest)  Time elapsed: 1.381 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] testImportNonExistingMemberAbort(org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest)  Time elapsed: 0.514 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] testImportNonExistingMemberAbort(org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest)  Time elapsed: 0.514 s  <<< ERROR!
+java.lang.NullPointerException
+
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest  Time elapsed: 5.204 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 106.206 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest
+[ERROR] testRemoveListedAuthorizable(org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest)  Time elapsed: 100.831 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest  Time elapsed: 102.058 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.principal.PrincipalManagerTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 123.134 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.principal.PrincipalManagerTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.principal.PrincipalManagerTest  Time elapsed: 101.637 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.ReadPropertyTest
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 94.06 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.ReadPropertyTest
+[ERROR] testGetPath(org.apache.jackrabbit.oak.jcr.security.authorization.ReadPropertyTest)  Time elapsed: 84.993 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.ReadPropertyTest  Time elapsed: 86.439 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.UserManagementTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 18.792 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.UserManagementTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.UserManagementTest  Time elapsed: 18.791 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.MoveTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.248 s - in org.apache.jackrabbit.oak.jcr.security.authorization.MoveTest
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 33.438 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest  Time elapsed: 33.438 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlImporterTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 105.06 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlImporterTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlImporterTest  Time elapsed: 96.012 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.VersionTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 5.286 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.VersionTest
+[ERROR] testNodeIsCheckedOut(org.apache.jackrabbit.oak.jcr.security.authorization.VersionTest)  Time elapsed: 0.906 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 13.681 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest  Time elapsed: 13.681 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlWorkspaceImporterTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 28.559 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlWorkspaceImporterTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlWorkspaceImporterTest  Time elapsed: 28.344 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlManagementTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 28.819 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlManagementTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlManagementTest  Time elapsed: 28.603 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.PrivilegeManagementTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 17.646 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.PrivilegeManagementTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.PrivilegeManagementTest  Time elapsed: 17.424 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.NamespaceManagementTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 22.111 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.NamespaceManagementTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.NamespaceManagementTest  Time elapsed: 21.899 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.JackrabbitAccessControlListTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 22.426 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.JackrabbitAccessControlListTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.JackrabbitAccessControlListTest  Time elapsed: 22.185 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.WritePropertyTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 14.717 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.WritePropertyTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.WritePropertyTest  Time elapsed: 14.478 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 20.15 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest  Time elapsed: 20.15 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] Running org.apache.jackrabbit.oak.jcr.security.authorization.ReadTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 24.602 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.authorization.ReadTest
+[ERROR] org.apache.jackrabbit.oak.jcr.security.authorization.ReadTest  Time elapsed: 24.602 s  <<< ERROR!
+java.lang.OutOfMemoryError: Java heap space
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   QueryTest.getValuesOnMvp:371 » IllegalArgument
+[ERROR]   QueryTest.getValuesOnMvp:371 » IllegalArgument
+[ERROR]   QueryTest.getValuesOnMvp:371 » IllegalArgument
+[ERROR]   ReadPropertyTest.testGetPath » OutOfMemory Java heap space
+[ERROR]   VersionTest.testNodeIsCheckedOut » OutOfMemory Java heap space
+[ERROR]   PrivilegeRegistrationTest>AbstractJCRTest.run:464->setUp:59 » OutOfMemory Java...
+[ERROR]   PrivilegeRegistrationTest>AbstractJCRTest.run:464->setUp:59 » OutOfMemory Java...
+[ERROR]   AuthorizableTest.testRemoveListedAuthorizable » OutOfMemory Java heap space
+[ERROR]   CreateGroupTest.testCreateGroupWithAbsolutePath2 » OutOfMemory Java heap space
+[ERROR]   FindAuthorizablesTest.testFindAuthorizable » OutOfMemory Java heap space
+[ERROR]   GroupImportAbortTest.org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest » OutOfMemory
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest.testImportNonExistingMemberAbort(org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest)
+[ERROR]   Run 1: GroupImportAbortTest.testImportNonExistingMemberAbort » OutOfMemory Java heap ...
+[ERROR]   Run 2: GroupImportAbortTest>AbstractImportTest.after:119 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest.testImportSelfAsGroupAbort(org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest)
+[ERROR]   Run 1: GroupImportAbortTest.testImportSelfAsGroupAbort » OutOfMemory Java heap space
+[ERROR]   Run 2: GroupImportAbortTest>AbstractImportTest.after:119 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testConflictingPrincipalsWithinImport(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)
+[ERROR]   Run 1: GroupImportTest.testConflictingPrincipalsWithinImport » OutOfMemory Java heap ...
+[ERROR]   Run 2: GroupImportTest>AbstractImportTest.after:103 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testImportGroup(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)
+[ERROR]   Run 1: GroupImportTest.testImportGroup » OutOfMemory Java heap space
+[ERROR]   Run 2: GroupImportTest>AbstractImportTest.after:103 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testImportGroupMembersFromNodes(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)
+[ERROR]   Run 1: GroupImportTest.testImportGroupMembersFromNodes » OutOfMemory Java heap space
+[ERROR]   Run 2: GroupImportTest>AbstractImportTest.after:103 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testImportGroupWithAuthorizableId(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)
+[ERROR]   Run 1: GroupImportTest.testImportGroupWithAuthorizableId » OutOfMemory Java heap spac...
+[ERROR]   Run 2: GroupImportTest>AbstractImportTest.after:103 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testImportMembers(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)
+[ERROR]   Run 1: GroupImportTest.testImportMembers » OutOfMemory Java heap space
+[ERROR]   Run 2: GroupImportTest>AbstractImportTest.after:103 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testImportNewMembers(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)
+[ERROR]   Run 1: GroupImportTest.testImportNewMembers » OutOfMemory Java heap space
+[ERROR]   Run 2: GroupImportTest>AbstractImportTest.after:103 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testImportNewMembersReverseOrder(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)
+[ERROR]   Run 1: GroupImportTest.testImportNewMembersReverseOrder » OutOfMemory Java heap space
+[ERROR]   Run 2: GroupImportTest>AbstractImportTest.after:103 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testIncompleteGroup(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)
+[ERROR]   Run 1: GroupImportTest.testIncompleteGroup » OutOfMemory Java heap space
+[ERROR]   Run 2: GroupImportTest>AbstractImportTest.after:103 » NullPointer
+[INFO] 
+[ERROR] org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testMultiValuedPrincipalName(org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest)
+[ERROR]   Run 1: GroupImportTest.testMultiValuedPrincipalName » OutOfMemory Java heap space
+[ERROR]   Run 2: GroupImportTest>AbstractImportTest.after:103 » NullPointer
+[INFO] 
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlImporterTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlManagementTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.AccessControlWorkspaceImporterTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.JackrabbitAccessControlListTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.NamespaceManagementTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.PrivilegeManagementTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.ReadPropertyTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.ReadTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.UserManagementTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.VersionManagementTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.WritePropertyTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.WriteTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.principal.PrincipalManagerTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.CreateGroupTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.FindAuthorizablesTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.UserManagerTest » OutOfMemory
+[ERROR]   JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.UserTest » OutOfMemory
+[INFO] 
+[ERROR] Tests run: 1359, Failures: 0, Errors: 41, Skipped: 33
+[INFO] 
+[ERROR] There are test failures.
+
+Please refer to /tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-jcr/target/surefire-reports for the individual test results.
+Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+There was an error in the forked process
+Java heap space
+org.apache.maven.surefire.booter.SurefireBooterForkException: There was an error in the forked process
+Java heap space
+	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.fork(ForkStarter.java:656)
+	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.run(ForkStarter.java:282)
+	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.run(ForkStarter.java:245)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeProvider(AbstractSurefireMojo.java:1183)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeAfterPreconditionsChecked(AbstractSurefireMojo.java:1011)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.execute(AbstractSurefireMojo.java:857)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:126)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2(MojoExecutor.java:328)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute(MojoExecutor.java:316)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:212)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:174)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.access$000(MojoExecutor.java:75)
+	at org.apache.maven.lifecycle.internal.MojoExecutor$1.run(MojoExecutor.java:162)
+	at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute(DefaultMojosExecutionStrategy.java:39)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:159)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:105)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:73)
+	at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:53)
+	at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:118)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:261)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:173)
+	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:101)
+	at org.apache.maven.cli.MavenCli.execute(MavenCli.java:906)
+	at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:283)
+	at org.apache.maven.cli.MavenCli.main(MavenCli.java:206)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:255)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:201)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:361)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:314)
+
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ oak-jcr ---
+[INFO] Skipped writing classpath file '/tmp/w/bugs-dot-jar_OAK-1093_d7f0f180/oak-jcr/target/jaguar-cp.txt'.  No changes found.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Oak Parent POM 0.11-SNAPSHOT:
+[INFO] 
+[INFO] Oak Parent POM ..................................... SUCCESS [  1.311 s]
+[INFO] Oak Commons ........................................ SUCCESS [  0.997 s]
+[INFO] Oak MicroKernel API ................................ SUCCESS [  0.198 s]
+[INFO] Oak MicroKernel .................................... SUCCESS [  0.315 s]
+[INFO] Oak MicroKernel Remoting ........................... SUCCESS [  0.102 s]
+[INFO] Oak Core ........................................... SUCCESS [  1.718 s]
+[INFO] Oak JCR Binding .................................... SUCCESS [27:55 min]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  28:00 min
+[INFO] Finished at: 2026-11-21T12:25:24Z
+[INFO] ------------------------------------------------------------------------
