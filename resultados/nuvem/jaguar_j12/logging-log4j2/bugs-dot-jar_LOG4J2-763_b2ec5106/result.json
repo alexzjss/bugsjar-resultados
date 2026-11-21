@@ -1,0 +1,64 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-763_b2ec5106",
+ "modulos": "log4j-api",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 40,
+ "segundos_maven_jaguar2": 18,
+ "segundos_jaguar1": 19,
+ "testes": 204,
+ "passaram": 201,
+ "falhas": 1,
+ "erros": 0,
+ "pulados": 2,
+ "tests_run_final": [
+  204,
+  1,
+  0,
+  2
+ ],
+ "ref_tests_run_final": [
+  204,
+  1,
+  0,
+  2
+ ],
+ "testes_falhando": [
+  "org.apache.logging.log4j.message.ObjectMessageTest.testDeserializeNonSerializableParamEqualIfToStringSame"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.17",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xms256m -Xmx1024m",
+    "plugin.forkCount": "2C",
+    "plugin.reuseForks": "true",
+    "execution:default-test.argLine_original": "-Xms256m -Xmx1024m",
+    "execution:default-test.forkCount": "2C",
+    "execution:default-test.reuseForks": "true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-763_b2ec5106/log4j-api/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-763_b2ec5106/log4j-api/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 1339,
+ "jaguar1_primeiro_erro": "01:56:42.478 [main] DEBUG JaguarLogger - Added org/apache/logging/log4j/LoggingException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 6, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.032 s <<< FAILURE! - in org.apache.logging.log4j.message.ObjectMessageTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
