@@ -125,6 +125,19 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     injetar --surefire-versao 2.22.2
     rodar_mvn $MVN "${EXTRA[@]}"
   fi
+  # ASM antigo (asm:asm 3.x, transitivo do projeto) antes do ASM 9 no classpath de teste: o JaCoCo que o Jaguar 2
+  # usa não carrega (IncompatibleClassChangeError no testRunFinished) e o listener não grava jaguar2.csv.
+  # Repete com asm:asm excluído do classpath de teste (classpathDependencyExcludes do Surefire; injetar_jaguar2.py --asm).
+  if [ $rc -ne 124 ] && ! tem_j2 && ! grep -q '"asm_fora_do_classpath"' "$OUT/jaguar2/injecao.jsonl" && \
+     find . -path '*/target/surefire-reports/*' -type f -exec grep -l 'IncompatibleClassChangeError' {} + 2>/dev/null | grep -q .; then
+    guarda_log maven_asm_antigo.log.gz
+    for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_asm_antigo.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
+    EXTRA_INJ=(--asm)
+    grep -q '"surefire_versao_forcada": "2.22.2"' "$OUT/jaguar2/injecao.jsonl" && EXTRA_INJ+=(--surefire-versao 2.22.2)
+    echo "5 $MVN + asm:asm fora do classpath de teste (ASM 3.x do projeto quebrava o JaCoCo do Jaguar 2)" >> "$OUT/tentativas.txt"
+    injetar "${EXTRA_INJ[@]}"
+    rodar_mvn $MVN "${EXTRA[@]}"
+  fi
   mvn_s=$(( $(date +%s) - t0 ))
   if [ $rc -eq 124 ]; then st=timeout
   elif grep -q "BUILD SUCCESS" "$OUT/maven.log"; then st=ok

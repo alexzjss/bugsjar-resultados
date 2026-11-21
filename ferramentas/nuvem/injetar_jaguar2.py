@@ -31,6 +31,7 @@ ap.add_argument('--efetivo'); ap.add_argument('--destfile')
 ap.add_argument('--skiptests-false', action='store_true')
 ap.add_argument('--surefire-versao')
 ap.add_argument('--antigo-abaixo', default='2.9')
+ap.add_argument('--asm', action='store_true', help='exclui asm:asm (ASM 3.x) do classpath de teste do Surefire')
 a = ap.parse_args()
 
 NS = 'http://maven.apache.org/POM/4.0.0'
@@ -252,6 +253,15 @@ for ex in sp.findall(f"{q('executions')}/{q('execution')}"):
     if c is not None:
         ajusta(c, 'execution:' + (ex.findtext(q('id')) or '').strip())
     ordena_filhos(ex, ORDEM_EXECUTION)
+if a.asm:   # ASM 3.x (asm:asm, transitivo) fora do classpath de teste: o JaCoCo que o Jaguar 2 usa precisa do ASM 5+
+    for cfg in [sp.find(q('configuration'))] + [c.find(q('configuration')) for c in sp.iter(q('execution'))]:
+        if cfg is None:
+            continue
+        cde = cfg.find(q('classpathDependencyExcludes'))
+        if cde is None:
+            cde = ET.SubElement(cfg, q('classpathDependencyExcludes'))
+        ET.SubElement(cde, q('classpathDependencyExclude')).text = 'asm:asm'
+    info['asm_fora_do_classpath'] = 'asm:asm'
 info['alterado_no_surefire'] = {k: v for k, v in alteracoes.items() if v is not None}
 
 ET.indent(tree, space='  ')
