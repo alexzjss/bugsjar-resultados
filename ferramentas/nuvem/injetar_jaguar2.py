@@ -105,9 +105,14 @@ ef_plugin = None; ef_props = None; ef_junit = None
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
-        ens = er.tag[1:].split('}')[0] if er.tag.startswith('{') else ''
-        eq = (lambda t: f'{{{ens}}}{t}') if ens else (lambda t: t)
-        projetos = [er] if er.tag.endswith('project') else list(er.findall(eq('project')))
+        # o efetivo de um -pl com vários módulos vem em <projects> (um <project> por módulo, com namespace):
+        # tira os namespaces e escolhe o <project> pelo nome local
+        for x in er.iter():
+            if isinstance(x.tag, str):
+                x.tag = x.tag.split('}')[-1]
+        ens = ''
+        eq = lambda t: t
+        projetos = [c for c in er if isinstance(c.tag, str) and c.tag == 'project'] if er.tag == 'projects' else [er]
         art = (root.findtext(q('artifactId')) or '').strip()
         proj = next((p for p in projetos if (p.findtext(eq('artifactId')) or '').strip() == art),
                     projetos[0] if len(projetos) == 1 else None)
