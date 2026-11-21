@@ -136,6 +136,18 @@ def limpa_argline(s):
     return ' '.join(re.sub(r'[@$]\{[^}]*\}', '', s or '').split())
 
 
+def sobe_xmx(s, minimo_mb=2048):
+    # JVM única com todos os testes + JaCoCo + analisador do Jaguar 2: um -Xmx de 512m/800m do projeto estoura
+    # (GC overhead limit, OutOfMemoryError mata o fork e o listener nunca grava o jaguar2.csv). O último -Xmx vence,
+    # então acrescenta -Xmx2048m só quando o valor do projeto é menor.
+    m = re.findall(r'-Xmx(\d+)([kKmMgG]?)', s or '')
+    if not m:
+        return s
+    n, u = m[-1]
+    mb = int(n) * {'k': 1 / 1024, 'm': 1, 'g': 1024, '': 1 / 1048576}[u.lower()]
+    return (s + ' -Xmx%dm' % minimo_mb) if mb < minimo_mb else s
+
+
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
 agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
@@ -215,7 +227,16 @@ def ajusta(cfg, onde):
     al = cfg.find(q('argLine'))
     orig = al.text if al is not None else arg_padrao
     alteracoes[f'{onde}.argLine_original'] = orig
-    filho(cfg, 'argLine').text = (agente + ' ' + limpa_argline(orig)).strip()
+    arg_novo = sobe_xmx(limpa_argline(orig))
+    filho(cfg, 'argLine').text = (agente + ' ' + arg_novo).strip()
+    if arg_novo != limpa_argline(orig):
+        alteracoes[f'{onde}.argLine_xmx'] = arg_novo
+    # asm-all 5.0.4 (ex.: dependência do kryo no flink-java) vem antes do ASM 9.1 do Jaguar 2 no classpath de teste:
+    # o analisador do JaCoCo falha com IllegalArgumentException em ClassVisitor.<init> e o jaguar2.csv não sai.
+    # Sai do classpath de teste (o ASM 9.1 já vem como dependência do jaguar2-*).
+    ex_cp = filho(cfg, 'classpathDependencyExcludes')
+    if ex_cp.find(q('classpathDependencyExclude')) is None:
+        ET.SubElement(ex_cp, q('classpathDependencyExclude')).text = 'org.ow2.asm:asm-all'
     props = filho(cfg, 'properties')
     lp = None
     for pr in props.findall(q('property')):
