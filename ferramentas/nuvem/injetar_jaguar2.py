@@ -206,17 +206,17 @@ if forcar:
     v.text = forcar; versao = forcar
     info['surefire_versao_forcada'] = forcar
     # providers do Surefire herdados do pom (ex.: surefire-junit47 2.17) não casam com o plugin forçado
-    # (NoSuchMethodError SafeThrowable): tira-os para o 2.22.2 resolver os dele (correção de frente b11)
+    # (NoSuchMethodError SafeThrowable). A dependência do pluginManagement do pai continua valendo e é fundida
+    # por groupId:artifactId, então aqui a versão do provider sobe para a do plugin forçado (correção de frente b11).
     deps_sp = sp.find(q('dependencies'))
     if deps_sp is not None:
-        removidas = [d for d in deps_sp.findall(q('dependency'))
-                     if (d.findtext(q('groupId')) or '').strip() == 'org.apache.maven.surefire']
-        for d in removidas:
-            deps_sp.remove(d)
-        if removidas:
-            info['surefire_providers_removidos'] = [(d.findtext(q('artifactId')) or '').strip() + ':' + (d.findtext(q('version')) or '').strip() for d in removidas]
-        if len(deps_sp) == 0:
-            sp.remove(deps_sp)
+        trocadas = []
+        for d in deps_sp.findall(q('dependency')):
+            if (d.findtext(q('groupId')) or '').strip() == 'org.apache.maven.surefire':
+                filho(d, 'version').text = forcar
+                trocadas.append((d.findtext(q('artifactId')) or '').strip())
+        if trocadas:
+            info['surefire_providers_forcados'] = [t + ':' + forcar for t in trocadas]
 moderno = not versao or vtuple(versao) >= (2, 14)
 arg_padrao = (ef_props or {}).get('argLine')   # sem argLine na configuração, o Surefire usa ${argLine}
 alteracoes = {}
