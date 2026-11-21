@@ -174,6 +174,38 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
 # transitiva têm essa classe na frente no classpath de teste e o Jaguar 2 quebra em testRunFinished
 # (IllegalArgumentException em ClassVisitor.<init>, nenhum jaguar2.csv). Dependência de teste direta em ASM 9.1
 # (ou versão atualizada, se o módulo já declara a dependência) resolve; é só para a medição.
+# sortpom (verify): exige as dependências ordenadas por escopo e groupId, e as dependências ASM vão no início da lista
+# (para ficarem na frente do asm-all transitivo). A execução do sortpom do projeto é desligada (phase none) no pom do
+# módulo: é só verificação de formatação, não muda o que roda. Sem sortpom no efetivo, nada muda.
+sortpom_execs = []
+if a.efetivo:
+    try:
+        er2 = ET.parse(a.efetivo).getroot()
+        s2 = er2.tag[1:].split('}')[0] if er2.tag.startswith('{') else ''
+        eq2 = (lambda t: f'{{{s2}}}{t}') if s2 else (lambda t: t)
+        proj2 = next((p for p in ([er2] if er2.tag.endswith('project') else er2.findall(eq2('project')))
+                      if (p.findtext(eq2('artifactId')) or '').strip() == (root.findtext(q('artifactId')) or '').strip()), None)
+        if proj2 is not None:
+            for p in proj2.findall(f"{eq2('build')}/{eq2('plugins')}/{eq2('plugin')}"):
+                if ga(p, 'com.google.code.sortpom', 'maven-sortpom-plugin', eq2):
+                    sortpom_execs = [(e.findtext(eq2('id')) or 'default').strip() for e in p.findall(eq2('executions') + '/' + eq2('execution'))]
+                    sortpom_execs = sortpom_execs or ['default']
+                    break
+    except Exception:
+        sortpom_execs = []
+if sortpom_execs:
+    bplug = filho(filho_raiz('build', ['profiles', 'reporting']), 'plugins')
+    sp_mod = ET.Element(q('plugin'))
+    ET.SubElement(sp_mod, q('groupId')).text = 'com.google.code.sortpom'
+    ET.SubElement(sp_mod, q('artifactId')).text = 'maven-sortpom-plugin'
+    exs = ET.SubElement(sp_mod, q('executions'))
+    for eid in sortpom_execs:
+        ex = ET.SubElement(exs, q('execution'))
+        ET.SubElement(ex, q('id')).text = eid
+        ET.SubElement(ex, q('phase')).text = 'none'
+    bplug.append(sp_mod)
+    info['sortpom_desligado'] = sortpom_execs
+
 ASM_VERSAO = '9.1'
 # o Maven põe o classpath de teste na ordem da declaração: as dependências novas vão para o INÍCIO da lista
 # (ordenar pelo escopo jogava o asm 9.1 depois do asm-all 5.0.4 transitivo e não resolvia)
