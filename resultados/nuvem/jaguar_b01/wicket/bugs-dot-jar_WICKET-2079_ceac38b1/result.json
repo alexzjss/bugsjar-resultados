@@ -1,0 +1,63 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-2079_ceac38b1",
+ "modulos": "wicket",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 149,
+ "segundos_maven_jaguar2": 56,
+ "segundos_jaguar1": 85,
+ "testes": 764,
+ "passaram": 762,
+ "falhas": 1,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  764,
+  1,
+  1,
+  0
+ ],
+ "ref_tests_run_final": [
+  764,
+  0,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.markup.html.border.ComponentBorderTest.testComponentUseCheck",
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.testLicenseHeaders"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.wicket.markup.html.border.ComponentBorderTest.testComponentUseCheck"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.testLicenseHeaders"
+ ],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "3.8.1",
+   "junit_mantido": "junit 3 (junit.framework nas fontes): troca por 4.12 quebraria a compilação",
+   "surefire_versao_efetiva": "2.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-2079_ceac38b1/wicket/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-2079_ceac38b1/wicket/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 17675,
+ "jaguar1_primeiro_erro": "11:39:43.761 [main] DEBUG JaguarLogger - Added org/apache/wicket/util/string/StringValueConversionException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "3 mvn + javac7 (erro de compilação no javac 8)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.636 s <<< FAILURE! - in org.apache.wicket.util.license.ApacheLicenceHeaderTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
