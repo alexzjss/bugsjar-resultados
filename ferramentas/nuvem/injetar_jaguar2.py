@@ -31,6 +31,7 @@ ap.add_argument('--efetivo'); ap.add_argument('--destfile')
 ap.add_argument('--skiptests-false', action='store_true')
 ap.add_argument('--surefire-versao')
 ap.add_argument('--antigo-abaixo', default='2.9')
+ap.add_argument('--bootcp', help='jar do ASM 9.x, posto no -Xbootclasspath/a (vence o ASM antigo do projeto)')
 a = ap.parse_args()
 
 NS = 'http://maven.apache.org/POM/4.0.0'
@@ -138,6 +139,8 @@ def limpa_argline(s):
 
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
 agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
+if a.bootcp:  # ASM 3.x/5.x do próprio projeto no classpath de teste faz o JaCoCo 0.8.7 falhar (ClassVisitor virou interface)
+    agente += f' -Xbootclasspath/a:{a.bootcp}'
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 
 # ---------- dependências ----------

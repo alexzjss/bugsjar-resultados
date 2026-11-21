@@ -37,6 +37,14 @@ if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ]; then
   chmod -R a+rX "$TOOLS"; touch "$TOOLS/ok"
 fi
 AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar"; AG1="$TOOLS/jacocoagent.jar"; JAG1="$TOOLS/jaguar-core-1.0.0-jar-with-dependencies.jar"
+# ASM 9.1 (o do JaCoCo 0.8.7 do Jaguar 2) no bootclasspath do Surefire: projetos antigos põem asm 3.x/5.x no classpath
+# de teste e o listener falha com IncompatibleClassChangeError (sem jaguar2.csv). Copiado uma vez para $TOOLS.
+ASM9="$TOOLS/asm-9.1.jar"
+if [ ! -s "$ASM9" ]; then
+  cp "$M2/org/ow2/asm/asm/9.1/asm-9.1.jar" "$ASM9" 2>/dev/null || cp "/tmp/m2_builder/org/ow2/asm/asm/9.1/asm-9.1.jar" "$ASM9" 2>/dev/null \
+    || curl -fsSL -o "$ASM9" https://repo1.maven.org/maven2/org/ow2/asm/asm/9.1/asm-9.1.jar
+  chmod a+r "$ASM9" 2>/dev/null
+fi
 
 mkdir -p "$FINAL"
 [ -f "$FINAL/result.json" ] && exit 0          # já feito (retomável)
@@ -81,8 +89,9 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     for m in "${MODLIST[@]}"; do
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
+      BOOT=(); [ -s "$ASM9" ] && BOOT=(--bootcp "$ASM9")
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
-        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "${BOOT[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
     done
