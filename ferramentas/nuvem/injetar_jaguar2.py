@@ -22,7 +22,7 @@ adaptada para os projetos do Bugs.jar:
   o listener; o 2.9 do accumulo e do oak funciona); --surefire-versao força uma versão (2ª tentativa do rodar_bug_jaguar.sh).
 Imprime um JSON com o que foi feito e o que foi alterado em relação ao projeto.
 """
-import sys, re, json, copy, argparse
+import sys, os, re, json, copy, argparse
 import xml.etree.ElementTree as ET
 
 ap = argparse.ArgumentParser()
@@ -31,6 +31,10 @@ ap.add_argument('--efetivo'); ap.add_argument('--destfile')
 ap.add_argument('--skiptests-false', action='store_true')
 ap.add_argument('--surefire-versao')
 ap.add_argument('--antigo-abaixo', default='2.9')
+# jars do ASM 9.1 (usados pelo JaCoCo 0.8.7 do Jaguar 2) para o bootclasspath da JVM de teste: sem isso, um asm
+# antigo do próprio projeto (ex.: asm-all 5.0.4 no flink) fica na frente no classpath e o analisador do JaCoCo
+# quebra com IllegalArgumentException em ClassVisitor.<init> (o listener não grava jaguar2.csv)
+ap.add_argument('--bootcp', nargs='*', default=[])
 a = ap.parse_args()
 
 NS = 'http://maven.apache.org/POM/4.0.0'
@@ -138,6 +142,9 @@ def limpa_argline(s):
 
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
 agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
+if a.bootcp:   # prepende o ASM 9.1 ao bootclasspath da JVM de teste (ver --bootcp)
+    agente = '-Xbootclasspath/p:' + ':'.join(a.bootcp) + ' ' + agente
+    info['bootcp'] = [os.path.basename(j) for j in a.bootcp]
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 
 # ---------- dependências ----------

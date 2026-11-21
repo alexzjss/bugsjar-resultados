@@ -36,6 +36,12 @@ if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ]; then
      "$REPO/ferramentas/jaguar1/jaguar-core-1.0.0-jar-with-dependencies.jar" "$REPO/ferramentas/nuvem/settings_nuvem.xml" "$TOOLS/"
   chmod -R a+rX "$TOOLS"; touch "$TOOLS/ok"
 fi
+# ASM 9.1 para o bootclasspath da JVM de teste (ok2: marca a cópia desta versão do script)
+if [ ! -f "$TOOLS/ok2" ]; then
+  mkdir -p "$TOOLS/asm" && cp "$REPO/ferramentas/jaguar2/asm/"*.jar "$TOOLS/asm/"
+  chmod -R a+rX "$TOOLS"; touch "$TOOLS/ok2"
+fi
+BOOTCP=("$TOOLS/asm/asm-9.1.jar" "$TOOLS/asm/asm-commons-9.1.jar" "$TOOLS/asm/asm-tree-9.1.jar" "$TOOLS/asm/asm-analysis-9.1.jar")
 AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar"; AG1="$TOOLS/jacocoagent.jar"; JAG1="$TOOLS/jaguar-core-1.0.0-jar-with-dependencies.jar"
 
 mkdir -p "$FINAL"
@@ -82,7 +88,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
-        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" --bootcp "${BOOTCP[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
     done
