@@ -1,12 +1,12 @@
 {
  "projeto": "wicket",
  "bug": "bugs-dot-jar_WICKET-16_3431e60d",
- "modulos": "wicket",
+ "modulos": ".",
  "status": "falha_build",
  "jaguar2": "falha_build",
  "jaguar1": "sem_classes",
  "rc": "1",
- "segundos_total": 8,
+ "segundos_total": 7,
  "segundos_maven_jaguar2": 3,
  "segundos_jaguar1": 0,
  "testes": 0,
@@ -27,22 +27,14 @@
  "ref_ausentes": [],
  "falhas_extras": [],
  "jaguar2_linhas_csv": 0,
- "jaguar2_injecao": [
-  {
-   "pom_efetivo": false,
-   "junit_efetivo": null,
-   "surefire_versao_efetiva": null,
-   "alterado_no_surefire": {},
-   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-16_3431e60d/wicket/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-16_3431e60d/wicket/target/classes -Djaguar2.noDump=true"
-  }
- ],
+ "jaguar2_injecao": [],
  "jaguar1_requirements": 0,
  "jaguar1_primeiro_erro": "",
  "tentativas": [
   "0 Maven e Jaguar 1 como o usuário builder (não root)",
   "1 mvn3.9 javac8 + Jaguar 2"
  ],
- "primeiro_erro": "[ERROR] [ERROR] Could not find the selected project in the reactor: wicket @",
+ "primeiro_erro": "[ERROR] The goal you specified requires a project to execute but there is no POM in this directory (/tmp/w/bugs-dot-jar_WICKET-16_3431e60d). Please verify you invoked Maven from the correct directory. -> [Help 1]",
  "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }
