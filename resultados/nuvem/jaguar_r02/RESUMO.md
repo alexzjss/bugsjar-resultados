@@ -32,3 +32,21 @@ Tempo de relógio: 0.01 h; 7 bugs; 646.2 bugs/hora
 - `bugs-dot-jar_ACCUMULO-3006_d6472040` maven=falha_build jaguar2=falha_build jaguar1=sem_classes: [ERROR] The xml element <goals> should be placed before <phase>
 - `bugs-dot-jar_ACCUMULO-3077_17654199` maven=falha_build jaguar2=sem_saida jaguar1=ok: [ERROR] There are test failures.
 - `bugs-dot-jar_ACCUMULO-3385_a3267d3e` maven=falha_build jaguar2=falha_build jaguar1=sem_classes: [ERROR] The xml element <goals> should be placed before <phase>
+
+## Conferência final (nota manual)
+
+- Lista: 7 bugs, 7 `result.json`. O RESUMO acima é da 2ª passada (só os 5 refeitos, ~1 min de relógio); o tempo
+  total de máquina foi de ~8 min (1ª passada, 7 bugs, 3 workers, 00:27–00:34 UTC) mais ~1 min (2ª passada).
+- Contagem final por status (7 bugs): status_maven falha_build 6, ok 1; jaguar2 falha_build 5, sem_saida 2;
+  jaguar1 sem_classes 5, ok 2. Nenhum bug com os dois Jaguar ok.
+- Causas (e correções desta frente, na branch jaguar-r02):
+  - 2962, 3385, 3006, 2713, 1518: 1ª tentativa, "<configuration> should be placed before <executions>" (plugin
+    surefire). Corrigido no injetor (b7a83a9e: configuração antes de executions). 2ª tentativa, com a correção: o
+    erro deixou de aparecer e apareceu "<goals> should be placed before <phase>" (dentro de <execution> do surefire).
+    Não corrigido: o limite de 2 tentativas por bug foi atingido. Próximo passo: ordenar o plugin como o sortpom
+    espera (ou rodar `sortpom:sort` antes do verify).
+  - 3077: falha_build no módulo `test`, que não resolve `org.apache.accumulo:accumulo-native:tar.gz:1.7.0-SNAPSHOT`.
+    O módulo `test` depende do artefato nativo, que não entra no `-pl ... -am`. No Maven puro do lote
+    (resultados/maven_lotes) o reator foi de 7 módulos e o `test` nunca compilou. Não é do injetor; não refeito
+    (a lista de módulos é do bug). Os testes de server/base e server/tserver rodaram; jaguar1 ok.
+  - 2899: maven ok (226 testes, 1 falha), jaguar2 sem_saida (conhecido), jaguar1 ok.
