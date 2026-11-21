@@ -170,6 +170,21 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
+# ASM 9.1 (o que o JaCoCo 0.8.7 usa) como dependência DIRETA de teste. Sem isso, um asm-all 5.0.4 transitivo do
+# projeto (ex.: flink-streaming-java) fica antes do asm 9.1 no classpath do Surefire: o ClassVisitor do ASM 5 recusa
+# a API do JaCoCo com IllegalArgumentException, o listener do Jaguar 2 falha no testRunFinished e nada é gravado
+# (sem_saida). Dependência direta entra antes das transitivas na ordem do classpath do Maven.
+asm_declarado = {(dp.findtext(q('artifactId')) or '').strip() for dp in deps.findall(q('dependency'))
+                 if (dp.findtext(q('groupId')) or '').strip() == 'org.ow2.asm'}
+info['asm_direto_adicionado'] = []
+for art in ('asm', 'asm-commons', 'asm-tree', 'asm-analysis'):
+    if art in asm_declarado:
+        continue                                      # o projeto já declara: não duplica
+    d = ET.Element(q('dependency'))
+    for t, v in (('groupId', 'org.ow2.asm'), ('artifactId', art), ('version', '9.1'), ('scope', 'test')):
+        ET.SubElement(d, q(t)).text = v
+    insere_dep_ordenado(deps, d)
+    info['asm_direto_adicionado'].append(art)
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
