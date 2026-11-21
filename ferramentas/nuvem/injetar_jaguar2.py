@@ -212,6 +212,15 @@ alteracoes = {}
 
 def ajusta(cfg, onde):
     cfg.set('combine.self', 'override')
+    # ASM antigo (asm:asm 3.x, trazido transitivamente por projetos antigos) vem antes do ASM 9 no classpath de teste:
+    # o JaCoCo 0.8.7 do Jaguar 2 falha na JVM do fork ("class ... has interface org.objectweb.asm.ClassVisitor as super
+    # class") e o listener nunca grava o jaguar2.csv (sem_saida). Excluir asm:asm do classpath de teste resolve.
+    ce = cfg.find(q('classpathDependencyExcludes'))
+    if ce is None:
+        ce = ET.SubElement(cfg, q('classpathDependencyExcludes'))
+    if not any((x.text or '').strip() == 'asm:asm' for x in ce.findall(q('classpathDependencyExclude'))):
+        ET.SubElement(ce, q('classpathDependencyExclude')).text = 'asm:asm'
+    alteracoes[f'{onde}.classpathDependencyExcludes'] = 'asm:asm'
     al = cfg.find(q('argLine'))
     orig = al.text if al is not None else arg_padrao
     alteracoes[f'{onde}.argLine_original'] = orig
