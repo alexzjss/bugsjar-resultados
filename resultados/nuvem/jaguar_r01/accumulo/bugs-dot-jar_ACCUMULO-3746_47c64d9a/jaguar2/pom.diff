@@ -1,5 +1,5 @@
---- core/pom.xml.orig	2026-11-21 00:27:33.427596842 +0000
-+++ core/pom.xml	2026-11-21 00:27:33.464241098 +0000
+--- core/pom.xml.orig	2026-11-21 00:38:49.152598506 +0000
++++ core/pom.xml	2026-11-21 00:38:49.205903197 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -96,13 +96,30 @@
 +      <plugin>
 +        <artifactId>maven-surefire-plugin</artifactId>
 +        <version>2.17</version>
++        <configuration combine.self="override">
++          <systemPropertyVariables>
++            <java.io.tmpdir>/tmp/w/bugs-dot-jar_ACCUMULO-3746_47c64d9a/core/target</java.io.tmpdir>
++          </systemPropertyVariables>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3746_47c64d9a/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3746_47c64d9a/core/target/classes -Djaguar2.noDump=true -Xmx1G</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++            </property>
++          </properties>
++          <forkCount>1</forkCount>
++          <reuseForks>true</reuseForks>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
 +        <executions>
 +          <execution>
 +            <id>default-test</id>
-+            <phase>test</phase>
 +            <goals>
 +              <goal>test</goal>
 +            </goals>
++            <phase>test</phase>
 +            <configuration combine.self="override">
 +              <systemPropertyVariables>
 +                <java.io.tmpdir>/tmp/w/bugs-dot-jar_ACCUMULO-3746_47c64d9a/core/target</java.io.tmpdir>
@@ -122,23 +139,6 @@
 +            </configuration>
 +          </execution>
 +        </executions>
-+        <configuration combine.self="override">
-+          <systemPropertyVariables>
-+            <java.io.tmpdir>/tmp/w/bugs-dot-jar_ACCUMULO-3746_47c64d9a/core/target</java.io.tmpdir>
-+          </systemPropertyVariables>
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3746_47c64d9a/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3746_47c64d9a/core/target/classes -Djaguar2.noDump=true -Xmx1G</argLine>
-+          <properties>
-+            <property>
-+              <name>listener</name>
-+              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
-+            </property>
-+          </properties>
-+          <forkCount>1</forkCount>
-+          <reuseForks>true</reuseForks>
-+          <testFailureIgnore>true</testFailureIgnore>
-+          <skipTests>false</skipTests>
-+          <skip>false</skip>
-+        </configuration>
 +      </plugin>
      </plugins>
    </build>

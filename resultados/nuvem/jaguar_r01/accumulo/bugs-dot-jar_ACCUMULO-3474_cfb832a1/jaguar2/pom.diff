@@ -1,5 +1,5 @@
---- proxy/pom.xml.orig	2026-11-21 00:28:15.194600407 +0000
-+++ proxy/pom.xml	2026-11-21 00:28:15.259663844 +0000
+--- proxy/pom.xml.orig	2026-11-21 00:42:12.049798983 +0000
++++ proxy/pom.xml	2026-11-21 00:42:12.081086925 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -69,13 +69,26 @@
 +      <plugin>
 +        <artifactId>maven-surefire-plugin</artifactId>
 +        <version>2.12.4</version>
++        <configuration combine.self="override">
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3474_cfb832a1/proxy/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3474_cfb832a1/proxy/target/classes -Djaguar2.noDump=true -Xmx1G</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++            </property>
++          </properties>
++          <forkMode>once</forkMode>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
 +        <executions>
 +          <execution>
 +            <id>default-test</id>
-+            <phase>test</phase>
 +            <goals>
 +              <goal>test</goal>
 +            </goals>
++            <phase>test</phase>
 +            <configuration combine.self="override">
 +              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3474_cfb832a1/proxy/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3474_cfb832a1/proxy/target/classes -Djaguar2.noDump=true -Xmx1G</argLine>
 +              <properties>
@@ -91,19 +104,6 @@
 +            </configuration>
 +          </execution>
 +        </executions>
-+        <configuration combine.self="override">
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3474_cfb832a1/proxy/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3474_cfb832a1/proxy/target/classes -Djaguar2.noDump=true -Xmx1G</argLine>
-+          <properties>
-+            <property>
-+              <name>listener</name>
-+              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
-+            </property>
-+          </properties>
-+          <forkMode>once</forkMode>
-+          <testFailureIgnore>true</testFailureIgnore>
-+          <skipTests>false</skipTests>
-+          <skip>false</skip>
-+        </configuration>
 +      </plugin>
 +    </plugins>
 +  </build>

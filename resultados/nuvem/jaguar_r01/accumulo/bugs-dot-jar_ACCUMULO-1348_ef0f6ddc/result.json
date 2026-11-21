@@ -2,49 +2,55 @@
  "projeto": "accumulo",
  "bug": "bugs-dot-jar_ACCUMULO-1348_ef0f6ddc",
  "modulos": "core",
- "status": "falha_build",
- "jaguar2": "falha_build",
- "jaguar1": "sem_classes",
- "rc": "1",
- "segundos_total": 35,
- "segundos_maven_jaguar2": 27,
- "segundos_jaguar1": 0,
- "testes": 0,
- "passaram": 0,
- "falhas": 0,
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 173,
+ "segundos_maven_jaguar2": 79,
+ "segundos_jaguar1": 88,
+ "testes": 362,
+ "passaram": 360,
+ "falhas": 2,
  "erros": 0,
  "pulados": 0,
- "tests_run_final": null,
+ "tests_run_final": [
+  362,
+  2,
+  0,
+  0
+ ],
  "ref_tests_run_final": [
   362,
   1,
   0,
   0
  ],
- "testes_falhando": [],
+ "testes_falhando": [
+  "org.apache.accumulo.core.util.shell.ShellTest.authsTest",
+  "org.apache.accumulo.core.util.shell.ShellTest.execFileTest"
+ ],
  "ref_testes_falhando": [],
  "ref_reproduzida": null,
  "ref_ausentes": [],
  "falhas_extras": [],
- "jaguar2_linhas_csv": 0,
+ "jaguar2_linhas_csv": 543,
  "jaguar2_injecao": [
   {
    "pom_efetivo": true,
    "junit_efetivo": "4.11",
    "surefire_versao_efetiva": "2.12.4",
-   "surefire_versao_forcada": "2.22.2",
    "alterado_no_surefire": {},
    "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-1348_ef0f6ddc/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-1348_ef0f6ddc/core/target/classes -Djaguar2.noDump=true"
   }
  ],
- "jaguar1_requirements": 0,
- "jaguar1_primeiro_erro": "",
+ "jaguar1_requirements": 9299,
+ "jaguar1_primeiro_erro": "00:40:08.426 [main] DEBUG JaguarLogger - Added org/apache/accumulo/core/file/NoSuchMetaStoreException to classFilesCache",
  "tentativas": [
   "0 Maven e Jaguar 1 como o usuário builder (não root)",
-  "1 mvn3.9 javac8 + Jaguar 2",
-  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+  "1 mvn3.9 javac8 + Jaguar 2"
  ],
- "primeiro_erro": "[ERROR] The xml element <configuration> should be placed before <executions>",
+ "primeiro_erro": "[ERROR] There are test failures.",
  "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }
