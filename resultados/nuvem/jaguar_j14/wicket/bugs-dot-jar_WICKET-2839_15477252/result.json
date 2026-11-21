@@ -1,0 +1,66 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-2839_15477252",
+ "modulos": "wicket",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 165,
+ "segundos_maven_jaguar2": 62,
+ "segundos_jaguar1": 97,
+ "testes": 880,
+ "passaram": 875,
+ "falhas": 2,
+ "erros": 2,
+ "pulados": 1,
+ "tests_run_final": [
+  880,
+  2,
+  2,
+  1
+ ],
+ "ref_tests_run_final": [
+  880,
+  2,
+  0,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.protocol.http.WicketFilterTest.testFilterPath1",
+  "org.apache.wicket.protocol.http.WicketFilterTest.testFilterPath2",
+  "org.apache.wicket.request.resource.WriteCallbackTest.testWriteStream",
+  "org.apache.wicket.util.resource.UrlResourceStreamTest.testLastModifiedForResourceInJar"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.wicket.request.resource.WriteCallbackTest.testWriteStream",
+  "org.apache.wicket.util.resource.UrlResourceStreamTest.testLastModifiedForResourceInJar"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.wicket.protocol.http.WicketFilterTest.testFilterPath1",
+  "org.apache.wicket.protocol.http.WicketFilterTest.testFilterPath2"
+ ],
+ "jaguar2_linhas_csv": 67,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.7",
+   "surefire_versao_efetiva": "2.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-2839_15477252/wicket/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-2839_15477252/wicket/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 13450,
+ "jaguar1_primeiro_erro": "00:45:20.954 [main] DEBUG JaguarLogger - Added org/apache/wicket/util/tester/BaseWicketTester$TestExceptionMapper to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "3 mvn + javac7 (erro de compilação no javac 8)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.005 s <<< FAILURE! - in org.apache.wicket.util.resource.UrlResourceStreamTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
