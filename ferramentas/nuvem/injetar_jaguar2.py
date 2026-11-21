@@ -209,15 +209,14 @@ if forcar:
         v = ET.Element(q('version')); sp.insert(2, v)
     v.text = forcar; versao = forcar
     info['surefire_versao_forcada'] = forcar
-    # provedores copiados do pom efetivo (ex.: surefire-junit47 2.17) não casam com a versão forçada:
-    # sem eles o Surefire escolhe o provedor da versão forçada (NoSuchMethodError com 2.17 + 2.22.2)
+    # provedores do Surefire copiados do pom efetivo (ex.: surefire-junit47 2.17, herdado do pai) têm de ter a
+    # versão forçada: remover não basta, porque o pai ainda os mescla no plugin e o 2.22.2 carregaria o 2.17
+    # (NoSuchMethodError). Com a mesma chave groupId:artifactId, a versão do módulo vence a do pai.
     dps = sp.find(q('dependencies'))
     if dps is not None:
         for d_ in dps.findall(q('dependency')):
             if (d_.findtext(q('groupId')) or '').strip() == 'org.apache.maven.surefire':
-                dps.remove(d_)
-        if len(dps) == 0:
-            sp.remove(dps)
+                filho(d_, 'version').text = forcar
 moderno = not versao or vtuple(versao) >= (2, 14)
 arg_padrao = (ef_props or {}).get('argLine')   # sem argLine na configuração, o Surefire usa ${argLine}
 alteracoes = {}
