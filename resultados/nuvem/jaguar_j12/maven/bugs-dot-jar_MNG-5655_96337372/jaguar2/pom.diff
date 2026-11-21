@@ -1,0 +1,148 @@
+--- maven-core/pom.xml.orig	2026-11-21 01:54:43.460785615 +0000
++++ maven-core/pom.xml	2026-11-21 01:54:43.507878646 +0000
+@@ -1,35 +1,20 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-
+-  <!--
+-    Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE
+-    file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file
+-    to you under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with
+-    the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 Unless required by
+-    applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS,
+-    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language
+-    governing permissions and limitations under the License.
+-  -->
+-
++<?xml version='1.0' encoding='UTF-8'?>
+ <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+   <modelVersion>4.0.0</modelVersion>
+-
+   <parent>
+     <groupId>org.apache.maven</groupId>
+     <artifactId>maven</artifactId>
+     <version>3.2.3-SNAPSHOT</version>
+   </parent>
+-
+   <artifactId>maven-core</artifactId>
+-
+   <name>Maven Core</name>
+   <description>Maven Core classes.</description>
+-
+-  <scm><!-- remove when git scm url format can accept artifact-id at the end, as automatically inherited -->
++  <scm>
++    <!-- remove when git scm url format can accept artifact-id at the end, as automatically inherited -->
+     <connection>scm:git:https://git-wip-us.apache.org/repos/asf/maven.git</connection>
+     <developerConnection>scm:git:https://git-wip-us.apache.org/repos/asf/maven.git</developerConnection>
+     <tag>HEAD</tag>
+   </scm>
+-
+   <dependencies>
+     <!--  Maven -->
+     <dependency>
+@@ -106,8 +91,43 @@
+       <artifactId>commons-jxpath</artifactId>
+       <scope>test</scope>
+     </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>junit</groupId>
++      <artifactId>junit</artifactId>
++      <scope>test</scope>
++      <version>4.12</version>
++    </dependency>
+   </dependencies>
+-
+   <build>
+     <resources>
+       <resource>
+@@ -211,6 +231,59 @@
+           </execution>
+         </executions>
+       </plugin>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>2.16</version>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <phase>test</phase>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <configuration combine.self="override">
++              <systemProperties combine.children="append">
++                <property>
++                  <name>maven.repo.local</name>
++                  <value>/tmp/m2_builder</value>
++                </property>
++              </systemProperties>
++              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MNG-5655_96337372/maven-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MNG-5655_96337372/maven-core/target/classes -Djaguar2.noDump=true -Xmx256m</argLine>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++                </property>
++              </properties>
++              <forkCount>1</forkCount>
++              <reuseForks>true</reuseForks>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
++        <configuration combine.self="override">
++          <systemProperties combine.children="append">
++            <property>
++              <name>maven.repo.local</name>
++              <value>/tmp/m2_builder</value>
++            </property>
++          </systemProperties>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MNG-5655_96337372/maven-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MNG-5655_96337372/maven-core/target/classes -Djaguar2.noDump=true -Xmx256m</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++            </property>
++          </properties>
++          <forkCount>1</forkCount>
++          <reuseForks>true</reuseForks>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++      </plugin>
+     </plugins>
+   </build>
+-</project>
++</project>
+\ No newline at end of file
