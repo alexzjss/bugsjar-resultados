@@ -130,6 +130,15 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
+# ASM 9.x de teste à frente do ASM 3.x que vem transitivo do projeto: o jacoco 0.8.7 do Jaguar 2 precisa de
+# ClassVisitor como interface; com o asm 3.1 no classpath da JVM do Surefire o listener não grava nada
+# ("ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class"). Dependência direta = profundidade 1.
+for art in ('asm', 'asm-commons', 'asm-tree', 'asm-analysis'):
+    d = ET.Element(q('dependency'))
+    for t, v in (('groupId', 'org.ow2.asm'), ('artifactId', art), ('version', '9.1'), ('scope', 'test')):
+        ET.SubElement(d, q(t)).text = v
+    insere_dep_ordenado(deps, d)
+info['asm_teste'] = '9.1'
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
@@ -142,7 +151,16 @@ if ef_junit and vtuple(ef_junit) < (4,):
     info['junit_trocado'] = '4.12'
 
 # ---------- Surefire ----------
-plugins = filho(filho(root, 'build'), 'plugins')
+# <build> ausente no pom do módulo: entra antes de <profiles> (o sortpom exige essa ordem); filho() o poria no fim
+build = root.find(q('build'))
+if build is None:
+    build = ET.Element(q('build'))
+    perfis = root.find(q('profiles'))
+    if perfis is not None:
+        root.insert(list(root).index(perfis), build)
+    else:
+        root.append(build)
+plugins = filho(build, 'plugins')
 for p in plugins.findall(q('plugin')):
     if ga(p, 'org.apache.maven.plugins', 'maven-surefire-plugin'):
         plugins.remove(p)                                      # substituído pela configuração efetiva ajustada
