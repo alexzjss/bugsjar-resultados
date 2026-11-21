@@ -1,5 +1,5 @@
---- core/pom.xml.orig	2026-11-21 13:05:16.079009697 +0000
-+++ core/pom.xml	2026-11-21 13:06:42.560009395 +0000
+--- core/pom.xml.orig	2026-11-21 13:10:16.795382944 +0000
++++ core/pom.xml	2026-11-21 13:10:16.834752458 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -65,9 +65,9 @@
        </plugin>
 +      <plugin>
 +        <artifactId>maven-surefire-plugin</artifactId>
-+        <version>2.22.2</version>
++        <version>2.16</version>
 +        <configuration combine.self="override">
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-2713_6138a80f/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-2713_6138a80f/core/target/classes -Djaguar2.noDump=true</argLine>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w_retry/bugs-dot-jar_ACCUMULO-2713_6138a80f/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w_retry/bugs-dot-jar_ACCUMULO-2713_6138a80f/core/target/classes -Djaguar2.noDump=true</argLine>
 +          <properties>
 +            <property>
 +              <name>listener</name>
