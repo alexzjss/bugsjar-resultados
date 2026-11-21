@@ -220,6 +220,13 @@ if cfg_plugin is not None:
     pos = next((i for i, x in enumerate(list(sp))
                 if x.tag in (q('dependencies'), q('goals'), q('executions'))), len(list(sp)))
     sp.insert(pos, cfg_plugin)
+# Mesma causa, um nível abaixo: o pom efetivo escreve <phase> antes de <goals> dentro de cada <execution>, e o sortpom
+# exige <goals> antes de <phase> ("The xml element <goals> should be placed before <phase>").
+for ex in sp.findall(q('executions') + '/' + q('execution')):
+    ph = ex.find(q('phase')); gl = ex.find(q('goals'))
+    if ph is not None and gl is not None and list(ex).index(gl) > list(ex).index(ph):
+        ex.remove(gl)
+        ex.insert(list(ex).index(ph), gl)
 
 ET.indent(tree, space='  ')
 tree.write(a.pom, encoding='UTF-8', xml_declaration=True)
