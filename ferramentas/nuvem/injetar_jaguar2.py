@@ -177,7 +177,7 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
 asm_declarado = {(dp.findtext(q('artifactId')) or '').strip() for dp in deps.findall(q('dependency'))
                  if (dp.findtext(q('groupId')) or '').strip() == 'org.ow2.asm'}
 info['asm_direto_adicionado'] = []
-for art in ('asm', 'asm-commons', 'asm-tree', 'asm-analysis'):
+for art in ('asm', 'asm-commons', 'asm-tree', 'asm-analysis', 'asm-util'):
     if art in asm_declarado:
         continue                                      # o projeto já declara: não duplica
     d = ET.Element(q('dependency'))
@@ -231,6 +231,11 @@ def ajusta(cfg, onde):
     orig = al.text if al is not None else arg_padrao
     alteracoes[f'{onde}.argLine_original'] = orig
     filho(cfg, 'argLine').text = (agente + ' ' + limpa_argline(orig)).strip()
+    # asm-all 5.0.4 (transitivo de alguns projetos, ex.: flink) tem um ClassVisitor antigo que o JaCoCo 0.8.7 não
+    # aceita (IllegalArgumentException no testRunFinished): tira do classpath de teste; o asm 9.1 fica (acima)
+    ex = filho(cfg, 'classpathDependencyExcludes')
+    if not any((e.text or '').strip() == 'org.ow2.asm:asm-all' for e in ex.findall(q('classpathDependencyExclude'))):
+        ET.SubElement(ex, q('classpathDependencyExclude')).text = 'org.ow2.asm:asm-all'
     props = filho(cfg, 'properties')
     lp = None
     for pr in props.findall(q('property')):
