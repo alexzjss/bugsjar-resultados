@@ -1,0 +1,55 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-5686_8e794fc4",
+ "modulos": "wicket-spring",
+ "status": "falha_build",
+ "jaguar2": "sem_saida",
+ "jaguar1": "sem_saida_rc1",
+ "rc": "1",
+ "segundos_total": 50,
+ "segundos_maven_jaguar2": 41,
+ "segundos_jaguar1": 0,
+ "testes": 0,
+ "passaram": 0,
+ "falhas": 0,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  25,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.17",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-5686_8e794fc4/wicket-spring/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-5686_8e794fc4/wicket-spring/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 0,
+ "jaguar1_primeiro_erro": "Exception in thread \"main\" java.lang.NoClassDefFoundError: javax/servlet/FilterConfig",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test (default-test) on project wicket-spring: Execution default-test of goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test failed: An API incompatibility was encountered while executing org.apache.maven",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
