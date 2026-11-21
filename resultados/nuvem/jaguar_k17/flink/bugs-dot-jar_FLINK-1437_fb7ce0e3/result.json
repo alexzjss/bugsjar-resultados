@@ -1,0 +1,73 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-1437_fb7ce0e3",
+ "modulos": "flink-java",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 132,
+ "segundos_maven_jaguar2": 51,
+ "segundos_jaguar1": 73,
+ "testes": 738,
+ "passaram": 733,
+ "falhas": 5,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  738,
+  5,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  738,
+  5,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testCopy",
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testCopyIntoNewElements",
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testCopyIntoReusedElements",
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testSerializedCopyAsSequence",
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testSerializedCopyIndividually"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testCopyIntoNewElements",
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testCopyIntoReusedElements",
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testSerializedCopyAsSequence",
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testSerializedCopyIndividually"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.flink.api.java.typeutils.runtime.PojoSerializerTest.testCopy"
+ ],
+ "jaguar2_linhas_csv": 58,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.17",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xmx800m -Dlog4j.configuration=log4j-test.properties -XX:-UseGCOverheadLimit",
+    "plugin.forkCount": "1.5C",
+    "plugin.reuseForks": "true",
+    "execution:default-test.argLine_original": "-Xmx800m -Dlog4j.configuration=log4j-test.properties -XX:-UseGCOverheadLimit",
+    "execution:default-test.forkCount": "1.5C",
+    "execution:default-test.reuseForks": "true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-1437_fb7ce0e3/flink-java/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-1437_fb7ce0e3/flink-java/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 4478,
+ "jaguar1_primeiro_erro": "java.lang.NullPointerException",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
