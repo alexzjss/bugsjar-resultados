@@ -30,6 +30,7 @@ ap.add_argument('pom'); ap.add_argument('agente'); ap.add_argument('classes')
 ap.add_argument('--efetivo'); ap.add_argument('--destfile')
 ap.add_argument('--skiptests-false', action='store_true')
 ap.add_argument('--surefire-versao')
+ap.add_argument('--bootcp', help='jars ASM 9.1 separadas por ":" para -Xbootclasspath/p (opcional)')
 ap.add_argument('--antigo-abaixo', default='2.9')
 a = ap.parse_args()
 
@@ -138,6 +139,10 @@ def limpa_argline(s):
 
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
 agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
+if a.bootcp:
+    # ASM 9.1 (o que o JaCoCo 0.8.7 usa) à frente do classpath de teste: um asm-all 5.x / asm 3.1 do próprio projeto
+    # faz ClassVisitor.<init> lançar IllegalArgumentException, o listener aborta e nada é gravado (sem_saida)
+    agente += f' -Xbootclasspath/p:{a.bootcp}'
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 
 # ---------- dependências ----------

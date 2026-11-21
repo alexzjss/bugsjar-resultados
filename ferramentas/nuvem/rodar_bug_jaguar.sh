@@ -76,13 +76,24 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     -Doutput="$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.log" 2>&1
   [ -f "$WT/.jaguar-effective-pom.xml" ] && gzip -c "$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.xml.gz"
   gzip -f "$OUT/jaguar2/effective-pom.log"
+  # ASM 9.1 do JaCoCo 0.8.7 vai no -Xbootclasspath/p do teste: o asm-all 5.x / asm 3.1 de alguns projetos (flink,
+  # accumulo) está antes no classpath e faz o analisador do Jaguar 2 falhar (ClassVisitor: IllegalArgumentException)
+  BOOTCP=""
+  for asm_a in asm asm-commons asm-tree asm-analysis; do
+    timeout 300 "${RUNAS[@]}" mvn "${FLAGS[@]}" -q org.apache.maven.plugins:maven-dependency-plugin:3.6.0:get \
+      -Dartifact=org.ow2.asm:$asm_a:9.1 -Dtransitive=false > "$OUT/jaguar2/asm_get_$asm_a.log" 2>&1
+    asm_j="$M2/org/ow2/asm/$asm_a/9.1/$asm_a-9.1.jar"
+    [ -f "$asm_j" ] && BOOTCP="${BOOTCP:+$BOOTCP:}$asm_j"
+  done
+  echo "bootcp: $BOOTCP" >> "$OUT/jaguar2/asm_get_resumo.txt"
   injetar() {  # injetar [--surefire-versao X]
     : > "$OUT/jaguar2/injecao.jsonl"; : > "$OUT/jaguar2/pom.diff"
     for m in "${MODLIST[@]}"; do
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
+      BCP=(); [ -n "$BOOTCP" ] && BCP=(--bootcp "$BOOTCP")
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
-        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "${BCP[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
     done
