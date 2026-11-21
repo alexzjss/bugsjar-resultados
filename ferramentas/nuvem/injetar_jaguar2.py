@@ -203,6 +203,10 @@ for ex in sp.findall(f"{q('executions')}/{q('execution')}"):
         ajusta(c, 'execution:' + (ex.findtext(q('id')) or '').strip())
 info['alterado_no_surefire'] = {k: v for k, v in alteracoes.items() if v is not None}
 
+# sortpom (recommended_2008_06, no build do projeto): <configuration> antes de <executions> (ACCUMULO-1514)
+cfg_sp, exe_sp = sp.find(q('configuration')), sp.find(q('executions'))
+if cfg_sp is not None and exe_sp is not None and list(sp).index(cfg_sp) > list(sp).index(exe_sp):
+    sp.remove(cfg_sp); sp.insert(list(sp).index(exe_sp), cfg_sp)
 ET.indent(tree, space='  ')
 tree.write(a.pom, encoding='UTF-8', xml_declaration=True)
 info['argline_jaguar'] = agente
