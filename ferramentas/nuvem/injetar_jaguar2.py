@@ -253,6 +253,13 @@ def ajusta(cfg, onde):
     else:
         filho(cfg, 'forkMode').text = 'once'
     filho(cfg, 'testFailureIgnore').text = 'true'
+    # asm-all 5.0.4 transitivo (ex.: flink) continua na frente do asm 9.1 no classpath de teste mesmo com a dependência
+    # direta: o Surefire tira o artefato do classpath de teste (o JaCoCo do Jaguar 2 usa o ASM 9 do classpath)
+    ex = cfg.find(q('classpathDependencyExcludes'))
+    if ex is None:
+        ex = ET.SubElement(cfg, q('classpathDependencyExcludes'))
+    if not any((e.text or '').strip() == 'org.ow2.asm:asm-all' for e in ex.findall(q('classpathDependencyExclude'))):
+        ET.SubElement(ex, q('classpathDependencyExclude')).text = 'org.ow2.asm:asm-all'
     if a.skiptests_false:
         filho(cfg, 'skipTests').text = 'false'; filho(cfg, 'skip').text = 'false'
 
