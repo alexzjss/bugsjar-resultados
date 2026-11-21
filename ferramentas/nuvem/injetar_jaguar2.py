@@ -170,6 +170,19 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
+# ASM: o JaCoCo 0.8.7 do Jaguar 2 usa a API do ASM 9. Projetos trazem ASM 3/5 transitivo (ex.: org.ow2.asm:asm 5.0.3 em
+# LOG4J2-1153), que fica antes no classpath de teste: a análise das classes falha ("Error while analyzing ...") e a
+# JVM do fork morre sem gravar o jaguar2.csv. Fixa-se o ASM 9.1 no dependencyManagement (vale para o transitivo).
+ASM9 = ['asm', 'asm-commons', 'asm-tree', 'asm-analysis']
+dm = filho_raiz('dependencyManagement', ['dependencies', 'build', 'profiles', 'reporting'])
+dmd = filho(dm, 'dependencies')
+for art in ASM9:
+    if not any(ga(dp, 'org.ow2.asm', art) for dp in dmd.findall(q('dependency'))):
+        d = ET.Element(q('dependency'))
+        for t, v in (('groupId', 'org.ow2.asm'), ('artifactId', art), ('version', '9.1')):
+            ET.SubElement(d, q(t)).text = v
+        insere_dep_ordenado(dmd, d)
+info['asm_dependencyManagement'] = '9.1'
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
