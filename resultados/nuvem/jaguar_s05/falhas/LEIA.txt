@@ -1,0 +1,16 @@
+Falhas de ambiente da frente jaguar_s05 (sem result.json).
+
+Três bugs pararam sem nenhuma mensagem de erro nos logs (processo morto por fora do script). Cada um teve 2 tentativas, o limite da frente, então não foram rodados de novo. A reserva .claim de cada um foi mantida de propósito, para o lote não tentar uma 3ª vez.
+
+- bugs-dot-jar_CAMEL-7478_69b00a31 (camel-core)
+  tentativa 1: iniciou 04:21 UTC, parou em ~04:27 (maven.log no meio dos testes, sem erro)
+  tentativa 2: iniciou 05:25 UTC, parou em ~05:31 (maven.log no meio dos testes, sem erro)
+- bugs-dot-jar_CAMEL-7213_336663c9 (camel-core)
+  tentativa 1: iniciou 04:27 UTC, parou cedo, sem maven.log (só checkout e pom)
+  tentativa 2: iniciou 05:25 UTC, parou em ~05:31 UTC (maven.log no meio dos testes, sem erro)
+- bugs-dot-jar_OAK-1894_35562cce (oak-core)
+  tentativa 1: iniciou 04:21 UTC, parou em ~04:26 durante o Jaguar 1 (sem erro no log)
+  tentativa 2: Maven BUILD SUCCESS em 05:29:55 UTC; jaguar1 começou 05:29:56 e parou em 05:29:58 (jaguar1_1.log sem exceção gravada)
+
+Saídas parciais: saida_tentativa2.tar.gz destes três bugs (logs e checkout da tentativa 2; a tentativa 1 foi apagada pelo script ao reiniciar).
+Sem resultado: ver resultados.csv e RESUMO.md.
