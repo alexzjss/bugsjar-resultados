@@ -101,7 +101,7 @@ def ga(el, g, art, qq=q):
 
 
 # ---------- pom efetivo ----------
-ef_plugin = None; ef_props = None; ef_junit = None
+ef_plugin = None; ef_props = None; ef_junit = None; ef_junit_escopo = ''
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
@@ -120,6 +120,7 @@ if a.efetivo:
             for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
                 if ga(dp, 'junit', 'junit', eq):
                     ef_junit = (dp.findtext(eq('version')) or '').strip()
+                    ef_junit_escopo = (dp.findtext(eq('scope')) or '').strip()
             if ef_plugin is not None and ens != ns:   # normaliza o namespace do trecho copiado
                 for x in ef_plugin.iter():
                     if isinstance(x.tag, str):
@@ -174,9 +175,12 @@ info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
     if jd is None:
+        # junit herdado do pai (ex.: 3.8.1 com escopo provided): a dependência nova no módulo tem de manter o
+        # escopo efetivo. Com 'test' ela tirava o junit do código principal ("package junit.framework does not exist")
         jd = ET.Element(q('dependency'))
         ET.SubElement(jd, q('groupId')).text = 'junit'; ET.SubElement(jd, q('artifactId')).text = 'junit'
-        ET.SubElement(jd, q('scope')).text = 'test'
+        if ef_junit_escopo:
+            ET.SubElement(jd, q('scope')).text = ef_junit_escopo
         insere_dep_ordenado(deps, jd)
     filho(jd, 'version').text = '4.12'
     ordena_filhos(jd, ORDEM_DEPENDENCY)
@@ -205,6 +209,15 @@ if forcar:
         v = ET.Element(q('version')); sp.insert(2, v)
     v.text = forcar; versao = forcar
     info['surefire_versao_forcada'] = forcar
+    # provedores copiados do pom efetivo (ex.: surefire-junit47 2.17) não casam com a versão forçada:
+    # sem eles o Surefire escolhe o provedor da versão forçada (NoSuchMethodError com 2.17 + 2.22.2)
+    dps = sp.find(q('dependencies'))
+    if dps is not None:
+        for d_ in dps.findall(q('dependency')):
+            if (d_.findtext(q('groupId')) or '').strip() == 'org.apache.maven.surefire':
+                dps.remove(d_)
+        if len(dps) == 0:
+            sp.remove(dps)
 moderno = not versao or vtuple(versao) >= (2, 14)
 arg_padrao = (ef_props or {}).get('argLine')   # sem argLine na configuração, o Surefire usa ${argLine}
 alteracoes = {}
