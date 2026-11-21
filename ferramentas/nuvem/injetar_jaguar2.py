@@ -103,6 +103,7 @@ def ga(el, g, art, qq=q):
 
 # ---------- pom efetivo ----------
 ef_plugin = None; ef_props = None; ef_junit = None
+ef_escopos = {}  # (groupId, artifactId) -> escopo no pom efetivo (sortpom ordena por ele)
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
@@ -121,6 +122,8 @@ if a.efetivo:
             for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
                 if ga(dp, 'junit', 'junit', eq):
                     ef_junit = (dp.findtext(eq('version')) or '').strip()
+            for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
+                ef_escopos[((dp.findtext(eq('groupId')) or '').strip(), (dp.findtext(eq('artifactId')) or '').strip())] = (dp.findtext(eq('scope')) or '').strip()
             if ef_plugin is not None and ens != ns:   # normaliza o namespace do trecho copiado
                 for x in ef_plugin.iter():
                     if isinstance(x.tag, str):
@@ -154,7 +157,7 @@ ESCOPO_ORDEM = {'': 0, 'compile': 0, 'provided': 1, 'runtime': 2, 'test': 3, 'sy
 def chave_dep(e):
     g = (e.findtext(q('groupId')) or '').strip()
     a_ = (e.findtext(q('artifactId')) or '').strip()
-    s = (e.findtext(q('scope')) or '').strip()
+    s = (e.findtext(q('scope')) or '').strip() or ef_escopos.get((g, a_), '')
     return (ESCOPO_ORDEM.get(s, 6), g, a_)
 
 
