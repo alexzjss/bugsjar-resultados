@@ -170,6 +170,21 @@ for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar
     for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
+# ASM: o jaguar2-jacoco-provider puxa o org.jacoco.core 0.8.7, que precisa do ASM 9.x. Projetos antigos trazem um ASM
+# velho no classpath de teste (ex.: asm:asm 3.1 do accumulo, onde ClassVisitor é interface). A classe do JaCoCo então
+# não carrega e a JVM do Surefire morre no fim dos testes ("class ClassProbesVisitor has interface ClassVisitor as super
+# class"): o listener não grava o jaguar2.csv (sem_saida). Declarar o ASM 9.1 como dependência direta de teste faz o
+# Maven pôr o ASM 9.1 antes dos transitivos no classpath. Se o módulo já declara algum desses artefatos, não mexe.
+ja_declarados = {((dp.findtext(q('groupId')) or '').strip(), (dp.findtext(q('artifactId')) or '').strip())
+                 for dp in deps.findall(q('dependency'))}
+for art in ('asm', 'asm-commons', 'asm-tree', 'asm-analysis'):
+    if ('org.ow2.asm', art) in ja_declarados:
+        continue
+    d = ET.Element(q('dependency'))
+    for t, v in (('groupId', 'org.ow2.asm'), ('artifactId', art), ('version', '9.1'), ('scope', 'test')):
+        ET.SubElement(d, q(t)).text = v
+    insere_dep_ordenado(deps, d)
+info['asm_teste'] = '9.1'
 info['junit_efetivo'] = ef_junit
 if ef_junit and vtuple(ef_junit) < (4,):
     jd = next((dp for dp in deps.findall(q('dependency')) if ga(dp, 'junit', 'junit')), None)
