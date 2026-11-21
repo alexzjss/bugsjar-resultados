@@ -3,21 +3,21 @@
  "bug": "bugs-dot-jar_LOG4J2-1099_3f41ff48",
  "modulos": "log4j-core",
  "status": "ok",
- "jaguar2": "sem_saida",
+ "jaguar2": "ok",
  "jaguar1": "ok",
  "rc": "0",
- "segundos_total": 682,
- "segundos_maven_jaguar2": 394,
- "segundos_jaguar1": 274,
- "testes": 924,
- "passaram": 824,
+ "segundos_total": 357,
+ "segundos_maven_jaguar2": 158,
+ "segundos_jaguar1": 194,
+ "testes": 920,
+ "passaram": 818,
  "falhas": 45,
- "erros": 23,
+ "erros": 25,
  "pulados": 32,
  "tests_run_final": [
-  924,
+  920,
   45,
-  23,
+  25,
   32
  ],
  "ref_tests_run_final": [
@@ -52,6 +52,7 @@
   "org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendLegacyBsdMessagesOverTls",
   "org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessageOverTls",
   "org.apache.logging.log4j.core.appender.TlsSyslogAppenderTest.sendStructuredMessagesOverTls",
+  "org.apache.logging.log4j.core.appender.XmlCompactFileAppenderTest.testFlushAtEndOfBatch",
   "org.apache.logging.log4j.core.appender.XmlFileAppenderTest.testFlushAtEndOfBatch",
   "org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest.rewriteTest",
   "org.apache.logging.log4j.core.appender.routing.JsonRoutingAppender2Test.routingTest",
@@ -70,6 +71,7 @@
   "org.apache.logging.log4j.core.config.AdvertiserTest.testAdvertisementsAddedOnReconfigAfterStop",
   "org.apache.logging.log4j.core.config.AdvertiserTest.testAdvertisementsRemovedOnConfigStop",
   "org.apache.logging.log4j.core.config.ConfigurationTest.testLogToFile[config=classpath:log4j-test1.xml, log=target/test-xml.log]",
+  "org.apache.logging.log4j.core.config.ReconfigurationDeadlockTest.testReconfig",
   "org.apache.logging.log4j.core.config.TestConfiguratorError.testErrorNoClassLoader",
   "org.apache.logging.log4j.core.config.TestConfiguratorError.testErrorNullClassLoader",
   "org.apache.logging.log4j.core.config.properties.PropertiesConfigurationRootLoggerOnlyTest.testPropertiesConfiguration",
@@ -100,13 +102,13 @@
  "ref_reproduzida": null,
  "ref_ausentes": [],
  "falhas_extras": [],
- "jaguar2_linhas_csv": 0,
+ "jaguar2_linhas_csv": 3759,
  "jaguar2_injecao": [
   {
    "pom_efetivo": true,
+   "asm_dependencyManagement": "9.1",
    "junit_efetivo": "4.11",
    "surefire_versao_efetiva": "2.18.1",
-   "surefire_versao_forcada": "2.22.2",
    "alterado_no_surefire": {
     "plugin.classpathDependencyExcludes": "asm:asm",
     "plugin.argLine_original": "-Xms256m -Xmx1024m",
@@ -120,14 +122,13 @@
    "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-1099_3f41ff48/log4j-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-1099_3f41ff48/log4j-core/target/classes -Djaguar2.noDump=true"
   }
  ],
- "jaguar1_requirements": 10251,
- "jaguar1_primeiro_erro": "11:58:56.220 [main] DEBUG JaguarLogger - Added org/apache/logging/log4j/core/appender/DefaultErrorHandler to classFilesCache",
+ "jaguar1_requirements": 10248,
+ "jaguar1_primeiro_erro": "12:27:30.381 [main] DEBUG JaguarLogger - Added org/apache/logging/log4j/core/appender/DefaultErrorHandler to classFilesCache",
  "tentativas": [
   "0 Maven e Jaguar 1 como o usuário builder (não root)",
-  "1 mvn3.9 javac8 + Jaguar 2",
-  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+  "1 mvn3.9 javac8 + Jaguar 2"
  ],
- "primeiro_erro": "[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! - in org.apache.logging.log4j.core.util.ShutdownCallbackRegistryTest",
+ "primeiro_erro": "[ERROR] There are test failures.",
  "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }

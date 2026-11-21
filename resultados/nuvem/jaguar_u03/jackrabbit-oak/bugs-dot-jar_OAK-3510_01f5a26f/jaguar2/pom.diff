@@ -1,6 +1,6 @@
---- oak-auth-external/pom.xml.orig	2026-11-21 11:56:44.754430162 +0000
-+++ oak-auth-external/pom.xml	2026-11-21 11:57:59.779538616 +0000
-@@ -1,194 +1,262 @@
+--- oak-auth-external/pom.xml.orig	2026-11-21 12:24:51.919778507 +0000
++++ oak-auth-external/pom.xml	2026-11-21 12:25:22.332384617 +0000
+@@ -1,194 +1,286 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -
 -<!--
@@ -66,6 +66,14 @@
 -                <configuration>
 -                    <systemPropertyVariables>
 -                        <java.util.logging.config.file>
+-                            src/test/resources/logging.properties
+-                        </java.util.logging.config.file>
+-                    </systemPropertyVariables>
+-                </configuration>
+-            </plugin>
+-        </plugins>
+-    </build>
+-
 +  <modelVersion>4.0.0</modelVersion>
 +  <parent>
 +    <groupId>org.apache.jackrabbit</groupId>
@@ -76,46 +84,8 @@
 +  <artifactId>oak-auth-external</artifactId>
 +  <name>Oak External Authentication Support</name>
 +  <packaging>bundle</packaging>
-+  <build>
-+    <plugins>
-+      <plugin>
-+        <groupId>org.apache.felix</groupId>
-+        <artifactId>maven-bundle-plugin</artifactId>
-+      </plugin>
-+      <plugin>
-+        <groupId>org.apache.felix</groupId>
-+        <artifactId>maven-scr-plugin</artifactId>
-+      </plugin>
-+      <plugin>
-+        <groupId>org.apache.maven.plugins</groupId>
-+        <artifactId>maven-jar-plugin</artifactId>
-+        <executions>
-+          <execution>
-+            <goals>
-+              <goal>test-jar</goal>
-+            </goals>
-+            <configuration>
-+              <excludes>
-+                <exclude>logback-test.xml</exclude>
-+              </excludes>
-+            </configuration>
-+          </execution>
-+        </executions>
-+      </plugin>
-+      <plugin>
-+        <artifactId>maven-failsafe-plugin</artifactId>
-+        <configuration>
-+          <systemPropertyVariables>
-+            <java.util.logging.config.file>
-                             src/test/resources/logging.properties
-                         </java.util.logging.config.file>
--                    </systemPropertyVariables>
--                </configuration>
--            </plugin>
--        </plugins>
--    </build>
--
--    <dependencies>
++  <dependencyManagement>
+     <dependencies>
 -        <!-- Optional OSGi dependencies, used only when running within OSGi -->
 -        <dependency>
 -            <groupId>org.osgi</groupId>
@@ -235,8 +205,62 @@
 -            <artifactId>org.apache.sling.testing.osgi-mock</artifactId>
 -            <scope>test</scope>
 -        </dependency>
--    </dependencies>
++      <dependency>
++        <groupId>org.ow2.asm</groupId>
++        <artifactId>asm</artifactId>
++        <version>9.1</version>
++      </dependency>
++      <dependency>
++        <groupId>org.ow2.asm</groupId>
++        <artifactId>asm-analysis</artifactId>
++        <version>9.1</version>
++      </dependency>
++      <dependency>
++        <groupId>org.ow2.asm</groupId>
++        <artifactId>asm-commons</artifactId>
++        <version>9.1</version>
++      </dependency>
++      <dependency>
++        <groupId>org.ow2.asm</groupId>
++        <artifactId>asm-tree</artifactId>
++        <version>9.1</version>
++      </dependency>
+     </dependencies>
 -</project>
++  </dependencyManagement>
++  <build>
++    <plugins>
++      <plugin>
++        <groupId>org.apache.felix</groupId>
++        <artifactId>maven-bundle-plugin</artifactId>
++      </plugin>
++      <plugin>
++        <groupId>org.apache.felix</groupId>
++        <artifactId>maven-scr-plugin</artifactId>
++      </plugin>
++      <plugin>
++        <groupId>org.apache.maven.plugins</groupId>
++        <artifactId>maven-jar-plugin</artifactId>
++        <executions>
++          <execution>
++            <goals>
++              <goal>test-jar</goal>
++            </goals>
++            <configuration>
++              <excludes>
++                <exclude>logback-test.xml</exclude>
++              </excludes>
++            </configuration>
++          </execution>
++        </executions>
++      </plugin>
++      <plugin>
++        <artifactId>maven-failsafe-plugin</artifactId>
++        <configuration>
++          <systemPropertyVariables>
++            <java.util.logging.config.file>
++                            src/test/resources/logging.properties
++                        </java.util.logging.config.file>
 +          </systemPropertyVariables>
 +        </configuration>
 +      </plugin>
