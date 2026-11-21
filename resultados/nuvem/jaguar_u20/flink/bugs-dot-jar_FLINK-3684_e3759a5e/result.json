@@ -3,11 +3,11 @@
  "bug": "bugs-dot-jar_FLINK-3684_e3759a5e",
  "modulos": "flink-libraries/flink-cep",
  "status": "ok",
- "jaguar2": "sem_saida",
+ "jaguar2": "ok",
  "jaguar1": "ok",
  "rc": "0",
- "segundos_total": 70,
- "segundos_maven_jaguar2": 59,
+ "segundos_total": 54,
+ "segundos_maven_jaguar2": 45,
  "segundos_jaguar1": 3,
  "testes": 15,
  "passaram": 13,
@@ -38,13 +38,12 @@
  "falhas_extras": [
   "org.apache.flink.cep.operator.CEPOperatorTest.testCEPOperatorWatermarkForwarding"
  ],
- "jaguar2_linhas_csv": 0,
+ "jaguar2_linhas_csv": 53,
  "jaguar2_injecao": [
   {
    "pom_efetivo": true,
    "junit_efetivo": "4.11",
    "surefire_versao_efetiva": "2.18.1",
-   "surefire_versao_forcada": "2.22.2",
    "alterado_no_surefire": {
     "plugin.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
     "plugin.forkCount": "1.5C",
@@ -53,17 +52,15 @@
     "execution:default-test.forkCount": "1.5C",
     "execution:default-test.reuseForks": "true"
    },
-   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/classes -Djaguar2.noDump=true"
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w_retry/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w_retry/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/classes -Djaguar2.noDump=true"
   }
  ],
  "jaguar1_requirements": 607,
  "jaguar1_primeiro_erro": "java.lang.AssertionError",
  "tentativas": [
-  "0 Maven e Jaguar 1 como o usuário builder (não root)",
-  "1 mvn3.9 javac8 + Jaguar 2",
-  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+  "1 mvn3.9 javac8 + Jaguar 2"
  ],
- "primeiro_erro": "[ERROR] Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.349 s <<< FAILURE! - in org.apache.flink.cep.operator.CEPOperatorTest",
+ "primeiro_erro": "[ERROR] There are test failures.",
  "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }

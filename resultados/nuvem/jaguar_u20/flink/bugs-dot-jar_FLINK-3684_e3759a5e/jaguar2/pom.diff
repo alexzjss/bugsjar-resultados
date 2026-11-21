@@ -1,5 +1,5 @@
---- flink-libraries/flink-cep/pom.xml.orig	2026-11-21 13:13:36.460825154 +0000
-+++ flink-libraries/flink-cep/pom.xml	2026-11-21 13:14:20.457964389 +0000
+--- flink-libraries/flink-cep/pom.xml.orig	2026-11-21 13:15:08.376939672 +0000
++++ flink-libraries/flink-cep/pom.xml	2026-11-21 13:15:08.404411978 +0000
 @@ -1,79 +1,133 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -165,12 +165,12 @@
 +    <plugins>
 +      <plugin>
 +        <artifactId>maven-surefire-plugin</artifactId>
-+        <version>2.22.2</version>
++        <version>2.18.1</version>
 +        <configuration combine.self="override">
 +          <systemPropertyVariables>
 +            <forkNumber>0${surefire.forkNumber}</forkNumber>
 +          </systemPropertyVariables>
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w_retry/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w_retry/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
 +          <properties>
 +            <property>
 +              <name>listener</name>
@@ -194,7 +194,7 @@
 +              <systemPropertyVariables>
 +                <forkNumber>0${surefire.forkNumber}</forkNumber>
 +              </systemPropertyVariables>
-+              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
++              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w_retry/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w_retry/bugs-dot-jar_FLINK-3684_e3759a5e/flink-libraries/flink-cep/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
 +              <properties>
 +                <property>
 +                  <name>listener</name>
