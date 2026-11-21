@@ -28,3 +28,23 @@ Tempo de relógio: 0.01 h; 2 bugs; 360.0 bugs/hora
 
 - `bugs-dot-jar_ACCUMULO-3077_17654199` maven=falha_build jaguar2=sem_saida jaguar1=ok: [ERROR] There are test failures.
 - `bugs-dot-jar_WICKET-2337_36a41358` maven=falha_build jaguar2=falha_build jaguar1=sem_classes: [ERROR] COMPILATION ERROR :
+
+## Causas exatas (conferidas nos logs)
+
+- **ACCUMULO-3077** (`server/base,server/tserver,test`), maven=falha_build, jaguar2=sem_saida, jaguar1=ok.
+  Os testes de `server/base` e `server/tserver` rodaram (280 testes, 277 passaram, 0 falhas, 0 erros, 3 pulados).
+  O `rc=1` vem do módulo `test`: `Could not resolve dependencies for project org.apache.accumulo:accumulo-test:jar:1.7.0-SNAPSHOT`,
+  `accumulo-native:tar.gz:1.7.0-SNAPSHOT` não encontrado em `apache-snapshots-https` (o artefato só existe após `package`,
+  e `mvn test` não o gera no reator). Não é o injetor. Jaguar 2 `sem_saida`: o pom efetivo não tem o projeto
+  `accumulo-server-base` (`efetivo_erro` no `injecao.jsonl`). Não repeti.
+- **WICKET-2337** (`wicket`), maven=falha_build, jaguar2=falha_build, jaguar1=sem_classes.
+  1ª tentativa: `package junit.framework does not exist` em `src/main` (injetor trocava JUnit 3.8.1 por 4.12; o junit do
+  pai é `provided`, e `src/main` usa `junit.framework`). Corrigido em `c4eb2a3e6`.
+  2ª tentativa: mesmo erro, porque o injetor checava o escopo só do pom do módulo (o módulo herda o junit do pai). Corrigido
+  em `7bdf6981b` (escopo do pom efetivo).
+  3ª tentativa: o injetor ainda inseria junit de escopo `test` quando o módulo não declara junit, o que tira o junit
+  do classpath de `src/main`. Corrigido em `6ef256977`: checa o escopo antes de qualquer inserção.
+  Não rodei de novo: o limite de 2 tentativas por bug foi atingido (esta última correção não foi testada).
+  O resultado de `result.json` acima é da 3ª tentativa (com a correção anterior à `6ef256977`).
+  Para testar: apagar `resultados/nuvem/jaguar_b09/wicket/bugs-dot-jar_WICKET-2337_36a41358` e a linha do wicket em
+  `resultados.csv`, e rodar `rodar_lote_jaguar.sh jaguar_b09 1`.
