@@ -1,0 +1,64 @@
+{
+ "projeto": "maven",
+ "bug": "bugs-dot-jar_MNG-3092_5ffd8903",
+ "modulos": "maven-artifact",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 14,
+ "segundos_maven_jaguar2": 7,
+ "segundos_jaguar1": 3,
+ "testes": 21,
+ "passaram": 19,
+ "falhas": 2,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  21,
+  2,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  21,
+  2,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.maven.artifact.versioning.VersionRangeTest.testReleaseRangeBoundsCannotContainSnapshots",
+  "org.apache.maven.artifact.versioning.VersionRangeTest.testSnapshotRangeBoundsCanContainSnapshots"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.maven.artifact.versioning.VersionRangeTest.testReleaseRangeBoundsCannotContainSnapshots",
+  "org.apache.maven.artifact.versioning.VersionRangeTest.testSnapshotRangeBoundsCanContainSnapshots"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 176,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "3.8.2",
+   "junit_trocado": "4.12",
+   "surefire_versao_efetiva": "2.4.3",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xmx256m",
+    "execution:default-test.argLine_original": "-Xmx256m"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MNG-3092_5ffd8903/maven-artifact/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MNG-3092_5ffd8903/maven-artifact/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 387,
+ "jaguar1_primeiro_erro": "00:14:54.927 [main] DEBUG JaguarLogger - Added org/apache/maven/artifact/repository/metadata/RepositoryMetadataStoreException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 8, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.057 s <<< FAILURE! - in org.apache.maven.artifact.versioning.VersionRangeTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
