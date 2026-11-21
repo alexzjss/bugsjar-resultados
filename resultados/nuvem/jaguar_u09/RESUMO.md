@@ -33,3 +33,19 @@ Tempo de relógio: 0.61 h; 8 bugs; 13.1 bugs/hora
 - `bugs-dot-jar_ACCUMULO-2962_2fd7633f` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! - in org.apache.accumulo.core.client.mapreduce.RangeInputSplitTest
 - `bugs-dot-jar_FLINK-2074_6bc6dbec` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! - in org.apache.flink.streaming.api.windowing.windowbuffer.SlidingTimePreReducerTest
 - `bugs-dot-jar_OAK-3897_94c6c575` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 10, Failures: 1, Errors: 2, Skipped: 0, Time elapsed: 0.043 s <<< FAILURE! - in org.apache.jackrabbit.oak.plugins.document.DocumentMKResetTest
+
+## Diagnóstico do `sem_saida` (Jaguar 2) e correção testada
+
+Contagem final (8 bugs; maven / jaguar2 / jaguar1): maven ok 8; jaguar2 ok 3, sem_saida 5; jaguar1 ok 8.
+ok no Jaguar 2: OAK-2426, OAK-3920, LOG4J2-811. sem_saida: ACCUMULO-2487, ACCUMULO-2748, ACCUMULO-2962, FLINK-2074, OAK-3897.
+
+Causas observadas nos logs (todas com o fork do Surefire morrendo ou sem gravar o `jaguar2.csv`):
+- **Fork morre em `Error while analyzing <classe>.class`** (FLINK-2074, `ClusterUtil.class`): a análise do JaCoCo feita pelo listener, ao fim da JVM do fork, falha numa classe. Hipótese: conflito de ASM no classpath de teste (asm-all 5.0.3 transitivo, à frente do ASM 9.x do Jaguar 2). Não confirmado pela causa exata.
+- **ACCUMULO-2487 (e 2748/2962 pelo mesmo padrão):** `ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class` em `jaguar2/mensagens_maven.txt`. O classpath de teste traz `asm 3.1` transitivo antes do `asm 9.1`.
+- **OAK-3897:** `java.lang.OutOfMemoryError: GC overhead limit exceeded` no fork (2943 testes, 74 erros, heap do projeto `-Xmx512m`).
+
+Correção testada: `fdafbeb54` (de `jaguar-r01`), que adiciona `asm`, `asm-commons`, `asm-tree` e `asm-analysis` 9.1 como dependências diretas de teste. Teste isolado no ACCUMULO-2487: o `asm 3.1` continuou na frente do classpath (a ordem vem da árvore de dependências do Maven, não da profundidade), e o `jaguar2` continuou `sem_saida`. **Não funcionou**, então foi revertida na branch (`47df30965`) e o injetor ficou igual ao de `origin/main`. Os resultados do lote foram gerados sem essa correção.
+
+Não houve reexecução dos 5 `sem_saida` após a correção (ela não validou). Os bugs ok (OAK-2426, OAK-3920, LOG4J2-811) rodaram com o injetor de `origin/main`.
+
+Próximos passos sugeridos: (1) remover ou excluir o `asm 3.1` do classpath de teste do Surefire (`classpathDependencyExcludes`), testado em ACCUMULO-2487; (2) para o OAK-3897, reexecutar com mais heap (`-Xmx` no argLine) para ver se o JaCoCo consegue gravar.
