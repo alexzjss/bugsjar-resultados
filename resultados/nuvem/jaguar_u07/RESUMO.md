@@ -29,3 +29,27 @@ Tempo de relógio: 0.16 h; 9 bugs; 56.8 bugs/hora
 ## Bugs em que algum Jaguar não deu ok
 
 - `bugs-dot-jar_LOG4J2-56_3eb44094` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.004 s <<< FAILURE! - in org.apache.logging.log4j.LevelTest
+
+## Diagnóstico do sem_saida (Jaguar 2) e correção
+
+**Causa (confirmada em 4 de 5 casos).** O analisador do JaCoCo 0.8.7 (Jaguar 2) chama `org.objectweb.asm.ClassVisitor.<init>`
+e recebe `IllegalArgumentException`, porque o classpath de teste traz um ASM antigo do próprio projeto (`asm-all` 5.0.x
+em flink e `asm` 3.1 em accumulo) antes do ASM 9.1 que o JaCoCo espera. A exceção sai do `Jaguar.testRunFinished` e
+aborta o `JaguarJUnitRunListener`: o `jaguar2.csv` e o `jaguar2.xml` ficam vazios (0 bytes) e o status vira `sem_saida`.
+Evidência: `surefire-reports` com `Caused by: java.lang.IllegalArgumentException at org.objectweb.asm.ClassVisitor.<init>`
+e o `surefire.test.class.path` de cada bug (FLINK-1951, FLINK-3267, FLINK-2515 com `asm-all-5.0.x`; ACCUMULO-2962 com `asm-3.1`).
+
+**Correção (commits `da76a1726`, `aad036752`; branch `jaguar-u07`).** `ferramentas/nuvem/injetar_jaguar2.py` ganha
+`--bootcp`, que põe `-Xbootclasspath/p:` com `asm`, `asm-commons`, `asm-tree` e `asm-analysis` 9.1 no argLine do teste.
+`ferramentas/nuvem/rodar_bug_jaguar.sh` resolve essas jars com `dependency:get` no repositório do builder antes de
+injetar. O injetor de `origin/main` não foi alterado.
+
+**Reteste.** FLINK-1951 foi refeito antes do lote: `ok/ok/ok`, `jaguar2.csv` de 202 KB (antes, 0 bytes). FLINK-3267,
+FLINK-2515 e ACCUMULO-2962 foram refeitos com a correção no lote final: os três ficaram `ok/ok/ok`.
+
+**Não resolvido: LOG4J2-56 (`sem_saida`).** Não tem o conflito de ASM. O `jaguar2.xml` saiu (18 testes, 1 arquivo fonte) mas o
+`jaguar2.csv` ficou vazio, e o único erro registrado é de teste (`No enum constant org.apache.logging.log4j.Level.Information`),
+não do listener. A causa do CSV vazio não foi confirmada. Não foi refeito, porque a correção de ASM não muda o classpath dele.
+
+**Observação sobre os bugs que já davam ok.** Os outros cinco (LOG4J2-234, LOG4J2-619, LOG4J2-668, OAK-2235) rodaram antes da
+correção, com o injetor anterior (sem `-Xbootclasspath/p`). Como deram `ok/ok/ok`, não foram refeitos.
