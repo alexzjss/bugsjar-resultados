@@ -60,7 +60,7 @@ Causas encontradas (ordem: a primeira delas explica quase todo o caso):
      A falha (`MarkerTest`) está na JVM `default-tests`, mas a última JVM (`test-optional`, 1 teste que passa) sobrescreve
      o CSV com zero linhas. Mitigação possível (não feita): uma execução do Surefire por JVM com CSV em pasta própria.
    - **LOG4J2-793**: nos dois módulos, a última JVM não tem teste falhando (`log4j-to-slf4j`: 11 passam; `log4j-slf4j-impl`:
-     o último execução passa). O XML sai (`fail=0`), o CSV sai vazio. Pelo que se vê, é o esperado para quem não tem falha
+     a última execução passa). O XML sai (`fail=0`), o CSV sai vazio. Pelo que se vê, é o esperado para quem não tem falha
      para ranquear; a falha `LoggerTest` do Maven não aparece na última JVM.
    - **FLINK-1496**: o XML sai com `fail=1` (`BufferReaderTest.testBackwardsEventWithUninitializedChannel`) e o CSV sai
      vazio, sem erro no Maven. Causa não determinada: o CSV exporter não escreveu linha nenhuma. Não cheguei a ver o motivo
