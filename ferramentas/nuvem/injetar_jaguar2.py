@@ -50,6 +50,8 @@ q = (lambda t: f'{{{ns}}}{t}') if ns else (lambda t: t)
 
 # ---------- ordem dos elementos (sortpom: recommended_2008_06) ----------
 # no sortpom deste projeto, <configuration> vem antes de <executions> (testado no accumulo)
+# artefatos ASM antigos a tirar do classpath de teste (GA, sem versão)
+ASM_ANTIGOS = ["org.ow2.asm:asm-all", "org.ow2.asm:asm-debug-all", "asm:asm", "asm:asm-commons", "asm:asm-tree", "asm:asm-analysis", "asm:asm-util"]
 ORDEM_PLUGIN = ['groupId', 'artifactId', 'version', 'extensions', 'configuration', 'executions', 'dependencies',
                 'goals', 'inherited']
 ORDEM_EXECUTION = ['id', 'name', 'goals', 'phase', 'inherited', 'configuration']
@@ -255,11 +257,15 @@ def ajusta(cfg, onde):
     filho(cfg, 'testFailureIgnore').text = 'true'
     # asm-all 5.0.4 transitivo (ex.: flink) continua na frente do asm 9.1 no classpath de teste mesmo com a dependência
     # direta: o Surefire tira o artefato do classpath de teste (o JaCoCo do Jaguar 2 usa o ASM 9 do classpath)
+    # ASM antigo transitivo: asm-all 5.0.4 (org.ow2.asm, flink) e asm 3.x (groupId asm, log4j: ClassVisitor é interface
+    # no ASM 3, o JaCoCo falha com "has interface ... as super class"). Sai do classpath de teste; o ASM 9.1 fica.
     ex = cfg.find(q('classpathDependencyExcludes'))
     if ex is None:
         ex = ET.SubElement(cfg, q('classpathDependencyExcludes'))
-    if not any((e.text or '').strip() == 'org.ow2.asm:asm-all' for e in ex.findall(q('classpathDependencyExclude'))):
-        ET.SubElement(ex, q('classpathDependencyExclude')).text = 'org.ow2.asm:asm-all'
+    presentes = {(e.text or '').strip() for e in ex.findall(q('classpathDependencyExclude'))}
+    for gav in ASM_ANTIGOS:
+        if gav not in presentes:
+            ET.SubElement(ex, q('classpathDependencyExclude')).text = gav
     if a.skiptests_false:
         filho(cfg, 'skipTests').text = 'false'; filho(cfg, 'skip').text = 'false'
 
