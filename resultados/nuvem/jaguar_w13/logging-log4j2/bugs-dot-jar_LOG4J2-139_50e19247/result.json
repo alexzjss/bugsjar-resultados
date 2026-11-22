@@ -1,0 +1,70 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-139_50e19247",
+ "modulos": "core",
+ "status": "timeout",
+ "jaguar2": "timeout",
+ "jaguar1": "sem_saida_rc1",
+ "rc": "124",
+ "segundos_total": 3609,
+ "segundos_maven_jaguar2": 3603,
+ "segundos_jaguar1": 0,
+ "testes": 142,
+ "passaram": 118,
+ "falhas": 4,
+ "erros": 18,
+ "pulados": 2,
+ "tests_run_final": null,
+ "ref_tests_run_final": [
+  341,
+  0,
+  1,
+  2
+ ],
+ "testes_falhando": [
+  "org.apache.logging.log4j.core.appender.AsyncAppenderNoLocationTest.testNoLocation",
+  "org.apache.logging.log4j.core.appender.AsyncAppenderTest.rewriteTest",
+  "org.apache.logging.log4j.core.appender.AsyncAppenderTest.testException",
+  "org.apache.logging.log4j.core.appender.FailoverAppenderTest.testFailover",
+  "org.apache.logging.log4j.core.appender.FailoverAppenderTest.testRecovery",
+  "org.apache.logging.log4j.core.appender.FastFileAppenderLocationTest.testLocationIncluded",
+  "org.apache.logging.log4j.core.appender.FastFileAppenderTest.testFlushAtEndOfBatch",
+  "org.apache.logging.log4j.core.appender.FastRollingFileAppenderLocationTest.testLocationIncluded",
+  "org.apache.logging.log4j.core.appender.FastRollingFileAppenderRolloverTest.testRollover",
+  "org.apache.logging.log4j.core.appender.FastRollingFileAppenderTest.testFlushAtEndOfBatch",
+  "org.apache.logging.log4j.core.appender.SocketAppenderTest.org.apache.logging.log4j.core.appender.SocketAppenderTest",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderSizeTest.testAppender",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeAndSizeTest.testAppender",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeTest.testAppender",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderUncompressedTest.testAppender",
+  "org.apache.logging.log4j.core.appender.routing.JSONRoutingAppender2Test.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.JSONRoutingAppenderTest.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest.routingTest"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.7",
+   "surefire_versao_efetiva": "2.14.1",
+   "alterado_no_surefire": {
+    "plugin.forkMode": "always",
+    "execution:default-test.forkMode": "always"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-139_50e19247/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-139_50e19247/core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 0,
+ "jaguar1_primeiro_erro": "Exception in thread \"main\" java.lang.NoClassDefFoundError: org/easymock/IAnswer",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
