@@ -1,3 +1,44 @@
+# Lote jaguar_w04 (rodada 4): estado final
+
+Branch `jaguar-w04`. 8 bugs do ACCUMULO. Resultado final da tentativa 3 (a que está gravada na raiz desta pasta).
+
+| bug | maven | jaguar2 | jaguar1 |
+|---|---|---|---|
+| ACCUMULO-2899_31aea2ad | ok | sem_saida | ok |
+| ACCUMULO-2952_11d11e0d | ok | sem_saida | ok |
+| ACCUMULO-2962_2fd7633f | ok | sem_saida | ok |
+| ACCUMULO-2974_5eceb10e | ok | sem_saida | ok |
+| ACCUMULO-3015_f848178e | ok | sem_saida | ok |
+| ACCUMULO-3055_94c2a31f | ok | sem_saida | ok |
+| ACCUMULO-3077_17654199 | falha_build (testes falhando) | sem_saida | ok |
+| ACCUMULO-3143_ddd2c3bc | ok | sem_saida | ok |
+
+**Jaguar 2 não produziu saída em nenhum dos 8 bugs.** Causa observada (não resolvida):
+- A JVM do Surefire (fork) quebra com `class org.jacoco.core.internal.flow.ClassProbesVisitor has interface
+  org.objectweb.asm.ClassVisitor as super class`: há um ASM antigo (asm 3.1, transitivo do projeto) no classpath
+  de execução. O listener do Jaguar 2 nunca roda, por isso `jaguar2.csv` e `jaguar2.xml` ficam vazios (0 bytes),
+  mesmo com `jacoco.exec` gravado.
+- Correções tentadas (duas, o limite combinado):
+  1. `fixar_asm.py` com `JAGUAR_PIN_ASM=1`: asm/asm-commons/asm-tree/asm-analysis 9.1 como dependências diretas de teste.
+     O primeiro modo de inserção fazia o `maven-sortpom-plugin` (verify) falhar: os 8 bugs quebraram no build.
+  2. Inserção na posição ordenada (scope, groupId, artifactId). Com isso o build volta a passar, mas o erro do
+     fork continua: o asm 3.x ainda entra no classpath de execução por algum caminho que a dependência direta não
+     cobre. Não investigado além disso.
+- Tentativas arquivadas, sem apagar nada: `_tentativa1/` (sem pin, Jaguar 2 sem saída), `_tentativa2/` (pin
+  inserido fora de ordem, build quebrado em todos os bugs). Esta raiz é a tentativa 3.
+
+**Maven:** 7 ok. ACCUMULO-3077 termina em falha de build por falhas de teste do próprio projeto (nenhum teste
+de Jaguar envolvido). Os demais têm falhas/erros de teste isolados (ver `resultados.csv`), o build passa.
+
+**Jaguar 1:** ok em todos os 8 bugs (`control-flow-1.xml` gerado).
+
+Para retomar o Jaguar 2: descobrir de onde vem o asm 3.1 no classpath do fork (ex.: `mvn dependency:tree` do módulo
+e `-Dsurefire` com o classpath efetivo) e fixar essa dependência também.
+
+---
+
+## Resumo gerado pelo runner (tentativa 3)
+
 # Lote jaguar_w04 - resumo (Jaguar 2 + Jaguar 1)
 
 ```
