@@ -100,7 +100,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   falhou() { [ $rc -ne 124 ] && ! grep -q "BUILD SUCCESS" "$OUT/maven.log"; }
   guarda_log() { gzip -c "$OUT/maven.log" > "$OUT/$1"; }
   tem_relatorio() { for m in "${MODLIST[@]}"; do ls "$m"/target/surefire-reports/TEST-*.xml >/dev/null 2>&1 && return 0; done; return 1; }
-  tem_j2() { for m in "${MODLIST[@]}"; do [ -s "$m/target/jaguar2.csv" ] && [ "$(wc -l < "$m/target/jaguar2.csv")" -gt 1 ] && return 0; done; return 1; }
+  tem_j2() { for m in "${MODLIST[@]}"; do [ -s "$m/target/jaguar2.csv" ] && return 0; done; return 1; }  # CSV do Jaguar 2 não tem cabeçalho: uma linha já é saída
   t0=$(date +%s)
   MVN=mvn; EXTRA=()
   echo "1 mvn3.9 javac8 + Jaguar 2" >> "$OUT/tentativas.txt"
