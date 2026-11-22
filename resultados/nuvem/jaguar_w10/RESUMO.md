@@ -1,31 +1,36 @@
-# Lote jaguar_w10 - resumo (Jaguar 2 + Jaguar 1)
+# Rodada 4, lote jaguar_w10 (Maven, Jaguar 2 e Jaguar 1)
 
-```
-inicio=2026-11-22T04:02:22+00:00
-workers=3
-nproc=4
-Mem:              15           0           9           0           5          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=44531 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=44531 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-11-22T05:30:41+00:00
-```
+Lote: `lotes/rodada4/jaguar_w10.txt` (cópia em `lotes/jaguar_w10.txt`), 8 bugs do projeto jackrabbit-oak.
+Ambiente: 4 vCPU, 15 GB RAM, JDK 8, javac 7 para fallback, Maven 3.8 para fallback, Maven como usuário `builder`.
+Branch: `jaguar-w10`. Saídas completas em `resultados/nuvem/jaguar_w10/jackrabbit-oak/<bug>/`.
 
-Tempo de relógio: 1.47 h; 8 bugs; 5.4 bugs/hora
+## Estado por bug
 
-| projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| jackrabbit-oak | 8 | 7 | 4 | 8 | 4 | 1 | 25.8 | 3.45 |
-| **total** | **8** | **7** | **4** | **8** | **4** | **1** | **25.8** | **3.45** |
+| bug | módulo | Maven | Jaguar 2 | Jaguar 1 | testes (falhas/erros) | situação |
+|---|---|---|---|---|---|---|
+| OAK-1081_4ce4e3c9 | oak-jcr | ok | sem_saida | ok | 1300 (0/22) | Jaguar 2 sem saída: OOM na JVM de testes |
+| OAK-1096_be44b816 | oak-jcr | ok | sem_saida | ok | 1315 (3/30) | Jaguar 2 sem saída: OOM na JVM de testes |
+| OAK-1178_f2bb1a17 | oak-core | ok | ok | ok | 1425 (2/0) | concluído |
+| OAK-1216_e403e003 | oak-jcr | ok | sem_saida | ok | 1554 (0/60) | Jaguar 2 sem saída: OOM na JVM de testes; Maven 3974 s |
+| OAK-1227_117b0a3d | oak-jcr | ok | sem_saida | ok | 1555 (0/150) | 2ª tentativa; 1ª deu timeout (4112 s > 3600 s) |
+| OAK-1348_bc7b7e8c | oak-core | ok | ok | ok | 1559 (2/0) | concluído |
+| OAK-1894_35562cce | oak-core | ok | ok | ok | 1809 (1/1) | concluído |
+| OAK-2330_408a566e | oak-lucene | ok | ok | ok | 369 (1/0) | concluído |
 
-## Status por ferramenta
+Resumo: 4 bugs com as três ferramentas `ok` (OAK-1178, OAK-1348, OAK-1894, OAK-2330); 4 bugs com o Jaguar 2 em `sem_saida` (OAK-1081, OAK-1096, OAK-1216, OAK-1227). Todos têm Maven `ok` e Jaguar 1 `ok`.
 
-- status: ok 7, timeout 1
-- jaguar2: ok 4, sem_saida 3, timeout 1
-- jaguar1: ok 8
+## Tentativas de correção (limite de 2 por bug)
 
-## Bugs em que algum Jaguar não deu ok
+- **OAK-1227**
+  - Tentativa 1 (lote): Maven e Jaguar 2 deram `timeout` (4112 s, limite de 3600 s). Jaguar 1 `ok`. Saída preservada em `jackrabbit-oak/tentativa1_OAK-1227_117b0a3d/`.
+  - Tentativa 2 (correção de limite de tempo, `TIMEOUT_S=7200`): Maven `ok` em 3678 s, 1555 testes, 150 erros. Jaguar 2 `sem_saida`. Jaguar 1 `ok`.
+  - Causa do `sem_saida` não resolvida (ver abaixo).
+- **OAK-1081, OAK-1096, OAK-1216**
+  - Diagnóstico nos logs do Maven: `java.lang.OutOfMemoryError` na JVM de testes forkada pelo Surefire 2.22.2 (`GC overhead limit exceeded` em OAK-1081; `Java heap space` em OAK-1216). O argLine do projeto tem `-Xmx512m`, e o agente do Jaguar 2 vai junto nesse argLine.
+  - Não tentei nova rodada: o aumento de heap exige mudar a injeção do argLine no `injetar_jaguar2.py`, que não altero na main. Fica como próxima decisão.
+  - O Maven do OAK-1081 e do OAK-1096 teve os testes rodando (e Jaguar 1 `ok`), só o Jaguar 2 não gravou.
 
-- `bugs-dot-jar_OAK-1081_4ce4e3c9` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 13, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 54.463 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest
-- `bugs-dot-jar_OAK-1096_be44b816` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 33, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 4.163 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.query.QueryTest
-- `bugs-dot-jar_OAK-1216_e403e003` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 440, Failures: 0, Errors: 4, Skipped: 12, Time elapsed: 73.446 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.RepositoryTest
-- `bugs-dot-jar_OAK-1227_117b0a3d` maven=timeout jaguar2=timeout jaguar1=ok: [ERROR] Tests run: 440, Failures: 0, Errors: 4, Skipped: 12, Time elapsed: 66.221 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.RepositoryTest
+## Observações
+
+- Em `resultados.csv` há duas linhas para OAK-1227 (tentativa 1 e tentativa 2). Usar a última linha, que corresponde ao `result.json` final.
+- Os resultados do Maven desta rodada usam o agente do JaCoCo e uma JVM só (ver `INSTRUCOES_CLAUDE.md`). A comparação oficial continua com o Maven puro em `dados/estado_bugs.csv`.
