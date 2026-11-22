@@ -1,0 +1,68 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-1402_7792679c",
+ "modulos": "log4j-core",
+ "status": "timeout",
+ "jaguar2": "timeout",
+ "jaguar1": "sem_saida_rc1",
+ "rc": "124",
+ "segundos_total": 7228,
+ "segundos_maven_jaguar2": 7201,
+ "segundos_jaguar1": 0,
+ "testes": 107,
+ "passaram": 89,
+ "falhas": 8,
+ "erros": 5,
+ "pulados": 5,
+ "tests_run_final": null,
+ "ref_tests_run_final": [
+  1181,
+  0,
+  1,
+  35
+ ],
+ "testes_falhando": [
+  "org.apache.logging.log4j.core.appender.MemoryMappedFileAppenderRemapTest.testMemMapExtendsIfNeeded",
+  "org.apache.logging.log4j.core.appender.SyslogAppenderTest.testDefaultAppender",
+  "org.apache.logging.log4j.core.appender.SyslogAppenderTest.testTCPAppender",
+  "org.apache.logging.log4j.core.appender.SyslogAppenderTest.testTCPStructuredAppender",
+  "org.apache.logging.log4j.core.appender.SyslogAppenderTest.testUDPAppender",
+  "org.apache.logging.log4j.core.appender.SyslogAppenderTest.testUDPStructuredAppender",
+  "org.apache.logging.log4j.core.appender.routing.JsonRoutingAppender2Test.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.JsonRoutingAppenderTest.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.PropertiesRoutingAppenderTest.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.RoutingAppenderWithPurgingTest.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.RoutingDefaultAppenderTest.routingTest",
+  "org.apache.logging.log4j.core.util.ShutdownCallbackRegistryTest.testShutdownCallbackRegistry"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.12",
+   "surefire_versao_efetiva": "2.19.1",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xms256m -Xmx1024m",
+    "plugin.forkCount": "1",
+    "plugin.reuseForks": "false",
+    "execution:default-test.argLine_original": "-Xms256m -Xmx1024m",
+    "execution:default-test.forkCount": "1",
+    "execution:default-test.reuseForks": "false"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-1402_7792679c/log4j-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-1402_7792679c/log4j-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 0,
+ "jaguar1_primeiro_erro": "Exception in thread \"main\" java.lang.NoClassDefFoundError: com/fasterxml/jackson/databind/ObjectMapper",
+ "tentativas": [
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
