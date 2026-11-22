@@ -16,8 +16,15 @@ ASM = """<dependency>
       <scope>test</scope>
     </dependency>"""
 
-DEP = re.compile(r'<dependency>\s*<groupId>([^<]+)</groupId>\s*<artifactId>([^<]+)</artifactId>')
-ALVO = ('org.ow2.asm', 'asm')
+BLK = re.compile(r'<dependency>.*?</dependency>', re.S)
+ESCOPO = {'': 0, 'compile': 0, 'provided': 1, 'runtime': 2, 'test': 3}
+def chave(bloco):
+    # sortpom do projeto: scopeOrder, groupId, artifactId (o injetor usa a mesma regra)
+    g = re.search(r'<groupId>([^<]+)</groupId>', bloco).group(1)
+    a = re.search(r'<artifactId>([^<]+)</artifactId>', bloco).group(1)
+    e = re.search(r'<scope>([^<]+)</scope>', bloco)
+    return (ESCOPO.get(e.group(1) if e else '', 4), g, a)
+ALVO = (3, 'org.ow2.asm', 'asm')
 
 def main(path):
     txt = open(path, encoding='utf-8', errors='replace').read()
@@ -33,8 +40,8 @@ def main(path):
                 regiao = txt[ini:fim]
                 # o sortpom do projeto exige ordem por groupId, artifactId: insere na posição certa
                 pos = len(regiao)
-                for d in DEP.finditer(regiao):
-                    if (d.group(1), d.group(2)) > ALVO:
+                for d in BLK.finditer(regiao):
+                    if chave(d.group(0)) > ALVO:
                         pos = d.start(); break
                 if pos < len(regiao):
                     novo = txt[:ini] + regiao[:pos] + ASM + "\n    " + regiao[pos:] + txt[fim:]
