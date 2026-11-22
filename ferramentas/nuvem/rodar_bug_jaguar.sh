@@ -110,7 +110,8 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     echo "2 mvn3.8 javac8 (plexus-utils ausente no Maven 3.9)" >> "$OUT/tentativas.txt"
     rodar_mvn $MVN
   fi
-  if falhou && [ -x "$J7/bin/javac" ] && grep -q "COMPILATION ERROR" "$OUT/maven.log"; then
+  # maven-compiler-plugin 2.0.2 (projetos antigos) diz "Compilation failure", não "COMPILATION ERROR": aceita os dois
+  if falhou && [ -x "$J7/bin/javac" ] && grep -q -E "COMPILATION ERROR|Compilation failure" "$OUT/maven.log"; then
     guarda_log maven_javac8.log.gz; EXTRA=(-Dmaven.compiler.fork=true -Dmaven.compiler.executable="$J7/bin/javac")
     echo "3 $MVN + javac7 (erro de compilação no javac 8)" >> "$OUT/tentativas.txt"
     rodar_mvn $MVN "${EXTRA[@]}"
