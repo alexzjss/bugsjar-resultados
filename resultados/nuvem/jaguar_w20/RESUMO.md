@@ -1,29 +1,33 @@
-# Lote jaguar_w20 - resumo (Jaguar 2 + Jaguar 1)
+# Lote jaguar_w20 (rodada 4): resumo
 
-```
-inicio=2026-11-22T04:01:43+00:00
-workers=4
-nproc=4
-Mem:              15           0           9           0           5          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=44291 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=44291 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-11-22T04:09:50+00:00
-```
+Lista: `lotes/rodada4/jaguar_w20.txt` (cópia em `lotes/jaguar_w20.txt` para o runner). Branch `jaguar-w20`.
+Ferramentas: Maven, Jaguar 2 e Jaguar 1 por bug (`ferramentas/nuvem/rodar_bug_jaguar.sh`), JDK 8.
 
-Tempo de relógio: 0.14 h; 4 bugs; 29.6 bugs/hora
+## Estado por bug
 
-| projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| wicket | 4 | 2 | 2 | 2 | 2 | 1 | 4.2 | 0.28 |
-| **total** | **4** | **2** | **2** | **2** | **2** | **1** | **4.2** | **0.28** |
+| projeto | bug | módulo | maven | jaguar2 | jaguar1 | testes (run / falhas / erros / pulados) | observação |
+|---|---|---|---|---|---|---|---|
+| wicket | WICKET-5071_6e794ad0 | wicket-core | ok | ok | ok | 1469 / 21 / 2 / 4 | 7122 linhas no CSV do Jaguar 2; 19274 requisitos no XML do Jaguar 1; referência reproduzida |
+| wicket | WICKET-5964_86066852 | wicket-core | ok | ok | ok | 1859 / 1 / 3 / 1 | 3719 linhas no CSV do Jaguar 2; 22409 requisitos no XML do Jaguar 1 |
+| wicket | WICKET-5662_9aec4f33 | wicket-spring | falha_build | sem_saida | sem_saida_rc1 | 0 (sem relatório) | 2 correções tentadas, sem sucesso (ver abaixo) |
+| wicket | WICKET-5686_8e794fc4 | wicket-spring | falha_build | sem_saida | sem_saida_rc1 | 0 (sem relatório) | 2 correções tentadas, sem sucesso (ver abaixo) |
 
-## Status por ferramenta
+## Tentativas nos bugs wicket-spring
 
-- status: ok 2, falha_build 2
-- jaguar2: ok 2, sem_saida 2
-- jaguar1: ok 2, sem_saida_rc1 2
+Causas verificadas nos logs:
+1. **Jaguar 2 analisa classes e quebra**: `IllegalArgumentException` do ASM dentro do JaCoCo na JVM de teste. O classpath de teste do `wicket-spring` traz `asm 4.2` (via `cglib 3.1`) e `asm-util/asm-tree 5.0.2`, antigos demais para a API do JaCoCo 0.8.7.
+2. **Surefire 2.22.2 forçado quebra**: o plugin 2.22.2 carrega providers `surefire-junit47 2.17`, dando `NoSuchMethodError: SafeThrowable.<init>`. Erro no próprio pipeline (fallback de versão do Surefire), não no bug.
 
-## Bugs em que algum Jaguar não deu ok
+Tentativas (em `tentativas_anteriores/wicket/`, arquivadas sem apagar):
+- **tentativa 0** (1ª passada): Surefire do projeto (2.17) → ASM conflitante no Jaguar 2 → fallback para Surefire 2.22.2 → `NoSuchMethodError`. `falha_build`.
+- **tentativa 1** (correção): `asm-9.1.jar` prependido ao bootclasspath via `JAVA_TOOL_OPTIONS`, só nesses dois bugs (injetor da main não alterado). O erro do ASM no JaCoCo sumiu; apareceu `NoSuchMethodError: InsnList.iterator()` (asm-tree 5.0.2 do projeto). A passada de testes rodou (24 testes, 2 falhas, 1 erro), mas o Jaguar 2 não gravou saída. Fallback 2.22.2 → mesmo erro de provider. `falha_build`.
+- **tentativa 2** (correção): `asm`, `asm-tree`, `asm-commons` e `asm-analysis` 9.1 prependidos ao bootclasspath. Mesmo resultado: `falha_build`, `sem_saida`, `sem_saida_rc1`.
 
-- `bugs-dot-jar_WICKET-5662_9aec4f33` maven=falha_build jaguar2=sem_saida jaguar1=sem_saida_rc1: [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test (default-test) on project wicket-spring: Execution default-test of goal org.apache.maven.p
-- `bugs-dot-jar_WICKET-5686_8e794fc4` maven=falha_build jaguar2=sem_saida jaguar1=sem_saida_rc1: [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test (default-test) on project wicket-spring: Execution default-test of goal org.apache.maven.p
+Limite de duas correções atingido. Próximo passo sugerido (fora deste lote): forçar o provider do Surefire junto com a versão (ou não forçar 2.22.2 nesse módulo) e tratar o classpath de ASM dentro do pom de teste, o que exige mexer no injetor e fica para decisão do usuário.
+
+## Ambiente
+
+- Maven 3.9.11 (fallback 3.8.8); JDK 8 para build e testes; javac 7 de fallback; usuário `builder`.
+- 4 workers, 4 vCPUs, 15 GB RAM. Início do lote: 2026-11-22 04:01 UTC.
+- Dados por bug: `result.json`, `maven.log.gz`, `tests.tsv`, `surefire-reports.tar.gz`, `tentativas.txt`, `jaguar2/`, `jaguar1/`.
+- Tempo total do lote: ~8 min por bug nos dois que passaram; ~40 s por tentativa falha dos dois wicket-spring.
