@@ -1,0 +1,64 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-178_efef09b0",
+ "modulos": "src/core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "timeout",
+ "rc": "0",
+ "segundos_total": 3624,
+ "segundos_maven_jaguar2": 18,
+ "segundos_jaguar1": 3603,
+ "testes": 272,
+ "passaram": 268,
+ "falhas": 4,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  272,
+  4,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  272,
+  3,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest.testAddIterator",
+  "org.apache.accumulo.core.iterators.FamilyIntersectingIteratorTest.test1",
+  "org.apache.accumulo.core.iterators.FamilyIntersectingIteratorTest.test2",
+  "org.apache.accumulo.core.iterators.FamilyIntersectingIteratorTest.test3"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.accumulo.core.iterators.FamilyIntersectingIteratorTest.test1",
+  "org.apache.accumulo.core.iterators.FamilyIntersectingIteratorTest.test2"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest.testAddIterator",
+  "org.apache.accumulo.core.iterators.FamilyIntersectingIteratorTest.test3"
+ ],
+ "jaguar2_linhas_csv": 1701,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.4",
+   "surefire_versao_efetiva": "3.2.5",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-178_efef09b0/src/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-178_efef09b0/src/core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 0,
+ "jaguar1_primeiro_erro": "05:01:41.578 [main] DEBUG JaguarLogger - Added org/apache/accumulo/core/file/NoSuchMetaStoreException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 4, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 0.760 s <<< FAILURE! -- in org.apache.accumulo.core.iterators.FamilyIntersectingIteratorTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

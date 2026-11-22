@@ -1,0 +1,59 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-189_cd7feb4d",
+ "modulos": "src/core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 90,
+ "segundos_maven_jaguar2": 48,
+ "segundos_jaguar1": 34,
+ "testes": 279,
+ "passaram": 277,
+ "falhas": 1,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  279,
+  1,
+  1,
+  0
+ ],
+ "ref_tests_run_final": [
+  279,
+  0,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest.testAddIterator",
+  "org.apache.accumulo.core.iterators.user.RegExFilterTest.test1"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.accumulo.core.iterators.user.RegExFilterTest.test1"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest.testAddIterator"
+ ],
+ "jaguar2_linhas_csv": 425,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.4",
+   "surefire_versao_efetiva": "3.2.5",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-189_cd7feb4d/src/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-189_cd7feb4d/src/core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 7110,
+ "jaguar1_primeiro_erro": "07:05:58.097 [main] DEBUG JaguarLogger - Added org/apache/accumulo/core/file/NoSuchMetaStoreException to classFilesCache",
+ "tentativas": [
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.029 s <<< FAILURE! -- in org.apache.accumulo.core.iterators.user.RegExFilterTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

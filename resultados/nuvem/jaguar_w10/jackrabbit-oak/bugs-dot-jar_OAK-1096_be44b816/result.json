@@ -1,0 +1,88 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1096_be44b816",
+ "modulos": "oak-jcr",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 975,
+ "segundos_maven_jaguar2": 718,
+ "segundos_jaguar1": 247,
+ "testes": 1315,
+ "passaram": 1250,
+ "falhas": 3,
+ "erros": 30,
+ "pulados": 32,
+ "tests_run_final": [
+  1311,
+  3,
+  26,
+  32
+ ],
+ "ref_tests_run_final": [
+  1607,
+  3,
+  0,
+  34
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.jcr.query.QueryTest.testOak1096[0]",
+  "org.apache.jackrabbit.oak.jcr.query.QueryTest.testOak1096[1]",
+  "org.apache.jackrabbit.oak.jcr.query.QueryTest.testOak1096[2]",
+  "org.apache.jackrabbit.oak.jcr.security.authorization.ReadPropertyTest.initializationError",
+  "org.apache.jackrabbit.oak.jcr.security.authorization.UserManagementTest.initializationError",
+  "org.apache.jackrabbit.oak.jcr.security.principal.PrincipalManagerTest.testGetPrincipal",
+  "org.apache.jackrabbit.oak.jcr.security.user.AuthorizablePropertyTest.testSetMultiValueProperty",
+  "org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest.testRemoveListedAuthorizable",
+  "org.apache.jackrabbit.oak.jcr.security.user.CreateGroupTest.testCreateGroupWithAbsolutePath2",
+  "org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest.org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest",
+  "org.apache.jackrabbit.oak.jcr.security.user.GroupImportAbortTest.testImportSelfAsGroupAbort",
+  "org.apache.jackrabbit.oak.jcr.security.user.GroupImportIgnoreTest.testImportNonExistingMemberIgnore",
+  "org.apache.jackrabbit.oak.jcr.security.user.GroupImportIgnoreTest.testImportSelfAsGroupIgnore",
+  "org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest",
+  "org.apache.jackrabbit.oak.jcr.security.user.GroupImportTest.testMultiValuedPrincipalName",
+  "org.apache.jackrabbit.oak.jcr.security.user.ImpersonationTest.testAdminPrincipalAsImpersonator",
+  "org.apache.jackrabbit.oak.jcr.security.user.UserManagerTest.testCleanup",
+  "org.apache.jackrabbit.oak.jcr.security.user.UserManagerTest.testGetNewAuthorizable",
+  "org.apache.jackrabbit.oak.jcr.security.user.UserTest.testGetPrincipal",
+  "org.apache.jackrabbit.oak.jcr.security.user.UserTest.testIsGroup",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.MoveTest",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.authorization.UserManagementTest",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.principal.PrincipalManagerTest",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.AuthorizablePropertyTest",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.AuthorizableTest",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.CreateGroupTest",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.FindAuthorizablesTest",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.UserManagerTest",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.jackrabbit.oak.jcr.security.user.UserTest"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.9",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "-Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1096_be44b816/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1096_be44b816/oak-jcr/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 3084,
+ "jaguar1_primeiro_erro": "",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 33, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 4.163 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.query.QueryTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
