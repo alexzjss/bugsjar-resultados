@@ -1,0 +1,65 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-5086_ba516f02",
+ "modulos": "wicket-extensions",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 112,
+ "segundos_maven_jaguar2": 96,
+ "segundos_jaguar1": 9,
+ "testes": 47,
+ "passaram": 43,
+ "falhas": 1,
+ "erros": 3,
+ "pulados": 0,
+ "tests_run_final": [
+  47,
+  1,
+  3,
+  0
+ ],
+ "ref_tests_run_final": [
+  47,
+  0,
+  3,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.extensions.markup.html.form.palette.PaletteTest.choicesModelAccountingForSelected",
+  "org.apache.wicket.extensions.markup.html.form.palette.PaletteTest.choicesModelMissingSelected",
+  "org.apache.wicket.extensions.markup.html.form.palette.PaletteTest.standard",
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.licenseHeaders"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.wicket.extensions.markup.html.form.palette.PaletteTest.choicesModelAccountingForSelected",
+  "org.apache.wicket.extensions.markup.html.form.palette.PaletteTest.choicesModelMissingSelected",
+  "org.apache.wicket.extensions.markup.html.form.palette.PaletteTest.standard"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.licenseHeaders"
+ ],
+ "jaguar2_linhas_csv": 225,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.12.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-5086_ba516f02/wicket-extensions/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-5086_ba516f02/wicket-extensions/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 1813,
+ "jaguar1_primeiro_erro": "04:58:04.082 [main] DEBUG JaguarLogger - Test rawInputKeepsSelectionOnError(org.apache.wicket.extensions.markup.html.form.select.SelectTest) : Passed",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "3 mvn + javac7 (erro de compilação no javac 8)"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

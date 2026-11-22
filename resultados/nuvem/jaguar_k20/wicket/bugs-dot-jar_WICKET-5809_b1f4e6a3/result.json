@@ -1,0 +1,56 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-5809_b1f4e6a3",
+ "modulos": "wicket-request",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 39,
+ "segundos_maven_jaguar2": 20,
+ "segundos_jaguar1": 12,
+ "testes": 106,
+ "passaram": 104,
+ "falhas": 1,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  106,
+  1,
+  1,
+  0
+ ],
+ "ref_tests_run_final": [
+  106,
+  0,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.request.UrlTest.parseIp6Address",
+  "org.apache.wicket.request.util.license.ApacheLicenceHeaderTest.licenseHeaders"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 41,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.12",
+   "surefire_versao_efetiva": "2.18",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-5809_b1f4e6a3/wicket-request/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-5809_b1f4e6a3/wicket-request/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 589,
+ "jaguar1_primeiro_erro": "22:57:27.519 [main] DEBUG JaguarLogger - Added org/apache/wicket/request/flow/ResetResponseException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

@@ -1,0 +1,77 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-2812_e494c279",
+ "modulos": "flink-staging/flink-streaming/flink-streaming-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 238,
+ "segundos_maven_jaguar2": 150,
+ "segundos_jaguar1": 82,
+ "testes": 299,
+ "passaram": 290,
+ "falhas": 0,
+ "erros": 4,
+ "pulados": 5,
+ "tests_run_final": [
+  299,
+  0,
+  4,
+  5
+ ],
+ "ref_tests_run_final": [
+  299,
+  0,
+  4,
+  5
+ ],
+ "testes_falhando": [
+  "org.apache.flink.streaming.api.AggregationFunctionTest.groupSumIntegerTest",
+  "org.apache.flink.streaming.api.AggregationFunctionTest.minMaxByTest",
+  "org.apache.flink.streaming.api.AggregationFunctionTest.pojoGroupSumIntegerTest",
+  "org.apache.flink.streaming.api.AggregationFunctionTest.pojoMinMaxByTest"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.flink.streaming.api.AggregationFunctionTest.groupSumIntegerTest",
+  "org.apache.flink.streaming.api.AggregationFunctionTest.pojoGroupSumIntegerTest",
+  "org.apache.flink.streaming.api.AggregationFunctionTest.pojoMinMaxByTest"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.flink.streaming.api.AggregationFunctionTest.minMaxByTest"
+ ],
+ "jaguar2_linhas_csv": 84,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "asm_adicionado": [
+    "asm",
+    "asm-commons",
+    "asm-tree",
+    "asm-analysis"
+   ],
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.18.1",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "plugin.forkCount": "1.5C",
+    "plugin.reuseForks": "false",
+    "execution:default-test.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "execution:default-test.forkCount": "1.5C",
+    "execution:default-test.reuseForks": "false"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-2812_e494c279/flink-staging/flink-streaming/flink-streaming-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-2812_e494c279/flink-staging/flink-streaming/flink-streaming-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 5151,
+ "jaguar1_primeiro_erro": "java.net.SocketException: Broken pipe (Write failed)",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

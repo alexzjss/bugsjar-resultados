@@ -1,0 +1,72 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-2900_0e70ce39",
+ "modulos": "wicket-spring",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 29,
+ "segundos_maven_jaguar2": 24,
+ "segundos_jaguar1": 2,
+ "testes": 15,
+ "passaram": 8,
+ "falhas": 1,
+ "erros": 6,
+ "pulados": 0,
+ "tests_run_final": [
+  15,
+  1,
+  6,
+  0
+ ],
+ "ref_tests_run_final": [
+  15,
+  0,
+  6,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.spring.SpringBeanLocatorTest.testEqualsAndHashcode",
+  "org.apache.wicket.spring.SpringBeanLocatorTest.testLookupByClass",
+  "org.apache.wicket.spring.SpringBeanLocatorTest.testLookupByClassAfterDeserialization",
+  "org.apache.wicket.spring.SpringBeanLocatorTest.testLookupByClassTooManyFound",
+  "org.apache.wicket.spring.injection.annot.AnnotProxyFieldValueFactoryTest.testCache",
+  "org.apache.wicket.spring.injection.annot.AnnotProxyFieldValueFactoryTest.testFactory",
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.testLicenseHeaders"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.wicket.spring.SpringBeanLocatorTest.testEqualsAndHashcode",
+  "org.apache.wicket.spring.SpringBeanLocatorTest.testLookupByClass",
+  "org.apache.wicket.spring.SpringBeanLocatorTest.testLookupByClassAfterDeserialization",
+  "org.apache.wicket.spring.SpringBeanLocatorTest.testLookupByClassTooManyFound",
+  "org.apache.wicket.spring.injection.annot.AnnotProxyFieldValueFactoryTest.testCache",
+  "org.apache.wicket.spring.injection.annot.AnnotProxyFieldValueFactoryTest.testFactory"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.testLicenseHeaders"
+ ],
+ "jaguar2_linhas_csv": 68,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.7",
+   "surefire_versao_efetiva": "2.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-2900_0e70ce39/wicket-spring/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-2900_0e70ce39/wicket-spring/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 108,
+ "jaguar1_primeiro_erro": "",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "3 mvn + javac7 (erro de compilação no javac 8)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.06 s <<< FAILURE! - in org.apache.wicket.util.license.ApacheLicenceHeaderTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

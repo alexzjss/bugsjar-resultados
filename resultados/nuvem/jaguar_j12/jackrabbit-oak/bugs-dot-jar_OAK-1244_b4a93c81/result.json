@@ -1,0 +1,64 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1244_b4a93c81",
+ "modulos": "oak-jcr",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 2828,
+ "segundos_maven_jaguar2": 2612,
+ "segundos_jaguar1": 211,
+ "testes": 1795,
+ "passaram": 1731,
+ "falhas": 4,
+ "erros": 1,
+ "pulados": 59,
+ "tests_run_final": [
+  1795,
+  4,
+  1,
+  59
+ ],
+ "ref_tests_run_final": [
+  1795,
+  4,
+  0,
+  59
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.jcr.RepositoryTest.importUUIDCreateNew[0]",
+  "org.apache.jackrabbit.oak.jcr.RepositoryTest.importUUIDCreateNew[1]",
+  "org.apache.jackrabbit.oak.jcr.RepositoryTest.importUUIDCreateNew[2]",
+  "org.apache.jackrabbit.oak.jcr.RepositoryTest.importUUIDCreateNew[3]",
+  "org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterPrivilegeWithPendingChanges"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 1160,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.9",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "-Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1244_b4a93c81/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1244_b4a93c81/oak-jcr/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 3108,
+ "jaguar1_primeiro_erro": "",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 444, Failures: 4, Errors: 0, Skipped: 12, Time elapsed: 44.005 s <<< FAILURE! - in org.apache.jackrabbit.oak.jcr.RepositoryTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

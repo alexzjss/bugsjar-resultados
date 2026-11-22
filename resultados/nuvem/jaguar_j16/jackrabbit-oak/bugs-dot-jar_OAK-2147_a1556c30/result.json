@@ -1,0 +1,77 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-2147_a1556c30",
+ "modulos": "oak-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 863,
+ "segundos_maven_jaguar2": 398,
+ "segundos_jaguar1": 461,
+ "testes": 1932,
+ "passaram": 1823,
+ "falhas": 9,
+ "erros": 0,
+ "pulados": 100,
+ "tests_run_final": [
+  1932,
+  9,
+  0,
+  100
+ ],
+ "ref_tests_run_final": [
+  1932,
+  9,
+  0,
+  100
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.first2newKeysAlreadyOrdered",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.firstAndOnlyItem",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.fourShuffledElements",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.getNext",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.insertShuffledItemsWithLanes",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.insertWithLanes1Item",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.laneInsert2ItemsAlreadyOrdere",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.prune",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.setNext"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.first2newKeysAlreadyOrdered",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.firstAndOnlyItem",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.fourShuffledElements",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.insertShuffledItemsWithLanes",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.insertWithLanes1Item",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.laneInsert2ItemsAlreadyOrdere",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.prune",
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.setNext"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.jackrabbit.oak.plugins.index.property.strategy.OrderedContentMirrorStorageStrategyTest.getNext"
+ ],
+ "jaguar2_linhas_csv": 403,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.12.4",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-2147_a1556c30/oak-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-2147_a1556c30/oak-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 26167,
+ "jaguar1_primeiro_erro": "expected: org.apache.jackrabbit.oak.api.CommitFailedException: OakOak0000: do not retry merge in this test",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

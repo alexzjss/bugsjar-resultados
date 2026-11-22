@@ -1,0 +1,84 @@
+--- maven-project/pom.xml.orig	2026-11-21 01:15:28.797269236 +0000
++++ maven-project/pom.xml	2026-11-21 01:15:28.820872362 +0000
+@@ -1,4 +1,5 @@
+-<?xml version="1.0" encoding="UTF-8"?><project>
++<?xml version='1.0' encoding='UTF-8'?>
++<project>
+   <parent>
+     <artifactId>maven</artifactId>
+     <groupId>org.apache.maven</groupId>
+@@ -45,5 +46,72 @@
+       <groupId>org.codehaus.plexus</groupId>
+       <artifactId>plexus-container-default</artifactId>
+     </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>junit</groupId>
++      <artifactId>junit</artifactId>
++      <scope>test</scope>
++      <version>4.12</version>
++    </dependency>
+   </dependencies>
+-</project>
++  <build>
++    <plugins>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>3.2.5</version>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <phase>test</phase>
++            <goals>
++              <goal>test</goal>
++            </goals>
++          </execution>
++        </executions>
++        <configuration combine.self="override">
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MNG-1856_faa5cf27/maven-project/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MNG-1856_faa5cf27/maven-project/target/classes -Djaguar2.noDump=true</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++            </property>
++          </properties>
++          <forkCount>1</forkCount>
++          <reuseForks>true</reuseForks>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++      </plugin>
++    </plugins>
++  </build>
++</project>
+\ No newline at end of file

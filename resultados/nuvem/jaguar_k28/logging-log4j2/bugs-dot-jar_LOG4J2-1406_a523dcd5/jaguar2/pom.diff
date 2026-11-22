@@ -1,0 +1,156 @@
+--- log4j-api/pom.xml.orig	2026-11-20 22:56:56.115791882 +0000
++++ log4j-api/pom.xml	2026-11-20 22:56:56.193824869 +0000
+@@ -1,20 +1,4 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-<!--
+-  ~ Licensed to the Apache Software Foundation (ASF) under one or more
+-  ~ contributor license agreements. See the NOTICE file distributed with
+-  ~ this work for additional information regarding copyright ownership.
+-  ~ The ASF licenses this file to You under the Apache license, Version 2.0
+-  ~ (the "License"); you may not use this file except in compliance with
+-  ~ the License. You may obtain a copy of the License at
+-  ~
+-  ~      http://www.apache.org/licenses/LICENSE-2.0
+-  ~
+-  ~ Unless required by applicable law or agreed to in writing, software
+-  ~ distributed under the License is distributed on an "AS IS" BASIS,
+-  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-  ~ See the license for the specific language governing permissions and
+-  ~ limitations under the license.
+-  -->
++<?xml version='1.0' encoding='UTF-8'?>
+ <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+   <modelVersion>4.0.0</modelVersion>
+   <parent>
+@@ -76,19 +60,41 @@
+       <artifactId>jackson-databind</artifactId>
+       <scope>test</scope>
+     </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
+   </dependencies>
+   <build>
+     <plugins>
+       <plugin>
+         <groupId>org.apache.maven.plugins</groupId>
+-        <artifactId>maven-surefire-plugin</artifactId>
+-        <configuration>
+-          <forkCount>2C</forkCount>
+-          <reuseForks>true</reuseForks>
+-        </configuration>
+-      </plugin>
+-      <plugin>
+-        <groupId>org.apache.maven.plugins</groupId>
+         <artifactId>maven-jar-plugin</artifactId>
+         <executions>
+           <execution>
+@@ -128,6 +134,61 @@
+           </instructions>
+         </configuration>
+       </plugin>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>2.19.1</version>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <phase>test</phase>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <configuration combine.self="override">
++              <systemPropertyVariables>
++                <java.awt.headless>true</java.awt.headless>
++              </systemPropertyVariables>
++              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-1406_a523dcd5/log4j-api/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-1406_a523dcd5/log4j-api/target/classes -Djaguar2.noDump=true -Xms256m -Xmx1024m</argLine>
++              <excludes>
++                <exclude>${log4j.skip.test1}</exclude>
++                <exclude>${log4j.skip.test2}</exclude>
++              </excludes>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++                </property>
++              </properties>
++              <forkCount>1</forkCount>
++              <reuseForks>true</reuseForks>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
++        <configuration combine.self="override">
++          <systemPropertyVariables>
++            <java.awt.headless>true</java.awt.headless>
++          </systemPropertyVariables>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-1406_a523dcd5/log4j-api/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-1406_a523dcd5/log4j-api/target/classes -Djaguar2.noDump=true -Xms256m -Xmx1024m</argLine>
++          <excludes>
++            <exclude>${log4j.skip.test1}</exclude>
++            <exclude>${log4j.skip.test2}</exclude>
++          </excludes>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++            </property>
++          </properties>
++          <forkCount>1</forkCount>
++          <reuseForks>true</reuseForks>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++      </plugin>
+     </plugins>
+   </build>
+   <reporting>
+@@ -171,9 +232,9 @@
+         <artifactId>maven-javadoc-plugin</artifactId>
+         <version>${javadoc.plugin.version}</version>
+         <configuration>
+-          <bottom><![CDATA[<p align="center">Copyright &#169; {inceptionYear}-{currentYear} {organizationName}. All Rights Reserved.<br />
++          <bottom>&lt;p align="center"&gt;Copyright &amp;#169; {inceptionYear}-{currentYear} {organizationName}. All Rights Reserved.&lt;br /&gt;
+             Apache Logging, Apache Log4j, Log4j, Apache, the Apache feather logo, the Apache Logging project logo,
+-            and the Apache Log4j logo are trademarks of The Apache Software Foundation.</p>]]></bottom>
++            and the Apache Log4j logo are trademarks of The Apache Software Foundation.&lt;/p&gt;</bottom>
+           <!-- module link generation is completely broken in the javadoc plugin for a multi-module non-aggregating
+                project -->
+           <detectOfflineLinks>false</detectOfflineLinks>
+@@ -232,5 +293,4 @@
+       </plugin>
+     </plugins>
+   </reporting>
+-</project>
+-
++</project>
+\ No newline at end of file

@@ -1,0 +1,67 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-3156_786b3d76",
+ "modulos": "oak-lucene",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 178,
+ "segundos_maven_jaguar2": 114,
+ "segundos_jaguar1": 60,
+ "testes": 269,
+ "passaram": 262,
+ "falhas": 3,
+ "erros": 0,
+ "pulados": 4,
+ "tests_run_final": [
+  269,
+  3,
+  0,
+  4
+ ],
+ "ref_tests_run_final": [
+  269,
+  3,
+  0,
+  4
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexSuggestionTest.testSuggestQueryFromMoreGeneralNodeType",
+  "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexSuggestionTest.testSuggestQueryOnNonNtBase",
+  "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexSuggestionTest.testSuggestQueryWithUserAccess"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexSuggestionTest.testSuggestQueryFromMoreGeneralNodeType",
+  "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexSuggestionTest.testSuggestQueryOnNonNtBase"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexSuggestionTest.testSuggestQueryWithUserAccess"
+ ],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.12.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-3156_786b3d76/oak-lucene/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-3156_786b3d76/oak-lucene/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 3796,
+ "jaguar1_primeiro_erro": "org.apache.jackrabbit.oak.plugins.index.lucene.IndexCopierClosedException: IndexCopier found to be closed while processing@32a5adc6 lockFactory=org.apache.lucene.store.SingleInstanceLockFactory@b857248",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 4, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 0.437 s <<< FAILURE! - in org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexSuggestionTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

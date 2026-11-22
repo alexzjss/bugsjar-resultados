@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/user/bugsjar-resultados/ferramentas/nuvem/injetar_jaguar2.py", line 45, in <module>
+    tree = ET.parse(a.pom, parser=ET.XMLParser(target=ET.TreeBuilder(insert_comments=True)))
+  File "/usr/local/lib/python3.13/xml/etree/ElementTree.py", line 1219, in parse
+    tree.parse(source, parser)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/xml/etree/ElementTree.py", line 562, in parse
+    source = open(source, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: './pom.xml'

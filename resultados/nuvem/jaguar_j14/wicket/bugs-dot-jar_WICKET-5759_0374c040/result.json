@@ -1,0 +1,76 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-5759_0374c040",
+ "modulos": "wicket-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 422,
+ "segundos_maven_jaguar2": 153,
+ "segundos_jaguar1": 263,
+ "testes": 1706,
+ "passaram": 1695,
+ "falhas": 8,
+ "erros": 2,
+ "pulados": 1,
+ "tests_run_final": [
+  1706,
+  8,
+  2,
+  1
+ ],
+ "ref_tests_run_final": [
+  1706,
+  7,
+  0,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithAll",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithContext",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithConverted",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithExplicit",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithResolved",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testDefaultCallbackFunction",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testJQueryUIEvent",
+  "org.apache.wicket.core.util.license.ApacheLicenceHeaderTest.licenseHeaders",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath1",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath2"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithAll",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithContext",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithExplicit",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithResolved",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testDefaultCallbackFunction",
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testJQueryUIEvent"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.wicket.ajax.AjaxCallbackFunctionTest.testCallbackFunctionWithConverted",
+  "org.apache.wicket.core.util.license.ApacheLicenceHeaderTest.licenseHeaders",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath1",
+  "org.apache.wicket.protocol.http.WicketFilterTest.filterPath2"
+ ],
+ "jaguar2_linhas_csv": 5170,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.18",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-5759_0374c040/wicket-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-5759_0374c040/wicket-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 21489,
+ "jaguar1_primeiro_erro": "23:49:26.572 [main] DEBUG JaguarLogger - Added org/apache/wicket/page/CouldNotLockPageException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

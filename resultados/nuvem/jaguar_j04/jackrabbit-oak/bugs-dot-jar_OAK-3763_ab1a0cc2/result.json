@@ -1,0 +1,63 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-3763_ab1a0cc2",
+ "modulos": "oak-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 1817,
+ "segundos_maven_jaguar2": 1086,
+ "segundos_jaguar1": 725,
+ "testes": 3093,
+ "passaram": 2961,
+ "falhas": 2,
+ "erros": 0,
+ "pulados": 130,
+ "tests_run_final": [
+  3093,
+  2,
+  0,
+  130
+ ],
+ "ref_tests_run_final": [
+  3093,
+  2,
+  0,
+  130
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.memory.EmptyNodeStateTest.emptyEqualsMissing",
+  "org.apache.jackrabbit.oak.plugins.memory.EmptyNodeStateTest.missingEqualsModified"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.memory.EmptyNodeStateTest.emptyEqualsMissing"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.jackrabbit.oak.plugins.memory.EmptyNodeStateTest.missingEqualsModified"
+ ],
+ "jaguar2_linhas_csv": 38,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.12",
+   "surefire_versao_efetiva": "2.12.4",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-3763_ab1a0cc2/oak-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-3763_ab1a0cc2/oak-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 34598,
+ "jaguar1_primeiro_erro": "",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

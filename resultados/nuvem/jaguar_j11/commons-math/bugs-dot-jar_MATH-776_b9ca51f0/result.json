@@ -1,0 +1,66 @@
+{
+ "projeto": "commons-math",
+ "bug": "bugs-dot-jar_MATH-776_b9ca51f0",
+ "modulos": ".",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 505,
+ "segundos_maven_jaguar2": 63,
+ "segundos_jaguar1": 439,
+ "testes": 3499,
+ "passaram": 3493,
+ "falhas": 5,
+ "erros": 0,
+ "pulados": 1,
+ "tests_run_final": [
+  3499,
+  5,
+  0,
+  1
+ ],
+ "ref_tests_run_final": [
+  3499,
+  4,
+  0,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.commons.math3.genetics.ElitisticListPopulationTest.testChromosomeListConstructorTooHigh",
+  "org.apache.commons.math3.genetics.ElitisticListPopulationTest.testChromosomeListConstructorTooLow",
+  "org.apache.commons.math3.genetics.ElitisticListPopulationTest.testConstructorTooHigh",
+  "org.apache.commons.math3.genetics.ElitisticListPopulationTest.testConstructorTooLow",
+  "org.apache.commons.math3.util.FastMathTest.checkMissingFastMathClasses"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.commons.math3.genetics.ElitisticListPopulationTest.testChromosomeListConstructorTooHigh",
+  "org.apache.commons.math3.genetics.ElitisticListPopulationTest.testChromosomeListConstructorTooLow",
+  "org.apache.commons.math3.genetics.ElitisticListPopulationTest.testConstructorTooHigh"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.commons.math3.genetics.ElitisticListPopulationTest.testConstructorTooLow",
+  "org.apache.commons.math3.util.FastMathTest.checkMissingFastMathClasses"
+ ],
+ "jaguar2_linhas_csv": 232,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.12",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MATH-776_b9ca51f0/./target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MATH-776_b9ca51f0/./target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 28470,
+ "jaguar1_primeiro_erro": "01:21:04.438 [main] DEBUG JaguarLogger - Added org/apache/commons/math3/optimization/direct/BOBYQAOptimizer$PathIsExploredException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

@@ -1,0 +1,73 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-4482_e38494f1",
+ "modulos": "camel-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 3038,
+ "segundos_maven_jaguar2": 1429,
+ "segundos_jaguar1": 1594,
+ "testes": 3829,
+ "passaram": 3824,
+ "falhas": 3,
+ "erros": 2,
+ "pulados": 0,
+ "tests_run_final": [
+  3829,
+  3,
+  2,
+  0
+ ],
+ "ref_tests_run_final": [
+  3836,
+  1,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.camel.builder.SimpleBuilderTest.testResultType",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.processor.SplitterThrowExceptionFromExpressionTest.testSplitterAndVerifyException",
+  "org.apache.camel.processor.ThreadsCorePoolTest.testThreadsCorePoolBuilder",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest.testAggregateForceCompletion"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.camel.builder.xml.XPathTest.testXPathSplitConcurrent",
+  "org.apache.camel.processor.SplitterThrowExceptionFromExpressionTest.testSplitterAndVerifyException"
+ ],
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.camel.builder.xml.XPathTest.testXPathSplitConcurrent"
+ ],
+ "falhas_extras": [
+  "org.apache.camel.builder.SimpleBuilderTest.testResultType",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.processor.ThreadsCorePoolTest.testThreadsCorePoolBuilder",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest.testAggregateForceCompletion"
+ ],
+ "jaguar2_linhas_csv": 6601,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.8.1",
+   "surefire_versao_efetiva": "2.8",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.forkMode": "once",
+    "execution:default-test.forkMode": "once"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_CAMEL-4482_e38494f1/camel-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_CAMEL-4482_e38494f1/camel-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 27138,
+ "jaguar1_primeiro_erro": "21:36:10.333 [main] DEBUG JaguarLogger - Added org/apache/camel/RuntimeCamelException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.036 s <<< FAILURE! - in org.apache.camel.builder.SimpleBuilderTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

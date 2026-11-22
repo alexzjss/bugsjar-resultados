@@ -1,0 +1,58 @@
+{
+ "projeto": "commons-math",
+ "bug": "bugs-dot-jar_MATH-329_6dd3724b",
+ "modulos": ".",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 251,
+ "segundos_maven_jaguar2": 39,
+ "segundos_jaguar1": 204,
+ "testes": 2125,
+ "passaram": 2124,
+ "falhas": 1,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  2125,
+  1,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  2125,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.commons.math.stat.FrequencyTest.testPcts"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.commons.math.stat.FrequencyTest.testPcts"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 51,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.4",
+   "surefire_versao_efetiva": "2.4.3",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MATH-329_6dd3724b/./target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MATH-329_6dd3724b/./target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 19167,
+ "jaguar1_primeiro_erro": "22:56:57.672 [main] DEBUG JaguarLogger - Added org/apache/commons/math/optimization/OptimizationException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.03 s <<< FAILURE! - in org.apache.commons.math.stat.FrequencyTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

@@ -1,0 +1,30 @@
+Falhas de ambiente da frente jaguar_s05 (sem result.json).
+
+Três bugs pararam sem nenhuma mensagem de erro nos logs (processo morto por fora do script). Cada um teve 2 tentativas, o limite da frente, então não foram rodados de novo. A reserva .claim de cada um foi mantida de propósito, para o lote não tentar uma 3ª vez.
+
+- bugs-dot-jar_CAMEL-7478_69b00a31 (camel-core)
+  tentativa 1: iniciou 04:21 UTC, parou em ~04:27 (maven.log no meio dos testes, sem erro)
+  tentativa 2: iniciou 05:25 UTC, parou em ~05:31 (maven.log no meio dos testes, sem erro)
+- bugs-dot-jar_CAMEL-7213_336663c9 (camel-core)
+  tentativa 1: iniciou 04:27 UTC, parou cedo, sem maven.log (só checkout e pom)
+  tentativa 2: iniciou 05:25 UTC, parou em ~05:31 UTC (maven.log no meio dos testes, sem erro)
+- bugs-dot-jar_OAK-1894_35562cce (oak-core)
+  tentativa 1: iniciou 04:21 UTC, parou em ~04:26 durante o Jaguar 1 (sem erro no log)
+  tentativa 2: Maven BUILD SUCCESS em 05:29:55 UTC; jaguar1 começou 05:29:56 e parou em 05:29:58 (jaguar1_1.log sem exceção gravada)
+
+Saídas parciais: saida_tentativa2.tar.gz destes três bugs (logs e checkout da tentativa 2; as saídas da tentativa 1 foram apagadas por mim ao reiniciar o lote, antes da tentativa 2).
+Sem resultado: ver resultados.csv e RESUMO.md.
+
+Dois bugs a mais, mesmo padrão (sem erro de processo nos logs):
+
+- bugs-dot-jar_OAK-1178_f2bb1a17 (oak-core)
+  tentativa 1: Maven BUILD SUCCESS em 06:00:40 UTC; Jaguar 1 começou 06:00:41 e o log parou em 06:02 (sem exceção que encerre o processo; há stack trace de MongoDB 127.0.0.1:27017 recusado, que é do próprio teste). Saída: saida_tentativa1.tar.gz.
+  tentativa 2: reiniciada às 06:16 UTC (03:16 de Brasília) como última tentativa.
+- bugs-dot-jar_WICKET-5071_6e794ad0 (wicket-core)
+  tentativa 1: Maven concluiu em 06:00:29 UTC (teve de cair para javac7 após erro de compilação com javac8); Jaguar 1 gravou até 06:03 e parou. Saída: saida_tentativa1.tar.gz (1,2 MB comprimido, log do Jaguar 1 grande).
+  tentativa 2: reiniciada às 06:16 UTC como última tentativa.
+
+Segunda tentativa (última) dos dois bugs acima, reiniciada às 06:16 UTC:
+- bugs-dot-jar_OAK-1178_f2bb1a17: Jaguar 1 começou 06:18:47 UTC e o log parou em 06:20:26 (sem erro de processo). Saída: saida_tentativa2.tar.gz.
+- bugs-dot-jar_WICKET-5071_6e794ad0: Jaguar 1 começou 06:18:39 UTC e o log parou em 06:21:42 (sem erro de processo). Saída: saida_tentativa2.tar.gz.
+Os dois esgotaram as tentativas da frente. Não há result.json para eles.

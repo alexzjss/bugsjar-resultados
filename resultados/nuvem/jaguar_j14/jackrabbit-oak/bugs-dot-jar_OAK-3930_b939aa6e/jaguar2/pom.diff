@@ -1,0 +1,466 @@
+--- oak-jcr/pom.xml.orig	2026-11-20 23:02:55.269691258 +0000
++++ oak-jcr/pom.xml	2026-11-20 23:02:55.302581116 +0000
+@@ -1,36 +1,15 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-
+-<!--
+-   Licensed to the Apache Software Foundation (ASF) under one or more
+-   contributor license agreements.  See the NOTICE file distributed with
+-   this work for additional information regarding copyright ownership.
+-   The ASF licenses this file to You under the Apache License, Version 2.0
+-   (the "License"); you may not use this file except in compliance with
+-   the License.  You may obtain a copy of the License at
+-
+-       http://www.apache.org/licenses/LICENSE-2.0
+-
+-   Unless required by applicable law or agreed to in writing, software
+-   distributed under the License is distributed on an "AS IS" BASIS,
+-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-   See the License for the specific language governing permissions and
+-   limitations under the License.
+-  -->
+-
++<?xml version='1.0' encoding='UTF-8'?>
+ <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd ">
+   <modelVersion>4.0.0</modelVersion>
+-
+   <parent>
+     <groupId>org.apache.jackrabbit</groupId>
+     <artifactId>oak-parent</artifactId>
+     <version>1.4-SNAPSHOT</version>
+     <relativePath>../oak-parent/pom.xml</relativePath>
+   </parent>
+-
+   <artifactId>oak-jcr</artifactId>
+   <name>Oak JCR Binding</name>
+   <packaging>bundle</packaging>
+-
+   <properties>
+     <known.issues>
+       org.apache.jackrabbit.test.api.AddNodeTest#testSameNameSiblings                                  <!-- OAK-203 -->
+@@ -49,7 +28,6 @@
+       org.apache.jackrabbit.test.api.WorkspaceCopyTest#testCopyNodesLocked                             <!-- OAK-118 -->
+       org.apache.jackrabbit.test.api.WorkspaceMoveSameNameSibsTest#testMoveNodesOrderingSupportedByParent <!-- OAK-118 -->
+       org.apache.jackrabbit.test.api.WorkspaceMoveTest#testMoveNodesLocked                             <!-- OAK-118 -->
+-
+       <!-- Locking : not fully implemented -->
+       org.apache.jackrabbit.test.api.lock.LockTest#testNodeLocked <!-- OAK-3482 -->
+       org.apache.jackrabbit.test.api.lock.LockTest#testAddRemoveLockToken <!-- OAK-2149 -->
+@@ -76,7 +54,6 @@
+       org.apache.jackrabbit.core.observation.ReorderTest                                           <!-- Uses SNS -->
+       org.apache.jackrabbit.core.observation.ShareableNodesTest#testAddShare                       <!-- OAK-118 workspace support needed -->
+       org.apache.jackrabbit.core.observation.ShareableNodesTest#testRemoveShare                    <!-- OAK-118 workspace support needed -->
+-
+       <!-- Versioning -->
+       org.apache.jackrabbit.test.api.version.VersionTest#testMerge
+       org.apache.jackrabbit.test.api.version.VersionHistoryTest#testMerge
+@@ -96,7 +73,6 @@
+       org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest#testMoveSubTreeBack4     <!-- Known Limitation of OAK-710 -->
+       org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest#testMoveDestParent2      <!-- Known Limitation of OAK-710 -->
+       org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest#testMoveDestParent4      <!-- Known Limitation of OAK-710 -->
+-
+       <!-- Query -->
+       org.apache.jackrabbit.test.api.query.ElementTest#testElementTestNameTestSomeNTWithSNS          <!-- OAK-203 -->
+       org.apache.jackrabbit.test.api.query.SaveTest#testItemExistsException                          <!-- OAK-203 -->
+@@ -145,7 +121,6 @@
+       org.apache.jackrabbit.oak.jcr.query.QueryTest#fnNameEncoding                                   <!-- OAK-1000 -->
+     </known.issues>
+   </properties>
+-
+   <build>
+     <plugins>
+       <plugin>
+@@ -173,9 +148,287 @@
+           </systemPropertyVariables>
+         </configuration>
+       </plugin>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>2.12.4</version>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <phase>test</phase>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <configuration combine.self="override">
++              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-3930_b939aa6e/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-3930_b939aa6e/oak-jcr/target/classes -Djaguar2.noDump=true -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true</argLine>
++              <systemPropertyVariables>
++                <known.issues>org.apache.jackrabbit.test.api.AddNodeTest#testSameNameSiblings                                  
++      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionSrc               
++      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionDest              
++      org.apache.jackrabbit.test.api.SessionTest#testMoveLockException
++      org.apache.jackrabbit.test.api.NodeTest#testRemoveNodeParentLocked
++      org.apache.jackrabbit.test.api.NodeSetPrimaryTypeTest#testLocked
++      org.apache.jackrabbit.test.api.WorkspaceCopyVersionableTest#testCopyNodesVersionableAndCheckedIn 
++      org.apache.jackrabbit.test.api.WorkspaceMoveVersionableTest#testMoveNodesVersionableAndCheckedIn 
++      org.apache.jackrabbit.test.api.SessionRemoveItemTest#testRemoveLockedChildItem
++      org.apache.jackrabbit.test.api.NodeAddMixinTest#testLocked
++      org.apache.jackrabbit.test.api.NodeCanAddMixinTest#testLocked
++      org.apache.jackrabbit.test.api.NodeRemoveMixinTest#testLocked
++      org.apache.jackrabbit.test.api.WorkspaceCopySameNameSibsTest#testCopyNodesNodeExistsAtDestPath2  
++      org.apache.jackrabbit.test.api.WorkspaceCopyTest#testCopyNodesLocked                             
++      org.apache.jackrabbit.test.api.WorkspaceMoveSameNameSibsTest#testMoveNodesOrderingSupportedByParent 
++      org.apache.jackrabbit.test.api.WorkspaceMoveTest#testMoveNodesLocked                             
++
++      
++      org.apache.jackrabbit.test.api.lock.LockTest#testNodeLocked 
++      org.apache.jackrabbit.test.api.lock.LockTest#testAddRemoveLockToken 
++
++      org.apache.jackrabbit.test.api.lock.SetValueLockExceptionTest#testSetValueLockException  
++
++      org.apache.jackrabbit.test.api.lock.DeepLockTest#testRemoveLockedChild 
++
++      org.apache.jackrabbit.test.api.lock.LockManagerTest#testLockTransfer2 
++      org.apache.jackrabbit.test.api.lock.LockManagerTest#testRemoveLockToken3 
++      org.apache.jackrabbit.test.api.lock.LockManagerTest#testAddLockTokenToAnotherSession 
++
++      org.apache.jackrabbit.test.api.lock.SessionScopedLockTest#testImplicitUnlock
++      org.apache.jackrabbit.test.api.lock.SessionScopedLockTest#testImplicitUnlock2
++
++      
++      org.apache.jackrabbit.test.api.observation.NodeRemovedTest#testMultiNodesRemoved  
++      org.apache.jackrabbit.test.api.observation.NodeMovedTest#testMoveWithRemove       
++      org.apache.jackrabbit.test.api.observation.GetInfoTest#testPropertyAdded          
++      org.apache.jackrabbit.test.api.observation.GetIdentifierTest#testNodeMoved  
++      org.apache.jackrabbit.test.api.observation.NodeReorderTest#testNodeReorderAddRemove          
++      org.apache.jackrabbit.test.api.observation.NodeReorderTest#testNodeReorderSameName           
++      org.apache.jackrabbit.test.api.observation.NodeReorderTest#testNodeReorderSameNameWithRemove 
++      org.apache.jackrabbit.core.observation.ReorderTest                                           
++      org.apache.jackrabbit.core.observation.ShareableNodesTest#testAddShare                       
++      org.apache.jackrabbit.core.observation.ShareableNodesTest#testRemoveShare                    
++
++      
++      org.apache.jackrabbit.test.api.version.VersionTest#testMerge
++      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testMerge
++      org.apache.jackrabbit.test.api.version.RestoreTest#testRestoreLabel
++      org.apache.jackrabbit.test.api.version.RestoreTest#testRestoreLabelJcr2
++      org.apache.jackrabbit.test.api.version.WorkspaceRestoreTest
++      org.apache.jackrabbit.test.api.version.MergeCancelMergeTest
++      org.apache.jackrabbit.test.api.version.MergeCheckedoutSubNodeTest
++      org.apache.jackrabbit.test.api.version.MergeDoneMergeTest
++      org.apache.jackrabbit.test.api.version.MergeNodeIteratorTest
++      org.apache.jackrabbit.test.api.version.MergeNodeTest
++      org.apache.jackrabbit.test.api.version.MergeShallowTest
++      org.apache.jackrabbit.test.api.version.MergeNonVersionableSubNodeTest
++      org.apache.jackrabbit.test.api.version.MergeSubNodeTest
++
++      
++      org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest#testMoveSubTreeBack4     
++      org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest#testMoveDestParent2      
++      org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest#testMoveDestParent4      
++
++      
++      org.apache.jackrabbit.test.api.query.ElementTest#testElementTestNameTestSomeNTWithSNS          
++      org.apache.jackrabbit.test.api.query.SaveTest#testItemExistsException                          
++      org.apache.jackrabbit.test.api.query.SaveTest#testLockException
++      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoin                                      
++      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinNtBase                                
++      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinFilterPrimaryType                     
++      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinSNS                                   
++
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtEnd                             
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStart                           
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStartAndEnd                     
++      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragment                     
++      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragmentEndsWithDots         
++      org.apache.jackrabbit.core.query.ExcerptTest#testPreferPhrase                                  
++
++      org.apache.jackrabbit.core.query.QueryResultTest#testSkip                                      
++      org.apache.jackrabbit.core.query.SimilarQueryTest#testSimilar                                  
++      org.apache.jackrabbit.core.query.DerefTest#testDeref                                           
++      org.apache.jackrabbit.core.query.DerefTest#testDerefInPredicate                                
++      org.apache.jackrabbit.core.query.DerefTest#testRewrite                                         
++      org.apache.jackrabbit.core.query.DerefTest#testDerefToVersionNode                              
++      org.apache.jackrabbit.core.query.DerefTest#testMultipleDeref                                   
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testMultipleOrExpressions                   
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testContainsPropScopeSQL                    
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testContainsPropScopeXPath                  
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex0Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex1Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex2Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex3Descendant                            
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testGeneralComparison                         
++      org.apache.jackrabbit.core.query.FnNameQueryTest#testLikeWithPrefix                            
++      org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest#testInvalidQuery                      
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenNoEscaping                
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedFull               
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedNode               
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQuery                          
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQueryDeep                      
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testMultiRelation                          
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testLike                                   
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testContains                               
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testStarNameTest                           
++      org.apache.jackrabbit.core.query.SelectClauseTest#testSameNameSiblingSQL                       
++      org.apache.jackrabbit.core.query.ShareableNodeTest#testName                                    
++      org.apache.jackrabbit.core.query.ShareableNodeTest#testPathConstraint                          
++      org.apache.jackrabbit.oak.jcr.query.QueryTest#fnNameEncoding</known.issues>
++                <mongo.host>127.0.0.1</mongo.host>
++                <mongo.port>27017</mongo.port>
++                <mongo.db>MongoMKDB</mongo.db>
++                <mongo.db2>MongoMKDB2</mongo.db2>
++                <mongo.url>${mongo.url}</mongo.url>
++                <segment.db>SegmentMK</segment.db>
++                <nsfixtures>SEGMENT_MK</nsfixtures>
++              </systemPropertyVariables>
++              <redirectTestOutputToFile>true</redirectTestOutputToFile>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++                </property>
++              </properties>
++              <forkMode>once</forkMode>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
++        <configuration combine.self="override">
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-3930_b939aa6e/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-3930_b939aa6e/oak-jcr/target/classes -Djaguar2.noDump=true -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true</argLine>
++          <systemPropertyVariables>
++            <known.issues>org.apache.jackrabbit.test.api.AddNodeTest#testSameNameSiblings                                  
++      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionSrc               
++      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionDest              
++      org.apache.jackrabbit.test.api.SessionTest#testMoveLockException
++      org.apache.jackrabbit.test.api.NodeTest#testRemoveNodeParentLocked
++      org.apache.jackrabbit.test.api.NodeSetPrimaryTypeTest#testLocked
++      org.apache.jackrabbit.test.api.WorkspaceCopyVersionableTest#testCopyNodesVersionableAndCheckedIn 
++      org.apache.jackrabbit.test.api.WorkspaceMoveVersionableTest#testMoveNodesVersionableAndCheckedIn 
++      org.apache.jackrabbit.test.api.SessionRemoveItemTest#testRemoveLockedChildItem
++      org.apache.jackrabbit.test.api.NodeAddMixinTest#testLocked
++      org.apache.jackrabbit.test.api.NodeCanAddMixinTest#testLocked
++      org.apache.jackrabbit.test.api.NodeRemoveMixinTest#testLocked
++      org.apache.jackrabbit.test.api.WorkspaceCopySameNameSibsTest#testCopyNodesNodeExistsAtDestPath2  
++      org.apache.jackrabbit.test.api.WorkspaceCopyTest#testCopyNodesLocked                             
++      org.apache.jackrabbit.test.api.WorkspaceMoveSameNameSibsTest#testMoveNodesOrderingSupportedByParent 
++      org.apache.jackrabbit.test.api.WorkspaceMoveTest#testMoveNodesLocked                             
++
++      
++      org.apache.jackrabbit.test.api.lock.LockTest#testNodeLocked 
++      org.apache.jackrabbit.test.api.lock.LockTest#testAddRemoveLockToken 
++
++      org.apache.jackrabbit.test.api.lock.SetValueLockExceptionTest#testSetValueLockException  
++
++      org.apache.jackrabbit.test.api.lock.DeepLockTest#testRemoveLockedChild 
++
++      org.apache.jackrabbit.test.api.lock.LockManagerTest#testLockTransfer2 
++      org.apache.jackrabbit.test.api.lock.LockManagerTest#testRemoveLockToken3 
++      org.apache.jackrabbit.test.api.lock.LockManagerTest#testAddLockTokenToAnotherSession 
++
++      org.apache.jackrabbit.test.api.lock.SessionScopedLockTest#testImplicitUnlock
++      org.apache.jackrabbit.test.api.lock.SessionScopedLockTest#testImplicitUnlock2
++
++      
++      org.apache.jackrabbit.test.api.observation.NodeRemovedTest#testMultiNodesRemoved  
++      org.apache.jackrabbit.test.api.observation.NodeMovedTest#testMoveWithRemove       
++      org.apache.jackrabbit.test.api.observation.GetInfoTest#testPropertyAdded          
++      org.apache.jackrabbit.test.api.observation.GetIdentifierTest#testNodeMoved  
++      org.apache.jackrabbit.test.api.observation.NodeReorderTest#testNodeReorderAddRemove          
++      org.apache.jackrabbit.test.api.observation.NodeReorderTest#testNodeReorderSameName           
++      org.apache.jackrabbit.test.api.observation.NodeReorderTest#testNodeReorderSameNameWithRemove 
++      org.apache.jackrabbit.core.observation.ReorderTest                                           
++      org.apache.jackrabbit.core.observation.ShareableNodesTest#testAddShare                       
++      org.apache.jackrabbit.core.observation.ShareableNodesTest#testRemoveShare                    
++
++      
++      org.apache.jackrabbit.test.api.version.VersionTest#testMerge
++      org.apache.jackrabbit.test.api.version.VersionHistoryTest#testMerge
++      org.apache.jackrabbit.test.api.version.RestoreTest#testRestoreLabel
++      org.apache.jackrabbit.test.api.version.RestoreTest#testRestoreLabelJcr2
++      org.apache.jackrabbit.test.api.version.WorkspaceRestoreTest
++      org.apache.jackrabbit.test.api.version.MergeCancelMergeTest
++      org.apache.jackrabbit.test.api.version.MergeCheckedoutSubNodeTest
++      org.apache.jackrabbit.test.api.version.MergeDoneMergeTest
++      org.apache.jackrabbit.test.api.version.MergeNodeIteratorTest
++      org.apache.jackrabbit.test.api.version.MergeNodeTest
++      org.apache.jackrabbit.test.api.version.MergeShallowTest
++      org.apache.jackrabbit.test.api.version.MergeNonVersionableSubNodeTest
++      org.apache.jackrabbit.test.api.version.MergeSubNodeTest
++
++      
++      org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest#testMoveSubTreeBack4     
++      org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest#testMoveDestParent2      
++      org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest#testMoveDestParent4      
++
++      
++      org.apache.jackrabbit.test.api.query.ElementTest#testElementTestNameTestSomeNTWithSNS          
++      org.apache.jackrabbit.test.api.query.SaveTest#testItemExistsException                          
++      org.apache.jackrabbit.test.api.query.SaveTest#testLockException
++      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoin                                      
++      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinNtBase                                
++      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinFilterPrimaryType                     
++      org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinSNS                                   
++
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtEnd                             
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStart                           
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStartAndEnd                     
++      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragment                     
++      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragmentEndsWithDots         
++      org.apache.jackrabbit.core.query.ExcerptTest#testPreferPhrase                                  
++
++      org.apache.jackrabbit.core.query.QueryResultTest#testSkip                                      
++      org.apache.jackrabbit.core.query.SimilarQueryTest#testSimilar                                  
++      org.apache.jackrabbit.core.query.DerefTest#testDeref                                           
++      org.apache.jackrabbit.core.query.DerefTest#testDerefInPredicate                                
++      org.apache.jackrabbit.core.query.DerefTest#testRewrite                                         
++      org.apache.jackrabbit.core.query.DerefTest#testDerefToVersionNode                              
++      org.apache.jackrabbit.core.query.DerefTest#testMultipleDeref                                   
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testMultipleOrExpressions                   
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testContainsPropScopeSQL                    
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testContainsPropScopeXPath                  
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex0Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex1Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex2Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex3Descendant                            
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testGeneralComparison                         
++      org.apache.jackrabbit.core.query.FnNameQueryTest#testLikeWithPrefix                            
++      org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest#testInvalidQuery                      
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenNoEscaping                
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedFull               
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedNode               
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQuery                          
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQueryDeep                      
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testMultiRelation                          
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testLike                                   
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testContains                               
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testStarNameTest                           
++      org.apache.jackrabbit.core.query.SelectClauseTest#testSameNameSiblingSQL                       
++      org.apache.jackrabbit.core.query.ShareableNodeTest#testName                                    
++      org.apache.jackrabbit.core.query.ShareableNodeTest#testPathConstraint                          
++      org.apache.jackrabbit.oak.jcr.query.QueryTest#fnNameEncoding</known.issues>
++            <mongo.host>127.0.0.1</mongo.host>
++            <mongo.port>27017</mongo.port>
++            <mongo.db>MongoMKDB</mongo.db>
++            <mongo.db2>MongoMKDB2</mongo.db2>
++            <mongo.url>${mongo.url}</mongo.url>
++            <segment.db>SegmentMK</segment.db>
++            <nsfixtures>SEGMENT_MK</nsfixtures>
++          </systemPropertyVariables>
++          <redirectTestOutputToFile>true</redirectTestOutputToFile>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++            </property>
++          </properties>
++          <forkMode>once</forkMode>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++      </plugin>
+     </plugins>
+   </build>
+-
+   <dependencies>
+     <!-- Optional OSGi dependencies, used only when running within OSGi -->
+     <dependency>
+@@ -188,24 +441,22 @@
+       <artifactId>org.osgi.compendium</artifactId>
+       <scope>provided</scope>
+     </dependency>
+-      <dependency>
+-          <groupId>biz.aQute.bnd</groupId>
+-          <artifactId>bndlib</artifactId>
+-          <scope>provided</scope>
+-      </dependency>
+-      <dependency>
+-          <!-- somehow the 1.6.0_65 compiler crashes on osx without this. -->
+-          <groupId>org.apache.felix</groupId>
+-          <artifactId>org.apache.felix.scr.annotations</artifactId>
+-          <scope>provided</scope>
+-      </dependency>
+-
++    <dependency>
++      <groupId>biz.aQute.bnd</groupId>
++      <artifactId>bndlib</artifactId>
++      <scope>provided</scope>
++    </dependency>
++    <dependency>
++      <!-- somehow the 1.6.0_65 compiler crashes on osx without this. -->
++      <groupId>org.apache.felix</groupId>
++      <artifactId>org.apache.felix.scr.annotations</artifactId>
++      <scope>provided</scope>
++    </dependency>
+     <dependency>
+       <groupId>javax.jcr</groupId>
+       <artifactId>jcr</artifactId>
+       <version>2.0</version>
+     </dependency>
+-
+     <dependency>
+       <groupId>org.apache.jackrabbit</groupId>
+       <artifactId>oak-core</artifactId>
+@@ -259,7 +510,6 @@
+       <artifactId>jackrabbit-jcr-commons</artifactId>
+       <version>${jackrabbit.version}</version>
+     </dependency>
+-
+     <dependency>
+       <groupId>com.google.guava</groupId>
+       <artifactId>guava</artifactId>
+@@ -268,13 +518,11 @@
+       <groupId>org.slf4j</groupId>
+       <artifactId>slf4j-api</artifactId>
+     </dependency>
+-
+     <!-- Findbugs annotations -->
+     <dependency>
+       <groupId>com.google.code.findbugs</groupId>
+       <artifactId>jsr305</artifactId>
+     </dependency>
+-
+     <!-- Test dependencies -->
+     <dependency>
+       <groupId>junit</groupId>
+@@ -332,7 +580,7 @@
+       <groupId>org.apache.jackrabbit</groupId>
+       <artifactId>jackrabbit-jcr-server</artifactId>
+       <version>${jackrabbit.version}</version>
+-       <scope>test</scope>
++      <scope>test</scope>
+     </dependency>
+     <dependency>
+       <groupId>org.apache.geronimo.specs</groupId>
+@@ -366,5 +614,35 @@
+       <artifactId>commons-lang</artifactId>
+       <scope>test</scope>
+     </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
+   </dependencies>
+-</project>
++</project>
+\ No newline at end of file

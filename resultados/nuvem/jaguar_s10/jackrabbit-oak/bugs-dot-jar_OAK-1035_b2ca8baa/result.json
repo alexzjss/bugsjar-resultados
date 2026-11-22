@@ -1,0 +1,59 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1035_b2ca8baa",
+ "modulos": "oak-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 313,
+ "segundos_maven_jaguar2": 135,
+ "segundos_jaguar1": 170,
+ "testes": 1269,
+ "passaram": 1183,
+ "falhas": 2,
+ "erros": 0,
+ "pulados": 84,
+ "tests_run_final": [
+  1269,
+  2,
+  0,
+  84
+ ],
+ "ref_tests_run_final": [
+  1269,
+  1,
+  0,
+  84
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.index.property.PropertyIndexTest.costEstimation",
+  "org.apache.jackrabbit.oak.plugins.mongomk.SimpleTest.commitRoot"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 1450,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.9",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "-Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1035_b2ca8baa/oak-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1035_b2ca8baa/oak-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 16014,
+ "jaguar1_primeiro_erro": "WARNING: Exception executing isMaster command on /127.0.0.1:27017",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
