@@ -32,7 +32,8 @@ if [ -d /usr/lib/jvm/java-8-openjdk-amd64 ]; then export JAVA_HOME=/usr/lib/jvm/
 TOOLS=/tmp/jaguar_tools
 if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ]; then
   mkdir -p "$TOOLS"
-  cp "$REPO/ferramentas/jaguar2/org.jacoco.agent-0.8.7-runtime.jar" "$REPO/ferramentas/jaguar1/jacocoagent.jar" \
+  # cp -f: cópia antiga e read-only de outra execução não pode bloquear a cópia (ex.: "File exists")
+  cp -f "$REPO/ferramentas/jaguar2/org.jacoco.agent-0.8.7-runtime.jar" "$REPO/ferramentas/jaguar1/jacocoagent.jar" \
      "$REPO/ferramentas/jaguar1/jaguar-core-1.0.0-jar-with-dependencies.jar" "$REPO/ferramentas/nuvem/settings_nuvem.xml" "$TOOLS/"
   chmod -R a+rX "$TOOLS"; touch "$TOOLS/ok"
 fi
@@ -40,7 +41,10 @@ AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar"; AG1="$TOOLS/jacocoagent.jar"; J
 
 mkdir -p "$FINAL"
 [ -f "$FINAL/result.json" ] && exit 0          # já feito (retomável)
-mkdir "$FINAL/.claim" 2>/dev/null || exit 0     # reserva atômica (diretório vazio: o git ignora)
+# reserva (.claim/pid): pula se outro worker vivo já pegou o bug; reserva de execução morta (sessão caída) é retomada
+CLAIM="$WORK/claim_$B"   # fora do repositório: o commit periódico não leva o pid
+if [ -f "$CLAIM/pid" ] && kill -0 "$(cat "$CLAIM/pid" 2>/dev/null)" 2>/dev/null; then exit 0; fi
+mkdir -p "$CLAIM"; echo $$ > "$CLAIM/pid"
 rm -rf "$OUT"; mkdir -p "$OUT/jaguar2" "$OUT/jaguar1"
 inicio=$(date +%s)
 rm -rf "$WT"
