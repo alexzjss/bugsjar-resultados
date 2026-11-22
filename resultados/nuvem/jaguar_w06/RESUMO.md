@@ -34,7 +34,7 @@ Tempo de relógio: 1.98 h; 8 bugs; 4.0 bugs/hora
 
 ## Notas da execução (intervenções manuais)
 
-Esta é a 4ª tentativa da frente w06. Esta execução completou os 8 bugs da lista (`lotes/rodada4/jaguar_w06.txt`).
+Esta é a 3ª tentativa da frente w06 (as anteriores pararam no meio do lote). Esta execução completou os 8 bugs da lista (`lotes/rodada4/jaguar_w06.txt`).
 Maven e Jaguar 2 deram `ok` nos 8. O Jaguar 1 deu `ok` só nos 3 bugs CAMEL.
 
 1. **Jaguar 1 dos bugs ACCUMULO travou e foi encerrado à mão (5 bugs).** Os processos `JaguarRunner` de
