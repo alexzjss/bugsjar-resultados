@@ -14,18 +14,34 @@ Tempo de relógio: 1.71 h; 8 bugs; 4.7 bugs/hora
 
 | projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| jackrabbit-oak | 8 | 7 | 4 | 7 | 4 | 4 | 34.6 | 4.61 |
-| **total** | **8** | **7** | **4** | **7** | **4** | **4** | **34.6** | **4.61** |
+| jackrabbit-oak | 8 | 8 | 6 | 8 | 6 | 5 | 30.2 | 4.03 |
+| **total** | **8** | **8** | **6** | **8** | **6** | **5** | **30.2** | **4.03** |
 
 ## Status por ferramenta
 
-- status: ok 7, timeout 1
-- jaguar2: ok 4, sem_saida 3, timeout 1
-- jaguar1: ok 7, sem_saida_rc1 1
+- status: ok 8
+- jaguar2: ok 6, sem_saida 2
+- jaguar1: ok 8
 
 ## Bugs em que algum Jaguar não deu ok
 
-- `bugs-dot-jar_OAK-3324_5f863af6` maven=timeout jaguar2=timeout jaguar1=sem_saida_rc1: Exception in thread "main" java.lang.NoClassDefFoundError: javax/jcr/Credentials
-- `bugs-dot-jar_OAK-3510_01f5a26f` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.123 s <<< FAILURE! - in org.apache.jackrabbit.oak.spi.security.authentication.external.ExternalIdentityRef
 - `bugs-dot-jar_OAK-3872_c13708e3` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 22, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 3.024 s <<< FAILURE! - in org.apache.jackrabbit.oak.plugins.document.blob.RDBBlobStoreTest
 - `bugs-dot-jar_OAK-3897_94c6c575` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 10, Failures: 1, Errors: 2, Skipped: 0, Time elapsed: 0.077 s <<< FAILURE! - in org.apache.jackrabbit.oak.plugins.document.DocumentMKResetTest
+
+## Estado por bug (final, com tentativas)
+
+| bug | maven | jaguar2 | jaguar1 | tentativas e correções |
+|---|---|---|---|---|
+| OAK-3123 | ok | ok | ok | 1 |
+| OAK-3333 | ok | ok | ok | 1 |
+| OAK-3377 | ok | ok | ok | 1 |
+| OAK-3411 | ok | ok | ok | 1 |
+| OAK-3324 | ok | ok | ok | 1: timeout de 3600 s no Maven com Jaguar 2 e Jaguar 1 sem XML; 2: reexecutado com `TIMEOUT_S=7200` (1555 s, ok). Tentativa anterior em `_tentativas_anteriores/` |
+| OAK-3510 | ok | ok | ok | 1: Jaguar 2 `sem_saida` falso (CSV com 1 linha, sem cabeçalho, e o critério exigia mais de uma linha); 2: reexecutado com o critério corrigido em `rodar_bug_jaguar.sh` (34 s, ok). Tentativa anterior em `_tentativas_anteriores/` |
+| OAK-3872 | ok | sem_saida | ok | 1: sem `jaguar2.csv`; 2: relatórios do Surefire 2.22.2 forçado (tentativa 4 do pipeline), o listener não gravou nada. Sem correção aplicada além disso |
+| OAK-3897 | ok | sem_saida | ok | 1: CSV vazio; 2: mesmo caso do OAK-3872 (Surefire 2.22.2 forçado). Sem correção aplicada além disso |
+
+Observações:
+- OAK-3872 e OAK-3897 têm `jacoco.exec` e BUILD SUCCESS com os testes do oak-core, mas o listener do Jaguar 2 não gerou CSV. A injeção não reportou erro (`injecao.err` vazio). A causa não foi identificada nos logs; fica registrada para investigação.
+- Correção aplicada na rodada: o critério `tem_j2` de `rodar_bug_jaguar.sh` aceita CSV sem cabeçalho (commit `dc3530d89`). Os bugs que já tinham saída de mais de uma linha não mudam de status.
+- Pasta `_tentativas_anteriores/`: primeira tentativa de OAK-3324 e OAK-3510, preservada integralmente.
