@@ -76,6 +76,8 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   FLAGS=(-B -V -s "$SETTINGS" -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true
     -Drat.skip=true -Drat.ignoreErrors=true -Drat.numUnapprovedLicenses=100000 -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true
     -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Djacoco.skip=true -Dclirr.skip=true -Dmaven.yuicompressor.skip=true)
+  # flags extras só para um bug (ex.: MVN_EXTRA="-Dproject.build.sourceEncoding=ISO-8859-1"), ajuste manual registrado no commit
+  [ -n "${MVN_EXTRA:-}" ] && FLAGS+=(${MVN_EXTRA})
 
   # ---- 1. pom efetivo e injeção do Jaguar 2 ----
   PLARG=(); [ "$MODS" != "." ] && PLARG=(-pl "$MODS")
