@@ -1,35 +1,45 @@
-# Lote jaguar_w01 - resumo (Jaguar 2 + Jaguar 1)
+# jaguar_w01: rodada 4 (8 bugs ACCUMULO), Maven + Jaguar 2 + Jaguar 1
 
-```
-inicio=2026-11-22T09:08:00+00:00
-workers=3
-nproc=4
-Mem:              15           0          14           0           0          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33099 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=33099 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-11-22T10:06:52+00:00
-```
+Branch `jaguar-w01`. Pipeline: `ferramentas/nuvem/rodar_lote_jaguar.sh jaguar_w01 3`, JDK 8, 4 vCPUs, 15 GB.
 
-Tempo de relógio: 0.98 h; 8 bugs; 8.2 bugs/hora
+## Estado final (última tentativa de cada bug)
 
-| projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| accumulo | 8 | 8 | 3 | 5 | 0 | 4 | 76.1 | 10.15 |
-| **total** | **8** | **8** | **3** | **5** | **0** | **4** | **76.1** | **10.15** |
+| bug | módulo | maven | jaguar2 | jaguar1 | testes | falhas | linhas J2 | tentativa |
+|---|---|---|---|---|---|---|---|---|
+| ACCUMULO-151_b007b22e | (raiz) | ok | ok | timeout (3 h) | 272 | 2 | 334 | 1 + 2 (J1 3 h) |
+| ACCUMULO-178_2f0643a9 | (raiz) | ok | ok | timeout (3 h) | 259 | 4 | 1691 | 1 + 2 (J1 3 h) |
+| ACCUMULO-178_efef09b0 | (raiz) | ok | ok | timeout (3 h) | 272 | 4 | 1702 | 1 + 2 (J1 3 h) |
+| ACCUMULO-1544_0cf2ff72 | minicluster | ok | sem_saida | ok | 4 | 0 | 0 | 1 + ASM 1ª (ok) + ASM 2ª (sem_saida) |
+| ACCUMULO-1730_872b6db3 | core | ok | sem_saida | ok | 510 | 4 | 0 | 1 + ASM 1ª (sortpom) + ASM 2ª (sem_saida) |
+| ACCUMULO-1732_941e3cb1 | core | ok | sem_saida | ok | 510 | 0 | 0 | 1 + ASM 1ª (sortpom) + ASM 2ª (sem_saida) |
+| ACCUMULO-1800_3143b9c5 | proxy | ok | sem_saida | ok | 33 | 1 | 0 | 1 + ASM 1ª (sortpom) + ASM 2ª (sem_saida) |
+| ACCUMULO-1800_8ec4cb84 | proxy | ok | sem_saida | ok | 34 | 0 | 0 | 1 + ASM 1ª (sortpom) + ASM 2ª (sem_saida) |
 
-## Status por ferramenta
+Resumo: Maven ok em 8/8. Jaguar 1 ok em 5/8 (1544, 1730, 1732, 1800 ×2); timeout em 3/8 (151, 178 ×2), mesmo com 3 h.
+Jaguar 2 gerou saída em 3/8 (151, 178 ×2); sem_saida em 5/8 (1544, 1730, 1732, 1800 ×2).
 
-- status: ok 8
-- jaguar2: sem_saida 5, ok 3
-- jaguar1: ok 5, timeout 3
+## Diagnóstico
 
-## Bugs em que algum Jaguar não deu ok
+- **Jaguar 2 sem_saida.** O classpath de teste traz `asm:asm:3.1` (ASM 3, onde `ClassVisitor` é interface)
+  antes de `org.ow2.asm:asm:9.1`, que o JaCoCo 0.8.7 usa. O log mostra
+  `ClassProbesVisitor has interface org.objectweb.asm.ClassVisitor as super class`, e o listener não grava o CSV.
+  No 1544 (minicluster) a JVM do Surefire também cai no fim do teste (`forked VM terminated`).
+- **Ajuste de ASM (`ajuste_asm_pom.py`, `AJUSTE_ASM=1`).** Acrescenta `org.ow2.asm:asm:9.1` (test) ao POM do módulo.
+  Problemas em 2 rodadas: (1) a primeira versão inseriu fora da ordem do sortpom (`falha_build` em 20 s);
+  (2) a versão corrigida ordena por escopo/groupId/artifactId, mas não basta: a dependência direta é declarada
+  depois do `asm-3.1` transitivo e o Maven põe a ordem de declaração no classpath. O erro persiste no 1544 e nos
+  outros 4 bugs ficaram `sem_saida`. **O ajuste não resolveu.**
+- **Jaguar 1 timeout** (151, 178 ×2). Mesmo com 3 h (`J1_TIMEOUT_S=10800`) não terminou. Não investigado a fundo.
 
-- `bugs-dot-jar_ACCUMULO-151_b007b22e` maven=ok jaguar2=ok jaguar1=timeout: [ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.054 s <<< FAILURE! -- in org.apache.accumulo.core.iterators.CombinerTest
-- `bugs-dot-jar_ACCUMULO-1544_0cf2ff72` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 9.608 s <<< FAILURE! - in org.apache.accumulo.minicluster.MiniAccumuloClusterTest
-- `bugs-dot-jar_ACCUMULO-1730_872b6db3` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 18, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 0.031 s <<< FAILURE! - in org.apache.accumulo.core.security.ColumnVisibilityTest
-- `bugs-dot-jar_ACCUMULO-1732_941e3cb1` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 6, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 72 s <<< FAILURE! - in org.apache.accumulo.core.client.mapreduce.AccumuloInputFormatTest
-- `bugs-dot-jar_ACCUMULO-178_2f0643a9` maven=ok jaguar2=ok jaguar1=timeout: [ERROR] There are test failures.
-- `bugs-dot-jar_ACCUMULO-178_efef09b0` maven=ok jaguar2=ok jaguar1=timeout: [ERROR] Tests run: 4, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 1.713 s <<< FAILURE! -- in org.apache.accumulo.core.iterators.FamilyIntersectingIteratorTest
-- `bugs-dot-jar_ACCUMULO-1800_3143b9c5` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 21.033 s <<< FAILURE! - in org.apache.accumulo.proxy.SimpleTest
-- `bugs-dot-jar_ACCUMULO-1800_8ec4cb84` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 11, Failures: 0, Errors: 10, Skipped: 0, Time elapsed: 7.011 s <<< FAILURE! - in org.apache.accumulo.proxy.SimpleTest
+## Próximo passo sugerido
+
+- Jaguar 2: testar `classpathDependencyExcludes` do Surefire (excluir `asm:asm`) ou `<exclusions>` no módulo, não só
+  acrescentar a dependência; decidir se os testes de ASM 3 podem ser excluídos.
+- Jaguar 1: inspecionar `jaguar1/jaguar1_*.log.gz` de 151 e 178 para ver onde trava.
+
+## Onde estão as tentativas anteriores
+
+`_tentativa1/` (rodada inicial: Jaguar 2 sem_saida em 5 bugs, Jaguar 1 timeout em 3, 1h),
+`_tentativa2/` (ASM 1ª versão: sortpom), `_tentativa3/` (ASM 2ª: sem_saida). CSV de cada uma em `*/tentativas_csv/`.
+Pastas de cada bug em `accumulo/<bug>/` são a última tentativa. `tentativas.txt` lista as etapas de cada uma.
+Para cada bug: `result.json`, `maven.log.gz`, `tests.tsv`, `surefire-reports.tar.gz`, `jaguar2/`, `jaguar1/`.
