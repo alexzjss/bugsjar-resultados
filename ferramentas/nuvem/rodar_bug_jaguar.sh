@@ -49,6 +49,13 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   cd "$WT"
   [ -f .bugs-dot-jar/test-results.txt ] && gzip -c .bugs-dot-jar/test-results.txt > "$OUT/ref_test-results.txt.gz"
   [ -f .bugs-dot-jar/developer-patch.diff ] && cp .bugs-dot-jar/developer-patch.diff "$OUT/"
+  # projeto sem pom na raiz (ex.: WICKET-16: cada módulo é um projeto Maven isolado; o dataset roda o mvn dentro dele):
+  # o módulo vira a raiz do Maven, do Jaguar 2 e do Jaguar 1. O nome do módulo continua no resultado (MODS_NOME).
+  MODS_NOME="$MODS"
+  if [ "$MODS" != "." ] && [ ! -f pom.xml ] && [ -f "$MODS/pom.xml" ] && [ "$(echo "$MODS" | tr ',' '\n' | wc -l)" -eq 1 ]; then
+    CLONE_ROOT="$WT"; WT="$WT/$MODS"; cd "$WT"; MODS="."
+    echo "raiz sem pom.xml: mvn rodado dentro do módulo $MODS_NOME" >> "$OUT/tentativas.txt" 2>/dev/null || true
+  fi
   if [ "$MODS" = "." ]; then MODLIST=("."); else IFS=',' read -r -a MODLIST <<< "$MODS"; fi
   ESC=(); SKIPF=()
   if [ "$MODS" != "." ]; then ESC=(-pl "$MODS" -am -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false -DskipTests=true); SKIPF=(--skiptests-false); fi
@@ -83,6 +90,8 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
         --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+      # junit do pom efetivo `provided` (herdado do pai): o junit injetado (test) não pode tirá-lo do compile (ajuste do pipeline)
+      [ -f "$WT/.jaguar-effective-pom.xml" ] && python3 "$REPO/ferramentas/nuvem/ajuste_junit_provided.py" "$m/pom.xml" "$WT/.jaguar-effective-pom.xml" >> "$OUT/jaguar2/injecao.err" 2>&1
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
     done
@@ -192,7 +201,7 @@ fi
 fim=$(date +%s)
 segundos=$(( fim - inicio ))
 
-python3 "$REPO/ferramentas/nuvem/resumo_bug_jaguar.py" "$OUT" "$P" "$B" "$MODS" "$st" "${rc:-}" "$segundos" "${mvn_s:-}" \
+python3 "$REPO/ferramentas/nuvem/resumo_bug_jaguar.py" "$OUT" "$P" "$B" "${MODS_NOME:-$MODS}" "$st" "${rc:-}" "$segundos" "${mvn_s:-}" \
   "${j2}" "${j1}" "${j1_s:-}" "$CSV"
 [ -f "$OUT/maven.log" ] && gzip -f "$OUT/maven.log"
 # convenção do repositório: arquivo de 1 MB ou mais vai em .gz (conteúdo original, byte a byte)
@@ -202,5 +211,5 @@ mv "$OUT/result.json" "$WORK/result_$B.json" 2>/dev/null
 cp -r "$OUT/." "$FINAL/" && mv "$WORK/result_$B.json" "$FINAL/result.json" 2>/dev/null
 rm -rf "$OUT"
 rmdir "$FINAL/.claim" 2>/dev/null
-cd / && rm -rf "$WT"
+cd / && rm -rf "${CLONE_ROOT:-$WT}"
 exit 0
