@@ -25,6 +25,15 @@ Tentativas (em `tentativas_anteriores/wicket/`, arquivadas sem apagar):
 
 Limite de duas correções atingido. Próximo passo sugerido (fora deste lote): forçar o provider do Surefire junto com a versão (ou não forçar 2.22.2 nesse módulo) e tratar o classpath de ASM dentro do pom de teste, o que exige mexer no injetor e fica para decisão do usuário.
 
+## Problemas do pipeline registrados (não corrigidos neste lote)
+
+Decisão: o injetor (`ferramentas/nuvem/injetar_jaguar2.py`) e o pom de teste na `main` não foram alterados. Os dois problemas abaixo afetam só o módulo `wicket-spring`:
+
+1. **Surefire 2.22.2 forçado** (fallback de `rodar_bug_jaguar.sh`, linha ~121): o plugin 2.22.2 carrega providers `surefire-junit47` 2.17, gerando `NoSuchMethodError: SafeThrowable.<init>`. Afeta **WICKET-5662_9aec4f33** e **WICKET-5686_8e794fc4**.
+2. **Classpath de ASM do projeto**: `cglib 3.1` traz `asm 4.2` e `asm-tree/asm-util 5.0.2`, incompatíveis com o JaCoCo 0.8.7 do Jaguar 2 (`IllegalArgumentException` no `ClassVisitor.<init>`). Afeta os mesmos dois bugs. Prepender ASM 9.1 ao bootclasspath removeu esse erro, mas expôs `InsnList.iterator()` do `asm-tree` antigo; prepender também asm-tree/commons/analysis 9.1 não bastou (ver tentativas acima).
+
+Como resolver fica para decisão do usuário: alterar o injetor ou o pom de teste (fora deste lote), ou excluir esses módulos da rodada Jaguar.
+
 ## Ambiente
 
 - Maven 3.9.11 (fallback 3.8.8); JDK 8 para build e testes; javac 7 de fallback; usuário `builder`.
