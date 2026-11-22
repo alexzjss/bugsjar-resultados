@@ -31,3 +31,19 @@ Tempo de relógio: 0.54 h; 8 bugs; 14.7 bugs/hora
 - `bugs-dot-jar_ACCUMULO-3897_699b8bf0` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.772 s <<< FAILURE! - in org.apache.accumulo.master.tableOps.ShutdownTServerTest
 - `bugs-dot-jar_ACCUMULO-414_116d5928` maven=ok jaguar2=ok jaguar1=sem_saida_rc143: [ERROR] There are test failures.
 - `bugs-dot-jar_ACCUMULO-414_ebf22df0` maven=ok jaguar2=ok jaguar1=sem_saida_rc143: [ERROR] There are test failures.
+
+## Notas da execução (intervenção manual)
+
+- **Jaguar 1 travado em 3 bugs (ACCUMULO-334, 414_116d5928, 414_ebf22df0):** o log do Jaguar 1 parou logo depois
+  da análise (14:12:44) com um `NullPointerException` na thread `AccumuloFilesystemAlterationMonitor` (thread não
+  daemon do Accumulo), e a JVM ficou ociosa (~1% CPU) por mais de 25 min, sem gravar `control-flow-1.xml`. Parei
+  as três JVMs manualmente (`kill`) às ~14:43 em vez de esperar o timeout de 3600 s. Por isso o status ficou
+  `sem_saida_rc143` (código 143 = SIGTERM), e não `timeout`. Os logs (`jaguar1_1.log.gz`) estão completos.
+  Causa provável: o JVM não encerra quando a thread do monitor do Accumulo fica viva; não tentei corrigir.
+- **Jaguar 2 `sem_saida` em 3 bugs (ACCUMULO-3383, 3475, 3897):** o `jaguar2.xml` foi gerado, mas o
+  `jaguar2.csv` ficou vazio (0 bytes); `injecao.err` também vazio. Afeta os três que já rodaram com Jaguar 1 `ok`
+  e com o Maven `ok`, mas não tem a causa confirmada. Não fiz ajuste local (não houve tentativa de correção).
+- **Ajustes locais:** nenhum. Não alterei o injetor, o pom de teste nem a `main`.
+- **Mensagens de `cp` em `/tmp/jaguar_tools`:** corridas entre os workers ao copiar as ferramentas; os arquivos
+  já existiam e o marcador `ok` estava presente, então não afetou os resultados.
+- **Ambiente:** `preparar_jaguar.sh` rodou sem erros (JDK 8, javac 7, Maven 3.8.8, usuário `builder`).
