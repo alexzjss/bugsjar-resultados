@@ -1,33 +1,47 @@
-# Lote jaguar_w09 - resumo (Jaguar 2 + Jaguar 1)
+# Lote jaguar_w09 (rodada 4, 8 bugs Flink): resumo
 
-```
-inicio=2026-11-22T04:02:06+00:00
-workers=3
-nproc=4
-Mem:              15           0           9           0           5          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=45871 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=45871 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-11-22T04:22:34+00:00
-```
+Branch `jaguar-w09`. Lista: `lotes/rodada4/jaguar_w09.txt` (ligada como `lotes/jaguar_w09.txt`).
+Pipeline: `ferramentas/nuvem/rodar_lote_jaguar.sh jaguar_w09 3` (3 workers, 4 vCPU, 15 GB, JDK 8, Maven 3.9.11).
+Tempo de relógio: 04:02 a 04:22 UTC (20 min), 8 bugs, 24 bugs/hora.
 
-Tempo de relógio: 0.34 h; 8 bugs; 23.5 bugs/hora
+## Estado por bug
 
-| projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| flink | 8 | 8 | 2 | 8 | 2 | 3 | 7.3 | 0.98 |
-| **total** | **8** | **8** | **2** | **8** | **2** | **3** | **7.3** | **0.98** |
+| bug | módulo | maven | jaguar2 | jaguar1 | testes | falhas | erros | linhas jaguar2.csv | ref reproduzida |
+|---|---|---|---|---|--:|--:|--:|--:|---|
+| FLINK-2713 | flink-streaming-core | ok | sem_saida | ok | 242 | 0 | 1 | 0 | não (ref sem falhas) |
+| FLINK-2734 | flink-streaming-core | ok | sem_saida | ok | 275 | 2 | 0 | 0 | sim |
+| FLINK-2802 | flink-streaming-core | ok | sem_saida | ok | 299 | 1 | 0 | 0 | não |
+| FLINK-2874 | flink-java | ok | sem_saida | ok | 1065 | 2 | 0 | 0 | sim |
+| FLINK-3107 | flink-runtime | ok | **ok** | ok | 964 | 5 | 0 | 250 | não |
+| FLINK-3251 | flink-runtime | ok | **ok** | ok | 940 | 3 | 12 | 128 | não |
+| FLINK-3314 | flink-streaming-java | ok | sem_saida | ok | 243 | 1 | 0 | 0 | não |
+| FLINK-3684 | flink-libraries/flink-cep | ok | sem_saida | ok | 15 | 2 | 0 | 0 | sim |
 
-## Status por ferramenta
+Totais: maven ok 8/8, jaguar1 ok 8/8, jaguar2 ok 2/8 (sem_saida 6/8, todos com testes rodados e
+`jacoco.exec` gravado pelo agente, mas `jaguar2.csv` e `jaguar2.xml` vazios).
 
-- status: ok 8
-- jaguar2: sem_saida 6, ok 2
-- jaguar1: ok 8
+## Jaguar 2: sem_saida (6 bugs)
 
-## Bugs em que algum Jaguar não deu ok
+Em todos os seis, o Surefire 2.22.2 forçado rodou os testes e o agente JaCoCo gravou `jacoco.exec`, mas o
+`JaguarJUnitRunListener` não escreveu `target/jaguar2.csv`. Nenhuma mensagem de erro do listener aparece no log do
+Maven. O mesmo padrão já aparece em 241 bugs das rodadas anteriores (`jaguar_b*`, `jaguar_j*`, `jaguar_k*`).
 
-- `bugs-dot-jar_FLINK-2713_63d9800e` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.313 s <<< FAILURE! - in org.apache.flink.streaming.api.state.StatefulOperatorTest
-- `bugs-dot-jar_FLINK-2734_8b40bb7a` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.056 s <<< FAILURE! - in org.apache.flink.streaming.util.keys.ArrayKeySelectorTest
-- `bugs-dot-jar_FLINK-2802_88a97768` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.422 s <<< FAILURE! - in org.apache.flink.streaming.api.streamtask.StreamIterationHeadTest
-- `bugs-dot-jar_FLINK-2874_17e7b423` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 5, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.022 s <<< FAILURE! - in org.apache.flink.api.java.typeutils.PojoTypeInfoTest
-- `bugs-dot-jar_FLINK-3314_8fc7e7af` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 60.11 s <<< FAILURE! - in org.apache.flink.streaming.runtime.tasks.StreamTaskTest
-- `bugs-dot-jar_FLINK-3684_e3759a5e` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.641 s <<< FAILURE! - in org.apache.flink.cep.operator.CEPOperatorTest
+Tentativa de correção feita (1 de 2 permitidas), em `resultados/nuvem/jaguar_w09_tentativas/README.md`:
+- FLINK-2713 sem o Surefire forçado (Surefire 2.18.1 do projeto, listener injetado): Maven `falha_build` (rc=1).
+  Ou seja, o Surefire 2.22.2 é necessário para o build passar. Jaguar 2 seguiu `sem_saida`, Jaguar 1 falhou
+  (sem classpath de teste completo, `NoClassDefFoundError org/mockito/stubbing/Answer`).
+- Não houve segunda tentativa: o padrão é sistêmico (241 casos), e não encontrei a causa nos logs.
+- O injetor da main não foi alterado.
+
+## Jaguar 2 ok (2 bugs): o que diferencia
+
+FLINK-3107 e FLINK-3251 (flink-runtime) gravaram `jaguar2.csv` com 250 e 128 linhas. São os únicos dois com
+`jaguar2` ok neste lote. Ambos tiveram o mesmo Surefire 2.22.2 forçado que os seis `sem_saida`.
+
+## Obs.
+
+- FLINK-3107 e FLINK-3251 têm log de Maven com "Kill (akka.actor.ActorKilledException)" e "There are test failures"
+  esperados (testes de runtime com Akka e ZooKeeper). Os 12 erros de FLINK-3251 são de ZooKeeper.
+- Saídas grandes em `.gz` como de costume. `jaguar1` tem `control-flow-1.xml` por bug.
+- Aviso `cp: cannot create regular file '/tmp/jaguar_tools/settings_nuvem.xml'`: a cópia das ferramentas já existia
+  (o cache de `/tmp/jaguar_tools` do `preparar_jaguar.sh`). Não afetou os bugs.
