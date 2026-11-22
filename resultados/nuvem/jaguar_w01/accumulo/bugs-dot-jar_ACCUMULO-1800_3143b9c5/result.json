@@ -1,0 +1,57 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-1800_3143b9c5",
+ "modulos": "proxy",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 130,
+ "segundos_maven_jaguar2": 100,
+ "segundos_jaguar1": 23,
+ "testes": 33,
+ "passaram": 32,
+ "falhas": 1,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  33,
+  1,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  33,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.proxy.SimpleTest.testDelete"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.12.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-1800_3143b9c5/proxy/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-1800_3143b9c5/proxy/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 12053,
+ "jaguar1_primeiro_erro": "09:09:48.525 [main] DEBUG JaguarLogger - Added org/apache/accumulo/proxy/thrift/TableExistsException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 21.033 s <<< FAILURE! - in org.apache.accumulo.proxy.SimpleTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
