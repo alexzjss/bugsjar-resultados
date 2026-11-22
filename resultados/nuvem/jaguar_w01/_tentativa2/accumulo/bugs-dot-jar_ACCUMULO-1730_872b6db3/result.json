@@ -1,0 +1,56 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-1730_872b6db3",
+ "modulos": "core",
+ "status": "falha_build",
+ "jaguar2": "falha_build",
+ "jaguar1": "sem_classes",
+ "rc": "1",
+ "segundos_total": 20,
+ "segundos_maven_jaguar2": 14,
+ "segundos_jaguar1": 0,
+ "testes": 0,
+ "passaram": 0,
+ "falhas": 0,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": null,
+ "ref_tests_run_final": [
+  510,
+  4,
+  0,
+  0
+ ],
+ "testes_falhando": [],
+ "ref_testes_falhando": [
+  "org.apache.accumulo.core.security.ColumnVisibilityTest.testParseTreeWithMoreParentheses",
+  "org.apache.accumulo.core.security.ColumnVisibilityTest.testParseTreeWithParenthesesAndTwoChildren",
+  "org.apache.accumulo.core.security.ColumnVisibilityTest.testParseTreeWithParenthesizedChildren"
+ ],
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.accumulo.core.security.ColumnVisibilityTest.testParseTreeWithMoreParentheses",
+  "org.apache.accumulo.core.security.ColumnVisibilityTest.testParseTreeWithParenthesesAndTwoChildren",
+  "org.apache.accumulo.core.security.ColumnVisibilityTest.testParseTreeWithParenthesizedChildren"
+ ],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.12.4",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-1730_872b6db3/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-1730_872b6db3/core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 0,
+ "jaguar1_primeiro_erro": "",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] The xml element <groupId>com.beust</groupId> should be placed before <groupId>org.ow2.asm</groupId>",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

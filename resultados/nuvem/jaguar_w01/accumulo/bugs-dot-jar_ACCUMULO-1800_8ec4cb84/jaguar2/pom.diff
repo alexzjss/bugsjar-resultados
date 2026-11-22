@@ -1,5 +1,5 @@
---- proxy/pom.xml.orig	2026-11-22 06:02:54.475408666 +0000
-+++ proxy/pom.xml	2026-11-22 06:02:54.583292306 +0000
+--- proxy/pom.xml.orig	2026-11-22 09:05:31.522128082 +0000
++++ proxy/pom.xml	2026-11-22 09:05:31.621729153 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -22,9 +22,9 @@
  <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
    <modelVersion>4.0.0</modelVersion>
    <parent>
-@@ -26,6 +10,12 @@
-   <name>Proxy</name>
-   <dependencies>
+@@ -65,6 +49,12 @@
+       <scope>provided</scope>
+     </dependency>
      <dependency>
 +      <groupId>org.ow2.asm</groupId>
 +      <artifactId>asm</artifactId>
@@ -32,9 +32,9 @@
 +      <scope>test</scope>
 +    </dependency>
 +    <dependency>
-       <groupId>com.beust</groupId>
-       <artifactId>jcommander</artifactId>
-     </dependency>
+       <groupId>org.slf4j</groupId>
+       <artifactId>slf4j-api</artifactId>
+       <scope>provided</scope>
 @@ -75,6 +65,36 @@
        <scope>provided</scope>
      </dependency>

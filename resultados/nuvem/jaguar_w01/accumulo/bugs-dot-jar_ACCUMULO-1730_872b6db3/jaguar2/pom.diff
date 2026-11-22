@@ -1,5 +1,5 @@
---- core/pom.xml.orig	2026-11-22 06:02:33.424095961 +0000
-+++ core/pom.xml	2026-11-22 06:02:33.499657772 +0000
+--- core/pom.xml.orig	2026-11-22 09:05:11.376252705 +0000
++++ core/pom.xml	2026-11-22 09:05:11.458454698 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -22,9 +22,9 @@
  <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
    <modelVersion>4.0.0</modelVersion>
    <parent>
-@@ -26,6 +10,12 @@
-   <name>Core</name>
-   <dependencies>
+@@ -108,6 +92,12 @@
+       <scope>provided</scope>
+     </dependency>
      <dependency>
 +      <groupId>org.ow2.asm</groupId>
 +      <artifactId>asm</artifactId>
@@ -32,9 +32,9 @@
 +      <scope>test</scope>
 +    </dependency>
 +    <dependency>
-       <groupId>com.beust</groupId>
-       <artifactId>jcommander</artifactId>
-     </dependency>
+       <groupId>org.slf4j</groupId>
+       <artifactId>slf4j-api</artifactId>
+       <scope>provided</scope>
 @@ -118,6 +108,36 @@
        <scope>provided</scope>
      </dependency>
