@@ -9,25 +9,40 @@
 import re, sys
 
 TAG = re.compile(r'<(/?)(dependencyManagement|pluginManagement|build|plugin|profile|dependencies)\b[^>]*>')
-BLOCO = """
-    <dependency>
+ASM = """<dependency>
       <groupId>org.ow2.asm</groupId>
       <artifactId>asm</artifactId>
       <version>9.1</version>
       <scope>test</scope>
     </dependency>"""
 
+DEP = re.compile(r'<dependency>\s*<groupId>([^<]+)</groupId>\s*<artifactId>([^<]+)</artifactId>')
+ALVO = ('org.ow2.asm', 'asm')
+
 def main(path):
     txt = open(path, encoding='utf-8', errors='replace').read()
-    if re.search(r'<artifactId>asm</artifactId>\s*<version>9\.1</version>', txt) and 'org.ow2.asm' in txt:
+    if re.search(r'<groupId>org\.ow2\.asm</groupId>\s*<artifactId>asm</artifactId>', txt):
         print('sem_mudanca'); return
     pilha = []
     for m in TAG.finditer(txt):
         fecha, nome = m.group(1) == '/', m.group(2)
         if nome == 'dependencies' and not fecha:
             if not any(p in pilha for p in ('dependencyManagement', 'pluginManagement', 'build', 'plugin', 'profile')):
-                fim = m.end()
-                novo = txt[:fim] + BLOCO + txt[fim:]
+                ini = m.end()
+                fim = txt.index('</dependencies>', ini)
+                regiao = txt[ini:fim]
+                # o sortpom do projeto exige ordem por groupId, artifactId: insere na posição certa
+                pos = len(regiao)
+                for d in DEP.finditer(regiao):
+                    if (d.group(1), d.group(2)) > ALVO:
+                        pos = d.start(); break
+                if pos < len(regiao):
+                    novo = txt[:ini] + regiao[:pos] + ASM + "\n    " + regiao[pos:] + txt[fim:]
+                elif '</dependency>' in regiao:
+                    e = regiao.rfind('</dependency>') + len('</dependency>')
+                    novo = txt[:ini] + regiao[:e] + "\n    " + ASM + regiao[e:] + txt[fim:]
+                else:
+                    novo = txt[:ini] + "\n    " + ASM + "\n  " + txt[fim:]
                 open(path, 'w', encoding='utf-8').write(novo)
                 print('ajustado'); return
             pilha.append('dependencies')
