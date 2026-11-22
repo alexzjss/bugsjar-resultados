@@ -8,13 +8,13 @@ Tempo de relógio: 04:02 a 04:22 UTC (20 min), 8 bugs, 24 bugs/hora.
 
 | bug | módulo | maven | jaguar2 | jaguar1 | testes | falhas | erros | linhas jaguar2.csv | ref reproduzida |
 |---|---|---|---|---|--:|--:|--:|--:|---|
-| FLINK-2713 | flink-streaming-core | ok | sem_saida | ok | 242 | 0 | 1 | 0 | não (ref sem falhas) |
+| FLINK-2713 | flink-streaming-core | ok | sem_saida | ok | 242 | 0 | 1 | 0 | n/a (ref sem falhas) |
 | FLINK-2734 | flink-streaming-core | ok | sem_saida | ok | 275 | 2 | 0 | 0 | sim |
-| FLINK-2802 | flink-streaming-core | ok | sem_saida | ok | 299 | 1 | 0 | 0 | não |
+| FLINK-2802 | flink-streaming-core | ok | sem_saida | ok | 299 | 1 | 0 | 0 | n/a (ref sem falhas) |
 | FLINK-2874 | flink-java | ok | sem_saida | ok | 1065 | 2 | 0 | 0 | sim |
-| FLINK-3107 | flink-runtime | ok | **ok** | ok | 964 | 5 | 0 | 250 | não |
-| FLINK-3251 | flink-runtime | ok | **ok** | ok | 940 | 3 | 12 | 128 | não |
-| FLINK-3314 | flink-streaming-java | ok | sem_saida | ok | 243 | 1 | 0 | 0 | não |
+| FLINK-3107 | flink-runtime | ok | **ok** | ok | 964 | 5 | 0 | 250 | n/a (ref sem falhas) |
+| FLINK-3251 | flink-runtime | ok | **ok** | ok | 940 | 3 | 12 | 128 | n/a (ref sem falhas) |
+| FLINK-3314 | flink-streaming-java | ok | sem_saida | ok | 243 | 1 | 0 | 0 | n/a (ref sem falhas) |
 | FLINK-3684 | flink-libraries/flink-cep | ok | sem_saida | ok | 15 | 2 | 0 | 0 | sim |
 
 Totais: maven ok 8/8, jaguar1 ok 8/8, jaguar2 ok 2/8 (sem_saida 6/8, todos com testes rodados e
@@ -36,7 +36,10 @@ Tentativa de correção feita (1 de 2 permitidas), em `resultados/nuvem/jaguar_w
 ## Jaguar 2 ok (2 bugs): o que diferencia
 
 FLINK-3107 e FLINK-3251 (flink-runtime) gravaram `jaguar2.csv` com 250 e 128 linhas. São os únicos dois com
-`jaguar2` ok neste lote. Ambos tiveram o mesmo Surefire 2.22.2 forçado que os seis `sem_saida`.
+`jaguar2` ok neste lote. Ambos ficaram com o **Surefire 2.18.1 do projeto** (sem forçar 2.22.2; `tentativas.txt`
+só tem as tentativas 0 e 1). Os seis `sem_saida` tiveram o Surefire 2.22.2 forçado (tentativa 4).
+Isso sugere que a troca forçada do Surefire é o que impede o listener de gravar, mas só tenho esse indício: a única
+tentativa de refazer um `sem_saida` sem a troca (FLINK-2713) falhou no build, então não isolei a causa.
 
 ## Obs.
 
