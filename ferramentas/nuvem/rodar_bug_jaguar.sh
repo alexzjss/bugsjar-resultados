@@ -153,6 +153,16 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   else j2=sem_testes; fi
   grep -n -E 'jaguar2|JaguarJUnitRunListener|jacoco' "$OUT/maven.log" | head -200 > "$OUT/jaguar2/mensagens_maven.txt"
 
+  # ---- 2b. classpath de dependências para o Jaguar 1 ----
+  # o dependency:build-classpath roda no mesmo mvn dos testes: se o mvn foi morto por timeout, o jaguar-cp.txt não
+  # existe e o Jaguar 1 perde as dependências (EasyMock etc.). Nesse caso gera o classpath numa chamada separada.
+  faltam_cp=0; for m in "${MODLIST[@]}"; do [ -f "$WT/$m/target/jaguar-cp.txt" ] || faltam_cp=1; done
+  if [ $faltam_cp = 1 ]; then
+    echo "5 dependency:build-classpath separado (o do mvn dos testes não gravou o classpath)" >> "$OUT/tentativas.txt"
+    timeout 600 "${RUNAS[@]}" "$MVN" "${FLAGS[@]}" "${ESC[@]}" dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt \
+      > "$OUT/jaguar1/depcp.log" 2>&1
+  fi
+
   # ---- 3. Jaguar 1 ----
   t1=$(date +%s); j1s=()
   # porta TCP própria (vários workers no mesmo container)
