@@ -83,6 +83,8 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
         --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+      # ajuste opcional de retry (AJUSTE_ASM=1): asm 9.1 de teste antes do asm 3.1 transitivo; ver ajuste_asm_pom.py
+      [ -n "${AJUSTE_ASM:-}" ] && python3 "$REPO/ferramentas/nuvem/ajuste_asm_pom.py" "$m/pom.xml" >> "$OUT/jaguar2/ajuste_asm.txt"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
     done
