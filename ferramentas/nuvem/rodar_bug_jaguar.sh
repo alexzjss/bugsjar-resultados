@@ -158,8 +158,8 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   # existe e o Jaguar 1 perde as dependências (EasyMock etc.). Nesse caso gera o classpath numa chamada separada.
   faltam_cp=0; for m in "${MODLIST[@]}"; do [ -f "$WT/$m/target/jaguar-cp.txt" ] || faltam_cp=1; done
   if [ $faltam_cp = 1 ]; then
-    echo "5 dependency:build-classpath separado (o do mvn dos testes não gravou o classpath)" >> "$OUT/tentativas.txt"
-    timeout 600 "${RUNAS[@]}" "$MVN" "${FLAGS[@]}" "${ESC[@]}" dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt \
+    echo "5 test-compile + dependency:build-classpath separado (o do mvn dos testes não gravou o classpath; o reator precisa de test-compile para resolver os artefatos tests)" >> "$OUT/tentativas.txt"
+    timeout 600 "${RUNAS[@]}" "$MVN" "${FLAGS[@]}" "${ESC[@]}" test-compile dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt \
       > "$OUT/jaguar1/depcp.log" 2>&1
   fi
 
