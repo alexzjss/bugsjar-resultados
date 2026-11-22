@@ -29,3 +29,27 @@ Tempo de relógio: 1.27 h; 8 bugs; 6.3 bugs/hora
 
 - `bugs-dot-jar_FLINK-1496_0a4c7694` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.34 s <<< FAILURE! - in org.apache.flink.runtime.io.network.api.reader.BufferReaderTest
 - `bugs-dot-jar_FLINK-1705_5308ac83` maven=ok jaguar2=sem_saida jaguar1=ok: [ERROR] Tests run: 6, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.018 s <<< FAILURE! - in org.apache.flink.runtime.instance.InstanceConnectionInfoTest
+
+## Estado por bug (Maven, Jaguar 2, Jaguar 1)
+
+| projeto | bug | maven | jaguar2 | jaguar1 | testes | falhas | erros | obs |
+|---|---|---|---|---|--:|--:|--:|---|
+| camel | bugs-dot-jar_CAMEL-7478_69b00a31 | ok | ok | ok | 4959 | 9 | 7 |  |
+| camel | bugs-dot-jar_CAMEL-7611_e30f1c53 | ok | ok | ok | 5014 | 12 | 5 |  |
+| camel | bugs-dot-jar_CAMEL-9480_0ead2cac | ok | ok | ok | 5492 | 3 | 6 |  |
+| commons-math | bugs-dot-jar_MATH-377_c640932d | ok | ok | ok | 2263 | 1 | 0 |  |
+| commons-math | bugs-dot-jar_MATH-738_f64b6a90 | ok | ok | ok | 4261 | 2 | 28 | Jaguar 1: BetaTest.class removido (inicialização estática falha; ver AJUSTES.md). Tentativas 1 e 2 em subpastas. |
+| commons-math | bugs-dot-jar_MATH-835_63a48705 | ok | ok | ok | 3968 | 2 | 0 |  |
+| flink | bugs-dot-jar_FLINK-1496_0a4c7694 | ok | sem_saida | ok | 535 | 1 | 0 | Jaguar 2 sem_saida: NPE do JaCoCo em RegularPactTask.class (ver DIAGNOSTICO.md). Sem correção. |
+| flink | bugs-dot-jar_FLINK-1705_5308ac83 | ok | sem_saida | ok | 562 | 3 | 0 | Jaguar 2 sem_saida: mesma causa (RegularPactTask.class) e TimeoutException de 20 s. Sem correção. |
+
+## Observação sobre resultados.csv
+
+MATH-738 aparece 3 vezes no `resultados.csv` (uma por tentativa, na ordem em que rodaram).
+A linha válida é a da tentativa 3 (a última; `result.json` da pasta final).
+
+## Ajustes feitos nesta rodada
+
+- `lotes/jaguar_w07.txt`: cópia de `lotes/rodada4/jaguar_w07.txt` (o runner lê `lotes/<lote>.txt`).
+- MATH-738: ajuste do Jaguar 1 (remoção de `BetaTest.class` da cópia de test-classes), feito por um script de scratchpad. O `rodar_bug_jaguar.sh` e o injetor da main não foram alterados.
+- Nenhuma alteração em `resultados/` de outros lotes.
