@@ -1,0 +1,67 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-4211_4efddb3f",
+ "modulos": "camel-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 2862,
+ "segundos_maven_jaguar2": 1343,
+ "segundos_jaguar1": 1506,
+ "testes": 3580,
+ "passaram": 3577,
+ "falhas": 3,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  3580,
+  3,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  3588,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.camel.builder.SimpleBuilderTest.testResultType",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.util.URISupportTest.testNormalizeEndpointUriWithDualParameters"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.camel.util.URISupportTest.testNormalizeEndpointUriWithDualParameters"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.camel.builder.SimpleBuilderTest.testResultType",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent"
+ ],
+ "jaguar2_linhas_csv": 4638,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.8.1",
+   "surefire_versao_efetiva": "2.7.1",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.forkMode": "once",
+    "execution:default-test.forkMode": "once"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_CAMEL-4211_4efddb3f/camel-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_CAMEL-4211_4efddb3f/camel-core/target/classes -Djaguar2.noDump=true"
+  }
+ ],
+ "jaguar1_requirements": 25353,
+ "jaguar1_primeiro_erro": "15:04:51.408 [main] DEBUG JaguarLogger - Added org/apache/camel/RuntimeCamelException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "3 mvn + javac7 (erro de compilação no javac 8)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.024 s <<< FAILURE! - in org.apache.camel.util.URISupportTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
