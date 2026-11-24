@@ -34,7 +34,7 @@ for r in est:
     r['seg'] = seg(r)
 med = {p: statistics.median([r['seg'] for r in est if r['projeto'] == p and r['seg']] or [600]) for p in {r['projeto'] for r in est}}
 for r in est:
-    r['est'] = (r['seg'] or med[r['projeto']]) * 1.5   # a matriz do fork reanalisa as classes a cada teste: folga (medir no piloto)
+    r['est'] = (r['seg'] or med[r['projeto']]) * 9     # medido no piloto MATH-723: 412 s com a matriz contra 48 s no Jaguar 2 anterior (8,6x); a matriz reanalisa as classes a cada teste
     r['mods'] = r['modulos'] or '.'
 
 est.sort(key=lambda r: -r['est'])

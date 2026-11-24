@@ -21,7 +21,7 @@ LOTE="$1"; P="$2"; B="$3"; MODS="${4:-.}"
 REPO="${REPO:-$(cd "$(dirname "$0")/../.." && pwd)}"
 WORK="${WORK:-/tmp/w}"
 M2="${M2:-/tmp/m2}"
-TIMEOUT_S="${TIMEOUT_S:-7200}"        # mvn com o fork do Jaguar 2 (cada tentativa; a matriz reanalisa as classes a cada teste)
+TIMEOUT_S="${TIMEOUT_S:-18000}"        # mvn com o fork do Jaguar 2 (cada tentativa; a matriz reanalisa as classes a cada teste)
 FINAL="$REPO/resultados/nuvem/$LOTE/$P/$B"
 OUT="$WORK/saida_$B"
 CSV="$REPO/resultados/nuvem/$LOTE/resultados.csv"

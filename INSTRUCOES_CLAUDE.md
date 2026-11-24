@@ -107,6 +107,26 @@ Lotes gerados por `ferramentas/consolidacao/gerar_lotes_jaguar.py 20` (bugs com 
 Referências antigas: JFLP Studio em `resultados/jflp_studio/runs/<projeto>/<bug>/<data>-jaguar2/`, pipeline
 PowerShell em `ferramentas/pipeline_powershell/run_bug2.ps1`.
 
+## Rodada j2fork (fork c3nt4ur1 do Jaguar 2, matriz de cobertura): lotes `j2fork_fNN`
+
+Prompt: [prompts/j2fork_frentes.md](prompts/j2fork_frentes.md) (branch `j2fork-fNN`, grava só em `resultados/nuvem/j2fork_fNN/`);
+no fim, [prompts/j2fork_consolidar.md](prompts/j2fork_consolidar.md). Resumo: `bash ferramentas/nuvem/preparar_jaguar.sh` e
+`nohup bash ferramentas/nuvem/rodar_lote_j2fork.sh j2fork_fNN 3 > /tmp/j2fork_fNN.out 2>&1 &`. Todos os 1158 bugs, 20 frentes
+(`ferramentas/consolidacao/gerar_lotes_j2fork.py`).
+
+- Ferramenta: `github.com/c3nt4ur1/jaguar2` commit 6e1d2f7, compilado com JDK 8 e bytecode 1.6 (o pom do fork mira Java 11) como
+  `0.0.3-c3nt4ur1`, em `ferramentas/jaguar2_fork/m2` (reconstruir: `ferramentas/jaguar2_fork/construir.sh`). Código do fork sem alteração.
+- Igual à rodada Jaguar (`rodar_bug_j2fork.sh` é o `rodar_bug_jaguar.sh` sem Jaguar 1): pom efetivo, injeção em `injetar_jaguar2.py`
+  (`--jaguar2-versao 0.0.3-c3nt4ur1 --helper`), uma JVM, testes em sequência, mesmos fallbacks.
+- Saída nova: `jaguar2/coverageMatrix.txt[.gz]`: uma linha por teste, uma coluna por linha de código (0/1), `+` passou / `-` falhou no fim
+  da linha. O fork não grava nomes de teste nem colunas; o `MatrizListener` (auxiliar, `ferramentas/jaguar2_fork/helper`) grava
+  `coverageMatrix.testes.txt` (`P|F<TAB>teste`, mesma ordem das linhas) e `coverageMatrix.colunas.txt` (`classe:linha`, mesma ordem das colunas).
+  `result.json` traz `matriz_consistente_com_nomes_e_colunas` (nº de nomes = linhas e de colunas = colunas). Arquivos > 90 MB (.gz) são
+  cortados em `.gz.parteNN`.
+- Status por bug: `status` (Maven), `jaguar2` (CSV do listener) e `matriz` (`ok`, `sem_matriz`, `timeout`, `falha_build`, `sem_testes`).
+- Custo: o fork reanalisa todas as classes a cada teste: ~9x o tempo do Jaguar 2 anterior (piloto MATH-723: 412 s contra 48 s). Timeout 5 h.
+  Piloto: `resultados/nuvem/teste_j2fork/`.
+
 ## Mapa do repositório
 
 | pasta | o que é |

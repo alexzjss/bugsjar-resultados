@@ -44,7 +44,7 @@ Passos:
    As últimas linhas têm que mostrar `jdk8: javac 1.8...`, `jconsole: ...`, `javac7: ok`, `mvn3.8: ok` e um `mvn: Apache Maven 3.x`.
    Não mexa em `JAVA_TOOL_OPTIONS` (tem o proxy).
 
-3. Teste rápido de sanidade (1 bug, ~2 min). Tem que dar `status=ok`, `jaguar2=ok`, `matriz=ok` e `matriz_consistente...=true`:
+3. Teste rápido de sanidade (1 bug, ~8 min). Tem que dar `status=ok`, `jaguar2=ok`, `matriz=ok` e `matriz_consistente...=true`:
    ```bash
    BUILD_USER=builder bash ferramentas/nuvem/rodar_bug_j2fork.sh teste_fNN commons-math bugs-dot-jar_MATH-723_1352a70f .
    grep -E '"(status|jaguar2|matriz|matriz_[a-z_]+)"' resultados/nuvem/teste_fNN/commons-math/*/result.json
@@ -57,7 +57,7 @@ Passos:
    nohup bash ferramentas/nuvem/rodar_lote_j2fork.sh j2fork_fNN 3 > /tmp/j2fork_fNN.out 2>&1 &
    ```
    O script faz commit + push na branch atual a cada 10 min sozinho. Não rode duas instâncias ao mesmo tempo e não use
-   `pkill`/`killall` amplos. Estimativa: ~4 h de relógio (com folga; a matriz deixa o Jaguar 2 mais lento que o normal).
+   `pkill`/`killall` amplos. Estimativa: ~22 h de relógio por frente: o fork reanalisa todas as classes a cada teste e ficou ~9x mais lento que o Jaguar 2 anterior no piloto (412 s contra 48 s no MATH-723). Se a sessão cair, repita os passos 2 e 4.
 
 5. Acompanhe até o processo `rodar_lote.sh` sair (a cada 5 a 10 min, sem loop apertado):
    ```bash
@@ -82,7 +82,7 @@ Passos:
 
 Já se sabe (não precisa investigar):
 - Os bugs com `maven_melhor=falha_build` (87, espalhados nas frentes) provavelmente falham de novo; é esperado.
-- `camel-core` e `flink-runtime` são os mais longos. O timeout por tentativa é 2 h.
+- `camel-core` e `flink-runtime` são os mais longos. O timeout por tentativa é 5 h.
 - O número de testes falhando pode diferir do Maven puro (agente JaCoCo, uma JVM): esperado.
 - A matriz do fork (`coverageMatrix.txt`) tem uma linha por teste e `+`/`-` (passou/falhou) no fim; os nomes dos testes e as
   colunas (`classe:linha`) vêm de um listener auxiliar nos arquivos `coverageMatrix.testes.txt` e `coverageMatrix.colunas.txt`.
