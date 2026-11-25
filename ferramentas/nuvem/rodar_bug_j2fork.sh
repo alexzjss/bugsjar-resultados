@@ -39,6 +39,14 @@ AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar";
 mkdir -p "$FINAL"
 [ -f "$FINAL/result.json" ] && exit 0          # já feito (retomável)
 mkdir "$FINAL/.claim" 2>/dev/null || exit 0     # reserva atômica (diretório vazio: o git ignora)
+# log4j2: o SMTPAppenderTest usa uma porta SMTP fixa (dumbster). Com dois bugs na mesma máquina ele falha com
+# BindException e trava até o timeout (5 h), e cada bug travado derruba o lote a cada reinício. Por isso, na mesma
+# máquina, os bugs logging-log4j2 rodam um por vez (trava de arquivo) e com timeout de 2 h (TIMEOUT_S_LOG4J2).
+if [ "$P" = logging-log4j2 ]; then
+  exec 8>/tmp/j2fork_log4j2.lock
+  flock 8
+  TIMEOUT_S="${TIMEOUT_S_LOG4J2:-7200}"
+fi
 rm -rf "$OUT"; mkdir -p "$OUT/jaguar2"
 inicio=$(date +%s)
 rm -rf "$WT"
