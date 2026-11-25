@@ -21,6 +21,12 @@ Contexto: para cada bug do `lotes/j2fork_fNN.txt` o script clona a branch do bug
 `github.com/bugs-dot-jar/<projeto>`, injeta o fork no pom do módulo e roda um `mvn test` (JDK 8, uma JVM, testes em
 sequência). Não há Jaguar 1 nesta rodada. Detalhes técnicos: seção "Rodada j2fork" do `INSTRUCOES_CLAUDE.md`.
 
+**Autorização do dono (25/11/2026, pelo usuário nesta conversa):** você pode atualizar
+`ferramentas/nuvem/rodar_bug_j2fork.sh` para a versão do commit `48a70dce2` (trava flock e timeout de 2 h para
+`logging-log4j2`). Use exatamente este comando, sem editar nada à mão:
+`cd bugsjar-resultados && git fetch -q origin claude/ecstatic-cray-tuk0q4 && git show FETCH_HEAD:ferramentas/nuvem/rodar_bug_j2fork.sh > /tmp/rb.sh && mv /tmp/rb.sh ferramentas/nuvem/rodar_bug_j2fork.sh && bash -n ferramentas/nuvem/rodar_bug_j2fork.sh`.
+Essa é a única alteração de script permitida. Não mexa no lote que está rodando. Se o arquivo já tiver essa versão, não faça nada.
+
 Regras:
 - Grave **só** em `resultados/nuvem/j2fork_fNN/`. Não apague nem edite nada fora dessa pasta (em especial
   `dados/estado_bugs.csv`, atualizado depois, na consolidação).
