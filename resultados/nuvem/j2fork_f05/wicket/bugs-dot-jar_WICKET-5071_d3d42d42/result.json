@@ -1,0 +1,79 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-5071_d3d42d42",
+ "modulos": "wicket-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 311,
+ "segundos_maven_jaguar2": 306,
+ "testes": 1491,
+ "passaram": 1467,
+ "falhas": 20,
+ "erros": 0,
+ "pulados": 4,
+ "tests_run_final": [
+  1495,
+  20,
+  0,
+  4
+ ],
+ "ref_tests_run_final": [
+  1495,
+  1,
+  0,
+  4
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.ComponentTest.detachPage",
+  "org.apache.wicket.ComponentTest.detachPageAjaxRequest",
+  "org.apache.wicket.ajax.AbstractDefaultAjaxBehaviorTest.renderAjaxAttributes",
+  "org.apache.wicket.ajax.AjaxBehaviorEnabledTest.disabledBehavior",
+  "org.apache.wicket.ajax.AjaxHeaderContributionTest.ajaxHeaderContribution",
+  "org.apache.wicket.ajax.AjaxHeaderContributionTest.doubleAjaxHeaderContribution",
+  "org.apache.wicket.ajax.DomReadyOrderTest.domReadyOrder",
+  "org.apache.wicket.ajax.DomReadyOrderTest.domReadyOrder2",
+  "org.apache.wicket.ajax.form.AjaxFormSubmitTest.eventJavaScriptEscaped",
+  "org.apache.wicket.ajax.form.OnChangeAjaxBehaviorTest.rendering",
+  "org.apache.wicket.ajax.markup.html.ajaxLink.AjaxLinkTest.page_2",
+  "org.apache.wicket.ajax.markup.html.ajaxLink.AjaxLinkTest.renderHomePage_1",
+  "org.apache.wicket.ajax.markup.html.ajaxLink.AjaxLinkTest.renderHomePage_2",
+  "org.apache.wicket.ajax.markup.html.componentMap.SimpleTestPanelTest.renderHomePage_2",
+  "org.apache.wicket.core.request.mapper.BookmarkableMapperTest.decode13",
+  "org.apache.wicket.core.util.license.ApacheLicenceHeaderTest.licenseHeaders",
+  "org.apache.wicket.markup.html.basic.SimplePageTest.renderHomePage_13",
+  "org.apache.wicket.markup.html.border.ComponentBorderTest.hideableBorder",
+  "org.apache.wicket.markup.html.panel.PanelTest.inlinePanel_7",
+  "org.apache.wicket.markup.html.panel.PanelTest.inlinePanel_8"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 7109,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.12.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-5071_d3d42d42/wicket-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-5071_d3d42d42/wicket-core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 1491,
+ "matriz_colunas": 28743,
+ "matriz_testes_passaram": 1471,
+ "matriz_testes_falharam": 20,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "3 mvn + javac7 (erro de compilação no javac 8)"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
