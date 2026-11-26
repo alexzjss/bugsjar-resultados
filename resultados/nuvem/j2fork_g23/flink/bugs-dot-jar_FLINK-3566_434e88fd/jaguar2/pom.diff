@@ -1,0 +1,288 @@
+--- flink-core/pom.xml.orig	2026-11-26 08:36:57.710684821 +0000
++++ flink-core/pom.xml	2026-11-26 08:36:57.784917629 +0000
+@@ -1,118 +1,166 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-<!--
+-Licensed to the Apache Software Foundation (ASF) under one
+-or more contributor license agreements.  See the NOTICE file
+-distributed with this work for additional information
+-regarding copyright ownership.  The ASF licenses this file
+-to you under the Apache License, Version 2.0 (the
+-"License"); you may not use this file except in compliance
+-with the License.  You may obtain a copy of the License at
+-
+-  http://www.apache.org/licenses/LICENSE-2.0
+-
+-Unless required by applicable law or agreed to in writing,
+-software distributed under the License is distributed on an
+-"AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+-KIND, either express or implied.  See the License for the
+-specific language governing permissions and limitations
+-under the License.
+--->
+-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+-	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+-
+-	<modelVersion>4.0.0</modelVersion>
+-
+-	<parent>
+-		<groupId>org.apache.flink</groupId>
+-		<artifactId>flink-parent</artifactId>
+-		<version>1.1-SNAPSHOT</version>
+-		<relativePath>..</relativePath>
+-	</parent>
+-
+-	<artifactId>flink-core</artifactId>
+-	<name>flink-core</name>
+-
+-	<packaging>jar</packaging>
+-
+-	<dependencies>
+-		<dependency>
+-			<groupId>org.apache.flink</groupId>
+-			<artifactId>flink-annotations</artifactId>
+-			<version>${project.version}</version>
+-		</dependency>
+-
+-		<dependency>
+-			<groupId>com.esotericsoftware.kryo</groupId>
+-			<artifactId>kryo</artifactId>
+-			<!-- managed version -->
+-		</dependency>
+-
+-		<!-- Avro is needed for the interoperability with Avro types for serialization -->
+-		<dependency>
+-			<groupId>org.apache.avro</groupId>
+-			<artifactId>avro</artifactId>
+-			<!-- managed version -->
+-			<exclusions>
+-				<exclusion>
+-					<groupId>org.xerial.snappy</groupId>
+-					<artifactId>snappy-java</artifactId>
+-				</exclusion>
+-				<exclusion>
+-					<groupId>org.apache.commons</groupId>
+-					<artifactId>commons-compress</artifactId>
+-				</exclusion>
+-			</exclusions>
+-		</dependency>
+-
+-		<!-- Hadoop is only needed here for serialization interoperability with the Writable type -->
+-		<dependency>
+-			<groupId>org.apache.flink</groupId>
+-			<artifactId>${shading-artifact.name}</artifactId>
+-			<version>${project.version}</version>
+-		</dependency>
+-		
+-		<dependency>
+-			<groupId>com.google.guava</groupId>
+-			<artifactId>guava</artifactId>
+-			<version>${guava.version}</version>
+-		</dependency>
+-
+-		<!-- test depedencies -->
+-		
+-		<dependency>
+-			<groupId>commons-io</groupId>
+-			<artifactId>commons-io</artifactId>
+-			<scope>test</scope>
+-		</dependency>
+-
+-		<dependency>
+-			<groupId>joda-time</groupId>
+-			<artifactId>joda-time</artifactId>
+-			<scope>test</scope>
+-		</dependency>
+-
+-		<dependency>
+-			<groupId>org.joda</groupId>
+-			<artifactId>joda-convert</artifactId>
+-			<scope>test</scope>
+-		</dependency>
+-
+-	</dependencies>
+-
+-	<build>
+-		<plugins>
+-			<plugin>
+-				<groupId>org.apache.maven.plugins</groupId>
+-				<artifactId>maven-jar-plugin</artifactId>
+-				<executions>
+-					<execution>
+-						<goals>
+-							<goal>test-jar</goal>
+-						</goals>
+-					</execution>
+-				</executions>
+-			</plugin>
+-		</plugins>
+-	</build>
+-
+-</project>
++<?xml version='1.0' encoding='UTF-8'?>
++<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
++  <modelVersion>4.0.0</modelVersion>
++  <parent>
++    <groupId>org.apache.flink</groupId>
++    <artifactId>flink-parent</artifactId>
++    <version>1.1-SNAPSHOT</version>
++    <relativePath>..</relativePath>
++  </parent>
++  <artifactId>flink-core</artifactId>
++  <name>flink-core</name>
++  <packaging>jar</packaging>
++  <dependencies>
++    <dependency>
++      <groupId>org.apache.flink</groupId>
++      <artifactId>flink-annotations</artifactId>
++      <version>${project.version}</version>
++    </dependency>
++    <dependency>
++      <groupId>com.esotericsoftware.kryo</groupId>
++      <artifactId>kryo</artifactId>
++      <!-- managed version -->
++    </dependency>
++    <!-- Avro is needed for the interoperability with Avro types for serialization -->
++    <dependency>
++      <groupId>org.apache.avro</groupId>
++      <artifactId>avro</artifactId>
++      <!-- managed version -->
++      <exclusions>
++        <exclusion>
++          <groupId>org.xerial.snappy</groupId>
++          <artifactId>snappy-java</artifactId>
++        </exclusion>
++        <exclusion>
++          <groupId>org.apache.commons</groupId>
++          <artifactId>commons-compress</artifactId>
++        </exclusion>
++      </exclusions>
++    </dependency>
++    <!-- Hadoop is only needed here for serialization interoperability with the Writable type -->
++    <dependency>
++      <groupId>org.apache.flink</groupId>
++      <artifactId>${shading-artifact.name}</artifactId>
++      <version>${project.version}</version>
++    </dependency>
++    <dependency>
++      <groupId>com.google.guava</groupId>
++      <artifactId>guava</artifactId>
++      <version>${guava.version}</version>
++    </dependency>
++    <!-- test depedencies -->
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-bugsjar-helper</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>commons-io</groupId>
++      <artifactId>commons-io</artifactId>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>joda-time</groupId>
++      <artifactId>joda-time</artifactId>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>org.joda</groupId>
++      <artifactId>joda-convert</artifactId>
++      <scope>test</scope>
++    </dependency>
++  </dependencies>
++  <build>
++    <plugins>
++      <plugin>
++        <groupId>org.apache.maven.plugins</groupId>
++        <artifactId>maven-jar-plugin</artifactId>
++        <executions>
++          <execution>
++            <goals>
++              <goal>test-jar</goal>
++            </goals>
++          </execution>
++        </executions>
++      </plugin>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>2.18.1</version>
++        <configuration combine.self="override">
++          <systemPropertyVariables>
++            <forkNumber>0${surefire.forkNumber}</forkNumber>
++          </systemPropertyVariables>
++          <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-3566_434e88fd/flink-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-3566_434e88fd/flink-core/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++            </property>
++          </properties>
++          <forkCount>1</forkCount>
++          <reuseForks>true</reuseForks>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <phase>test</phase>
++            <configuration combine.self="override">
++              <systemPropertyVariables>
++                <forkNumber>0${surefire.forkNumber}</forkNumber>
++              </systemPropertyVariables>
++              <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-3566_434e88fd/flink-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-3566_434e88fd/flink-core/target/classes -Djaguar2.noDump=true -Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber= -XX:-UseGCOverheadLimit</argLine>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++                </property>
++              </properties>
++              <forkCount>1</forkCount>
++              <reuseForks>true</reuseForks>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
++      </plugin>
++    </plugins>
++  </build>
++</project>
+\ No newline at end of file
