@@ -1,0 +1,78 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-43_668f08f2",
+ "modulos": "oak-core,oak-mk",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 101,
+ "segundos_maven_jaguar2": 99,
+ "testes": 473,
+ "passaram": 470,
+ "falhas": 2,
+ "erros": 0,
+ "pulados": 1,
+ "tests_run_final": [
+  380,
+  2,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  93,
+  0,
+  1,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.mk.api.MicroKernelTest.addItemsIncrementally[1]",
+  "org.apache.jackrabbit.mk.api.MicroKernelTest.addItemsIncrementally[2]"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.jackrabbit.mk.ConcurrentWriteTest.testConcurrentWriting"
+ ],
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.jackrabbit.mk.ConcurrentWriteTest.testConcurrentWriting"
+ ],
+ "falhas_extras": [
+  "org.apache.jackrabbit.mk.api.MicroKernelTest.addItemsIncrementally[1]",
+  "org.apache.jackrabbit.mk.api.MicroKernelTest.addItemsIncrementally[2]"
+ ],
+ "jaguar2_linhas_csv": 518,
+ "jaguar2_injecao": [
+  {
+   "efetivo_erro": "projeto oak-core não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-43_668f08f2/oak-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-43_668f08f2/oak-core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  },
+  {
+   "efetivo_erro": "projeto oak-mk não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-43_668f08f2/oak-mk/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-43_668f08f2/oak-mk/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 0,
+ "matriz_colunas": 0,
+ "matriz_testes_passaram": 0,
+ "matriz_testes_falharam": 0,
+ "matriz_consistente_com_nomes_e_colunas": null,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
