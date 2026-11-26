@@ -1,0 +1,208 @@
+--- ./pom.xml.orig	2026-11-26 00:54:02.796062984 +0000
++++ ./pom.xml	2026-11-26 00:54:02.843392718 +0000
+@@ -1,19 +1,4 @@
+-<!--
+-   Licensed to the Apache Software Foundation (ASF) under one or more
+-   contributor license agreements.  See the NOTICE file distributed with
+-   this work for additional information regarding copyright ownership.
+-   The ASF licenses this file to You under the Apache License, Version 2.0
+-   (the "License"); you may not use this file except in compliance with
+-   the License.  You may obtain a copy of the License at
+-
+-       http://www.apache.org/licenses/LICENSE-2.0
+-
+-   Unless required by applicable law or agreed to in writing, software
+-   distributed under the License is distributed on an "AS IS" BASIS,
+-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-   See the License for the specific language governing permissions and
+-   limitations under the License.
+--->
++<?xml version='1.0' encoding='UTF-8'?>
+ <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+   <parent>
+     <groupId>org.apache.commons</groupId>
+@@ -56,7 +41,7 @@
+       <email>billbarker at apache dot org</email>
+     </developer>
+     <developer>
+-      <name>S&#233;bastien Brisard</name>
++      <name>Sébastien Brisard</name>
+       <id>celestin</id>
+       <email>celestin at apache dot org</email>
+     </developer>
+@@ -132,7 +117,7 @@
+       <name>Mark Anderson</name>
+     </contributor>
+     <contributor>
+-      <name>R&#233;mi Arntzen</name>
++      <name>Rémi Arntzen</name>
+     </contributor>
+     <contributor>
+       <name>Michael Bjorkegren</name>
+@@ -171,7 +156,7 @@
+       <name>Ken Geis</name>
+     </contributor>
+     <contributor>
+-      <name>Bernhard Gr&#252;newaldt</name>
++      <name>Bernhard Grünewaldt</name>
+     </contributor>
+     <contributor>
+       <name>Elliotte Rusty Harold</name>
+@@ -255,7 +240,7 @@
+       <name>Kim van der Linde</name>
+     </contributor>
+     <contributor>
+-      <name>J&#246;rg Weimar</name>
++      <name>Jörg Weimar</name>
+     </contributor>
+     <contributor>
+       <name>Christian Winter</name>
+@@ -266,6 +251,42 @@
+   </contributors>
+   <dependencies>
+     <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-bugsjar-helper</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
+       <groupId>junit</groupId>
+       <artifactId>junit</artifactId>
+       <version>4.10</version>
+@@ -283,7 +304,7 @@
+     <!-- override parent name, because 2.2 uses different artifactId -->
+     <commons.release.2.name>commons-math-${commons.release.2.version}</commons.release.2.name>
+     <commons.release.2.desc>(requires Java 1.5+)</commons.release.2.desc>
+-    <commons.release.2.binary.suffix/>
++    <commons.release.2.binary.suffix />
+     <commons.jira.id>MATH</commons.jira.id>
+     <commons.jira.pid>12310485</commons.jira.pid>
+     <maven.compile.source>1.5</maven.compile.source>
+@@ -295,23 +316,6 @@
+   <build>
+     <plugins>
+       <plugin>
+-        <groupId>org.apache.maven.plugins</groupId>
+-        <artifactId>maven-surefire-plugin</artifactId>
+-        <configuration>
+-          <includes>
+-            <include>**/*Test.java</include>
+-            <include>**/*TestBinary.java</include>
+-            <include>**/*TestPermutations.java</include>
+-          </includes>
+-          <excludes>
+-            <exclude>**/*AbstractTest.java</exclude>
+-            <exclude>**/*GraggBulirschStoerIntegratorTest.java</exclude>
+-            <exclude>**/*GraggBulirschStoerIntegratorTest.java</exclude>
+-            <exclude>**/*org/apache/commons/math3/optimization/direct/BOBYQAOptimizerTest.java</exclude>
+-          </excludes>
+-        </configuration>
+-      </plugin>
+-      <plugin>
+         <artifactId>maven-assembly-plugin</artifactId>
+         <configuration>
+           <descriptors>
+@@ -338,6 +342,65 @@
+           <targetJdk>${maven.compile.target}</targetJdk>
+         </configuration>
+       </plugin>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>2.12</version>
++        <configuration combine.self="override">
++          <includes>
++            <include>**/*Test.java</include>
++            <include>**/*TestBinary.java</include>
++            <include>**/*TestPermutations.java</include>
++          </includes>
++          <excludes>
++            <exclude>**/*AbstractTest.java</exclude>
++            <exclude>**/*GraggBulirschStoerIntegratorTest.java</exclude>
++            <exclude>**/*GraggBulirschStoerIntegratorTest.java</exclude>
++            <exclude>**/*org/apache/commons/math3/optimization/direct/BOBYQAOptimizerTest.java</exclude>
++          </excludes>
++          <jvm />
++          <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MATH-864_abe53a53/./target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MATH-864_abe53a53/./target/classes -Djaguar2.noDump=true</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++            </property>
++          </properties>
++          <forkMode>once</forkMode>
++          <testFailureIgnore>true</testFailureIgnore>
++        </configuration>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <phase>test</phase>
++            <configuration combine.self="override">
++              <includes>
++                <include>**/*Test.java</include>
++                <include>**/*TestBinary.java</include>
++                <include>**/*TestPermutations.java</include>
++              </includes>
++              <excludes>
++                <exclude>**/*AbstractTest.java</exclude>
++                <exclude>**/*GraggBulirschStoerIntegratorTest.java</exclude>
++                <exclude>**/*GraggBulirschStoerIntegratorTest.java</exclude>
++                <exclude>**/*org/apache/commons/math3/optimization/direct/BOBYQAOptimizerTest.java</exclude>
++              </excludes>
++              <jvm />
++              <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MATH-864_abe53a53/./target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MATH-864_abe53a53/./target/classes -Djaguar2.noDump=true</argLine>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++                </property>
++              </properties>
++              <forkMode>once</forkMode>
++              <testFailureIgnore>true</testFailureIgnore>
++            </configuration>
++          </execution>
++        </executions>
++      </plugin>
+     </plugins>
+   </build>
+   <reporting>
+@@ -417,4 +480,4 @@
+       </plugin>
+     </plugins>
+   </reporting>
+-</project>
++</project>
+\ No newline at end of file
