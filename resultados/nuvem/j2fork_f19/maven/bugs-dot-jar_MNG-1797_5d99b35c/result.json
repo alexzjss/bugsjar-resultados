@@ -1,0 +1,60 @@
+{
+ "projeto": "maven",
+ "bug": "bugs-dot-jar_MNG-1797_5d99b35c",
+ "modulos": "maven-project",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 20,
+ "segundos_maven_jaguar2": 16,
+ "testes": 106,
+ "passaram": 105,
+ "falhas": 1,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  106,
+  1,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  106,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.maven.project.artifact.MavenMetadataSourceTest.testShouldNotCarryExclusionsOverFromDependencyToDependency"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 44,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "3.8.1",
+   "junit_trocado": "4.12",
+   "surefire_versao_efetiva": "3.2.5",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MNG-1797_5d99b35c/maven-project/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MNG-1797_5d99b35c/maven-project/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 106,
+ "matriz_colunas": 3094,
+ "matriz_testes_passaram": 105,
+ "matriz_testes_falharam": 1,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.063 s <<< FAILURE! -- in org.apache.maven.project.artifact.MavenMetadataSourceTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
