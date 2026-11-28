@@ -1,0 +1,66 @@
+{
+ "projeto": "commons-math",
+ "bug": "bugs-dot-jar_MATH-891_2b852d79",
+ "modulos": ".",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 776,
+ "segundos_maven_jaguar2": 771,
+ "testes": 4921,
+ "passaram": 4875,
+ "falhas": 2,
+ "erros": 1,
+ "pulados": 43,
+ "tests_run_final": [
+  4921,
+  2,
+  1,
+  43
+ ],
+ "ref_tests_run_final": [
+  4921,
+  1,
+  1,
+  43
+ ],
+ "testes_falhando": [
+  "org.apache.commons.math3.stat.correlation.SpearmansRankCorrelationTest.testMath891Array",
+  "org.apache.commons.math3.stat.correlation.SpearmansRankCorrelationTest.testMath891Matrix",
+  "org.apache.commons.math3.util.FastMathTest.checkMissingFastMathClasses"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.commons.math3.stat.correlation.SpearmansRankCorrelationTest.testMath891Matrix"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.commons.math3.stat.correlation.SpearmansRankCorrelationTest.testMath891Array",
+  "org.apache.commons.math3.util.FastMathTest.checkMissingFastMathClasses"
+ ],
+ "jaguar2_linhas_csv": 449,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.13",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_MATH-891_2b852d79/./target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_MATH-891_2b852d79/./target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 4878,
+ "matriz_colunas": 41905,
+ "matriz_testes_passaram": 4875,
+ "matriz_testes_falharam": 3,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

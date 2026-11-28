@@ -1,0 +1,196 @@
+#!/usr/bin/env bash
+# Roda o FORK do Jaguar 2 (github.com/c3nt4ur1/jaguar2, gera a matriz de cobertura) em UM bug do Bugs.jar.
+# É o rodar_bug_jaguar.sh sem o Jaguar 1 e com o fork (ferramentas/jaguar2_fork/m2, versão 0.0.3-c3nt4ur1).
+# Uso: rodar_bug_j2fork.sh <lote> <projeto> <bug> <modulos>
+#   <modulos>: "." = raiz; senão lista separada por vírgula (vira -pl ... -am).
+#
+# Etapas (um clone, uma compilação):
+#   1. help:effective-pom do(s) módulo(s) e injeção do Jaguar 2 no pom.xml de cada módulo (injetar_jaguar2.py);
+#   2. `mvn test dependency:build-classpath` (JDK 8, mesmas flags e fallbacks do rodar_bug.sh). Com módulo, roda
+#      `-pl <mod> -am -DskipTests` e o pom do módulo tem skipTests=false: só os testes do módulo-alvo executam.
+#      O listener do Jaguar 2 grava <módulo>/target/jaguar2.{csv,xml}. Se os testes rodaram e não saiu nada,
+#      repete com o Surefire 2.22.2 forçado (versões antigas ignoram o listener);
+#   (sem Jaguar 1 nesta rodada)
+# Saída: target/coverageMatrix.txt (+ .testes.txt e .colunas.txt do MatrizListener) e jaguar2.csv/xml.
+# Saída completa em $REPO/resultados/nuvem/<lote>/<projeto>/<bug>/ e uma linha em resultados.csv do lote.
+# Durante a execução tudo é gravado em $WORK/saida_<bug> (fora do repositório) e só vai para resultados/ no fim, já
+# comprimido: o commit periódico do rodar_lote.sh nunca pega arquivo parcial (logs grandes passam de
+# 100 MB no camel-core, acima do limite do GitHub, antes do gzip).
+set -u
+LOTE="$1"; P="$2"; B="$3"; MODS="${4:-.}"
+REPO="${REPO:-$(cd "$(dirname "$0")/../.." && pwd)}"
+WORK="${WORK:-/tmp/w}"
+M2="${M2:-/tmp/m2}"
+TIMEOUT_S="${TIMEOUT_S:-18000}"        # mvn com o fork do Jaguar 2 (cada tentativa; a matriz reanalisa as classes a cada teste)
+FINAL="$REPO/resultados/nuvem/$LOTE/$P/$B"
+OUT="$WORK/saida_$B"
+CSV="$REPO/resultados/nuvem/$LOTE/resultados.csv"
+WT="$WORK/$B"
+if [ -d /usr/lib/jvm/java-8-openjdk-amd64 ]; then export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64; export PATH="$JAVA_HOME/bin:$PATH"; fi
+
+# ferramentas copiadas para um lugar que o BUILD_USER consegue ler
+TOOLS=/tmp/j2fork_tools
+if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ]; then
+  mkdir -p "$TOOLS"
+  cp "$REPO/ferramentas/jaguar2/org.jacoco.agent-0.8.7-runtime.jar" "$REPO/ferramentas/nuvem/settings_nuvem.xml" "$TOOLS/"
+  chmod -R a+rX "$TOOLS"; touch "$TOOLS/ok"
+fi
+AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar"; 
+mkdir -p "$FINAL"
+[ -f "$FINAL/result.json" ] && exit 0          # já feito (retomável)
+mkdir "$FINAL/.claim" 2>/dev/null || exit 0     # reserva atômica (diretório vazio: o git ignora)
+# log4j2: o SMTPAppenderTest usa uma porta SMTP fixa (dumbster). Com dois bugs na mesma máquina ele falha com
+# BindException e trava até o timeout (5 h), e cada bug travado derruba o lote a cada reinício. Por isso, na mesma
+# máquina, os bugs logging-log4j2 rodam um por vez (trava de arquivo) e com timeout de 2 h (TIMEOUT_S_LOG4J2).
+if [ "$P" = logging-log4j2 ]; then
+  exec 8>/tmp/j2fork_log4j2.lock
+  flock 8
+  TIMEOUT_S="${TIMEOUT_S_LOG4J2:-7200}"
+fi
+rm -rf "$OUT"; mkdir -p "$OUT/jaguar2"
+inicio=$(date +%s)
+rm -rf "$WT"
+st=checkout_falhou; j2=nao_rodou; mz=nao_rodou
+if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git" "$WT" >"$OUT/checkout.log" 2>&1; then
+  cd "$WT"
+  # log4j2: SMTPAppenderTest usa porta fixa 8199 e trava com BindException (dumbster) mesmo rodando sozinho.
+  # Troca só a porta na cópia de trabalho (não no repositório do bug); a troca fica registrada em alteracoes.txt.
+  SMTPT=$(find . -path '*log4j-core*' -name SMTPAppenderTest.java | head -1)
+  if [ -n "$SMTPT" ] && grep -q 'PORT = "8199"' "$SMTPT"; then
+    sed -i 's/PORT = "8199"/PORT = "18199"/' "$SMTPT"
+    echo "SMTPAppenderTest: porta 8199 -> 18199 (BindException no dumbster; só na cópia de trabalho)" >> "$OUT/alteracoes.txt"
+  fi
+  [ -f .bugs-dot-jar/test-results.txt ] && gzip -c .bugs-dot-jar/test-results.txt > "$OUT/ref_test-results.txt.gz"
+  [ -f .bugs-dot-jar/developer-patch.diff ] && cp .bugs-dot-jar/developer-patch.diff "$OUT/"
+  if [ "$MODS" = "." ]; then MODLIST=("."); else IFS=',' read -r -a MODLIST <<< "$MODS"; fi
+  ESC=(); SKIPF=()
+  if [ "$MODS" != "." ]; then ESC=(-pl "$MODS" -am -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false -DskipTests=true); SKIPF=(--skiptests-false); fi
+  export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:-} -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US"
+  export MAVEN_OPTS="${MAVEN_OPTS:--Xmx2g}"
+  SETTINGS="$TOOLS/settings_nuvem.xml"   # cópia legível pelo BUILD_USER (o repositório pode estar em /root)
+  J7="${J7:-/opt/jdk7/usr/lib/jvm/java-7-openjdk-amd64}"
+  MVN38="${MVN38:-/opt/mvn38/apache-maven-3.8.8/bin/mvn}"
+  RUNAS=()
+  : > "$OUT/tentativas.txt"
+  if [ -n "${BUILD_USER:-}" ] && [ "$(id -u)" = 0 ] && id "$BUILD_USER" >/dev/null 2>&1; then
+    M2="${M2}_${BUILD_USER}"; mkdir -p "$M2"; chown "$BUILD_USER" "$M2"
+    chown -R "$BUILD_USER" "$WT"
+    RUNAS=(runuser -u "$BUILD_USER" -- env HOME="$(getent passwd "$BUILD_USER" | cut -d: -f6)" PATH="$PATH" \
+           JAVA_HOME="${JAVA_HOME:-}" JAVA_TOOL_OPTIONS="$JAVA_TOOL_OPTIONS" MAVEN_OPTS="$MAVEN_OPTS")
+    echo "0 Maven como o usuário $BUILD_USER (não root)" > "$OUT/tentativas.txt"
+  fi
+  # fork do Jaguar 2 (versão 0.0.3-c3nt4ur1, não está no Maven Central): copia o repositório do repositório git para o M2
+  mkdir -p "$M2"; cp -rn "$REPO/ferramentas/jaguar2_fork/m2/." "$M2/"
+  [ -n "${BUILD_USER:-}" ] && [ "$(id -u)" = 0 ] && chown -R "$BUILD_USER" "$M2/br" 2>/dev/null
+  FLAGS=(-B -V -s "$SETTINGS" -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true
+    -Drat.skip=true -Drat.ignoreErrors=true -Drat.numUnapprovedLicenses=100000 -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true
+    -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Djacoco.skip=true -Dclirr.skip=true -Dmaven.yuicompressor.skip=true)
+
+  # ---- 1. pom efetivo e injeção do Jaguar 2 ----
+  PLARG=(); [ "$MODS" != "." ] && PLARG=(-pl "$MODS")
+  timeout 600 "${RUNAS[@]}" mvn "${FLAGS[@]}" "${PLARG[@]}" org.apache.maven.plugins:maven-help-plugin:3.4.1:effective-pom \
+    -Doutput="$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.log" 2>&1
+  [ -f "$WT/.jaguar-effective-pom.xml" ] && gzip -c "$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.xml.gz"
+  gzip -f "$OUT/jaguar2/effective-pom.log"
+  injetar() {  # injetar [--surefire-versao X]
+    : > "$OUT/jaguar2/injecao.jsonl"; : > "$OUT/jaguar2/pom.diff"
+    for m in "${MODLIST[@]}"; do
+      [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
+      EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
+      python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
+        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" --jaguar2-versao 0.0.3-c3nt4ur1 --helper "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+      diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
+      [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
+    done
+  }
+  injetar
+
+  # ---- 2. Maven com Jaguar 2 ----
+  rodar_mvn() {  # rodar_mvn <mvn> [args extras...]
+    local m="$1"; shift
+    for d in "${MODLIST[@]}"; do rm -f "$d"/target/coverageMatrix*.txt; done   # o fork acrescenta (append) ao arquivo: nunca reaproveitar
+    timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" "${FLAGS[@]}" "$@" "${ESC[@]}" \
+      test dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt > "$OUT/maven.log" 2>&1
+    rc=$?
+    pkill -9 -f "$WT/" 2>/dev/null; sleep 1   # JVMs do Surefire órfãs
+  }
+  falhou() { [ $rc -ne 124 ] && ! grep -q "BUILD SUCCESS" "$OUT/maven.log"; }
+  guarda_log() { gzip -c "$OUT/maven.log" > "$OUT/$1"; }
+  tem_relatorio() { for m in "${MODLIST[@]}"; do ls "$m"/target/surefire-reports/TEST-*.xml >/dev/null 2>&1 && return 0; done; return 1; }
+  tem_j2() { for m in "${MODLIST[@]}"; do [ -s "$m/target/jaguar2.csv" ] && [ "$(wc -l < "$m/target/jaguar2.csv")" -gt 1 ] && return 0; done; return 1; }
+  t0=$(date +%s)
+  MVN=mvn; EXTRA=()
+  echo "1 mvn3.9 javac8 + Jaguar 2" >> "$OUT/tentativas.txt"
+  rodar_mvn $MVN
+  if falhou && [ -x "$MVN38" ] && grep -q "A required class was missing.*org/codehaus/plexus/util" "$OUT/maven.log"; then
+    guarda_log maven_mvn39.log.gz; MVN="$MVN38"
+    echo "2 mvn3.8 javac8 (plexus-utils ausente no Maven 3.9)" >> "$OUT/tentativas.txt"
+    rodar_mvn $MVN
+  fi
+  if falhou && [ -x "$J7/bin/javac" ] && grep -q "COMPILATION ERROR" "$OUT/maven.log"; then
+    guarda_log maven_javac8.log.gz; EXTRA=(-Dmaven.compiler.fork=true -Dmaven.compiler.executable="$J7/bin/javac")
+    echo "3 $MVN + javac7 (erro de compilação no javac 8)" >> "$OUT/tentativas.txt"
+    rodar_mvn $MVN "${EXTRA[@]}"
+  fi
+  # testes rodaram mas o listener não gravou nada, ou o Surefire do projeto quebrou ao carregar o listener/agente
+  # (ex.: 2.17 instancia o listener no processo do Maven): repete com o Surefire 2.22.2
+  erro_j2() { ! grep -q "BUILD SUCCESS" "$OUT/maven.log" && grep -q -E 'jaguar2|org/jacoco/agent/rt|JaguarJUnitRunListener' "$OUT/maven.log"; }
+  if [ $rc -ne 124 ] && { { tem_relatorio && ! tem_j2; } || erro_j2; } && ! grep -q '"surefire_versao_forcada": "2.22.2"' "$OUT/jaguar2/injecao.jsonl"; then
+    guarda_log maven_surefire_projeto.log.gz
+    for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_surefire_projeto.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
+    echo "4 $MVN + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)" >> "$OUT/tentativas.txt"
+    injetar --surefire-versao 2.22.2
+    rodar_mvn $MVN "${EXTRA[@]}"
+  fi
+  mvn_s=$(( $(date +%s) - t0 ))
+  if [ $rc -eq 124 ]; then st=timeout
+  elif grep -q "BUILD SUCCESS" "$OUT/maven.log"; then st=ok
+  else st=falha_build; fi
+  # um teste por linha, a partir dos XML do Surefire (modulo, classe, metodo, P/F/E/S, tempo)
+  find . -path '*/target/surefire-reports/TEST-*.xml' -print0 2>/dev/null | \
+    xargs -0 -r python3 "$REPO/ferramentas/nuvem/surefire_tsv.py" > "$OUT/tests.tsv" 2>/dev/null
+  find . -path '*/target/surefire-reports/*' -type f -print0 2>/dev/null | tar --null -czf "$OUT/surefire-reports.tar.gz" -T - 2>/dev/null
+  [ "$st" = ok ] && [ ! -s "$OUT/tests.tsv" ] && st=sem_testes
+
+  # saídas do Jaguar 2 (arquivos >= 1 MB vão comprimidos)
+  guarda() {  # guarda <origem> <destino_sem_gz>
+    [ -f "$1" ] || return 1
+    if [ "$(stat -c %s "$1")" -ge 1048576 ]; then gzip -c "$1" > "$2.gz"; else cp "$1" "$2"; fi
+  }
+  for m in "${MODLIST[@]}"; do
+    suf=""; [ ${#MODLIST[@]} -gt 1 ] && suf="_$(echo "$m" | tr '/' '_')"
+    guarda "$m/target/jaguar2.csv" "$OUT/jaguar2/jaguar2$suf.csv"
+    guarda "$m/target/jaguar2.xml" "$OUT/jaguar2/jaguar2$suf.xml"
+    guarda "$m/target/jacoco.exec" "$OUT/jaguar2/jacoco$suf.exec"
+    guarda "$m/target/coverageMatrix.txt" "$OUT/jaguar2/coverageMatrix$suf.txt"
+    guarda "$m/target/coverageMatrix.testes.txt" "$OUT/jaguar2/coverageMatrix$suf.testes.txt"
+    guarda "$m/target/coverageMatrix.colunas.txt" "$OUT/jaguar2/coverageMatrix$suf.colunas.txt"
+  done
+  if tem_j2; then j2=ok
+  elif [ "$st" = timeout ]; then j2=timeout
+  elif tem_relatorio; then j2=sem_saida
+  elif [ "$st" = falha_build ]; then j2=falha_build
+  else j2=sem_testes; fi
+  mz=sem_testes   # matriz de cobertura do fork (target/coverageMatrix.txt)
+  for m in "${MODLIST[@]}"; do [ -s "$m/target/coverageMatrix.txt" ] && mz=ok; done
+  [ "$mz" != ok ] && { if tem_relatorio; then mz=sem_matriz; elif [ "$st" = timeout ]; then mz=timeout; elif [ "$st" = falha_build ]; then mz=falha_build; fi; }
+  grep -n -E 'jaguar2|JaguarJUnitRunListener|jacoco' "$OUT/maven.log" | head -200 > "$OUT/jaguar2/mensagens_maven.txt"
+
+fi
+fim=$(date +%s)
+segundos=$(( fim - inicio ))
+
+python3 "$REPO/ferramentas/nuvem/resumo_bug_j2fork.py" "$OUT" "$P" "$B" "$MODS" "$st" "${rc:-}" "$segundos" "${mvn_s:-}" \
+  "${j2}" "${mz:-nao_rodou}" "$CSV"
+[ -f "$OUT/maven.log" ] && gzip -f "$OUT/maven.log"
+# convenção do repositório: arquivo de 1 MB ou mais vai em .gz (conteúdo original, byte a byte)
+find "$OUT" -type f -size +1023k ! -name '*.gz' -exec gzip -f {} \;
+# o GitHub recusa arquivo > 100 MB: .gz maior que 90 MB é cortado em partes <nome>.gz.parteNN (junte com `cat nome.gz.parte* | gzip -dc`)
+find "$OUT" -type f -name '*.gz' -size +90M | while read -r f; do split -b 90M -d "$f" "$f.parte" && rm -f "$f"; done
+# move para o repositório; result.json por último (ele marca o bug como concluído)
+mv "$OUT/result.json" "$WORK/result_$B.json" 2>/dev/null
+cp -r "$OUT/." "$FINAL/" && mv "$WORK/result_$B.json" "$FINAL/result.json" 2>/dev/null
+rm -rf "$OUT"
+rmdir "$FINAL/.claim" 2>/dev/null
+cd / && rm -rf "$WT"
+exit 0

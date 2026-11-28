@@ -1,0 +1,17 @@
+Bugs excluídos do lote j2fork_f16 (autorizado pelo usuário em 2026-11-25).
+
+bugs-dot-jar_LOG4J2-478_11763dee (logging-log4j2, log4j-core)
+  Motivo: travava no SMTPAppenderTest (dumbster, porta fixa 8199, BindException) mesmo rodando sozinho.
+  Situação: já tinha resultado com status ok/ok/ok (porta trocada para 18199 na cópia de trabalho). Mantido em resultados/nuvem/j2fork_f16/logging-log4j2/.
+
+bugs-dot-jar_LOG4J2-447_0343e9c7 (logging-log4j2, log4j-core)
+  Motivo: mesmo problema do SMTPAppenderTest (BindException no dumbster).
+  Situação: já tinha resultado com status ok/ok/ok (porta trocada para 18199 na cópia de trabalho). Mantido em resultados/nuvem/j2fork_f16/logging-log4j2/.
+
+bugs-dot-jar_CAMEL-9700_4d03e9de (camel, camel-core)
+  Motivo: o lote parou durante a execução deste bug (e de outros CAMEL), sem erro no log. Relatado como "trava no SMTP" pela sessão irmã, mas o log deste bug não mostra BindException; a causa não está confirmada.
+  Situação: sem resultado gravado; fica de fora do lote desta rodada.
+
+bugs-dot-jar_CAMEL-9700_4d03e9de (camel, camel-core), excluído na 2ª decisão do usuário:
+  Investigação isolada (sem outro bug em paralelo, timeout 1 h): o Maven parou em 14:02 UTC, cerca de 5 min após o início, sem erro no log, no meio de FileConsumePollEnrichFileUsingProcessorTest (último "Running" do log). Mesmo padrão dos outros cortes de CAMEL.
+  Situação: sem resultado gravado; fica de fora desta rodada.

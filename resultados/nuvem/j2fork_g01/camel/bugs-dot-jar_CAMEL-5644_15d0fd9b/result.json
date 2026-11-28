@@ -1,0 +1,85 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-5644_15d0fd9b",
+ "modulos": "camel-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 1971,
+ "segundos_maven_jaguar2": 1952,
+ "testes": 4300,
+ "passaram": 4287,
+ "falhas": 4,
+ "erros": 8,
+ "pulados": 1,
+ "tests_run_final": [
+  4300,
+  4,
+  8,
+  1
+ ],
+ "ref_tests_run_final": [
+  4300,
+  1,
+  3,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest.testUnitOfWorkSync",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlSimple",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithPath",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnNoQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnWithQuery",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.language.simple.SimpleTest.testBodyOgnlReplace",
+  "org.apache.camel.language.simple.SimpleTest.testBodyOgnlReplaceEscapedBackslashChar",
+  "org.apache.camel.language.simple.SimpleTest.testBodyOgnlReplaceEscapedChar",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest.testAggregateForceCompletion",
+  "org.apache.camel.processor.aggregator.AggregateTimeoutTest.testAggregateTimeout"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.camel.language.simple.SimpleTest.testBodyOgnlReplace",
+  "org.apache.camel.language.simple.SimpleTest.testBodyOgnlReplaceEscapedBackslashChar",
+  "org.apache.camel.language.simple.SimpleTest.testBodyOgnlReplaceEscapedChar",
+  "org.apache.camel.processor.aggregator.AggregateTimeoutTest.testAggregateTimeout"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.camel.UnitOfWorkSyncProcessTest.testUnitOfWorkSync",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlSimple",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithPath",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrlWithQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnNoQuery",
+  "org.apache.camel.impl.ConfigurationHelperTest.testUrnWithQuery",
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.processor.aggregator.AggregateProcessorTest.testAggregateForceCompletion"
+ ],
+ "jaguar2_linhas_csv": 7622,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.8",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_CAMEL-5644_15d0fd9b/camel-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_CAMEL-5644_15d0fd9b/camel-core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 4299,
+ "matriz_colunas": 38780,
+ "matriz_testes_passaram": 4287,
+ "matriz_testes_falharam": 12,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.526 s <<< FAILURE! - in org.apache.camel.UnitOfWorkSyncProcessTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

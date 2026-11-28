@@ -1,0 +1,97 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-143_1461f1f6",
+ "modulos": "core",
+ "status": "timeout",
+ "jaguar2": "timeout",
+ "matriz": "ok",
+ "rc": "124",
+ "segundos_total": 7206,
+ "segundos_maven_jaguar2": 7203,
+ "testes": 43,
+ "passaram": 20,
+ "falhas": 4,
+ "erros": 19,
+ "pulados": 0,
+ "tests_run_final": null,
+ "ref_tests_run_final": [
+  112,
+  0,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.logging.log4j.core.appender.AsynchAppenderTest.rewriteTest",
+  "org.apache.logging.log4j.core.appender.AsynchAppenderTest.testException",
+  "org.apache.logging.log4j.core.appender.FailoverAppenderTest.testFailover",
+  "org.apache.logging.log4j.core.appender.FailoverAppenderTest.testRecovery",
+  "org.apache.logging.log4j.core.appender.SMTPAppenderTest.testDelivery",
+  "org.apache.logging.log4j.core.appender.SocketAppenderTest.org.apache.logging.log4j.core.appender.SocketAppenderTest",
+  "org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest.org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest",
+  "org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest.rewriteTest",
+  "org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest.testProperties",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderSizeTest.testAppender",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeAndSizeTest.testAppender",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeTest.testAppender",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderUncompressedTest.testAppender",
+  "org.apache.logging.log4j.core.appender.routing.JSONRoutingAppender2Test.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.JSONRoutingAppenderTest.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest.routingTest",
+  "org.apache.logging.log4j.core.net.JMSQueueFailoverTest.org.apache.logging.log4j.core.net.JMSQueueFailoverTest",
+  "org.apache.logging.log4j.core.net.JMSTopicFailoverTest.org.apache.logging.log4j.core.net.JMSTopicFailoverTest"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.logging.log4j.core.pattern.MessagePatternConverterTest.testPatternWithConfiguration"
+ ],
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.logging.log4j.core.pattern.MessagePatternConverterTest.testPatternWithConfiguration"
+ ],
+ "falhas_extras": [
+  "org.apache.logging.log4j.core.appender.AsynchAppenderTest.rewriteTest",
+  "org.apache.logging.log4j.core.appender.AsynchAppenderTest.testException",
+  "org.apache.logging.log4j.core.appender.FailoverAppenderTest.testFailover",
+  "org.apache.logging.log4j.core.appender.FailoverAppenderTest.testRecovery",
+  "org.apache.logging.log4j.core.appender.SMTPAppenderTest.testDelivery",
+  "org.apache.logging.log4j.core.appender.SocketAppenderTest.org.apache.logging.log4j.core.appender.SocketAppenderTest",
+  "org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest.org.apache.logging.log4j.core.appender.rewrite.MapRewritePolicyTest",
+  "org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest.rewriteTest",
+  "org.apache.logging.log4j.core.appender.rewrite.RewriteAppenderTest.testProperties",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderSizeTest.testAppender",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeAndSizeTest.testAppender",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderTimeTest.testAppender",
+  "org.apache.logging.log4j.core.appender.rolling.RollingAppenderUncompressedTest.testAppender",
+  "org.apache.logging.log4j.core.appender.routing.JSONRoutingAppender2Test.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.JSONRoutingAppenderTest.routingTest",
+  "org.apache.logging.log4j.core.appender.routing.RoutingAppenderTest.routingTest",
+  "org.apache.logging.log4j.core.net.JMSQueueFailoverTest.org.apache.logging.log4j.core.net.JMSQueueFailoverTest",
+  "org.apache.logging.log4j.core.net.JMSTopicFailoverTest.org.apache.logging.log4j.core.net.JMSTopicFailoverTest"
+ ],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.7",
+   "surefire_versao_efetiva": "2.12.4",
+   "alterado_no_surefire": {
+    "plugin.forkMode": "always",
+    "execution:default-test.forkMode": "always"
+   },
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-143_1461f1f6/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-143_1461f1f6/core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 34,
+ "matriz_colunas": 7618,
+ "matriz_testes_passaram": 20,
+ "matriz_testes_falharam": 14,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

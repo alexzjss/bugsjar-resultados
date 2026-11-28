@@ -31,6 +31,8 @@ ap.add_argument('--efetivo'); ap.add_argument('--destfile')
 ap.add_argument('--skiptests-false', action='store_true')
 ap.add_argument('--surefire-versao')
 ap.add_argument('--antigo-abaixo', default='2.9')
+ap.add_argument('--jaguar2-versao', default='0.0.2')   # fork c3nt4ur1: 0.0.3-c3nt4ur1
+ap.add_argument('--helper', action='store_true')       # fork: + jaguar2-bugsjar-helper e o MatrizListener (nomes e colunas da matriz)
 a = ap.parse_args()
 
 NS = 'http://maven.apache.org/POM/4.0.0'
@@ -139,6 +141,8 @@ def limpa_argline(s):
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
 agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
+if a.helper:
+    LISTENER += ',br.usp.each.saeg.jaguar2.bugsjar.MatrizListener'
 
 # ---------- dependências ----------
 # O plugin sortpom do projeto (verify no validate, comum nos projetos do Bugs.jar) exige as dependências ordenadas
@@ -165,9 +169,12 @@ def insere_dep_ordenado(pai, el):
 
 
 deps = filho_raiz('dependencies', ['build', 'profiles', 'reporting'])
-for art in ('jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar2-csv-exporter', 'jaguar2-xml-exporter'):
+ARTS = ['jaguar2-core', 'jaguar2-junit4', 'jaguar2-jacoco-provider', 'jaguar2-csv-exporter', 'jaguar2-xml-exporter']
+if a.helper:
+    ARTS.append('jaguar2-bugsjar-helper')
+for art in ARTS:
     d = ET.Element(q('dependency'))
-    for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', '0.0.2'), ('scope', 'test')):
+    for t, v in (('groupId', 'br.usp.each.saeg'), ('artifactId', art), ('version', a.jaguar2_versao), ('scope', 'test')):
         ET.SubElement(d, q(t)).text = v
     insere_dep_ordenado(deps, d)
 info['junit_efetivo'] = ef_junit
@@ -257,4 +264,5 @@ info['alterado_no_surefire'] = {k: v for k, v in alteracoes.items() if v is not 
 ET.indent(tree, space='  ')
 tree.write(a.pom, encoding='UTF-8', xml_declaration=True)
 info['argline_jaguar'] = agente
+info['jaguar2_versao'] = a.jaguar2_versao; info['helper'] = a.helper
 print(json.dumps(info, ensure_ascii=False))

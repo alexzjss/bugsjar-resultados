@@ -1,0 +1,161 @@
+--- stratosphere-compiler/pom.xml.orig	2026-11-26 06:39:38.901446931 +0000
++++ stratosphere-compiler/pom.xml	2026-11-26 06:39:38.935493708 +0000
+@@ -1,43 +1,114 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+-	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+-
+-	<modelVersion>4.0.0</modelVersion>
+-
+-	<parent>
+-		<groupId>eu.stratosphere</groupId>
+-		<artifactId>stratosphere</artifactId>
+-		<version>0.6-SNAPSHOT</version>
+-		<relativePath>..</relativePath>
+-	</parent>
+-
+-	<artifactId>stratosphere-compiler</artifactId>
+-	<name>stratosphere-compiler</name>
+-
+-	<packaging>jar</packaging>
+-
+-	<dependencies>
+-		<dependency>
+-			<groupId>eu.stratosphere</groupId>
+-			<artifactId>stratosphere-core</artifactId>
+-			<version>${project.version}</version>
+-			<scope>compile</scope>
+-		</dependency>
+-
+-		<dependency>
+-			<groupId>eu.stratosphere</groupId>
+-			<artifactId>stratosphere-runtime</artifactId>
+-			<version>${project.version}</version>
+-			<scope>compile</scope>
+-		</dependency>
+-		
+-		<dependency>
+-			<groupId>eu.stratosphere</groupId>
+-			<artifactId>stratosphere-java</artifactId>
+-			<version>${project.version}</version>
+-			<scope>compile</scope>
+-		</dependency>
+-		
+-	</dependencies>
+-
+-</project>
++<?xml version='1.0' encoding='UTF-8'?>
++<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
++  <modelVersion>4.0.0</modelVersion>
++  <parent>
++    <groupId>eu.stratosphere</groupId>
++    <artifactId>stratosphere</artifactId>
++    <version>0.6-SNAPSHOT</version>
++    <relativePath>..</relativePath>
++  </parent>
++  <artifactId>stratosphere-compiler</artifactId>
++  <name>stratosphere-compiler</name>
++  <packaging>jar</packaging>
++  <dependencies>
++    <dependency>
++      <groupId>eu.stratosphere</groupId>
++      <artifactId>stratosphere-core</artifactId>
++      <version>${project.version}</version>
++      <scope>compile</scope>
++    </dependency>
++    <dependency>
++      <groupId>eu.stratosphere</groupId>
++      <artifactId>stratosphere-runtime</artifactId>
++      <version>${project.version}</version>
++      <scope>compile</scope>
++    </dependency>
++    <dependency>
++      <groupId>eu.stratosphere</groupId>
++      <artifactId>stratosphere-java</artifactId>
++      <version>${project.version}</version>
++      <scope>compile</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-bugsjar-helper</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++  </dependencies>
++  <build>
++    <plugins>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>2.16</version>
++        <configuration combine.self="override">
++          <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-996_32a003d5/stratosphere-compiler/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-996_32a003d5/stratosphere-compiler/target/classes -Djaguar2.noDump=true -Xmx1024m</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++            </property>
++          </properties>
++          <forkCount>1</forkCount>
++          <reuseForks>true</reuseForks>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <phase>test</phase>
++            <configuration combine.self="override">
++              <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-996_32a003d5/stratosphere-compiler/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-996_32a003d5/stratosphere-compiler/target/classes -Djaguar2.noDump=true -Xmx1024m</argLine>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++                </property>
++              </properties>
++              <forkCount>1</forkCount>
++              <reuseForks>true</reuseForks>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
++      </plugin>
++    </plugins>
++  </build>
++</project>
+\ No newline at end of file

@@ -1,0 +1,75 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-3945_36225565",
+ "modulos": "shell",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "matriz": "sem_matriz",
+ "rc": "0",
+ "segundos_total": 84,
+ "segundos_maven_jaguar2": 77,
+ "testes": 24,
+ "passaram": 12,
+ "falhas": 0,
+ "erros": 12,
+ "pulados": 0,
+ "tests_run_final": [
+  24,
+  0,
+  12,
+  0
+ ],
+ "ref_tests_run_final": [
+  49,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.shell.PasswordConverterTest.org.apache.accumulo.shell.PasswordConverterTest",
+  "org.apache.accumulo.shell.ShellConfigTest.org.apache.accumulo.shell.ShellConfigTest",
+  "org.apache.accumulo.shell.ShellOptionsJCTest.org.apache.accumulo.shell.ShellOptionsJCTest",
+  "org.apache.accumulo.shell.ShellTest.org.apache.accumulo.shell.ShellTest",
+  "org.apache.accumulo.shell.ShellUtilTest.org.apache.accumulo.shell.ShellUtilTest",
+  "org.apache.accumulo.shell.commands.DeleteTableCommandTest.org.apache.accumulo.shell.commands.DeleteTableCommandTest",
+  "org.apache.accumulo.shell.commands.DropUserCommandTest.org.apache.accumulo.shell.commands.DropUserCommandTest",
+  "org.apache.accumulo.shell.commands.FormatterCommandTest.org.apache.accumulo.shell.commands.FormatterCommandTest",
+  "org.apache.accumulo.shell.commands.GetAuthsCommandTest.org.apache.accumulo.shell.commands.GetAuthsCommandTest",
+  "org.apache.accumulo.shell.commands.HistoryCommandTest.org.apache.accumulo.shell.commands.HistoryCommandTest",
+  "org.apache.accumulo.shell.format.DeleterFormatterTest.org.apache.accumulo.shell.format.DeleterFormatterTest",
+  "org.apache.maven.surefire.junit4.JUnit4Provider.org.apache.accumulo.shell.ShellSetInstanceTest"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.18.1",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xmx1G",
+    "execution:default-test.argLine_original": "-Xmx1G"
+   },
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3945_36225565/shell/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3945_36225565/shell/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 0,
+ "matriz_colunas": 0,
+ "matriz_testes_passaram": 0,
+ "matriz_testes_falharam": 0,
+ "matriz_consistente_com_nomes_e_colunas": null,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.588 s <<< FAILURE! - in org.apache.accumulo.shell.ShellOptionsJCTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
