@@ -1,0 +1,79 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-2567_948b6e05",
+ "modulos": "flink-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 110,
+ "segundos_maven_jaguar2": 101,
+ "testes": 956,
+ "passaram": 950,
+ "falhas": 6,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  956,
+  6,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  956,
+  6,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.flink.api.common.io.GenericCsvInputFormatTest.readWithParseQuotedStrings",
+  "org.apache.flink.types.parser.QuotedStringParserTest.testConcatenated",
+  "org.apache.flink.types.parser.QuotedStringParserTest.testConcatenatedMultiCharDelimiter",
+  "org.apache.flink.types.parser.QuotedStringParserTest.testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.QuotedStringParserTest.testValidStringInIsolation",
+  "org.apache.flink.types.parser.QuotedStringParserTest.testValidStringInIsolationWithEndDelimiter"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.flink.types.parser.QuotedStringParserTest.testConcatenated",
+  "org.apache.flink.types.parser.QuotedStringParserTest.testConcatenatedMultiCharDelimiter",
+  "org.apache.flink.types.parser.QuotedStringParserTest.testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.QuotedStringParserTest.testValidStringInIsolation"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.flink.api.common.io.GenericCsvInputFormatTest.readWithParseQuotedStrings",
+  "org.apache.flink.types.parser.QuotedStringParserTest.testValidStringInIsolationWithEndDelimiter"
+ ],
+ "jaguar2_linhas_csv": 358,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.17",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "plugin.forkCount": "1.5C",
+    "plugin.reuseForks": "true",
+    "execution:default-test.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "execution:default-test.forkCount": "1.5C",
+    "execution:default-test.reuseForks": "true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-2567_948b6e05/flink-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-2567_948b6e05/flink-core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 956,
+ "matriz_colunas": 9766,
+ "matriz_testes_passaram": 950,
+ "matriz_testes_falharam": 6,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
