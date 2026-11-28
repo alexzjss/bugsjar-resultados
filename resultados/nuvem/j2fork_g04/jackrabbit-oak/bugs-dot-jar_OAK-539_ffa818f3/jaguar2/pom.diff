@@ -1,0 +1,205 @@
+--- oak-mk/pom.xml.orig	2026-11-26 01:03:58.173154819 +0000
++++ oak-mk/pom.xml	2026-11-26 01:03:58.207061388 +0000
+@@ -1,36 +1,15 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-
+-<!--
+-   Licensed to the Apache Software Foundation (ASF) under one or more
+-   contributor license agreements.  See the NOTICE file distributed with
+-   this work for additional information regarding copyright ownership.
+-   The ASF licenses this file to You under the Apache License, Version 2.0
+-   (the "License"); you may not use this file except in compliance with
+-   the License.  You may obtain a copy of the License at
+-
+-       http://www.apache.org/licenses/LICENSE-2.0
+-
+-   Unless required by applicable law or agreed to in writing, software
+-   distributed under the License is distributed on an "AS IS" BASIS,
+-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-   See the License for the specific language governing permissions and
+-   limitations under the License.
+-  -->
+-
++<?xml version='1.0' encoding='UTF-8'?>
+ <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd ">
+   <modelVersion>4.0.0</modelVersion>
+-
+   <parent>
+     <groupId>org.apache.jackrabbit</groupId>
+     <artifactId>oak-parent</artifactId>
+     <version>0.6-SNAPSHOT</version>
+     <relativePath>../oak-parent/pom.xml</relativePath>
+   </parent>
+-
+   <artifactId>oak-mk</artifactId>
+   <name>Oak MicroKernel</name>
+   <packaging>bundle</packaging>
+-
+   <build>
+     <plugins>
+       <plugin>
+@@ -51,9 +30,61 @@
+         <groupId>org.apache.felix</groupId>
+         <artifactId>maven-scr-plugin</artifactId>
+       </plugin>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>2.9</version>
++        <configuration combine.self="override">
++          <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-539_ffa818f3/oak-mk/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-539_ffa818f3/oak-mk/target/classes -Djaguar2.noDump=true -Xmx512m -XX:MaxPermSize=32m</argLine>
++          <systemPropertyVariables>
++            <known.issues />
++            <mongo.host>127.0.0.1</mongo.host>
++            <mongo.port>27017</mongo.port>
++            <mongo.db>MongoMKDB</mongo.db>
++            <mongo.db2>MongoMKDB2</mongo.db2>
++          </systemPropertyVariables>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++            </property>
++          </properties>
++          <forkMode>once</forkMode>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <phase>test</phase>
++            <configuration combine.self="override">
++              <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-539_ffa818f3/oak-mk/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-539_ffa818f3/oak-mk/target/classes -Djaguar2.noDump=true -Xmx512m -XX:MaxPermSize=32m</argLine>
++              <systemPropertyVariables>
++                <known.issues />
++                <mongo.host>127.0.0.1</mongo.host>
++                <mongo.port>27017</mongo.port>
++                <mongo.db>MongoMKDB</mongo.db>
++                <mongo.db2>MongoMKDB2</mongo.db2>
++              </systemPropertyVariables>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++                </property>
++              </properties>
++              <forkMode>once</forkMode>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
++      </plugin>
+     </plugins>
+   </build>
+-
+   <dependencies>
+     <!-- Optional OSGi dependencies, used only when running within OSGi -->
+     <dependency>
+@@ -76,35 +107,30 @@
+       <artifactId>org.apache.felix.scr.annotations</artifactId>
+       <scope>provided</scope>
+     </dependency>
+-    
+     <!-- api dependency -->
+     <dependency>
+       <groupId>org.apache.jackrabbit</groupId>
+       <artifactId>oak-mk-api</artifactId>
+       <version>${project.version}</version>
+     </dependency>
+-
+     <!-- commons dependency -->
+     <dependency>
+       <groupId>org.apache.jackrabbit</groupId>
+       <artifactId>oak-commons</artifactId>
+       <version>${project.version}</version>
+     </dependency>
+-
+     <!-- Logging -->
+     <dependency>
+       <groupId>org.slf4j</groupId>
+       <artifactId>slf4j-api</artifactId>
+       <version>1.6.4</version>
+     </dependency>
+-
+-    <!-- Caching -->    
++    <!-- Caching -->
+     <dependency>
+-        <groupId>com.google.guava</groupId>
+-        <artifactId>guava</artifactId>
+-        <version>${guava.version}</version>
++      <groupId>com.google.guava</groupId>
++      <artifactId>guava</artifactId>
++      <version>${guava.version}</version>
+     </dependency>
+-    
+     <!-- default persistence backend -->
+     <dependency>
+       <groupId>com.h2database</groupId>
+@@ -112,7 +138,6 @@
+       <version>1.3.158</version>
+       <optional>true</optional>
+     </dependency>
+-
+     <!-- Findbugs annotations -->
+     <dependency>
+       <groupId>com.google.code.findbugs</groupId>
+@@ -120,9 +145,44 @@
+       <version>2.0.0</version>
+       <scope>provided</scope>
+     </dependency>
+-
+     <!--Test Dependencies-->
+     <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-bugsjar-helper</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
+       <groupId>com.googlecode.json-simple</groupId>
+       <artifactId>json-simple</artifactId>
+       <version>1.1</version>
+@@ -146,5 +206,4 @@
+       <scope>test</scope>
+     </dependency>
+   </dependencies>
+-</project>
+-
++</project>
+\ No newline at end of file
