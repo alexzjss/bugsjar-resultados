@@ -1,0 +1,67 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-4072_7d5b8645",
+ "modulos": "wicket-request",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 26,
+ "segundos_maven_jaguar2": 20,
+ "testes": 52,
+ "passaram": 49,
+ "falhas": 1,
+ "erros": 2,
+ "pulados": 0,
+ "tests_run_final": [
+  52,
+  1,
+  2,
+  0
+ ],
+ "ref_tests_run_final": [
+  52,
+  0,
+  2,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.request.UrlTest.testResolveRelative_NoSegmentsInBase",
+  "org.apache.wicket.request.UrlTest.testResolveRelative_NoSegmentsInBase2",
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.testLicenseHeaders"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.wicket.request.UrlTest.testResolveRelative_NoSegmentsInBase",
+  "org.apache.wicket.request.UrlTest.testResolveRelative_NoSegmentsInBase2"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.testLicenseHeaders"
+ ],
+ "jaguar2_linhas_csv": 65,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.8.2",
+   "surefire_versao_efetiva": "2.9",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-4072_7d5b8645/wicket-request/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-4072_7d5b8645/wicket-request/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 52,
+ "matriz_colunas": 1369,
+ "matriz_testes_passaram": 49,
+ "matriz_testes_falharam": 3,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "3 mvn + javac7 (erro de compilação no javac 8)"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
