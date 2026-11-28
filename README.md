@@ -4,6 +4,9 @@ Resultados completos das execuções de **Maven**, **Jaguar 1** e **Jaguar 2** s
 [Bugs.jar](https://github.com/bugs-dot-jar/bugs-dot-jar) (1158 bugs de 8 projetos), as ferramentas usadas e os
 lotes/prompts para continuar as execuções numa sessão de nuvem do Claude.
 
+- Planilha geral das quatro ferramentas (Maven, Jaguar 1, Jaguar 2 e Jaguar 2 fork), com a causa de cada falha:
+  [resultados/resultados_ferramentas.xlsx](resultados/resultados_ferramentas.xlsx), gerada por
+  `python3 ferramentas/consolidacao/planilha_ferramentas.py` (rodar de dentro de `ferramentas/consolidacao`).
 - Para o Claude: comece pelo [CLAUDE.md](CLAUDE.md) e pelo [INSTRUCOES_CLAUDE.md](INSTRUCOES_CLAUDE.md).
 - Para disparar um lote pelo celular: crie uma sessão de nuvem neste repositório e cole um prompt de [prompts/](prompts/).
 - Outros agentes (Codex etc.): [AGENTS.md](AGENTS.md).
