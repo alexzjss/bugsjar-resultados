@@ -53,6 +53,13 @@ rm -rf "$WT"
 st=checkout_falhou; j2=nao_rodou; mz=nao_rodou
 if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git" "$WT" >"$OUT/checkout.log" 2>&1; then
   cd "$WT"
+  # log4j2: SMTPAppenderTest usa porta fixa 8199 e trava com BindException (dumbster) mesmo rodando sozinho.
+  # Troca só a porta na cópia de trabalho (não no repositório do bug); a troca fica registrada em alteracoes.txt.
+  SMTPT=$(find . -path '*log4j-core*' -name SMTPAppenderTest.java | head -1)
+  if [ -n "$SMTPT" ] && grep -q 'PORT = "8199"' "$SMTPT"; then
+    sed -i 's/PORT = "8199"/PORT = "18199"/' "$SMTPT"
+    echo "SMTPAppenderTest: porta 8199 -> 18199 (BindException no dumbster; só na cópia de trabalho)" >> "$OUT/alteracoes.txt"
+  fi
   [ -f .bugs-dot-jar/test-results.txt ] && gzip -c .bugs-dot-jar/test-results.txt > "$OUT/ref_test-results.txt.gz"
   [ -f .bugs-dot-jar/developer-patch.diff ] && cp .bugs-dot-jar/developer-patch.diff "$OUT/"
   if [ "$MODS" = "." ]; then MODLIST=("."); else IFS=',' read -r -a MODLIST <<< "$MODS"; fi
