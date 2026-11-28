@@ -1,0 +1,103 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-1820_39d526e6",
+ "modulos": "flink-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 73,
+ "segundos_maven_jaguar2": 68,
+ "testes": 835,
+ "passaram": 817,
+ "falhas": 18,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  835,
+  18,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  835,
+  18,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.flink.types.parser.ByteParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.ByteValueParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.DoubleParserTest.testInValidStringInIsolation",
+  "org.apache.flink.types.parser.DoubleParserTest.testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.DoubleParserTest.testStaticParseMethodWithInvalidValues",
+  "org.apache.flink.types.parser.DoubleValueParserTest.testInValidStringInIsolation",
+  "org.apache.flink.types.parser.DoubleValueParserTest.testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.FloatParserTest.testInValidStringInIsolation",
+  "org.apache.flink.types.parser.FloatParserTest.testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.FloatParserTest.testStaticParseMethodWithInvalidValues",
+  "org.apache.flink.types.parser.FloatValueParserTest.testInValidStringInIsolation",
+  "org.apache.flink.types.parser.FloatValueParserTest.testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.IntParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.IntValueParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.LongParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.LongValueParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.ShortParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.ShortValueParserTest.testEmptyFieldInIsolation"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.flink.types.parser.DoubleParserTest.testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.DoubleParserTest.testStaticParseMethodWithInvalidValues",
+  "org.apache.flink.types.parser.DoubleValueParserTest.testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.FloatParserTest.testInValidStringsMixedIn",
+  "org.apache.flink.types.parser.FloatParserTest.testStaticParseMethodWithInvalidValues",
+  "org.apache.flink.types.parser.FloatValueParserTest.testInValidStringsMixedIn"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.flink.types.parser.ByteParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.ByteValueParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.DoubleParserTest.testInValidStringInIsolation",
+  "org.apache.flink.types.parser.DoubleValueParserTest.testInValidStringInIsolation",
+  "org.apache.flink.types.parser.FloatParserTest.testInValidStringInIsolation",
+  "org.apache.flink.types.parser.FloatValueParserTest.testInValidStringInIsolation",
+  "org.apache.flink.types.parser.IntParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.IntValueParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.LongParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.LongValueParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.ShortParserTest.testEmptyFieldInIsolation",
+  "org.apache.flink.types.parser.ShortValueParserTest.testEmptyFieldInIsolation"
+ ],
+ "jaguar2_linhas_csv": 211,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.17",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "plugin.forkCount": "1.5C",
+    "plugin.reuseForks": "true",
+    "execution:default-test.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "execution:default-test.forkCount": "1.5C",
+    "execution:default-test.reuseForks": "true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-1820_39d526e6/flink-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-1820_39d526e6/flink-core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 835,
+ "matriz_colunas": 9442,
+ "matriz_testes_passaram": 817,
+ "matriz_testes_falharam": 18,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

@@ -1,0 +1,412 @@
+--- oak-jcr/pom.xml.orig	2026-11-26 06:23:03.651926018 +0000
++++ oak-jcr/pom.xml	2026-11-26 06:23:03.685624908 +0000
+@@ -1,36 +1,15 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-
+-<!--
+-   Licensed to the Apache Software Foundation (ASF) under one or more
+-   contributor license agreements.  See the NOTICE file distributed with
+-   this work for additional information regarding copyright ownership.
+-   The ASF licenses this file to You under the Apache License, Version 2.0
+-   (the "License"); you may not use this file except in compliance with
+-   the License.  You may obtain a copy of the License at
+-
+-       http://www.apache.org/licenses/LICENSE-2.0
+-
+-   Unless required by applicable law or agreed to in writing, software
+-   distributed under the License is distributed on an "AS IS" BASIS,
+-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-   See the License for the specific language governing permissions and
+-   limitations under the License.
+-  -->
+-
++<?xml version='1.0' encoding='UTF-8'?>
+ <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd ">
+   <modelVersion>4.0.0</modelVersion>
+-
+   <parent>
+     <groupId>org.apache.jackrabbit</groupId>
+     <artifactId>oak-parent</artifactId>
+     <version>0.12-SNAPSHOT</version>
+     <relativePath>../oak-parent/pom.xml</relativePath>
+   </parent>
+-
+   <artifactId>oak-jcr</artifactId>
+   <name>Oak JCR Binding</name>
+   <packaging>bundle</packaging>
+-
+   <properties>
+     <known.issues>
+       org.apache.jackrabbit.test.api.AddNodeTest#testSameNameSiblings                                  <!-- OAK-203 -->
+@@ -49,7 +28,6 @@
+       org.apache.jackrabbit.test.api.WorkspaceCopyTest#testCopyNodesLocked                             <!-- OAK-118 -->
+       org.apache.jackrabbit.test.api.WorkspaceMoveSameNameSibsTest#testMoveNodesOrderingSupportedByParent <!-- OAK-118 -->
+       org.apache.jackrabbit.test.api.WorkspaceMoveTest#testMoveNodesLocked                             <!-- OAK-118 -->
+-
+       <!-- Locking : not fully implemented -->
+       org.apache.jackrabbit.test.api.lock.LockTest#testNodeLocked
+       org.apache.jackrabbit.test.api.lock.LockTest#testParentChildDeepLock
+@@ -77,7 +55,6 @@
+       org.apache.jackrabbit.test.api.observation.NodeReorderTest#testNodeReorderSameName           <!-- Uses SNS -->
+       org.apache.jackrabbit.test.api.observation.NodeReorderTest#testNodeReorderSameNameWithRemove <!-- Uses SNS -->
+       org.apache.jackrabbit.core.observation.ReorderTest                                           <!-- Uses SNS -->
+-
+       <!-- Versioning -->
+       org.apache.jackrabbit.test.api.version.VersionTest#testUpdate
+       org.apache.jackrabbit.test.api.version.VersionTest#testGetCorrespondingNodePath
+@@ -113,11 +90,9 @@
+       org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest#testCopyInvisibleSubTree         <!-- OAK-920 -->
+       org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest#testCopyInvisibleProperty        <!-- OAK-920 -->
+       org.apache.jackrabbit.oak.jcr.security.authorization.CopyTest#testCopyInvisibleAcContent       <!-- OAK-920 -->
+-
+       <!-- User Management -->
+       org.apache.jackrabbit.oak.jcr.security.user.MemberNodeImportTest                               <!-- OAK-414, OAK-482 -->
+       org.apache.jackrabbit.oak.jcr.security.user.RefreshTest#testAuthorizableGetProperty            <!-- OAK-1124 -->
+-
+       <!-- Query -->
+       org.apache.jackrabbit.test.api.query.ElementTest#testElementTestNameTestSomeNTWithSNS          <!-- OAK-203 -->
+       org.apache.jackrabbit.test.api.query.SaveTest#testItemExistsException                          <!-- OAK-203 -->
+@@ -128,7 +103,6 @@
+       org.apache.jackrabbit.test.api.query.SQLJoinTest#testJoinSNS                                   <!-- OAK-474 -->
+       org.apache.jackrabbit.test.api.query.qom.DescendantNodeJoinConditionTest#testInnerJoin         <!-- OAK-852 -->
+       org.apache.jackrabbit.test.api.query.qom.DescendantNodeJoinConditionTest#testLeftOuterJoin     <!-- OAK-852 -->
+-
+       <!-- Jackrabbit query tests -->
+       org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtEnd                             <!-- OAK-318 -->
+       org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStart                           <!-- OAK-318 -->
+@@ -169,12 +143,10 @@
+       org.apache.jackrabbit.core.observation.ShareableNodesTest#testRemoveShare                      <!-- OAK-118 workspace support needed -->
+       org.apache.jackrabbit.oak.jcr.query.QueryTest#fnNameEncoding                                   <!-- OAK-1000 -->
+       org.apache.jackrabbit.core.query.SQL2OrderByTest#testOrderByScore                              <!-- JCR-3677 -->
+-
+       <!-- Node Types -->
+       org.apache.jackrabbit.oak.jcr.nodetype.MixinTest#testRemoveAddMixVersionable1                  <!-- OAK-1118 -->
+     </known.issues>
+   </properties>
+-
+   <build>
+     <plugins>
+       <plugin>
+@@ -207,6 +179,24 @@
+           </execution>
+         </executions>
+       </plugin>
++      <plugin>
++        <groupId>org.apache.maven.plugins</groupId>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <configuration combine.self="override">
++          <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1208_cb3ac20d/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1208_cb3ac20d/oak-jcr/target/classes -Djaguar2.noDump=true</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++            </property>
++          </properties>
++          <forkCount>1</forkCount>
++          <reuseForks>true</reuseForks>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++      </plugin>
+     </plugins>
+     <pluginManagement>
+       <plugins>
+@@ -220,7 +210,6 @@
+       </plugins>
+     </pluginManagement>
+   </build>
+-
+   <dependencies>
+     <!-- Optional OSGi dependencies, used only when running within OSGi -->
+     <dependency>
+@@ -233,13 +222,11 @@
+       <artifactId>org.osgi.compendium</artifactId>
+       <scope>provided</scope>
+     </dependency>
+-
+     <dependency>
+       <groupId>javax.jcr</groupId>
+       <artifactId>jcr</artifactId>
+       <version>2.0</version>
+     </dependency>
+-
+     <dependency>
+       <groupId>org.apache.jackrabbit</groupId>
+       <artifactId>oak-core</artifactId>
+@@ -260,7 +247,6 @@
+       <artifactId>jackrabbit-jcr-commons</artifactId>
+       <version>${jackrabbit.version}</version>
+     </dependency>
+-
+     <dependency>
+       <groupId>com.google.guava</groupId>
+       <artifactId>guava</artifactId>
+@@ -269,7 +255,6 @@
+       <groupId>org.slf4j</groupId>
+       <artifactId>slf4j-api</artifactId>
+     </dependency>
+-
+     <!-- Findbugs annotations -->
+     <dependency>
+       <groupId>com.google.code.findbugs</groupId>
+@@ -277,9 +262,44 @@
+       <version>2.0.0</version>
+       <scope>provided</scope>
+     </dependency>
+-
+     <!-- Test dependencies -->
+     <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-bugsjar-helper</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
+       <groupId>junit</groupId>
+       <artifactId>junit</artifactId>
+       <scope>test</scope>
+@@ -325,4 +345,4 @@
+       <scope>test</scope>
+     </dependency>
+   </dependencies>
+-</project>
++</project>
+\ No newline at end of file
+--- oak-lucene/pom.xml.orig	2026-11-26 06:23:03.697439482 +0000
++++ oak-lucene/pom.xml	2026-11-26 06:23:03.734294689 +0000
+@@ -1,37 +1,16 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-
+-<!--
+-   Licensed to the Apache Software Foundation (ASF) under one or more
+-   contributor license agreements.  See the NOTICE file distributed with
+-   this work for additional information regarding copyright ownership.
+-   The ASF licenses this file to You under the Apache License, Version 2.0
+-   (the "License"); you may not use this file except in compliance with
+-   the License.  You may obtain a copy of the License at
+-
+-       http://www.apache.org/licenses/LICENSE-2.0
+-
+-   Unless required by applicable law or agreed to in writing, software
+-   distributed under the License is distributed on an "AS IS" BASIS,
+-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-   See the License for the specific language governing permissions and
+-   limitations under the License.
+-  -->
+-
++<?xml version='1.0' encoding='UTF-8'?>
+ <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd ">
+   <modelVersion>4.0.0</modelVersion>
+-
+   <parent>
+     <groupId>org.apache.jackrabbit</groupId>
+     <artifactId>oak-parent</artifactId>
+     <version>0.12-SNAPSHOT</version>
+     <relativePath>../oak-parent/pom.xml</relativePath>
+   </parent>
+-
+   <artifactId>oak-lucene</artifactId>
+   <name>Oak Lucene</name>
+   <packaging>bundle</packaging>
+   <description>Oak Lucene integration subproject</description>
+-
+   <properties>
+     <tika.version>1.3</tika.version>
+     <lucene.version>4.3.0</lucene.version>
+@@ -92,7 +71,6 @@
+       org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest#testFulltextRelativeProperty             <!-- OAK-828 -->
+     </known.issues>
+   </properties>
+-
+   <build>
+     <plugins>
+       <plugin>
+@@ -113,6 +91,24 @@
+         <groupId>org.apache.felix</groupId>
+         <artifactId>maven-scr-plugin</artifactId>
+       </plugin>
++      <plugin>
++        <groupId>org.apache.maven.plugins</groupId>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <configuration combine.self="override">
++          <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1208_cb3ac20d/oak-lucene/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1208_cb3ac20d/oak-lucene/target/classes -Djaguar2.noDump=true</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++            </property>
++          </properties>
++          <forkCount>1</forkCount>
++          <reuseForks>true</reuseForks>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++      </plugin>
+     </plugins>
+     <pluginManagement>
+       <plugins>
+@@ -129,7 +125,6 @@
+       </plugins>
+     </pluginManagement>
+   </build>
+-
+   <dependencies>
+     <!-- Optional OSGi dependencies, used only when running within OSGi -->
+     <dependency>
+@@ -152,7 +147,6 @@
+       <artifactId>org.apache.felix.scr.annotations</artifactId>
+       <scope>provided</scope>
+     </dependency>
+-
+     <dependency>
+       <groupId>org.apache.jackrabbit</groupId>
+       <artifactId>oak-core</artifactId>
+@@ -163,7 +157,6 @@
+       <artifactId>tika-core</artifactId>
+       <version>${tika.version}</version>
+     </dependency>
+-
+     <!-- Embedded non-OSGi Lucene dependencies -->
+     <dependency>
+       <groupId>org.apache.lucene</groupId>
+@@ -177,13 +170,11 @@
+       <version>${lucene.version}</version>
+       <scope>provided</scope>
+     </dependency>
+-
+     <!-- Logging -->
+     <dependency>
+       <groupId>org.slf4j</groupId>
+       <artifactId>slf4j-api</artifactId>
+     </dependency>
+-
+     <!-- Findbugs annotations -->
+     <dependency>
+       <groupId>com.google.code.findbugs</groupId>
+@@ -191,9 +182,44 @@
+       <version>2.0.0</version>
+       <scope>provided</scope>
+     </dependency>
+-
+     <!-- Test Dependencies -->
+     <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-bugsjar-helper</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
+       <groupId>junit</groupId>
+       <artifactId>junit</artifactId>
+       <scope>test</scope>
+@@ -218,17 +244,17 @@
+       <scope>test</scope>
+     </dependency>
+     <dependency>
+-        <groupId>com.h2database</groupId>
+-        <artifactId>h2</artifactId>
+-        <version>1.3.158</version>
+-        <scope>test</scope>
+-    </dependency>
+-     <dependency>
+-       <groupId>org.apache.jackrabbit</groupId>
+-       <artifactId>jackrabbit-jcr-tests</artifactId>
+-       <version>${jackrabbit.version}</version>
+-       <scope>test</scope>
+-     </dependency>
++      <groupId>com.h2database</groupId>
++      <artifactId>h2</artifactId>
++      <version>1.3.158</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>org.apache.jackrabbit</groupId>
++      <artifactId>jackrabbit-jcr-tests</artifactId>
++      <version>${jackrabbit.version}</version>
++      <scope>test</scope>
++    </dependency>
+     <dependency>
+       <groupId>org.apache.jackrabbit</groupId>
+       <artifactId>jackrabbit-core</artifactId>
+@@ -237,9 +263,9 @@
+       <scope>test</scope>
+     </dependency>
+     <dependency>
+-        <groupId>ch.qos.logback</groupId>
+-        <artifactId>logback-classic</artifactId>
+-        <scope>test</scope>
++      <groupId>ch.qos.logback</groupId>
++      <artifactId>logback-classic</artifactId>
++      <scope>test</scope>
+     </dependency>
+     <dependency>
+       <groupId>org.apache.tika</groupId>
+@@ -254,4 +280,4 @@
+       </exclusions>
+     </dependency>
+   </dependencies>
+-</project>
++</project>
+\ No newline at end of file
