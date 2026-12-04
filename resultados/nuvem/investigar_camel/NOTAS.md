@@ -29,3 +29,11 @@ Lista: `lotes/investigar_camel_maven_b.txt` (12 bugs, camel-core, POMs 2.6/2.7/2
 - Os 56 erros do piloto são `IllegalAnnotationsException` do JAXB interno do JDK 8
   (`com.sun.xml.internal.bind.v2.ContextFactory`), não relacionados ao Spring; a referência do dataset tem 1 falha.
   Não investigado nesta rodada (fora do Bloco D).
+
+## Resultado por bug (lote1_c91, rodar_bug.sh, um por vez)
+
+- **CAMEL-3545**: `status=ok`. Compila com javac 8 + `spring-beans` compile; 3146 testes, 1 falha + 56 erros
+  (referência: 3091 testes, 1 falha). `falhas_extras` = 56 testes de XML/JAXB.
+  - Causa dos 56: `IllegalAnnotationsException` do JAXB interno do JDK 8: "Class has two properties of the same name
+    'outputs'" em `ResequenceDefinition` (campo `outputs` + `getOutputs()`). Diagnóstico só; não corrigido nesta rodada.
+    Próximo passo possível: testar a mesma classe com o JAXB do JDK 7 (`/opt/jdk7`) ou ajustar o acesso JAXB do camel-core.
