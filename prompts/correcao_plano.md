@@ -15,17 +15,17 @@ Prompt de cada agente: [prompts/correcao_frentes.md](correcao_frentes.md). Conso
 Os números "espera-se" são estimativas a partir dos pilotos (7 bugs testados: 6 recuperados, ACCUMULO-1986, FLINK-1496, FLINK-2968, WICKET-1619, OAK-135, LOG4J2-139; o 7º, OAK-1081 por heap, não); o resultado real vem do `validar_formatos.py` depois.
 Já resolvido sem rerodar: 9 arquivos refeitos em `resultados/derivados/` (3 CSVs do wicket, 6 matrizes do oak).
 
-## Frentes (14 agentes em paralelo; cada um é uma sessão de nuvem com 4 vCPU, 3 workers)
+## Frentes (27 sessões haiku em paralelo, lotes re-divididos com 1,5 h por frente; cada um é uma sessão de nuvem com 4 vCPU, 3 workers)
 
 Gerado por `python3 ferramentas/consolidacao/gerar_lotes_correcao.py` (balanceado por custo medido por projeto; ~2,5 h de relógio por frente).
 
 | # | agente | lote (arquivo em `lotes/`) | runner | bugs | workers | relógio estimado |
 |--:|---|---|---|--:|--:|--:|
 | 1 | Maven puro | `lote1_c01` | `rodar_lote.sh` | 63 (oak 49, wicket 10, accumulo 3, flink 1) | 3 | ~2 h |
-| 2–7 | Jaguar 2 + 1 | `jaguar_c01` … `jaguar_c06` | `rodar_lote_jaguar.sh` | 14 a 25 cada (139 no total) | 3 | ~2,7 h |
-| 8 | Jaguar, heap do oak | `jaguar_cm01` | `rodar_lote_jaguar.sh` | 6 | **1** (`XMX_INICIAL=6g`) | ~2 h |
-| 9–12 | fork (matriz) | `j2fork_c01` … `j2fork_c04` | `rodar_lote_j2fork.sh` | 44 cada | 3 | ~2,3 h |
-| 13 | fork, heap do oak | `j2fork_cm01` | `rodar_lote_j2fork.sh` | 8 | **1** (`XMX_INICIAL=6g`) | ~2 h |
+| 3–13 | Jaguar 2 + 1 | `jaguar_c01` … `jaguar_c11` | `rodar_lote_jaguar.sh` | 14 a 25 cada (139 no total) | 3 | ~2,7 h |
+| 14–15 | Jaguar, heap do oak | `jaguar_cm01`, `jaguar_cm02` | `rodar_lote_jaguar.sh` | 6 | **1** (`XMX_INICIAL=6g`) | ~2 h |
+| 16–22 | fork (matriz) | `j2fork_c01` … `j2fork_c07` | `rodar_lote_j2fork.sh` | 44 cada | 3 | ~2,3 h |
+| 23–24 | fork, heap do oak | `j2fork_cm01`, `j2fork_cm02` | `rodar_lote_j2fork.sh` | 8 | **1** (`XMX_INICIAL=6g`) | ~2 h |
 | 14 | Investigação Camel (Maven) | `investigar_camel_maven` | à mão, bug a bug | 24 | — | aberto |
 | 15 | Consolidação (só depois de 1–13) | — | `correcao_consolidar.md` | — | — | ~30 min |
 
@@ -45,3 +45,6 @@ Notas de execução:
 2. O que restar inválido vira uma segunda onda curta: camel (se a investigação achar ajuste), `Sem saída` sem causa, timeouts do accumulo.
 3. Itens que **não** têm correção e devem ser declarados limitação no texto do trabalho: camel `$jacocoData` (10 bugs, matriz válida e ranking vazio),
    artefatos inexistentes no accumulo/flink (4 bugs), matrizes parciais por timeout que persistirem.
+
+
+Nota (2026-12-04): rodada dobrada. Os lotes `lote1_c01..c02`, `jaguar_c01..c11`, `jaguar_cm01..02`, `j2fork_c01..c07`, `j2fork_cm01..02` foram regerados por `gerar_lotes_correcao.py 1.5`; o Bloco D usa duas sessões (`investigar_camel_maven_a/b`, resultados `lote1_c90/c91`). Os números por frente da tabela acima são do plano original; veja `dados/plano_correcao.csv`.
