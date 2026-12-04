@@ -127,6 +127,14 @@ no fim, [prompts/j2fork_consolidar.md](prompts/j2fork_consolidar.md). Resumo: `b
 - Custo: o fork reanalisa todas as classes a cada teste: ~9x o tempo do Jaguar 2 anterior (piloto MATH-723: 412 s contra 48 s). Timeout 5 h.
   Piloto: `resultados/nuvem/teste_j2fork/`.
 
+## Rodada de correção: lotes `lote1_cNN`, `jaguar_cNN`, `j2fork_cNN` (e `_cmNN`, de memória)
+
+Plano: [prompts/correcao_plano.md](prompts/correcao_plano.md); prompt: [prompts/correcao_frentes.md](prompts/correcao_frentes.md) (branch `corr-<lote>`, grava só em
+`resultados/nuvem/<lote>/`). Os scripts de bug agora têm: passo 5 (ASM 9.1 no `-Xbootclasspath/a` do `argLine` quando há conflito de ASM), passo 6 (`-Xmx`,
+`XMX_INICIAL=6g` para os lotes `_cm`, com 1 worker), `ajustes_bug.sh` (`-Djackrabbit.version=<release>` no oak), SMTP do log4j2 também no Jaguar e para o módulo
+`core`, escopo efetivo do junit no injetor. **Não edite `rodar_bug_*.sh` com lote rodando** (o bash lê o script aos poucos). Validação de conteúdo:
+`python3 ferramentas/consolidacao/validar_formatos.py` (não confie no campo `status`).
+
 ## Mapa do repositório
 
 | pasta | o que é |

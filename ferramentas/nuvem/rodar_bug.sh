@@ -25,6 +25,7 @@ if ! git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.gi
   st=checkout_falhou
 else
   cd "$WT"
+  . "$REPO/ferramentas/nuvem/ajustes_bug.sh"   # AJ_FLAGS (ex.: jackrabbit.version publicada no oak)
   [ -f .bugs-dot-jar/test-results.txt ] && gzip -c .bugs-dot-jar/test-results.txt > "$OUT/ref_test-results.txt.gz"
   [ -f .bugs-dot-jar/developer-patch.diff ] && cp .bugs-dot-jar/developer-patch.diff "$OUT/"
   ESC=()
@@ -52,7 +53,7 @@ else
     timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" -B -V -s "$SETTINGS" -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true \
       -Drat.skip=true -Drat.ignoreErrors=true -Drat.numUnapprovedLicenses=100000 -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true \
       -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Djacoco.skip=true -Dclirr.skip=true -Dmaven.yuicompressor.skip=true \
-      "$@" "${ESC[@]}" test > "$OUT/maven.log" 2>&1
+      "${AJ_FLAGS[@]}" "$@" "${ESC[@]}" test > "$OUT/maven.log" 2>&1
     rc=$?
     # o timeout só mata o mvn; as JVMs forkadas do Surefire ficariam órfãs consumindo RAM
     pkill -9 -f "$WT/" 2>/dev/null; sleep 1

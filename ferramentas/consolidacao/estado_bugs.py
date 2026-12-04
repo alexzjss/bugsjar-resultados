@@ -17,7 +17,7 @@ nuvem = {}; jag = {}
 for p in glob.glob(J('resultados', 'nuvem', '*', '*', '*', 'result.json')):
     r = json.load(open(p, encoding='utf-8'))
     r['lote'] = p.split(os.sep)[-4]
-    if r['lote'].startswith('teste'):
+    if r['lote'].startswith('teste') or r['lote'].startswith('j2fork_'):   # j2fork_: Maven com o fork do Jaguar 2, não é Maven puro
         continue
     if r['lote'].startswith('jaguar_'):
         # rodada Jaguar (rodar_bug_jaguar.sh): o Maven dela tem o agente do JaCoCo, não entra como Maven puro.
@@ -26,8 +26,8 @@ for p in glob.glob(J('resultados', 'nuvem', '*', '*', '*', 'result.json')):
         if r['bug'] not in jag or nota(r) > nota(jag[r['bug']]):
             jag[r['bug']] = r
         continue
-    # vale a execução mais recente: repetição (lote1_rNN) > frente (lote1_fNN) > sessão principal > demais
-    pr = lambda l: 4 if l.startswith('lote1_s') else 3 if l.startswith('lote1_r') else 2 if l.startswith('lote1_f') else 1 if l == 'lote1' else 0
+    # lote1_cNN = correções (rodada corr: build com ajustes_bug.sh); vale a execução mais recente: repetição (lote1_rNN) > frente (lote1_fNN) > sessão principal > demais
+    pr = lambda l: 5 if l.startswith('lote1_c') else 4 if l.startswith('lote1_s') else 3 if l.startswith('lote1_r') else 2 if l.startswith('lote1_f') else 1 if l == 'lote1' else 0
     if r['bug'] not in nuvem or pr(r['lote']) > pr(nuvem[r['bug']]['lote']):
         nuvem[r['bug']] = r
 

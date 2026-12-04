@@ -11,7 +11,15 @@ lotes/prompts para continuar as execuções numa sessão de nuvem do Claude.
 - Para disparar um lote pelo celular: crie uma sessão de nuvem neste repositório e cole um prompt de [prompts/](prompts/).
 - Outros agentes (Codex etc.): [AGENTS.md](AGENTS.md).
 
-## Estado (2026-11-15)
+## Rodada de correção (2026-12-04): leia primeiro
+
+Os formatos foram conferidos arquivo a arquivo ([resultados/ANALISE_FORMATOS_E_FALHAS.md](resultados/ANALISE_FORMATOS_E_FALHAS.md),
+[dados/validacao_formatos.csv](dados/validacao_formatos.csv)): o campo `status` superestima. Válidos de verdade, em 1158 bugs: Maven 1071,
+Jaguar 1 1028, Jaguar 2 987, fork (matriz) 962 (+26 parciais por timeout); as quatro ferramentas juntas, 908. As causas das falhas foram
+corrigidas nos scripts (ASM, SMTP do log4j2, escopo do junit no wicket, `jackrabbit.version` do oak, heap, `javac 7`) e provadas em pilotos
+(`resultados/nuvem/teste_asm*`). O que falta rodar, em 14 frentes paralelas: [prompts/correcao_plano.md](prompts/correcao_plano.md).
+
+## Estado (2026-11-15; histórico, veja a rodada de correção acima)
 
 Estado por bug e por ferramenta: [dados/estado_bugs.csv](dados/estado_bugs.csv)
 (gerado por `ferramentas/consolidacao/estado_bugs.py`).

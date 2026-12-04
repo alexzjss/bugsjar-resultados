@@ -21,7 +21,7 @@ REPO="${REPO:-$(cd "$(dirname "$0")/../.." && pwd)}"
 WORK="${WORK:-/tmp/w}"
 M2="${M2:-/tmp/m2}"
 TIMEOUT_S="${TIMEOUT_S:-3600}"        # mvn com Jaguar 2 (cada tentativa)
-J1_TIMEOUT_S="${J1_TIMEOUT_S:-3600}"  # Jaguar 1 (cada módulo)
+J1_TIMEOUT_S="${J1_TIMEOUT_S:-10800}"  # Jaguar 1 (cada módulo; 1 h não bastava em 6 bugs do accumulo)
 FINAL="$REPO/resultados/nuvem/$LOTE/$P/$B"
 OUT="$WORK/saida_$B"
 CSV="$REPO/resultados/nuvem/$LOTE/resultados.csv"
@@ -32,6 +32,7 @@ if [ -d /usr/lib/jvm/java-8-openjdk-amd64 ]; then export JAVA_HOME=/usr/lib/jvm/
 TOOLS=/tmp/jaguar_tools
 if [ ! -f "$TOOLS/ok" ] || [ ! -f "$TOOLS/settings_nuvem.xml" ]; then
   mkdir -p "$TOOLS"
+  mkdir -p "$TOOLS/asm91"; cp "$REPO"/ferramentas/jaguar2/asm91/*.jar "$TOOLS/asm91/"
   cp "$REPO/ferramentas/jaguar2/org.jacoco.agent-0.8.7-runtime.jar" "$REPO/ferramentas/jaguar1/jacocoagent.jar" \
      "$REPO/ferramentas/jaguar1/jaguar-core-1.0.0-jar-with-dependencies.jar" "$REPO/ferramentas/nuvem/settings_nuvem.xml" "$TOOLS/"
   chmod -R a+rX "$TOOLS"; touch "$TOOLS/ok"
@@ -41,12 +42,28 @@ AG2="$TOOLS/org.jacoco.agent-0.8.7-runtime.jar"; AG1="$TOOLS/jacocoagent.jar"; J
 mkdir -p "$FINAL"
 [ -f "$FINAL/result.json" ] && exit 0          # já feito (retomável)
 mkdir "$FINAL/.claim" 2>/dev/null || exit 0     # reserva atômica (diretório vazio: o git ignora)
+# log4j2: o SMTPAppenderTest usa uma porta SMTP fixa (dumbster). Com dois bugs na mesma máquina ele falha com
+# BindException e trava até o timeout , e cada bug travado derruba o lote a cada reinício. Por isso, na mesma
+# máquina, os bugs logging-log4j2 rodam um por vez (trava de arquivo) e com timeout de 2 h (TIMEOUT_S_LOG4J2).
+if [ "$P" = logging-log4j2 ]; then
+  exec 8>/tmp/jaguar_log4j2.lock
+  flock 8
+  TIMEOUT_S="${TIMEOUT_S_LOG4J2:-7200}"
+fi
 rm -rf "$OUT"; mkdir -p "$OUT/jaguar2" "$OUT/jaguar1"
 inicio=$(date +%s)
 rm -rf "$WT"
 st=checkout_falhou; j2=nao_rodou; j1=nao_rodou
 if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git" "$WT" >"$OUT/checkout.log" 2>&1; then
   cd "$WT"
+  . "$REPO/ferramentas/nuvem/ajustes_bug.sh"   # AJ_FLAGS (ex.: jackrabbit.version publicada no oak)
+  # log4j2: SMTPAppenderTest usa porta fixa 8199 e trava com BindException (dumbster) mesmo rodando sozinho.
+  # Troca só a porta na cópia de trabalho (não no repositório do bug); a troca fica registrada em alteracoes.txt.
+  SMTPT=$(find . -name SMTPAppenderTest.java -path '*src/test*' | head -1)   # módulo: log4j-core (novo) ou core (antigo)
+  if [ -n "$SMTPT" ] && grep -q 'PORT = "8199"' "$SMTPT"; then
+    sed -i 's/PORT = "8199"/PORT = "18199"/' "$SMTPT"
+    echo "SMTPAppenderTest: porta 8199 -> 18199 (BindException no dumbster; só na cópia de trabalho)" >> "$OUT/alteracoes.txt"
+  fi
   [ -f .bugs-dot-jar/test-results.txt ] && gzip -c .bugs-dot-jar/test-results.txt > "$OUT/ref_test-results.txt.gz"
   [ -f .bugs-dot-jar/developer-patch.diff ] && cp .bugs-dot-jar/developer-patch.diff "$OUT/"
   if [ "$MODS" = "." ]; then MODLIST=("."); else IFS=',' read -r -a MODLIST <<< "$MODS"; fi
@@ -68,7 +85,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   fi
   FLAGS=(-B -V -s "$SETTINGS" -Dmaven.repo.local="$M2" -Dmaven.test.failure.ignore=true
     -Drat.skip=true -Drat.ignoreErrors=true -Drat.numUnapprovedLicenses=100000 -Denforcer.skip=true -Dcheckstyle.skip=true -Dlicense.skip=true
-    -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Djacoco.skip=true -Dclirr.skip=true -Dmaven.yuicompressor.skip=true)
+    -Dmaven.javadoc.skip=true -Danimal.sniffer.skip=true -Dfindbugs.skip=true -Dpmd.skip=true -Djacoco.skip=true -Dclirr.skip=true -Dmaven.yuicompressor.skip=true "${AJ_FLAGS[@]}")
 
   # ---- 1. pom efetivo e injeção do Jaguar 2 ----
   PLARG=(); [ "$MODS" != "." ] && PLARG=(-pl "$MODS")
@@ -76,13 +93,15 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     -Doutput="$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.log" 2>&1
   [ -f "$WT/.jaguar-effective-pom.xml" ] && gzip -c "$WT/.jaguar-effective-pom.xml" > "$OUT/jaguar2/effective-pom.xml.gz"
   gzip -f "$OUT/jaguar2/effective-pom.log"
+  # XMX_INICIAL=6g: bugs do oak que sabidamente estouram o heap já começam com -Xmx na JVM de teste (a 1ª tentativa sem ele leva até o timeout)
+  INJ_XMX=(); [ -n "${XMX_INICIAL:-}" ] && INJ_XMX=("--argline-extra=-Xmx$XMX_INICIAL")   # forma com "=": o argparse trata "-Xmx..." solto como opção
   injetar() {  # injetar [--surefire-versao X]
     : > "$OUT/jaguar2/injecao.jsonl"; : > "$OUT/jaguar2/pom.diff"
     for m in "${MODLIST[@]}"; do
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
-        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
+        --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "${INJ_XMX[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
     done
@@ -123,6 +142,29 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_surefire_projeto.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
     echo "4 $MVN + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)" >> "$OUT/tentativas.txt"
     injetar --surefire-versao 2.22.2
+    rodar_mvn $MVN "${EXTRA[@]}"
+  fi
+  ASMARG=()
+  # 5. conflito de ASM: dependência antiga do projeto (asm 3.x, em accumulo/flink/log4j2...) no classpath de teste faz o JaCoCo 0.8.7
+  #    (ASM 9) lançar IncompatibleClassChangeError e o ranking/matriz sair vazio. O ASM 9.1 no bootclasspath da JVM de teste (JDK 8,
+  #    -Xbootclasspath/a no argLine do Surefire) vence o ASM do classpath. Prova: resultados/nuvem/jaguar_u20 (ACCUMULO-2713).
+  asm_conflito() { grep -q -E 'IncompatibleClassChangeError|has interface org\.objectweb\.asm|Error while analyzing' "$OUT/maven.log" "$OUT/maven_surefire_projeto.log" 2>/dev/null; }
+  if [ $rc -ne 124 ] && ! tem_j2 && tem_relatorio && [ -d "$TOOLS/asm91" ] && { asm_conflito || zcat "$OUT"/maven_surefire_projeto.log.gz 2>/dev/null | grep -q -E 'IncompatibleClassChangeError|Error while analyzing'; }; then
+    guarda_log maven_asm_conflito.log.gz
+    for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_asm_conflito.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
+    ASMBCP=$(ls "$TOOLS"/asm91/*.jar | paste -sd:)
+    ASMARG=(--asm-bootcp "$ASMBCP")
+    injetar --surefire-versao 2.22.2 "${ASMARG[@]}"   # no argLine do Surefire: só a JVM de teste (JAVA_TOOL_OPTIONS não chegou ao fork)
+    echo "5 $MVN + ASM 9.1 no bootclasspath da JVM de teste (conflito de ASM do projeto com o JaCoCo)" >> "$OUT/tentativas.txt"
+    rodar_mvn $MVN "${EXTRA[@]}"
+  fi
+  # 6. heap: o agente do JaCoCo + a cobertura por teste estouram o heap padrão (1/4 da RAM) em ~13 bugs do oak ("Java heap space" / "GC overhead
+  #    limit exceeded"). Repete uma vez com -Xmx${OOM_XMX:-6g} na JVM de teste (rode esses bugs com 1 worker: 3 workers x 6 GB não cabem em 15 GB).
+  if [ $rc -ne 124 ] && ! tem_j2 && [ -z "${OOM_JA:-}" ] && grep -q -E 'java\.lang\.OutOfMemoryError' "$OUT/maven.log"; then
+    OOM_JA=1; guarda_log maven_oom.log.gz
+    for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_oom.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
+    injetar --surefire-versao 2.22.2 "${ASMARG[@]}" "--argline-extra=-Xmx${OOM_XMX:-6g}"
+    echo "6 $MVN + -Xmx${OOM_XMX:-6g} na JVM de teste (OutOfMemoryError com o agente de cobertura)" >> "$OUT/tentativas.txt"
     rodar_mvn $MVN "${EXTRA[@]}"
   fi
   mvn_s=$(( $(date +%s) - t0 ))

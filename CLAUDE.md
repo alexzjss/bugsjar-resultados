@@ -9,6 +9,8 @@ Bugs.jar feitas até agora, mais as ferramentas e os lotes para novas execuçõe
    Rodada atual: fork c3nt4ur1 do Jaguar 2 (matriz de cobertura) em 20 frentes, [prompts/j2fork_frentes.md](prompts/j2fork_frentes.md)
    (anterior: [prompts/jaguar_frentes.md](prompts/jaguar_frentes.md)).
 
+4. Rodada de correção (2026-12-04): [prompts/correcao_plano.md](prompts/correcao_plano.md) e [resultados/ANALISE_FORMATOS_E_FALHAS.md](resultados/ANALISE_FORMATOS_E_FALHAS.md).
+
 Regras que valem sempre:
 - **Nunca** dê push nos repositórios `bugs-dot-jar/*` do GitHub; eles só são clonados para leitura.
 - **Nunca** apague nem reescreva nada em `resultados/` que não seja do lote que você está rodando.

@@ -32,6 +32,8 @@ ap.add_argument('--skiptests-false', action='store_true')
 ap.add_argument('--surefire-versao')
 ap.add_argument('--antigo-abaixo', default='2.9')
 ap.add_argument('--jaguar2-versao', default='0.0.2')   # fork c3nt4ur1: 0.0.3-c3nt4ur1
+ap.add_argument('--argline-extra')  # args extras da JVM de teste (ex.: -Xmx6g quando o agente de cobertura estoura o heap)
+ap.add_argument('--asm-bootcp')    # jars do ASM 9 (separados por :) que vão no -Xbootclasspath/a da JVM de teste (vencem o ASM 3.x do classpath)
 ap.add_argument('--helper', action='store_true')       # fork: + jaguar2-bugsjar-helper e o MatrizListener (nomes e colunas da matriz)
 a = ap.parse_args()
 
@@ -103,7 +105,7 @@ def ga(el, g, art, qq=q):
 
 
 # ---------- pom efetivo ----------
-ef_plugin = None; ef_props = None; ef_junit = None
+ef_plugin = None; ef_props = None; ef_junit = None; ef_junit_scope = None
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
@@ -122,6 +124,7 @@ if a.efetivo:
             for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
                 if ga(dp, 'junit', 'junit', eq):
                     ef_junit = (dp.findtext(eq('version')) or '').strip()
+                    ef_junit_scope = (dp.findtext(eq('scope')) or '').strip()   # '' = compile (padrão do Maven)
             if ef_plugin is not None and ens != ns:   # normaliza o namespace do trecho copiado
                 for x in ef_plugin.iter():
                     if isinstance(x.tag, str):
@@ -140,6 +143,10 @@ def limpa_argline(s):
 
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
 agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
+if a.asm_bootcp:
+    agente += f' -Xbootclasspath/a:{a.asm_bootcp}'
+if a.argline_extra:
+    agente += ' ' + a.argline_extra
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 if a.helper:
     LISTENER += ',br.usp.each.saeg.jaguar2.bugsjar.MatrizListener'
@@ -183,7 +190,11 @@ if ef_junit and vtuple(ef_junit) < (4,):
     if jd is None:
         jd = ET.Element(q('dependency'))
         ET.SubElement(jd, q('groupId')).text = 'junit'; ET.SubElement(jd, q('artifactId')).text = 'junit'
-        ET.SubElement(jd, q('scope')).text = 'test'
+        # o junit vem herdado do pom pai. Redeclarar com scope test REBAIXA o escopo herdado: se o código principal usa
+        # junit.framework (wicket-util, wicket-core), o main deixa de compilar ("package junit.framework does not exist").
+        # Por isso mantém o escopo efetivo (vazio = compile).
+        if ef_junit_scope is None or ef_junit_scope:
+            ET.SubElement(jd, q('scope')).text = ef_junit_scope or 'test'
         insere_dep_ordenado(deps, jd)
     filho(jd, 'version').text = '4.12'
     ordena_filhos(jd, ORDEM_DEPENDENCY)

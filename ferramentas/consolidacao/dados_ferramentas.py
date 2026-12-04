@@ -94,7 +94,7 @@ def carregar_estado():
 
 
 def prio_maven(lote):
-    return 4 if lote.startswith('lote1_s') else 3 if lote.startswith('lote1_r') else 2 if lote.startswith('lote1_f') else 1 if lote == 'lote1' else 0
+    return 5 if lote.startswith('lote1_c') else 4 if lote.startswith('lote1_s') else 3 if lote.startswith('lote1_r') else 2 if lote.startswith('lote1_f') else 1 if lote == 'lote1' else 0
 
 
 def carregar_maven():
@@ -131,5 +131,8 @@ def carregar_fork():
             for r in csv.DictReader(fh, delimiter=';'):
                 r['lote'] = lote
                 r['_d'] = os.path.join(NUV, lote, r['projeto'], r['bug'])
-                out[r['bug']] = r
+                # vale o melhor: matriz ok (e com colunas) vence; empate: o lote mais recente (ordem do nome: f < g < r < c < z)
+                q = lambda x: (x.get('matriz') == 'ok' and x.get('matriz_consistente') != 'False', x.get('jaguar2') == 'ok')
+                if r['bug'] not in out or q(r) >= q(out[r['bug']]):
+                    out[r['bug']] = r
     return out
