@@ -1,0 +1,31 @@
+# Investigação: camel-core não compila no Maven ("cannot access InitializingBean")
+
+Lista: `lotes/investigar_camel_maven_b.txt` (12 bugs, camel-core, POMs 2.6/2.7/2.8-SNAPSHOT). Branch `corr-investigar-camel-b`.
+
+## Causa raiz (confirmada em CAMEL-3545)
+- `camel-core/pom.xml` declara `spring-context` como `optional`, excluindo `spring-beans` e `spring-core`.
+- O `spring-aop` (escopo `test`) é o que traz `spring-beans` e `spring-core` ao classpath do projeto.
+- `dependency:tree -pl camel-core`: `spring-beans:3.0.5.RELEASE:test`, `spring-core:3.0.5.RELEASE:test`. O `spring-beans`
+  não entra no classpath de compilação; `JmxMBeanAssembler.java:49` usa `org.springframework.beans.factory.InitializingBean`.
+- Os 12 POMs da lista têm a mesma estrutura (verificado nos 12 POMs).
+
+## Hipóteses testadas, em ordem
+
+1. **spring-beans fora do classpath de compilação** (confirmada). Teste: clone limpo de CAMEL-3545, `spring-beans`
+   (`${spring-version}`, escopo compile) declarado antes do `spring-context` no `camel-core/pom.xml`. Resultado:
+   `BUILD SUCCESS` no `mvn test -pl camel-core -am`: 3146 testes, 1 falha + 56 erros (ver abaixo).
+2. **Versão publicada do Spring por `-D`** (refutada). O parent já usa `spring-version` = 3.0.5.RELEASE (publicada), e
+   `-Dspring-version=3.1.4.RELEASE` não muda o escopo: `dependency:tree` continua com `spring-beans` em `test`, e o
+   `clean compile` com javac 8 falha com o mesmo `cannot access InitializingBean`. `-D` não adiciona dependência.
+3. **POM pai ausente** (não se aplica a esta lista). Os POMs dos 12 bugs apontam para `../parent` (2.6/2.7/2.8-SNAPSHOT)
+   que existe no próprio repositório do bug.
+
+## Correção aplicada
+`ferramentas/nuvem/ajustes_bug.sh` (bloco "camel-core 2.6-2.8"): quando `camel-core/pom.xml` tem `spring-aop` e
+`spring-context` e não declara `spring-beans` fora de `<exclusion>`, insere a dependência `spring-beans` com
+`${spring-version}` e escopo `compile`. Não altera o código do bug.
+
+## Observações
+- Os 56 erros do piloto são `IllegalAnnotationsException` do JAXB interno do JDK 8
+  (`com.sun.xml.internal.bind.v2.ContextFactory`), não relacionados ao Spring; a referência do dataset tem 1 falha.
+  Não investigado nesta rodada (fora do Bloco D).
