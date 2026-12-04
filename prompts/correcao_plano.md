@@ -12,7 +12,7 @@ Prompt de cada agente: [prompts/correcao_frentes.md](correcao_frentes.md). Conso
 | Jaguar 1 | 1028 | (mesmos lotes) | log4j2 em cascata do timeout, accumulo > 1 h | ~+35 a +60 |
 | fork (matriz) | 962 (+26 parciais) | 176 bugs (inclui 49 do oak, 26 parciais) | ASM, junit do wicket, SMTP, heap | ~+110 a +160 |
 
-Os números "espera-se" são estimativas a partir dos pilotos (7 bugs, todos os 7 recuperados, ver relatório); o resultado real vem do `validar_formatos.py` depois.
+Os números "espera-se" são estimativas a partir dos pilotos (7 bugs testados: 6 recuperados, ACCUMULO-1986, FLINK-1496, FLINK-2968, WICKET-1619, OAK-135, LOG4J2-139; o 7º, OAK-1081 por heap, não); o resultado real vem do `validar_formatos.py` depois.
 Já resolvido sem rerodar: 9 arquivos refeitos em `resultados/derivados/` (3 CSVs do wicket, 6 matrizes do oak).
 
 ## Frentes (14 agentes em paralelo; cada um é uma sessão de nuvem com 4 vCPU, 3 workers)
@@ -32,6 +32,7 @@ Gerado por `python3 ferramentas/consolidacao/gerar_lotes_correcao.py` (balancead
 Notas de execução:
 - Os lotes `_cm01` rodam com `XMX_INICIAL=6g` (já na 1ª tentativa o `-Xmx6g` entra no `argLine`; sem isso a 1ª tentativa gasta o timeout inteiro em GC):
   `XMX_INICIAL=6g BUILD_USER=builder nohup bash ferramentas/nuvem/rodar_lote_j2fork.sh j2fork_cm01 1 > /tmp/j2fork_cm01.out 2>&1 &`.
+- **Risco conhecido (oak, lotes `_cm01`)**: no piloto OAK-1081 o `-Xmx6g` não eliminou o `Java heap space` (testes isolados continuam estourando; a rodada leva >40 min por tentativa). Por isso `XMX_INICIAL` já pula o passo 6 redundante, use `TIMEOUT_S=3600` e aceite o resultado como está: matriz válida com alguns testes em erro, ou `sem_saida`. Não insista além de uma execução; registre em `tentativas.txt`.
 - log4j2 roda um bug por vez por máquina (trava `flock`) e a porta do SMTP é trocada; por isso os bugs do log4j2 estão espalhados entre as frentes, no máximo ~8 por frente.
 - Ordem sugerida: dispare 1, 2–7 e 9–12 juntos. O 14 (camel) é independente e pode demorar mais.
 - Cada frente: branch `corr-<lote>`, grava só em `resultados/nuvem/<lote>/`, commit/push automático a cada 10 min pelo `rodar_lote.sh`. Sem conflitos entre frentes.

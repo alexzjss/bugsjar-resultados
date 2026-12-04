@@ -162,7 +162,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   fi
   # 6. heap: o agente do JaCoCo + a cobertura por teste estouram o heap padrão (1/4 da RAM) em ~13 bugs do oak ("Java heap space" / "GC overhead
   #    limit exceeded"). Repete uma vez com -Xmx${OOM_XMX:-6g} na JVM de teste (rode esses bugs com 1 worker: 3 workers x 6 GB não cabem em 15 GB).
-  if [ $rc -ne 124 ] && ! tem_j2 && [ -z "${OOM_JA:-}" ] && grep -q -E 'java\.lang\.OutOfMemoryError' "$OUT/maven.log"; then
+  if [ $rc -ne 124 ] && ! tem_j2 && [ -z "${OOM_JA:-}" ] && [ -z "${XMX_INICIAL:-}" ] && grep -q -E 'java\.lang\.OutOfMemoryError' "$OUT/maven.log"; then
     OOM_JA=1; guarda_log maven_oom.log.gz
     for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_oom.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
     injetar --surefire-versao 2.22.2 "${ASMARG[@]}" "--argline-extra=-Xmx${OOM_XMX:-6g}"
