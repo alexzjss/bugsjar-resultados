@@ -1,0 +1,83 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-2974_5eceb10e",
+ "modulos": "server/base,server/master",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 109,
+ "segundos_maven_jaguar2": 97,
+ "testes": 164,
+ "passaram": 158,
+ "falhas": 4,
+ "erros": 0,
+ "pulados": 2,
+ "tests_run_final": [
+  6,
+  0,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  158,
+  4,
+  0,
+  2
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest.defaultTabletDirWithoutTableId",
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest.defaultTabletFileWithoutTableId",
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest.tabletDirWithoutTableId",
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest.tabletFileWithoutTableId"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest.defaultTabletDirWithoutTableId",
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest.defaultTabletFileWithoutTableId",
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest.tabletFileWithoutTableId"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.accumulo.server.fs.VolumeManagerImplTest.tabletDirWithoutTableId"
+ ],
+ "jaguar2_linhas_csv": 37,
+ "jaguar2_injecao": [
+  {
+   "efetivo_erro": "projeto accumulo-server-base não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-2974_5eceb10e/server/base/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-2974_5eceb10e/server/base/target/classes -Djaguar2.noDump=true -Xbootclasspath/a:/tmp/j2fork_tools/asm91/asm-9.1.jar:/tmp/j2fork_tools/asm91/asm-analysis-9.1.jar:/tmp/j2fork_tools/asm91/asm-commons-9.1.jar:/tmp/j2fork_tools/asm91/asm-tree-9.1.jar:/tmp/j2fork_tools/asm91/asm-util-9.1.jar",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  },
+  {
+   "efetivo_erro": "projeto accumulo-master não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-2974_5eceb10e/server/master/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-2974_5eceb10e/server/master/target/classes -Djaguar2.noDump=true -Xbootclasspath/a:/tmp/j2fork_tools/asm91/asm-9.1.jar:/tmp/j2fork_tools/asm91/asm-analysis-9.1.jar:/tmp/j2fork_tools/asm91/asm-commons-9.1.jar:/tmp/j2fork_tools/asm91/asm-tree-9.1.jar:/tmp/j2fork_tools/asm91/asm-util-9.1.jar",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 0,
+ "matriz_colunas": 0,
+ "matriz_testes_passaram": 0,
+ "matriz_testes_falharam": 0,
+ "matriz_consistente_com_nomes_e_colunas": null,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)",
+  "5 mvn + ASM 9.1 no bootclasspath da JVM de teste (conflito de ASM do projeto com o JaCoCo)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 6, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 0.267 s <<< FAILURE! - in org.apache.accumulo.server.fs.VolumeManagerImplTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
