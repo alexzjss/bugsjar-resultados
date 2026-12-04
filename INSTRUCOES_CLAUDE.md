@@ -135,6 +135,12 @@ Plano: [prompts/correcao_plano.md](prompts/correcao_plano.md); prompt: [prompts/
 `core`, escopo efetivo do junit no injetor. **Não edite `rodar_bug_*.sh` com lote rodando** (o bash lê o script aos poucos). Validação de conteúdo:
 `python3 ferramentas/consolidacao/validar_formatos.py` (não confie no campo `status`).
 
+**Camel 2.6 (`ajustes_bug.sh`, bloco "camel 2.6", lote `lote1_c90`, investigação em `resultados/nuvem/investigar_camel/NOTAS.md`).**
+Dois problemas de POM nos bugs Camel: (1) o `spring-context` do camel-core vem com `<exclusion>` de `spring-beans`, então o
+`InitializingBean` some do classpath de compilação (`cannot access InitializingBean`); o ajuste tira só essa exclusão.
+(2) os componentes referenciam o pai `camel-parent:2.6-SNAPSHOT` sem `<relativePath>` e o pai não existe em repositório
+(`Non-resolvable parent POM`); o ajuste põe `<relativePath>` para `parent/pom.xml`. Trocar a versão do Spring por `-D` não resolve.
+
 ## Mapa do repositório
 
 | pasta | o que é |
