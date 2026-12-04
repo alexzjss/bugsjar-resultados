@@ -1,0 +1,81 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-2659_019edb16",
+ "modulos": "core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 341,
+ "segundos_maven_jaguar2": 334,
+ "testes": 629,
+ "passaram": 619,
+ "falhas": 1,
+ "erros": 8,
+ "pulados": 1,
+ "tests_run_final": [
+  629,
+  1,
+  8,
+  1
+ ],
+ "ref_tests_run_final": [
+  629,
+  0,
+  8,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.testEmptyWrite",
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.testRealWrite",
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.writeBadVisibility",
+  "org.apache.accumulo.core.client.mapred.AccumuloInputFormatTest.testMap",
+  "org.apache.accumulo.core.client.mapred.AccumuloMultiTableInputFormatTest.testMap",
+  "org.apache.accumulo.core.client.mapred.AccumuloOutputFormatTest.testMR",
+  "org.apache.accumulo.core.client.mapred.AccumuloRowInputFormatTest.test",
+  "org.apache.accumulo.core.client.mapred.TokenFileTest.testMR",
+  "org.apache.accumulo.core.util.format.ShardedTableDistributionFormatterTest.testAggregate"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.testRealWrite",
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.writeBadVisibility"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.accumulo.core.client.mapred.AccumuloFileOutputFormatTest.testEmptyWrite",
+  "org.apache.accumulo.core.client.mapred.AccumuloInputFormatTest.testMap",
+  "org.apache.accumulo.core.client.mapred.AccumuloMultiTableInputFormatTest.testMap",
+  "org.apache.accumulo.core.client.mapred.AccumuloOutputFormatTest.testMR",
+  "org.apache.accumulo.core.client.mapred.AccumuloRowInputFormatTest.test",
+  "org.apache.accumulo.core.client.mapred.TokenFileTest.testMR",
+  "org.apache.accumulo.core.util.format.ShardedTableDistributionFormatterTest.testAggregate"
+ ],
+ "jaguar2_linhas_csv": 1257,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.16",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-2659_019edb16/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-2659_019edb16/core/target/classes -Djaguar2.noDump=true -Xbootclasspath/a:/tmp/j2fork_tools/asm91/asm-9.1.jar:/tmp/j2fork_tools/asm91/asm-analysis-9.1.jar:/tmp/j2fork_tools/asm91/asm-commons-9.1.jar:/tmp/j2fork_tools/asm91/asm-tree-9.1.jar:/tmp/j2fork_tools/asm91/asm-util-9.1.jar",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 628,
+ "matriz_colunas": 85949,
+ "matriz_testes_passaram": 619,
+ "matriz_testes_falharam": 9,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)",
+  "5 mvn + ASM 9.1 no bootclasspath da JVM de teste (conflito de ASM do projeto com o JaCoCo)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.492 s <<< FAILURE! - in org.apache.accumulo.core.util.format.ShardedTableDistributionFormatterTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
