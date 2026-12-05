@@ -104,6 +104,9 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
       # vários módulos (ACCUMULO-3077: patch em server/base e server/tserver, teste que falha em `test`): o teste do módulo `test` cobre as classes dos
       # outros módulos, então jaguar2.classesDirs (lista com ':') leva as classes de TODOS os módulos da lista, o próprio primeiro
       if [ "${#MODLIST[@]}" -gt 1 ]; then for o in "${MODLIST[@]}"; do [ "$o" != "$m" ] && CLS="$CLS:$WT/$o/target/classes"; done; fi
+
+      CLS="$WT/$m/target/classes"   # J2_EXTRA_MOD/J2_CLASSES_EXTRA (ajustes_bug.sh): o teste que falha roda num módulo e o patch está em outros
+      if [ "$m" = "${J2_EXTRA_MOD:-}" ]; then for x in ${J2_CLASSES_EXTRA//:/ }; do CLS="$CLS:$WT/$x"; done; fi
       python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$CLS" \
         --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "${INJ_XMX[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
@@ -117,7 +120,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     local m="$1"; shift
     [ "${#EXTRA[@]}" -gt 0 ] && export LC_ALL=C.UTF-8   # javac 7 forkado: nomes de arquivo não-ASCII (wicket)
     timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" "${FLAGS[@]}" "$@" "${ESC[@]}" \
-      test dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt > "$OUT/maven.log" 2>&1
+      ${MVN_FASE:-test} dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt > "$OUT/maven.log" 2>&1
     rc=$?
     pkill -9 -f "$WT/" 2>/dev/null; sleep 1   # JVMs do Surefire órfãs
   }

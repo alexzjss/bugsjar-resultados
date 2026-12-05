@@ -301,3 +301,16 @@ case "${B:-}" in
     export JAGUAR2_CLASSFAIL_JAR="$REPO/ferramentas/jaguar2/classfail/jaguar2-classfail-listener.jar"
     echo "Jaguar 2: listener ClassFailJaguarListener (falha de @BeforeClass vira teste que falhou, com a cobertura dela); código do bug e dos testes intactos" >> "$OUT/alteracoes.txt";;
 esac
+
+# accumulo ACCUMULO-3077 (corr6_b): o módulo test depende de accumulo-native:tar.gz:1.7.0-SNAPSHOT, artefato que só existe no reactor depois da
+# fase package (não há SNAPSHOT publicado); com a fase "test" o reactor falha em accumulo-test ("Could not resolve dependencies"), nem o
+# Maven nem o Jaguar 2 rodam o teste que falha (StatusCombinerMacTest). Usa a fase package (lida por rodar_bug_jaguar/j2fork via MVN_FASE);
+# código de teste e do bug intactos.
+case "${B:-}" in
+  bugs-dot-jar_ACCUMULO-3077_*)
+    export MVN_FASE=package
+    # o teste que falha (StatusCombinerMacTest) roda no módulo "test", mas o patch está em server/base (Initialize, ReplicationTableUtil):
+    # sem isso o agente do módulo test só olha test/target/classes e o jaguar2.csv sai vazio. O Jaguar 2 aceita vários diretórios (separador ":").
+    export J2_EXTRA_MOD=test J2_CLASSES_EXTRA="server/base/target/classes:server/tserver/target/classes"
+    echo "ACCUMULO-3077: mvn package no lugar de test (accumulo-native:tar.gz só existe no reactor após package); código intacto" >> "$OUT/alteracoes.txt";;
+esac
