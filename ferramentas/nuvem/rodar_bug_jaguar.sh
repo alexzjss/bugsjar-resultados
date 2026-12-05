@@ -113,7 +113,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     local m="$1"; shift
     [ "${#EXTRA[@]}" -gt 0 ] && export LC_ALL=C.UTF-8   # javac 7 forkado: nomes de arquivo não-ASCII (wicket)
     timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" "${FLAGS[@]}" "$@" "${ESC[@]}" \
-      test dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt > "$OUT/maven.log" 2>&1
+      ${MVN_FASE:-test} dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt > "$OUT/maven.log" 2>&1
     rc=$?
     pkill -9 -f "$WT/" 2>/dev/null; sleep 1   # JVMs do Surefire órfãs
   }

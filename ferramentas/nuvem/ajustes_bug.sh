@@ -275,3 +275,13 @@ esac
 # wicket-bean-validation (WICKET-5102, corr5_e): o teste usa @Rule static (válido no JUnit 4.10 do projeto, rejeitado pelo 4.11 embutido no
 # jar do Jaguar 1). rodar_bug_jaguar.sh põe o junit do projeto à frente no classpath do Jaguar 1 quando J1_JUNIT_PROJETO está definida.
 case "${B:-}" in *WICKET-5102_*) export J1_JUNIT_PROJETO=1;; esac
+
+# accumulo ACCUMULO-3077 (corr6_b): o módulo test depende de accumulo-native:tar.gz:1.7.0-SNAPSHOT, artefato que só existe no reactor depois da
+# fase package (não há SNAPSHOT publicado); com a fase "test" o reactor falha em accumulo-test ("Could not resolve dependencies"), nem o
+# Maven nem o Jaguar 2 rodam o teste que falha (StatusCombinerMacTest). Usa a fase package (lida por rodar_bug_jaguar/j2fork via MVN_FASE);
+# código de teste e do bug intactos.
+case "${B:-}" in
+  bugs-dot-jar_ACCUMULO-3077_*)
+    export MVN_FASE=package
+    echo "ACCUMULO-3077: mvn package no lugar de test (accumulo-native:tar.gz só existe no reactor após package); código intacto" >> "$OUT/alteracoes.txt";;
+esac
