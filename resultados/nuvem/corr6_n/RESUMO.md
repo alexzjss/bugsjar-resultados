@@ -25,3 +25,15 @@ Tempo de relógio: 0.07 h; 2 bugs; 27.8 bugs/hora
 
 ## Bugs sem matriz ou com Jaguar 2 não ok
 
+
+## Resultado por bug (corr6_n, fork / matriz de cobertura)
+
+| bug | Maven | Jaguar 2 | fork (matriz) | Jaguar 1 | observações |
+|---|---|---|---|---|---|
+| WICKET-2882_ebe56869 | ok | ok (3156 linhas) | **válida** (886 testes x 23568 colunas, consistente) | válido (validar_formatos: sim, jaguar_c98) | falha de referência reproduzida |
+| WICKET-2961_3d8c9d75 | ok | ok (1646 linhas) | **válida** (890 testes x 23863 colunas, consistente) | válido (validar_formatos: sim, jaguar_c98) | falha de referência reproduzida |
+
+- Causa anterior (`sem_matriz`/`falha_build`): compiler-plugin 2.0.2 (sem versão no pom) ignora o javac 7 e o checkout não tem `pom.xml` na raiz. As correções já estavam em `ferramentas/nuvem/ajustes_bug.sh` (blocos corr5_e); nenhuma edição de script foi necessária nesta rodada.
+- Alteração feita pelo script: `pom.xml` raiz fixa `maven-compiler-plugin` 3.1 (ver `alteracoes.txt` de cada bug). Código de teste e de produção intactos.
+- Tentativas: 0 (Maven como builder) -> 1 (mvn 3.9 + javac 8 + Jaguar 2, erro de compilação) -> 3 (mvn + javac 7), ok.
+- `python3 ferramentas/consolidacao/validar_formatos.py`: os dois bugs aparecem válidos em Maven, Jaguar 2, Jaguar 1 e fork (a validação aponta para a pasta `j2fork_c98`; a saída de `corr6_n` tem matriz consistente igualmente).
