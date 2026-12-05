@@ -1,0 +1,2 @@
+jackrabbit.version: SNAPSHOT inexistente -> 2.8.0 publicada (-Djackrabbit.version=2.8.0 no mvn; código do bug intacto)
+AbstractRepositoryUpgradeTest: 'if (targetRepository == null)' -> 'if (true)': a cópia do repositório (RepositoryUpgrade.copy) passa a rodar no @Before de cada teste, não só do primeiro da classe (só na cópia de trabalho)
