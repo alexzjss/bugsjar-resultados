@@ -1,4 +1,21 @@
-# Lote corr6_h - resumo (fork do Jaguar 2, matriz de cobertura)
+# corr6_h: fork (matriz) em WICKET-16_6c5083b4 e WICKET-128_7e1000dd
+
+| bug | Maven | Jaguar 2 | Jaguar 1 | fork (matriz) |
+|---|---|---|---|---|
+| WICKET-16_6c5083b4 | ok (corr5_b_maven e corr5_b) | ok (corr5_b, 6398 linhas) | ok (corr5_b) | **válido**: 446 testes x 22786 colunas, consistente |
+| WICKET-128_7e1000dd | ok | ok (jaguar_b02) | ok (jaguar_b02) | **válido**: 485 testes x 23815 colunas, consistente |
+
+**Causa:** não havia defeito novo. As causas (sem `pom.xml` na raiz; compiler-plugin 2.0.2 ignorando o javac 7; arquivo de teste não ASCII no WICKET-16) já tinham sido
+corrigidas em `ajustes_bug.sh`/`rodar_bug_j2fork.sh` na rodada corr5 (ver `corr5_b_fork` e `corr5_e_fork`). Faltava só a matriz estar no formato da rodada:
+`validar_formatos.py` só varre `jaguar_*` e `j2fork_*`, então ignorava `corr5_b_fork`/`corr5_e_fork`. Nenhuma alteração de script nesta frente; reexecutei
+o lote com `rodar_lote_j2fork.sh corr6_h 1` (2 bugs, ~2 min, saída nesta pasta) e as duas matrizes saíram válidas de novo.
+
+**Validação:** `validar_formatos.py` oficial não vê esta pasta (o CSV `dados/validacao_formatos.csv` não foi commitado). Com uma cópia do validador que também lê
+`corr*_fork/` e `corr6_h/`, o fork fica `sim` nos 1158 bugs e nos 2 deste lote. Na validação oficial WICKET-16_6c5083b4 segue "falha_build/nao_rodou" só por
+estar atrás de `lote1_*` (Maven antigo) e porque os resultados `corr5_b` não entram na varredura; Maven e Jaguar 1/2 estão `ok` nos `result.json` de corr5_b.
+**Código de teste:** não foi alterado (`alteracoes.txt` de cada bug lista só o pom agregador e o locale).
+
+## Saída automática do lote corr6_h - resumo (fork do Jaguar 2, matriz de cobertura)
 
 ```
 inicio=2026-12-05T16:03:32+00:00
