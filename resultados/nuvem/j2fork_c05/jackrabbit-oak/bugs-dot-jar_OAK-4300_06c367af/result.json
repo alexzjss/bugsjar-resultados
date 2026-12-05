@@ -1,0 +1,55 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-4300_06c367af",
+ "modulos": "oak-lucene",
+ "status": "falha_build",
+ "jaguar2": "falha_build",
+ "matriz": "falha_build",
+ "rc": "1",
+ "segundos_total": 27,
+ "segundos_maven_jaguar2": 19,
+ "testes": 0,
+ "passaram": 0,
+ "falhas": 0,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": null,
+ "ref_tests_run_final": [
+  359,
+  1,
+  0,
+  6
+ ],
+ "testes_falhando": [],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.12",
+   "surefire_versao_efetiva": "2.12.4",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-4300_06c367af/oak-lucene/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-4300_06c367af/oak-lucene/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 0,
+ "matriz_colunas": 0,
+ "matriz_testes_passaram": 0,
+ "matriz_testes_falharam": 0,
+ "matriz_consistente_com_nomes_e_colunas": null,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Failed to execute goal on project oak-jcr: Could not resolve dependencies for project org.apache.jackrabbit:oak-jcr:bundle:1.6-SNAPSHOT",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
