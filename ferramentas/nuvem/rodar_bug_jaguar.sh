@@ -100,7 +100,9 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     for m in "${MODLIST[@]}"; do
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
-      python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
+      CLS="$WT/$m/target/classes"   # J2_EXTRA_MOD/J2_CLASSES_EXTRA (ajustes_bug.sh): o teste que falha roda num módulo e o patch está em outros
+      if [ "$m" = "${J2_EXTRA_MOD:-}" ]; then for x in ${J2_CLASSES_EXTRA//:/ }; do CLS="$CLS:$WT/$x"; done; fi
+      python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$CLS" \
         --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "${INJ_XMX[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"

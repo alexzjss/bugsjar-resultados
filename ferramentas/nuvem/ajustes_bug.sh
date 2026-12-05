@@ -283,5 +283,8 @@ case "${B:-}" in *WICKET-5102_*) export J1_JUNIT_PROJETO=1;; esac
 case "${B:-}" in
   bugs-dot-jar_ACCUMULO-3077_*)
     export MVN_FASE=package
+    # o teste que falha (StatusCombinerMacTest) roda no módulo "test", mas o patch está em server/base (Initialize, ReplicationTableUtil):
+    # sem isso o agente do módulo test só olha test/target/classes e o jaguar2.csv sai vazio. O Jaguar 2 aceita vários diretórios (separador ":").
+    export J2_EXTRA_MOD=test J2_CLASSES_EXTRA="server/base/target/classes:server/tserver/target/classes"
     echo "ACCUMULO-3077: mvn package no lugar de test (accumulo-native:tar.gz só existe no reactor após package); código intacto" >> "$OUT/alteracoes.txt";;
 esac
