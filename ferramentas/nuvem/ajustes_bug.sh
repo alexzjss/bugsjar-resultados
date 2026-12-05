@@ -56,3 +56,31 @@ with open(log, 'a') as f:
         f.write(f"camel: <relativePath> para parent/pom.xml em {n_rel} pom(s) de componente (camel-parent:2.6-SNAPSHOT não existe no repositório; código intacto)\n")
 PYEOF
 fi
+# camel-core 2.6-2.8 (investigar_camel_maven_b, 12 bugs; piloto CAMEL-3545): o camel-core declara o spring-context como
+# opcional, excluindo spring-beans e spring-core, e traz o spring-aop só em escopo de teste, que é quem puxa o spring-beans.
+# Resultado: spring-beans não entra no classpath de COMPILAÇÃO e o javac falha com "cannot access InitializingBean"
+# (JmxMBeanAssembler/DefaultManagementAgent). Não é versão: -Dspring-version=3.1.4.RELEASE falha igual (testado).
+# Correção: declara o spring-beans (versão ${spring-version} do parent, escopo compile) no camel-core/pom.xml, logo antes
+# do spring-context. Só mexe no pom quando o padrão aparece (spring-aop presente e spring-beans sem declaração direta).
+if [ -f camel-core/pom.xml ] && grep -q '<artifactId>spring-aop</artifactId>' camel-core/pom.xml; then
+  _sb=$(python3 - camel-core/pom.xml <<'PY'
+import re, sys
+p = sys.argv[1]
+s = open(p, encoding='utf-8').read()
+sem_excl = re.sub(r'<exclusion>.*?</exclusion>', '', s, flags=re.S)
+if '<artifactId>spring-beans</artifactId>' in sem_excl or '<artifactId>spring-context</artifactId>' not in s:
+    print('nao'); sys.exit(0)
+dep = ('    <dependency>\n      <groupId>org.springframework</groupId>\n      <artifactId>spring-beans</artifactId>\n'
+       '      <version>${spring-version}</version>\n      <scope>compile</scope>\n    </dependency>\n')
+i = s.index('<artifactId>spring-context</artifactId>')
+j = s.rfind('<dependency>', 0, i)
+open(p, 'w', encoding='utf-8').write(s[:j] + dep + s[j:])
+print('sim')
+PY
+)
+  if [ "$_sb" = sim ]; then
+    AJ_FLAGS+=("-Dcamel.ajuste.spring-beans=1")   # marca no log do Maven que o ajuste foi aplicado
+    echo "spring-beans: camel-core/pom.xml ganhou spring-beans \${spring-version} em escopo compile (javac não via o spring-beans, só escopo de teste)" >> "$OUT/alteracoes.txt"
+  fi
+  unset _sb
+fi
