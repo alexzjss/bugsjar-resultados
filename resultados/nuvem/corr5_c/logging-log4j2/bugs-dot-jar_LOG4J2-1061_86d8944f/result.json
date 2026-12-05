@@ -1,0 +1,73 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-1061_86d8944f",
+ "modulos": "log4j-slf4j-impl",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 46,
+ "segundos_maven_jaguar2": 40,
+ "segundos_jaguar1": 3,
+ "testes": 19,
+ "passaram": 18,
+ "falhas": 0,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  19,
+  0,
+  1,
+  0
+ ],
+ "ref_tests_run_final": [
+  19,
+  0,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.logging.slf4j.MarkerTest.testRemoveNullMarker"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 13,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.18.1",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xms256m -Xmx1024m",
+    "plugin.forkCount": "2C",
+    "plugin.reuseForks": "true",
+    "execution:default-test.argLine_original": "-Xms256m -Xmx1024m",
+    "execution:default-test.forkCount": "2C",
+    "execution:default-test.reuseForks": "true",
+    "execution:default-tests.argLine_original": "-Xms256m -Xmx1024m",
+    "execution:default-tests.forkCount": "2C",
+    "execution:default-tests.reuseForks": "true",
+    "execution:test-optional.argLine_original": "-Xms256m -Xmx1024m",
+    "execution:test-optional.forkCount": "2C",
+    "execution:test-optional.reuseForks": "true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-slf4j-impl/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-1061_86d8944f/log4j-slf4j-impl/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.2",
+   "helper": false
+  }
+ ],
+ "jaguar1_requirements": 139,
+ "jaguar1_primeiro_erro": "",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)",
+  "10 mvn + só as execuções do Surefire com teste que falha (default-tests; rodaram: default-tests,test-optional): o csv da última execução sobrescrevia o das outras"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 4, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! - in org.apache.logging.slf4j.MarkerTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

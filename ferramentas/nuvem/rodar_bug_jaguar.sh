@@ -100,7 +100,11 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     for m in "${MODLIST[@]}"; do
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
-      python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
+      CLS="$WT/$m/target/classes"
+      # vários módulos (ACCUMULO-3077: patch em server/base e server/tserver, teste que falha em `test`): o teste do módulo `test` cobre as classes dos
+      # outros módulos, então jaguar2.classesDirs (lista com ':') leva as classes de TODOS os módulos da lista, o próprio primeiro
+      if [ "${#MODLIST[@]}" -gt 1 ]; then for o in "${MODLIST[@]}"; do [ "$o" != "$m" ] && CLS="$CLS:$WT/$o/target/classes"; done; fi
+      python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$CLS" \
         --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "${INJ_XMX[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
@@ -206,6 +210,21 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     injetar --surefire-versao 2.22.2 "${ASMARG[@]}" "${X9[@]}"
     echo "9 $MVN + fixture do oak-upgrade refeita a cada teste (o teste que falha não cobria o módulo: a cópia rodava só no 1º teste da classe)" >> "$OUT/tentativas.txt"
     rodar_mvn $MVN "${EXTRA[@]}"
+  fi
+  # 10. várias execuções do Surefire (LOG4J2-1058/1061/410/793...: default-tests + test-optional): cada execução é uma JVM e o listener grava
+  #     target/jaguar2.csv no fim dela, então a última execução apagava a do teste que falha (jaguar2.csv vazio, "pass=1 fail=0"). Repete rodando só
+  #     as execuções em cujo bloco do log há teste com falha/erro (as demais ficam com skip=true; o conjunto de testes rodado diminui, registrado).
+  if [ $rc -ne 124 ] && ! tem_j2 && tem_relatorio; then
+    EXF=$(python3 "$REPO/ferramentas/nuvem/execucoes_falhas.py" "$OUT/maven.log"); EXF_F="${EXF%%|*}"; EXF_R="${EXF##*|}"
+    if [ -n "$EXF_F" ] && [ "$EXF_F" != "$EXF_R" ]; then
+      guarda_log maven_antes_execucoes.log.gz
+      for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_antes_execucoes.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
+      X10=(); [ -n "${XMX_INICIAL:-}" ] && X10=("--argline-extra=-Xmx$XMX_INICIAL"); [ -n "${OOM_JA:-}" ] && X10=("--argline-extra=-Xmx${OOM_XMX:-6g}")
+      injetar --surefire-versao 2.22.2 "${ASMARG[@]}" "${X10[@]}" "--exec-so=$EXF_F"
+      echo "10 $MVN + só as execuções do Surefire com teste que falha ($EXF_F; rodaram: $EXF_R): o csv da última execução sobrescrevia o das outras" >> "$OUT/tentativas.txt"
+      echo "Jaguar 2 só nas execuções do Surefire com falha ($EXF_F), sem as outras ($EXF_R): o listener sobrescreve jaguar2.csv a cada JVM" >> "$OUT/alteracoes.txt"
+      rodar_mvn $MVN "${EXTRA[@]}"
+    fi
   fi
   mvn_s=$(( $(date +%s) - t0 ))
   if [ $rc -eq 124 ]; then st=timeout

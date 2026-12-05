@@ -275,3 +275,19 @@ esac
 # wicket-bean-validation (WICKET-5102, corr5_e): o teste usa @Rule static (válido no JUnit 4.10 do projeto, rejeitado pelo 4.11 embutido no
 # jar do Jaguar 1). rodar_bug_jaguar.sh põe o junit do projeto à frente no classpath do Jaguar 1 quando J1_JUNIT_PROJETO está definida.
 case "${B:-}" in *WICKET-5102_*) export J1_JUNIT_PROJETO=1;; esac
+
+# accumulo 1.7.0-SNAPSHOT (corr5_c, ACCUMULO-3077): o módulo `test` declara accumulo-native:tar.gz como dependência de compilação. Esse tar.gz só
+# nasce na fase package (assembly do módulo server/native) e o SNAPSHOT não está em nenhum repositório; com `mvn test` o Maven falha em
+# "Could not resolve dependencies for project accumulo-test" (a referência do dataset também falhava aí) e os testes de accumulo-test nunca rodam.
+# Os testes unitários não usam a biblioteca nativa (só o assembly de integração a empacota): tira só essa <dependency> do test/pom.xml.
+if [ -f test/pom.xml ] && grep -q '<artifactId>accumulo-native</artifactId>' test/pom.xml && grep -A1 '<artifactId>accumulo-native</artifactId>' test/pom.xml | grep -q 'tar.gz'; then
+  python3 - test/pom.xml "$OUT/alteracoes.txt" <<'PYEOF'
+import re, sys
+p, log = sys.argv[1:3]
+s = open(p, encoding='utf-8', errors='surrogateescape').read()
+s2, n = re.subn(r'[ \t]*<dependency>\s*<groupId>org\.apache\.accumulo</groupId>\s*<artifactId>accumulo-native</artifactId>\s*<type>tar\.gz</type>\s*</dependency>[ \t]*\n?', '', s)
+if n:
+    open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s2)
+    open(log, 'a').write(f"accumulo test/pom.xml: dependência accumulo-native:tar.gz removida ({n}x; o tar.gz só existe na fase package e o SNAPSHOT não existe nos repositórios); código do bug e dos testes intactos\n")
+PYEOF
+fi
