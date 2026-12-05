@@ -1,0 +1,63 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-1096_be44b816",
+ "modulos": "oak-jcr",
+ "status": "timeout",
+ "jaguar2": "timeout",
+ "matriz": "ok",
+ "rc": "124",
+ "segundos_total": 3607,
+ "segundos_maven_jaguar2": 3603,
+ "testes": 1313,
+ "passaram": 1275,
+ "falhas": 3,
+ "erros": 4,
+ "pulados": 31,
+ "tests_run_final": null,
+ "ref_tests_run_final": [
+  1607,
+  3,
+  0,
+  34
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.jcr.query.QueryTest.testOak1096[0]",
+  "org.apache.jackrabbit.oak.jcr.query.QueryTest.testOak1096[1]",
+  "org.apache.jackrabbit.oak.jcr.query.QueryTest.testOak1096[2]",
+  "org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomPrivilegeVisibleAfterRefresh",
+  "org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testCustomPrivilegeVisibleToNewSession",
+  "org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterCustomPrivilegesVisibleInContent",
+  "org.apache.jackrabbit.oak.jcr.security.privilege.PrivilegeRegistrationTest.testRegisterPrivilegeWithPendingChanges"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.9",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "-Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1096_be44b816/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1096_be44b816/oak-jcr/target/classes -Djaguar2.noDump=true -Xmx6g",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 1287,
+ "matriz_colunas": 4680,
+ "matriz_testes_passaram": 1275,
+ "matriz_testes_falharam": 12,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
