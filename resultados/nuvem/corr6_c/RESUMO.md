@@ -1,27 +1,21 @@
-# Lote corr6_c - resumo (Jaguar 2 + Jaguar 1)
+# corr6_c: Jaguar 2 LOG4J2-104 (módulo api)
 
-```
-inicio=2026-12-05T16:04:38+00:00
-workers=1
-nproc=4
-Mem:              15           0          12           0           2          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=35121 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=35121 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-12-05T16:05:08+00:00
-```
+Saída completa em `resultados/nuvem/jaguar_corr6_c/logging-log4j2/bugs-dot-jar_LOG4J2-104_3b12e13d/`.
 
-Tempo de relógio: 0.01 h; 1 bugs; 120.0 bugs/hora
+| bug | Maven | Jaguar 2 | Jaguar 1 | fork (matriz) |
+|---|---|---|---|---|
+| LOG4J2-104_3b12e13d | ok (45 testes, 21 erros = referência) | **válido** (189 itens no CSV; antes `csv_vazio`) | válido (inalterado) | válido (inalterado, 45 x 1759) |
 
-| projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| logging-log4j2 | 1 | 1 | 1 | 1 | 1 | 0 | 0.5 | 0.01 |
-| **total** | **1** | **1** | **1** | **1** | **1** | **0** | **0.5** | **0.01** |
+## Causa
+Os 21 testes falham no **construtor** da classe de teste (`TestLogger logger = (TestLogger) LogManager.getLogger(..)` -> `ClassCastException`,
+igual à referência; o patch troca `log4j-provider.xml` por `.properties`). O JUnit 4 executa o construtor **antes** de `fireTestStarted`, e o
+`JaguarJUnitRunListener` zera a cobertura em `testStarted`. As linhas do `LogManager` ficavam fora de todo teste que falha e o CSV saía vazio.
 
-## Status por ferramenta
+## Correção
+- `ferramentas/jaguar2/extra_log4j2_104/` (fonte + `jaguar2-semreset.jar`): `saeg.JaguarSemResetListener` não zera no `testStarted`, só depois de gravar o teste (`testFinished`).
+- `injetar_jaguar2.py`: novas variáveis `JAGUAR_LISTENER` (classe) e `JAGUAR_LISTENER_CP` (jar em `additionalClasspathElements`); sem elas nada muda.
+- `ajustes_bug.sh`: bloco `*LOG4J2-104_*` define as duas variáveis.
 
-- status: ok 1
-- jaguar2: ok 1
-- jaguar1: ok 1
+Código de teste e código do bug **não foram alterados**. Maven e Jaguar 1 não usam o listener. Resultado: `LogManager` linhas 91-94 etc. com cef=20 (20 dos 21 testes que falham).
 
-## Bugs em que algum Jaguar não deu ok
-
+Observação: `rodar_lote_jaguar.sh LOTE` grava em `resultados/nuvem/LOTE/`; a pasta foi renomeada para `jaguar_corr6_c` para o `validar_formatos.py` (que só varre `jaguar_*` e `j2fork_*`) enxergá-la.
