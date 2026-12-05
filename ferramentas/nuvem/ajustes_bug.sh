@@ -12,6 +12,39 @@ if [ -n "$_jr" ]; then
 fi
 unset _jr
 
+# jackrabbit-oak, versão FIXA no pom (investigação corr3-oakjcr; lote investigar_oakjcr, piloto OAK-4166): o oak-jcr/pom.xml declara
+# jackrabbit-jcr-tests com <version>2.13.0-SNAPSHOT</version> literal (comentário OAK-3858), não pela propriedade ${jackrabbit.version}
+# (essa vale 2.12.1 no oak-parent). Por isso o -Djackrabbit.version acima não pega, e o reactor falha em oak-jcr com
+# "Could not resolve dependencies ... jackrabbit-jcr-tests:jar:2.13.0-SNAPSHOT" (o SNAPSHOT não existe mais). Reescreve só a versão
+# SNAPSHOT literal dos artefatos org.apache.jackrabbit:jackrabbit-* para a release publicada (X-SNAPSHOT -> X; 2.13.0 está no Central).
+# Só afeta <version> literal terminada em -SNAPSHOT dentro de dependência org.apache.jackrabbit; o código do bug não é tocado.
+if grep -rqE '<version>[0-9.]+-SNAPSHOT</version>' --include=pom.xml oak-jcr 2>/dev/null; then
+  python3 - "$OUT/alteracoes.txt" <<'PYEOF'
+import os, re, sys
+log = sys.argv[1]
+dep_re = re.compile(r'<dependency>\s*<groupId>org\.apache\.jackrabbit</groupId>\s*<artifactId>(jackrabbit-[\w.-]+)</artifactId>.*?</dependency>', re.S)
+ver_re = re.compile(r'(<version>)(\d+(?:\.\d+)*)-SNAPSHOT(</version>)')
+msgs = []
+for raiz, dirs, arqs in os.walk('.'):
+    dirs[:] = [d for d in dirs if d not in ('target', '.git')]
+    if 'pom.xml' not in arqs:
+        continue
+    p = os.path.join(raiz, 'pom.xml')
+    s = open(p, encoding='utf-8', errors='surrogateescape').read()
+    def fix(m):
+        def v(mv):
+            msgs.append(f"{p}: {m.group(1)} {mv.group(2)}-SNAPSHOT -> {mv.group(2)}")
+            return mv.group(1) + mv.group(2) + mv.group(3)
+        return ver_re.sub(v, m.group(0))
+    s2 = dep_re.sub(fix, s)
+    if s2 != s:
+        open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s2)
+with open(log, 'a') as f:
+    for m in msgs:
+        f.write("jackrabbit versão fixa: " + m + " (SNAPSHOT inexistente -> release publicada; código intacto)\n")
+PYEOF
+fi
+
 # camel 2.6 (investigação do Camel no Maven, lotes investigar_camel_maven_a/b). Dois problemas de POM, mesmo bug (CAMEL-3395 é o piloto):
 # (1) O camel-core declara spring-context (opcional) com <exclusion> de spring-beans e spring-core. Sem spring-beans no classpath de
 #     compilação, o javac 8 falha com "cannot access InitializingBean" (DefaultManagementAgent, JmxMBeanAssembler). O spring-beans já

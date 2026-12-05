@@ -159,3 +159,11 @@ Os 56 erros extras de alguns bugs (JAXB do JDK 8, "two properties of the same na
 | `ferramentas/nuvem/` | scripts Linux para a nuvem (`rodar_lote.sh`, `rodar_bug.sh`, ...) |
 | `ferramentas/maven_lotes/` etc. | ferramentas originais do PC (Windows), para referência |
 | `resultados/` | todas as saídas, por origem (veja o `README.md`) |
+
+## Oak: `jackrabbit-jcr-tests` com versão SNAPSHOT fixa no oak-jcr (`ajustes_bug.sh`, branch `corr3-oakjcr`)
+
+Lote `lotes/investigar_oakjcr.txt` (OAK-4166, OAK-4300, OAK-4351, OAK-4359) falhava em todas as ferramentas com `Could not resolve dependencies ... jackrabbit-jcr-tests:jar:2.13.0-SNAPSHOT`.
+Causa: `oak-jcr/pom.xml` declara essa dependência com `<version>2.13.0-SNAPSHOT</version>` **literal** (comentário OAK-3858), não por `${jackrabbit.version}` (que vale 2.12.1),
+então o `-Djackrabbit.version` do primeiro bloco não pega. A release 2.13.0 existe no Central. Correção mínima: o bloco novo do `ajustes_bug.sh` reescreve, nos poms, só a
+`<version>X-SNAPSHOT</version>` de dependências `org.apache.jackrabbit:jackrabbit-*` para `X` e registra em `alteracoes.txt`. Código do bug intacto. Não apareceu outro SNAPSHOT do Jackrabbit atrás deste.
+Resultados (Maven, Jaguar 2 + Jaguar 1, fork): `resultados/nuvem/corr3_oakjcr/{maven,jaguar2,j2fork}/`. Os 4 bugs ficam `ok` e falham exatamente nos testes da referência.

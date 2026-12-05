@@ -1,0 +1,72 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-4166_374e3f3d",
+ "modulos": "oak-upgrade",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 49,
+ "segundos_maven_jaguar2": 46,
+ "testes": 126,
+ "passaram": 114,
+ "falhas": 0,
+ "erros": 5,
+ "pulados": 7,
+ "tests_run_final": [
+  126,
+  0,
+  5,
+  7
+ ],
+ "ref_tests_run_final": [
+  126,
+  0,
+  5,
+  7
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.copyAllVersions",
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.onlyReferenced",
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.onlyReferencedAfterDate",
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.referencedOlderThanOrphaned",
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.referencedSinceDate"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.copyAllVersions",
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.onlyReferenced",
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.onlyReferencedAfterDate",
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.referencedOlderThanOrphaned",
+  "org.apache.jackrabbit.oak.upgrade.CopyVersionHistoryTest.referencedSinceDate"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 925,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.12",
+   "surefire_versao_efetiva": "2.12.4",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true",
+    "execution:default-test.argLine_original": "${test.opts.coverage} -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-4166_374e3f3d/oak-upgrade/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-4166_374e3f3d/oak-upgrade/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 119,
+ "matriz_colunas": 2230,
+ "matriz_testes_passaram": 114,
+ "matriz_testes_falharam": 5,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
