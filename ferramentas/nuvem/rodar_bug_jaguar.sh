@@ -100,7 +100,11 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     for m in "${MODLIST[@]}"; do
       [ -f "$m/pom.xml.orig" ] && cp "$m/pom.xml.orig" "$m/pom.xml" || cp "$m/pom.xml" "$m/pom.xml.orig"
       EF=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && EF=(--efetivo "$WT/.jaguar-effective-pom.xml")
-      python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$WT/$m/target/classes" \
+      CLS="$WT/$m/target/classes"
+      # vários módulos (ACCUMULO-3077: patch em server/base e server/tserver, teste que falha em `test`): o teste do módulo `test` cobre as classes dos
+      # outros módulos, então jaguar2.classesDirs (lista com ':') leva as classes de TODOS os módulos da lista, o próprio primeiro
+      if [ "${#MODLIST[@]}" -gt 1 ]; then for o in "${MODLIST[@]}"; do [ "$o" != "$m" ] && CLS="$CLS:$WT/$o/target/classes"; done; fi
+      python3 "$REPO/ferramentas/nuvem/injetar_jaguar2.py" "$m/pom.xml" "$AG2" "$CLS" \
         --destfile "$WT/$m/target/jacoco.exec" "${EF[@]}" "${SKIPF[@]}" "${INJ_XMX[@]}" "$@" >> "$OUT/jaguar2/injecao.jsonl" 2>>"$OUT/jaguar2/injecao.err"
       diff -u "$m/pom.xml.orig" "$m/pom.xml" | sed "1,2s#$WT/##" >> "$OUT/jaguar2/pom.diff"
       [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$m/pom.xml"
