@@ -169,6 +169,45 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     echo "6 $MVN + -Xmx${OOM_XMX:-6g} na JVM de teste (OutOfMemoryError com o agente de cobertura)" >> "$OUT/tentativas.txt"
     rodar_mvn $MVN "${EXTRA[@]}"
   fi
+  # 7. heap + conflito de ASM juntos (FLINK-1705): o passo 6 repete só com -Xmx e, se o passo 5 não rodou antes (o log da tentativa 4 só mostrava o
+  #    OutOfMemoryError), o "Error while analyzing" do ASM antigo reaparece e o ranking sai vazio. Repete com ASM 9.1 e o mesmo -Xmx.
+  if [ $rc -ne 124 ] && ! tem_j2 && tem_relatorio && [ -d "$TOOLS/asm91" ] && [ ${#ASMARG[@]} -eq 0 ] && asm_conflito; then
+    guarda_log maven_asm_depois_oom.log.gz
+    for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_asm_depois_oom.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
+    ASMARG=(--asm-bootcp "$(ls "$TOOLS"/asm91/*.jar | paste -sd:)")
+    X7=(); [ -n "${OOM_JA:-}" ] && X7=("--argline-extra=-Xmx${OOM_XMX:-6g}"); [ -n "${XMX_INICIAL:-}" ] && X7=("--argline-extra=-Xmx$XMX_INICIAL")
+    injetar --surefire-versao 2.22.2 "${ASMARG[@]}" "${X7[@]}"
+    echo "7 $MVN + ASM 9.1 no bootclasspath ${X7[*]:+e ${X7[*]#--argline-extra=} }(conflito de ASM depois do passo 6)" >> "$OUT/tentativas.txt"
+    rodar_mvn $MVN "${EXTRA[@]}"
+  fi
+  # 8. PowerMock (ACCUMULO-3383, FLINK-2802): o MockClassLoader define as classes sem CodeSource e o agente do JaCoCo, por padrão, não instrumenta classe
+  #    sem localização: o teste roda, mas nenhuma classe do módulo tem probe marcado, o teste que falha não cobre linha nenhuma e o jaguar2.csv sai vazio
+  #    (o Jaguar 2 só lista linhas cobertas por teste que falha). `inclnolocationclasses=true` instrumenta essas classes. Só quando o módulo usa PowerMock.
+  usa_powermock() { for m in "${MODLIST[@]}"; do grep -rqs -E 'PowerMockRunner|org\.powermock' "$m/src/test" && return 0; done; return 1; }
+  if [ $rc -ne 124 ] && ! tem_j2 && tem_relatorio && usa_powermock; then
+    guarda_log maven_antes_powermock.log.gz
+    for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_antes_powermock.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
+    X8=(); [ -n "${XMX_INICIAL:-}" ] && X8=("--argline-extra=-Xmx$XMX_INICIAL"); [ -n "${OOM_JA:-}" ] && X8=("--argline-extra=-Xmx${OOM_XMX:-6g}")
+    injetar --surefire-versao 2.22.2 "${ASMARG[@]}" "${X8[@]}" --agent-opts inclnolocationclasses=true
+    echo "8 $MVN + agente JaCoCo com inclnolocationclasses=true (testes com PowerMock: classes sem CodeSource não eram instrumentadas)" >> "$OUT/tentativas.txt"
+    rodar_mvn $MVN "${EXTRA[@]}"
+  fi
+  # 9. fixture compartilhado (OAK-1789, OAK-2047): no oak-upgrade a cópia do repositório (RepositoryUpgrade.copy, onde está o patch) roda no @Before do
+  #    PRIMEIRO teste da classe e fica num campo estático; os outros testes só leem. Como o Jaguar 2 zera a cobertura a cada testStarted, o teste que
+  #    falha (lê o resultado) não cobre linha do módulo e o jaguar2.csv sai vazio. Na cópia de trabalho a fixture passa a ser refeita a cada teste
+  #    (semântica igual, mais lento); fica registrado em alteracoes.txt. Só quando o Jaguar 2 saiu vazio.
+  FIXT=$(find . -name AbstractRepositoryUpgradeTest.java -path '*src/test*' | head -1)
+  if [ $rc -ne 124 ] && ! tem_j2 && tem_relatorio && [ -n "$FIXT" ] && grep -q 'if (targetRepository == null) {' "$FIXT"; then
+    guarda_log maven_antes_fixture.log.gz
+    for m in "${MODLIST[@]}"; do tar -czf "$OUT/surefire-reports_antes_fixture.tar.gz" "$m/target/surefire-reports" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
+    sed -i 's/if (targetRepository == null) {/if (true) { \/\/ [jaguar] fixture refeita a cada teste (antes: só no primeiro teste da classe)/' "$FIXT"
+    echo "AbstractRepositoryUpgradeTest: 'if (targetRepository == null)' -> 'if (true)': a cópia do repositório (RepositoryUpgrade.copy) passa a rodar no @Before de cada teste, não só do primeiro da classe (só na cópia de trabalho)" >> "$OUT/alteracoes.txt"
+    [ -n "${RUNAS[*]}" ] && chown "$BUILD_USER" "$FIXT"
+    X9=(); [ -n "${XMX_INICIAL:-}" ] && X9=("--argline-extra=-Xmx$XMX_INICIAL"); [ -n "${OOM_JA:-}" ] && X9=("--argline-extra=-Xmx${OOM_XMX:-6g}")
+    injetar --surefire-versao 2.22.2 "${ASMARG[@]}" "${X9[@]}"
+    echo "9 $MVN + fixture do oak-upgrade refeita a cada teste (o teste que falha não cobria o módulo: a cópia rodava só no 1º teste da classe)" >> "$OUT/tentativas.txt"
+    rodar_mvn $MVN "${EXTRA[@]}"
+  fi
   mvn_s=$(( $(date +%s) - t0 ))
   if [ $rc -eq 124 ]; then st=timeout
   elif grep -q "BUILD SUCCESS" "$OUT/maven.log"; then st=ok

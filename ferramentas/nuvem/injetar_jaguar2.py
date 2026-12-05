@@ -34,6 +34,7 @@ ap.add_argument('--antigo-abaixo', default='2.9')
 ap.add_argument('--jaguar2-versao', default='0.0.2')   # fork c3nt4ur1: 0.0.3-c3nt4ur1
 ap.add_argument('--argline-extra')  # args extras da JVM de teste (ex.: -Xmx6g quando o agente de cobertura estoura o heap)
 ap.add_argument('--asm-bootcp')    # jars do ASM 9 (separados por :) que vão no -Xbootclasspath/a da JVM de teste (vencem o ASM 3.x do classpath)
+ap.add_argument('--agent-opts')   # opções extras do agente JaCoCo (ex.: inclnolocationclasses=true para PowerMock)
 ap.add_argument('--helper', action='store_true')       # fork: + jaguar2-bugsjar-helper e o MatrizListener (nomes e colunas da matriz)
 a = ap.parse_args()
 
@@ -142,7 +143,7 @@ def limpa_argline(s):
 
 
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
-agente = f'-javaagent:{a.agente}=destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
+agente = f'-javaagent:{a.agente}=' + (a.agent_opts + ',' if a.agent_opts else '') + f'destfile={dest} -Djaguar2.classesDirs={a.classes} -Djaguar2.noDump=true'
 if a.asm_bootcp:
     agente += f' -Xbootclasspath/a:{a.asm_bootcp}'
 if a.argline_extra:
