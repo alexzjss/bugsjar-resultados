@@ -223,3 +223,55 @@ if [ ! -f pom.xml ] && [ "${MODS:-.}" != "." ] && [ -f "${MODS%%,*}/pom.xml" ]; 
   } > pom.xml
   echo "sem pom na raiz: criado pom.xml agregador (módulos wicket-parent e ${MODS%%,*}); código intacto" >> "$OUT/alteracoes.txt"
 fi
+
+# logging-log4j2 LOG4J2-147/378/470 (corr5_e): o SocketReconnectTest muda a configuração do log4j (-Dlog4j.configurationFile no @BeforeClass),
+# mas com UMA JVM para todas as classes (exigência do Jaguar 2/1) o LogManager já foi inicializado por testes anteriores: o appender
+# de socket nunca conecta, o servidor do teste fica em accept() e futureIn.get() espera para sempre (jstack: SocketReconnectTest:70).
+# Isso travava o Jaguar 2 e o Jaguar 1 (timeout) nesses 3 bugs. Exclui só essa classe do Surefire (código de teste intacto; no Maven
+# puro, com uma JVM por classe, ela roda normalmente). Só vale para as rodadas Jaguar/fork (a variável é lida por injetar_jaguar2.py).
+case "${B:-${BUG:-}}" in
+  *LOG4J2-147_*|*LOG4J2-378_*|*LOG4J2-470_*)
+    export JAGUAR_EXCLUI="**/SocketReconnectTest.java,**/SocketMessageLossTest.java"
+    echo "SocketReconnectTest e SocketMessageLossTest excluídas do Surefire na rodada Jaguar/fork (trava com uma JVM só); código de teste intacto" >> "$OUT/alteracoes.txt";;
+esac
+
+# wicket 1.3.x (WICKET-128, 16, 172, 2882, 2961 ... corr5_e): o repositório não tem pom.xml na raiz (só wicket/, wicket-parent/, ...), então
+# "mvn -pl wicket" falha com "Could not find the selected project in the reactor: wicket @". Cria na cópia de trabalho um pom agregador
+# mínimo na raiz listando o módulo pedido; não toca código nem poms do bug.
+if [ ! -f pom.xml ] && [ "${MODS:-.}" != "." ] && [ -f "$MODS/pom.xml" ]; then
+  _mods=""; for _m in ${MODS//,/ }; do _mods="$_mods<module>$_m</module>"; done
+  printf '<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion><groupId>aj.agregador</groupId><artifactId>agregador</artifactId><version>1</version><packaging>pom</packaging><modules>%s</modules></project>\n' "$_mods" > pom.xml
+  echo "pom.xml agregador criado na raiz (repositório sem pom raiz; módulos: ${MODS})" >> "$OUT/alteracoes.txt"
+  unset _mods _m
+fi
+
+# wicket 1.3/1.4 (WICKET-2882, WICKET-2961; corr5_e): compiler-plugin 2.0.2 (sem versão no pom) ignora -Dmaven.compiler.executable, então o
+# fallback com javac 7 (tentativa 3) nunca valia e o javac 8 falha em ValueMap.java:790 ("inference variable T#1 has incompatible upper
+# bounds", inferência de genéricos mais estrita no javac 8). Fixa a versão 3.1 do compiler-plugin (suporta fork/executable) no pom raiz;
+# o código do bug e o resto do pom ficam intactos. Com a versão 3.1 o fallback javac 7 compila (testado em WICKET-2882, wicket-util).
+case "${B:-}" in
+  *WICKET-2882_*|*WICKET-2961_*)
+    if [ -f pom.xml ] && grep -q '<artifactId>maven-compiler-plugin</artifactId>' pom.xml; then
+      python3 - <<'PYEOF'
+import re
+s = open('pom.xml', encoding='utf-8', errors='surrogateescape').read()
+s2 = re.sub(r'(<artifactId>maven-compiler-plugin</artifactId>)(?!\s*<version>)', r'\1<version>3.1</version>', s)
+open('pom.xml', 'w', encoding='utf-8', errors='surrogateescape').write(s2)
+PYEOF
+      echo "pom.xml raiz: maven-compiler-plugin fixado em 3.1 (2.0.2 ignora o executable do javac 7); código intacto" >> "$OUT/alteracoes.txt"
+    fi;;
+esac
+
+# wicket 1.3 (WICKET-16, corr5_e): a classe de teste NønÅsciiPäge tem nome de arquivo com caracteres não ASCII; com locale POSIX
+# (sun.jnu.encoding ANSI_X3.4-1968) o javac não acha o arquivo e dá "cannot find symbol class NønÅsciiPäge" no testCompile.
+# Usa locale UTF-8 e sun.jnu.encoding=UTF-8 nesse bug (só ambiente; código intacto).
+case "${B:-}" in
+  *WICKET-16_*)
+    export LC_ALL=C.UTF-8 LANG=C.UTF-8
+    export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:-} -Dsun.jnu.encoding=UTF-8 -Dfile.encoding=UTF-8"
+    echo "locale C.UTF-8 + sun.jnu.encoding=UTF-8 (nome de arquivo de teste não ASCII); código intacto" >> "$OUT/alteracoes.txt";;
+esac
+
+# wicket-bean-validation (WICKET-5102, corr5_e): o teste usa @Rule static (válido no JUnit 4.10 do projeto, rejeitado pelo 4.11 embutido no
+# jar do Jaguar 1). rodar_bug_jaguar.sh põe o junit do projeto à frente no classpath do Jaguar 1 quando J1_JUNIT_PROJETO está definida.
+case "${B:-}" in *WICKET-5102_*) export J1_JUNIT_PROJETO=1;; esac
