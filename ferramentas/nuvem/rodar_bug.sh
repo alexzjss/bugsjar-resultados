@@ -72,7 +72,7 @@ else
   fi
   # código antigo (wicket 1.x, camel 1.x/2.x) que o javac 8 rejeita (inferência de genéricos): compila com o
   # javac do JDK 7 (fork) e roda os testes no JDK 8, como a referência. Log da tentativa anterior em maven_javac8.log.gz
-  if falhou && [ -x "$J7/bin/javac" ] && grep -q "COMPILATION ERROR" "$OUT/maven.log"; then
+  if falhou && [ -x "$J7/bin/javac" ] && grep -q -E "COMPILATION ERROR|Compilation failure" "$OUT/maven.log"; then
     gzip -c "$OUT/maven.log" > "$OUT/maven_javac8.log.gz"
     echo "3 $MVN + javac7 (erro de compilação no javac 8)" >> "$OUT/tentativas.txt"
     rodar_mvn "$MVN" -Dmaven.compiler.fork=true -Dmaven.compiler.executable="$J7/bin/javac"
