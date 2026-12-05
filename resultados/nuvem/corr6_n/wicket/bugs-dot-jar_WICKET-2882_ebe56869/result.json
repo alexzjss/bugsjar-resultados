@@ -1,0 +1,63 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-2882_ebe56869",
+ "modulos": "wicket",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 136,
+ "segundos_maven_jaguar2": 130,
+ "testes": 887,
+ "passaram": 885,
+ "falhas": 0,
+ "erros": 1,
+ "pulados": 1,
+ "tests_run_final": [
+  887,
+  0,
+  1,
+  1
+ ],
+ "ref_tests_run_final": [
+  887,
+  0,
+  1,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.markup.html.internal.EnclosureTest.testRenderPage11"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.wicket.markup.html.internal.EnclosureTest.testRenderPage11"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 3156,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.7",
+   "surefire_versao_efetiva": "2.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-2882_ebe56869/wicket/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-2882_ebe56869/wicket/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 886,
+ "matriz_colunas": 23568,
+ "matriz_testes_passaram": 885,
+ "matriz_testes_falharam": 1,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "3 mvn + javac7 (erro de compilação no javac 8)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 14, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 1.134 s <<< FAILURE! - in org.apache.wicket.markup.html.internal.EnclosureTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
