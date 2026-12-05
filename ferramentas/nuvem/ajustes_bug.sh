@@ -129,7 +129,7 @@ fi
 
 # wicket, arquivos "novos" do patch do desenvolvedor que ficaram no checkout do bug (corr5_b; WICKET-2334 e WICKET-5701).
 # Nesses dois bugs a árvore do bug já traz uma classe que só existe por causa do patch de correção e não compila contra o código com defeito:
-#  - WICKET-2334: wicket-devutils/.../DebugBarInitializer.java chama DebugBar.registerContributor(contrib, Application), método que só o patch cria;
+#  - WICKET-2334 (tratado com ecj tolerante, abaixo): wicket-devutils/.../DebugBarInitializer.java chama DebugBar.registerContributor(contrib, Application), método que só o patch cria;
 #  - WICKET-5701: websocket-core/.../WebSocketMessageBroadcastHandler.java usa AbstractWebSocketProcessor.NO_PAGE_ID, que só o patch torna não-privado.
 # Nenhuma outra classe referencia esses arquivos (só o wicket.properties do devutils, em tempo de execução). A referência do dataset
 # rodou os testes do módulo mesmo assim; aqui o arquivo é excluído da COMPILAÇÃO (<excludes> do maven-compiler-plugin no pom do módulo).
@@ -162,7 +162,24 @@ PYEOF
   echo "wicket: $1 exclui $2 da compilação (classe só do patch, não compila contra o código com defeito; arquivo e testes intactos)" >> "$OUT/alteracoes.txt"
 }
 case "${B:-}" in
-  bugs-dot-jar_WICKET-2334_*) _excl_fonte wicket-devutils/pom.xml '**/debugbar/DebugBarInitializer.java';;
+  bugs-dot-jar_WICKET-2334_*)
+    # Em vez de excluir o DebugBarInitializer (os testes falhos então não cobrem código nenhum e o CSV do Jaguar 2 sai vazio), compila o
+    # wicket-devutils com o compilador do Eclipse em modo tolerante (proceedOnError + failOnError=false): o método com erro vira
+    # "Unresolved compilation problem" em tempo de execução, o DebugBarInitializer.class existe e os 2 testes de StatelessCheckerTest erram
+    # em tempo de execução como na referência do dataset (Errors: 2). Só o pom do módulo muda; fonte e testes intactos.
+    python3 - wicket-devutils/pom.xml <<'PYEOF'
+import sys
+p = sys.argv[1]
+s = open(p, encoding='utf-8', errors='surrogateescape').read()
+plug = ('<plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.8.1</version>'
+        '<configuration><compilerId>eclipse</compilerId><failOnError>false</failOnError><source>1.5</source><target>1.5</target>'
+        '<compilerArguments><proceedOnError/></compilerArguments></configuration><dependencies>'
+        '<dependency><groupId>org.codehaus.plexus</groupId><artifactId>plexus-compiler-eclipse</artifactId><version>2.8.8</version></dependency>'
+        '<dependency><groupId>org.eclipse.jdt</groupId><artifactId>ecj</artifactId><version>3.16.0</version></dependency></dependencies></plugin>')
+j = s.rfind('</project>')
+open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s[:j] + '<build><plugins>' + plug + '</plugins></build>\n' + s[j:])
+PYEOF
+    echo "wicket: wicket-devutils/pom.xml compila com ecj 3.16 (proceedOnError, failOnError=false): DebugBarInitializer só compila com o método que o patch cria; fonte e testes intactos" >> "$OUT/alteracoes.txt";;
   bugs-dot-jar_WICKET-5701_*) _excl_fonte wicket-native-websocket/wicket-native-websocket-core/pom.xml '**/ws/api/WebSocketMessageBroadcastHandler.java';;
 esac
 

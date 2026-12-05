@@ -1,6 +1,6 @@
---- wicket/pom.xml.orig	2026-12-05 13:32:15.369541898 +0000
-+++ wicket/pom.xml	2026-12-05 13:32:15.404101514 +0000
-@@ -1,96 +1,121 @@
+--- wicket/pom.xml.orig	2026-12-05 13:44:10.204852766 +0000
++++ wicket/pom.xml	2026-12-05 13:44:10.232552409 +0000
+@@ -1,96 +1,156 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
 -   Licensed to the Apache Software Foundation (ASF) under one or more
@@ -113,6 +113,12 @@
 +  <description>Wicket is a Java web application framework that takes simplicity, separation of concerns and ease of development to a whole new level. Wicket pages can be mocked up, previewed and later revised using standard WYSIWYG HTML design tools. Dynamic content processing and form handling is all handled in Java code using a first-class component model backed by POJO data beans that can easily be persisted using your favorite technology.</description>
 +  <dependencies>
 +    <dependency>
++      <groupId>junit</groupId>
++      <artifactId>junit</artifactId>
++      <version>4.12</version>
++      <scope>provided</scope>
++    </dependency>
++    <dependency>
 +      <groupId>br.usp.each.saeg</groupId>
 +      <artifactId>jaguar2-core</artifactId>
 +      <version>0.0.2</version>
@@ -170,9 +176,12 @@
 +        <artifactId>maven-assembly-plugin</artifactId>
 +      </plugin>
 +      <plugin>
-+        <groupId>org.apache.maven.plugins</groupId>
 +        <artifactId>maven-surefire-plugin</artifactId>
++        <version>3.2.5</version>
 +        <configuration combine.self="override">
++          <includes>
++            <include>**/*Test.java</include>
++          </includes>
 +          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-208_b224bad8/wicket/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-208_b224bad8/wicket/target/classes -Djaguar2.noDump=true</argLine>
 +          <properties>
 +            <property>
@@ -186,6 +195,32 @@
 +          <skipTests>false</skipTests>
 +          <skip>false</skip>
 +        </configuration>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <phase>test</phase>
++            <configuration combine.self="override">
++              <includes>
++                <include>**/*Test.java</include>
++              </includes>
++              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-208_b224bad8/wicket/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-208_b224bad8/wicket/target/classes -Djaguar2.noDump=true</argLine>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++                </property>
++              </properties>
++              <forkCount>1</forkCount>
++              <reuseForks>true</reuseForks>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
 +      </plugin>
 +    </plugins>
 +  </build>
