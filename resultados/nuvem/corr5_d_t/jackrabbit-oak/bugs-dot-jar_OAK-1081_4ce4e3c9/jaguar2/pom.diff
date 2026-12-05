@@ -1,5 +1,5 @@
---- oak-jcr/pom.xml.orig	2026-12-05 13:06:46.073104398 +0000
-+++ oak-jcr/pom.xml	2026-12-05 13:10:53.492129604 +0000
+--- oak-jcr/pom.xml.orig	2026-12-05 13:17:38.249532127 +0000
++++ oak-jcr/pom.xml	2026-12-05 13:17:38.279692706 +0000
 @@ -1,36 +1,15 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -
@@ -79,15 +79,15 @@
    <build>
      <plugins>
        <plugin>
-@@ -211,6 +183,347 @@
+@@ -211,6 +183,345 @@
            </execution>
          </executions>
        </plugin>
 +      <plugin>
 +        <artifactId>maven-surefire-plugin</artifactId>
-+        <version>2.22.2</version>
++        <version>2.9</version>
 +        <configuration combine.self="override">
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1081_4ce4e3c9/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1081_4ce4e3c9/oak-jcr/target/classes -Djaguar2.noDump=true -Xmx10g -Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true</argLine>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1081_4ce4e3c9/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1081_4ce4e3c9/oak-jcr/target/classes -Djaguar2.noDump=true -Xmx10g -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true</argLine>
 +          <systemPropertyVariables>
 +            <known.issues>org.apache.jackrabbit.test.api.AddNodeTest#testSameNameSiblings                                  
 +      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionSrc               
@@ -244,8 +244,7 @@
 +              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
 +            </property>
 +          </properties>
-+          <forkCount>1</forkCount>
-+          <reuseForks>true</reuseForks>
++          <forkMode>once</forkMode>
 +          <testFailureIgnore>true</testFailureIgnore>
 +          <skipTests>false</skipTests>
 +          <skip>false</skip>
@@ -258,7 +257,7 @@
 +            </goals>
 +            <phase>test</phase>
 +            <configuration combine.self="override">
-+              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1081_4ce4e3c9/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1081_4ce4e3c9/oak-jcr/target/classes -Djaguar2.noDump=true -Xmx10g -Xmx512m -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true</argLine>
++              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-1081_4ce4e3c9/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-1081_4ce4e3c9/oak-jcr/target/classes -Djaguar2.noDump=true -Xmx10g -XX:MaxPermSize=48m -Dupdate.limit=100 -Djava.awt.headless=true</argLine>
 +              <systemPropertyVariables>
 +                <known.issues>org.apache.jackrabbit.test.api.AddNodeTest#testSameNameSiblings                                  
 +      org.apache.jackrabbit.test.api.SessionTest#testMoveConstraintViolationExceptionSrc               
@@ -415,8 +414,7 @@
 +                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
 +                </property>
 +              </properties>
-+              <forkCount>1</forkCount>
-+              <reuseForks>true</reuseForks>
++              <forkMode>once</forkMode>
 +              <testFailureIgnore>true</testFailureIgnore>
 +              <skipTests>false</skipTests>
 +              <skip>false</skip>
@@ -427,7 +425,7 @@
      </plugins>
      <pluginManagement>
        <plugins>
-@@ -224,7 +537,6 @@
+@@ -224,7 +535,6 @@
        </plugins>
      </pluginManagement>
    </build>
@@ -435,7 +433,7 @@
    <dependencies>
      <!-- Optional OSGi dependencies, used only when running within OSGi -->
      <dependency>
-@@ -237,13 +549,11 @@
+@@ -237,13 +547,11 @@
        <artifactId>org.osgi.compendium</artifactId>
        <scope>provided</scope>
      </dependency>
@@ -449,7 +447,7 @@
      <dependency>
        <groupId>org.apache.jackrabbit</groupId>
        <artifactId>oak-core</artifactId>
-@@ -264,7 +574,6 @@
+@@ -264,7 +572,6 @@
        <artifactId>jackrabbit-jcr-commons</artifactId>
        <version>${jackrabbit.version}</version>
      </dependency>
@@ -457,7 +455,7 @@
      <dependency>
        <groupId>com.google.guava</groupId>
        <artifactId>guava</artifactId>
-@@ -273,7 +582,6 @@
+@@ -273,7 +580,6 @@
        <groupId>org.slf4j</groupId>
        <artifactId>slf4j-api</artifactId>
      </dependency>
@@ -465,7 +463,7 @@
      <!-- Findbugs annotations -->
      <dependency>
        <groupId>com.google.code.findbugs</groupId>
-@@ -281,9 +589,38 @@
+@@ -281,9 +587,38 @@
        <version>2.0.0</version>
        <scope>provided</scope>
      </dependency>
@@ -505,7 +503,7 @@
        <groupId>junit</groupId>
        <artifactId>junit</artifactId>
        <scope>test</scope>
-@@ -329,4 +666,4 @@
+@@ -329,4 +664,4 @@
        <scope>test</scope>
      </dependency>
    </dependencies>
