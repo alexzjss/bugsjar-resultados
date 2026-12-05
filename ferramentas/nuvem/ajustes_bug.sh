@@ -355,4 +355,11 @@ case "${B:-${BUG:-}}" in
     mkdir -p /tmp/jaguar_tools && cp "$REPO/ferramentas/jaguar2/extra_log4j2_104/jaguar2-semreset.jar" /tmp/jaguar_tools/ && chmod a+rX /tmp/jaguar_tools /tmp/jaguar_tools/jaguar2-semreset.jar
     export JAGUAR_LISTENER="saeg.JaguarSemResetListener" JAGUAR_LISTENER_CP="/tmp/jaguar_tools/jaguar2-semreset.jar"
     echo "Jaguar 2: listener saeg.JaguarSemResetListener (não zera cobertura no testStarted; falha ocorre no construtor do teste); código de teste intacto" >> "$OUT/alteracoes.txt";;
+
+# logging-log4j2 LOG4J2-56 (corr6_e): o teste que falha (LevelTest.testDefault) sai por exceção e não cobre linha na suíte completa
+# (JaCoCo não marca probe em saída por exceção; Level já inicializado) -> jaguar2.csv vazio. Ver passo 10 de rodar_bug_jaguar.sh.
+esac
+
+case "${B:-${BUG:-}}" in
+  *LOG4J2-56_*) export J2_SO_FALHANDO=1;;
 esac

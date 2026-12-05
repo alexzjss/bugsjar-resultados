@@ -229,6 +229,38 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
       rodar_mvn $MVN "${EXTRA[@]}"
     fi
   fi
+  # 10. (corr6_e, LOG4J2-56) teste que falha só por exceção que sai do método (LevelTest.testDefault: Level.valueOf lança IllegalArgumentException).
+  #    O JaCoCo só grava probe na saída normal (return/athrow) do método; exceção vinda de um método chamado não marca nada, e o enum Level já
+  #    foi inicializado por testes anteriores na JVM única (o <clinit> era a única parte cobrível). Resultado: o teste que falha não cobre linha
+  #    e o jaguar2.csv sai vazio. Repete SÓ os métodos de teste que falham (-Dtest=Classe#metodo), numa JVM nova: o teste que falha passa a
+  #    inicializar o enum (cobre o <clinit> de Level; com a classe inteira a ordem dos métodos varia e o outro teste pode inicializar primeiro). O log e os relatórios da suíte completa ficam como resultado do Maven; a repetição fica em
+  #    maven_so_falhando.log.gz. Só quando J2_SO_FALHANDO=1 (ajustes_bug.sh) e o Jaguar 2 saiu vazio.
+  if [ $rc -ne 124 ] && [ -n "${J2_SO_FALHANDO:-}" ] && ! tem_j2 && tem_relatorio; then
+    CLS=$(for m in "${MODLIST[@]}"; do python3 - "$m"/target/surefire-reports/TEST-*.xml <<'PYEOF'
+import sys, xml.etree.ElementTree as ET
+out = set()
+for f in sys.argv[1:]:
+    try: root = ET.parse(f).getroot()
+    except Exception: continue
+    for tc in root.iter('testcase'):
+        if tc.find('failure') is not None or tc.find('error') is not None:
+            out.add(tc.get('classname', '').split('.')[-1] + '#' + tc.get('name', '').split('(')[0])
+print('\n'.join(sorted(out)))
+PYEOF
+    done | paste -sd+)
+    if [ -n "$CLS" ]; then
+      cp "$OUT/maven.log" "$OUT/maven_suite_completa.log"
+      for m in "${MODLIST[@]}"; do cp -a "$m/target/surefire-reports" "$WT/.surefire-completo_$(echo "$m" | tr '/' '_')" 2>/dev/null; rm -rf "$m/target/surefire-reports"; done
+      echo "10 $MVN + só os métodos de teste que falham (-Dtest=$CLS): o teste que falha sai por exceção e, na suíte completa, não cobre linha (JaCoCo não marca probe em saída por exceção; enum já inicializado)" >> "$OUT/tentativas.txt"
+      rodar_mvn $MVN "${EXTRA[@]}" -Dtest="$CLS"
+      gzip -c "$OUT/maven.log" > "$OUT/maven_so_falhando.log.gz"
+      if tem_j2; then
+        cp "$OUT/maven_suite_completa.log" "$OUT/maven.log"
+        for m in "${MODLIST[@]}"; do rm -rf "$m/target/surefire-reports"; cp -a "$WT/.surefire-completo_$(echo "$m" | tr '/' '_')" "$m/target/surefire-reports" 2>/dev/null; done
+        echo "jaguar2.csv/xml vêm da repetição só com as classes que falham ($CLS); tests.tsv, surefire-reports e maven.log são da suíte completa" >> "$OUT/alteracoes.txt"
+      fi
+    fi
+  fi
   mvn_s=$(( $(date +%s) - t0 ))
   if [ $rc -eq 124 ]; then st=timeout
   elif grep -q "BUILD SUCCESS" "$OUT/maven.log"; then st=ok
