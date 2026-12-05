@@ -1,0 +1,69 @@
+{
+ "projeto": "wicket",
+ "bug": "bugs-dot-jar_WICKET-2202_24ac1a35",
+ "modulos": "wicket",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 158,
+ "segundos_maven_jaguar2": 153,
+ "testes": 794,
+ "passaram": 791,
+ "falhas": 3,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  794,
+  3,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  794,
+  2,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.wicket.markup.html.form.validation.HomePageTest.testWithPanelAjax",
+  "org.apache.wicket.markup.html.form.validation.HomePageTest.testWithPanelForm",
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.testLicenseHeaders"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.wicket.markup.html.form.validation.HomePageTest.testWithPanelAjax",
+  "org.apache.wicket.markup.html.form.validation.HomePageTest.testWithPanelForm"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.wicket.util.license.ApacheLicenceHeaderTest.testLicenseHeaders"
+ ],
+ "jaguar2_linhas_csv": 6379,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "3.8.1",
+   "junit_trocado": "4.12",
+   "surefire_versao_efetiva": "2.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-2202_24ac1a35/wicket/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-2202_24ac1a35/wicket/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 794,
+ "matriz_colunas": 32286,
+ "matriz_testes_passaram": 791,
+ "matriz_testes_falharam": 3,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "3 mvn + javac7 (erro de compilação no javac 8)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.394 s <<< FAILURE! - in org.apache.wicket.util.license.ApacheLicenceHeaderTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
