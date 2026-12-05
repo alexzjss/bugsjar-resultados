@@ -1,0 +1,326 @@
+--- oak-lucene/pom.xml.orig	2026-12-05 11:35:04.586455227 +0000
++++ oak-lucene/pom.xml	2026-12-05 11:35:04.615762681 +0000
+@@ -1,37 +1,16 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-
+-<!--
+-   Licensed to the Apache Software Foundation (ASF) under one or more
+-   contributor license agreements.  See the NOTICE file distributed with
+-   this work for additional information regarding copyright ownership.
+-   The ASF licenses this file to You under the Apache License, Version 2.0
+-   (the "License"); you may not use this file except in compliance with
+-   the License.  You may obtain a copy of the License at
+-
+-       http://www.apache.org/licenses/LICENSE-2.0
+-
+-   Unless required by applicable law or agreed to in writing, software
+-   distributed under the License is distributed on an "AS IS" BASIS,
+-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-   See the License for the specific language governing permissions and
+-   limitations under the License.
+-  -->
+-
++<?xml version='1.0' encoding='UTF-8'?>
+ <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd ">
+   <modelVersion>4.0.0</modelVersion>
+-
+   <parent>
+     <groupId>org.apache.jackrabbit</groupId>
+     <artifactId>oak-parent</artifactId>
+     <version>1.6-SNAPSHOT</version>
+     <relativePath>../oak-parent/pom.xml</relativePath>
+   </parent>
+-
+   <artifactId>oak-lucene</artifactId>
+   <name>Oak Lucene</name>
+   <packaging>bundle</packaging>
+   <description>Oak Lucene integration subproject</description>
+-
+   <properties>
+     <tika.version>1.5</tika.version>
+     <known.issues>
+@@ -96,7 +75,6 @@
+       org.apache.jackrabbit.core.query.FulltextQueryTest#testMultiByte                               <!-- OAK-2424 -->
+     </known.issues>
+   </properties>
+-
+   <build>
+     <plugins>
+       <plugin>
+@@ -146,9 +124,185 @@
+           </excludes>
+         </configuration>
+       </plugin>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>2.12.4</version>
++        <configuration combine.self="override">
++          <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-4351_59a83d23/oak-lucene/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-4351_59a83d23/oak-lucene/target/classes -Djaguar2.noDump=true -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true</argLine>
++          <systemPropertyVariables>
++            <known.issues>org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtEnd                             
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStart                           
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStartAndEnd                     
++      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragment                     
++      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragmentEndsWithDots         
++      org.apache.jackrabbit.core.query.ExcerptTest#testPreferPhrase                                  
++      org.apache.jackrabbit.core.query.ExcerptTest#testQuotedPhrase                                  
++      org.apache.jackrabbit.core.query.ExcerptTest#testHighlightJa                                   
++      org.apache.jackrabbit.core.query.ExcerptTest#testEncodeIllegalCharsHighlights                  
++      org.apache.jackrabbit.core.query.QueryResultTest#testSkip                                      
++      org.apache.jackrabbit.core.query.DerefTest#testDeref                                           
++      org.apache.jackrabbit.core.query.DerefTest#testDerefInPredicate                                
++      org.apache.jackrabbit.core.query.DerefTest#testRewrite                                         
++      org.apache.jackrabbit.core.query.DerefTest#testDerefToVersionNode                              
++      org.apache.jackrabbit.core.query.DerefTest#testMultipleDeref                                   
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex0Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex1Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex2Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex3Descendant                            
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testGeneralComparison                         
++      org.apache.jackrabbit.core.query.FnNameQueryTest#testLikeWithPrefix                            
++      org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest#testInvalidQuery                      
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenNoEscaping                
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedFull               
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedNode               
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQuery                          
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQueryDeep                      
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testMultiRelation                          
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testLike                                   
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testContains                               
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testStarNameTest                           
++      org.apache.jackrabbit.core.query.SelectClauseTest#testSameNameSiblingSQL                       
++      org.apache.jackrabbit.core.query.ShareableNodeTest#testName                                    
++      org.apache.jackrabbit.core.query.ShareableNodeTest#testPathConstraint                          
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR4                                      
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR5                                      
++      org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest#testLowerLocalNameOrContains            
++      org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest#testUpperLocalNameOrContains            
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testBigDecimalField                           
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testLikePatternEscaped                        
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testMultipleOrExpressions                   
++
++      org.apache.jackrabbit.core.query.SQL2QueryResultTest#testSQL2SelectColums                      
++
++      org.apache.jackrabbit.core.query.JoinTest#testMultiValuedReferenceJoin                         
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR                                       
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR2                                      
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR3                                      
++      org.apache.jackrabbit.core.query.SQL2OuterJoinTest#testOuterJoin                               
++      org.apache.jackrabbit.core.query.SQL2OuterJoinTest#testOuterJoinMissingNode                    
++      org.apache.jackrabbit.core.query.SQL2OuterJoinTest#testOuterJoinExtraNode                      
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testLogicalExpression                         
++
++      org.apache.jackrabbit.core.query.OrderByTest#testOrderByScore                                  
++      org.apache.jackrabbit.core.query.OrderByTest#testOrderByMVP                                    
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testSimpleQuerySQL4                           
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testIsNull                                    
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testMultiByte</known.issues>
++            <mongo.host>127.0.0.1</mongo.host>
++            <mongo.port>27017</mongo.port>
++            <mongo.db>MongoMKDB</mongo.db>
++            <mongo.db2>MongoMKDB2</mongo.db2>
++            <mongo.url>${mongo.url}</mongo.url>
++            <segment.db>SegmentMK</segment.db>
++            <nsfixtures>SEGMENT_MK</nsfixtures>
++            <derby.stream.error.file>/tmp/w/bugs-dot-jar_OAK-4351_59a83d23/oak-lucene/target/derby.log</derby.stream.error.file>
++          </systemPropertyVariables>
++          <redirectTestOutputToFile>true</redirectTestOutputToFile>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++            </property>
++          </properties>
++          <forkMode>once</forkMode>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <phase>test</phase>
++            <configuration combine.self="override">
++              <argLine>-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-4351_59a83d23/oak-lucene/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-4351_59a83d23/oak-lucene/target/classes -Djaguar2.noDump=true -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -Dupdate.limit=100 -Djava.awt.headless=true</argLine>
++              <systemPropertyVariables>
++                <known.issues>org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtEnd                             
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStart                           
++      org.apache.jackrabbit.core.query.ExcerptTest#testMoreTextDotsAtStartAndEnd                     
++      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragment                     
++      org.apache.jackrabbit.core.query.ExcerptTest#testPunctuationStartsFragmentEndsWithDots         
++      org.apache.jackrabbit.core.query.ExcerptTest#testPreferPhrase                                  
++      org.apache.jackrabbit.core.query.ExcerptTest#testQuotedPhrase                                  
++      org.apache.jackrabbit.core.query.ExcerptTest#testHighlightJa                                   
++      org.apache.jackrabbit.core.query.ExcerptTest#testEncodeIllegalCharsHighlights                  
++      org.apache.jackrabbit.core.query.QueryResultTest#testSkip                                      
++      org.apache.jackrabbit.core.query.DerefTest#testDeref                                           
++      org.apache.jackrabbit.core.query.DerefTest#testDerefInPredicate                                
++      org.apache.jackrabbit.core.query.DerefTest#testRewrite                                         
++      org.apache.jackrabbit.core.query.DerefTest#testDerefToVersionNode                              
++      org.apache.jackrabbit.core.query.DerefTest#testMultipleDeref                                   
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex0Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex1Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex2Descendant                            
++      org.apache.jackrabbit.core.query.XPathAxisTest#testIndex3Descendant                            
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testGeneralComparison                         
++      org.apache.jackrabbit.core.query.FnNameQueryTest#testLikeWithPrefix                            
++      org.apache.jackrabbit.core.query.UpperLowerCaseQueryTest#testInvalidQuery                      
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenNoEscaping                
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedFull               
++      org.apache.jackrabbit.core.query.SQL2PathEscapingTest#testGetChildrenEscapedNode               
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQuery                          
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testRelationQueryDeep                      
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testMultiRelation                          
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testLike                                   
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testContains                               
++      org.apache.jackrabbit.core.query.ChildAxisQueryTest#testStarNameTest                           
++      org.apache.jackrabbit.core.query.SelectClauseTest#testSameNameSiblingSQL                       
++      org.apache.jackrabbit.core.query.ShareableNodeTest#testName                                    
++      org.apache.jackrabbit.core.query.ShareableNodeTest#testPathConstraint                          
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR4                                      
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR5                                      
++      org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest#testLowerLocalNameOrContains            
++      org.apache.jackrabbit.core.query.SQL2NodeLocalNameTest#testUpperLocalNameOrContains            
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testBigDecimalField                           
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testLikePatternEscaped                        
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testMultipleOrExpressions                   
++
++      org.apache.jackrabbit.core.query.SQL2QueryResultTest#testSQL2SelectColums                      
++
++      org.apache.jackrabbit.core.query.JoinTest#testMultiValuedReferenceJoin                         
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR                                       
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR2                                      
++      org.apache.jackrabbit.core.query.JoinTest#testJoinWithOR3                                      
++      org.apache.jackrabbit.core.query.SQL2OuterJoinTest#testOuterJoin                               
++      org.apache.jackrabbit.core.query.SQL2OuterJoinTest#testOuterJoinMissingNode                    
++      org.apache.jackrabbit.core.query.SQL2OuterJoinTest#testOuterJoinExtraNode                      
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testLogicalExpression                         
++
++      org.apache.jackrabbit.core.query.OrderByTest#testOrderByScore                                  
++      org.apache.jackrabbit.core.query.OrderByTest#testOrderByMVP                                    
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testSimpleQuerySQL4                           
++      org.apache.jackrabbit.core.query.SimpleQueryTest#testIsNull                                    
++      org.apache.jackrabbit.core.query.FulltextQueryTest#testMultiByte</known.issues>
++                <mongo.host>127.0.0.1</mongo.host>
++                <mongo.port>27017</mongo.port>
++                <mongo.db>MongoMKDB</mongo.db>
++                <mongo.db2>MongoMKDB2</mongo.db2>
++                <mongo.url>${mongo.url}</mongo.url>
++                <segment.db>SegmentMK</segment.db>
++                <nsfixtures>SEGMENT_MK</nsfixtures>
++                <derby.stream.error.file>/tmp/w/bugs-dot-jar_OAK-4351_59a83d23/oak-lucene/target/derby.log</derby.stream.error.file>
++              </systemPropertyVariables>
++              <redirectTestOutputToFile>true</redirectTestOutputToFile>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener,br.usp.each.saeg.jaguar2.bugsjar.MatrizListener</value>
++                </property>
++              </properties>
++              <forkMode>once</forkMode>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
++      </plugin>
+     </plugins>
+   </build>
+-
+   <dependencies>
+     <!-- Optional OSGi dependencies, used only when running within OSGi -->
+     <dependency>
+@@ -171,7 +325,6 @@
+       <artifactId>org.apache.felix.scr.annotations</artifactId>
+       <scope>provided</scope>
+     </dependency>
+-
+     <dependency>
+       <groupId>org.apache.jackrabbit</groupId>
+       <artifactId>oak-core</artifactId>
+@@ -182,7 +335,6 @@
+       <artifactId>tika-core</artifactId>
+       <version>${tika.version}</version>
+     </dependency>
+-
+     <!-- Lucene dependencies -->
+     <dependency>
+       <groupId>org.apache.lucene</groupId>
+@@ -201,7 +353,7 @@
+       <artifactId>lucene-queryparser</artifactId>
+       <version>${lucene.version}</version>
+       <scope>provided</scope>
+-    </dependency>    
++    </dependency>
+     <dependency>
+       <groupId>org.apache.lucene</groupId>
+       <artifactId>lucene-queries</artifactId>
+@@ -234,21 +386,54 @@
+       <artifactId>lucene-facet</artifactId>
+       <version>${lucene.version}</version>
+     </dependency>
+-
+     <!-- Logging -->
+     <dependency>
+       <groupId>org.slf4j</groupId>
+       <artifactId>slf4j-api</artifactId>
+     </dependency>
+-
+     <!-- Findbugs annotations -->
+     <dependency>
+       <groupId>com.google.code.findbugs</groupId>
+       <artifactId>jsr305</artifactId>
+     </dependency>
+-
+     <!-- Test Dependencies -->
+     <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-bugsjar-helper</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.3-c3nt4ur1</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
+       <groupId>ch.qos.logback</groupId>
+       <artifactId>logback-classic</artifactId>
+       <scope>test</scope>
+@@ -332,4 +517,4 @@
+       <scope>test</scope>
+     </dependency>
+   </dependencies>
+-</project>
++</project>
+\ No newline at end of file
