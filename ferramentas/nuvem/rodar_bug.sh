@@ -30,6 +30,11 @@ else
   [ -f .bugs-dot-jar/developer-patch.diff ] && cp .bugs-dot-jar/developer-patch.diff "$OUT/"
   ESC=()
   if [ "$MODS" != "." ]; then ESC=(-pl "$MODS" -am -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false); fi
+  # wicket 1.2/1.3 (WICKET-16, -208): não há pom.xml na raiz; o módulo "wicket/" tem o próprio pom (pai por relativePath ../wicket-parent).
+  # Roda o Maven de dentro do módulo, sem -pl/-am.
+  if [ "$MODS" != "." ] && [ ! -f pom.xml ] && [ -f "$MODS/pom.xml" ]; then
+    cd "$MODS"; ESC=(-DfailIfNoTests=false); echo "sem pom na raiz: Maven roda dentro de $MODS" >> "$OUT/alteracoes.txt"
+  fi
   export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:-} -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US"
   export MAVEN_OPTS="${MAVEN_OPTS:--Xmx2g}"
   t0=$(date +%s)
@@ -75,7 +80,7 @@ else
   if falhou && [ -x "$J7/bin/javac" ] && grep -q "COMPILATION ERROR" "$OUT/maven.log"; then
     gzip -c "$OUT/maven.log" > "$OUT/maven_javac8.log.gz"
     echo "3 $MVN + javac7 (erro de compilação no javac 8)" >> "$OUT/tentativas.txt"
-    rodar_mvn "$MVN" -Dmaven.compiler.fork=true -Dmaven.compiler.executable="$J7/bin/javac"
+    LC_ALL=C.UTF-8 rodar_mvn "$MVN" -Dmaven.compiler.fork=true -Dmaven.compiler.executable="$J7/bin/javac" -Dmaven.compiler.source=1.5 -Dmaven.compiler.target=1.5
   fi
   mvn_s=$(( $(date +%s) - t0 ))
   if [ $rc -eq 124 ]; then st=timeout
