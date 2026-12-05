@@ -128,3 +128,13 @@ case "${B:-${BUG:-}}" in
     export JAGUAR_EXCLUI="**/SocketReconnectTest.java,**/SocketMessageLossTest.java"
     echo "SocketReconnectTest e SocketMessageLossTest excluídas do Surefire na rodada Jaguar/fork (trava com uma JVM só); código de teste intacto" >> "$OUT/alteracoes.txt";;
 esac
+
+# wicket 1.3.x (WICKET-128, 16, 172, 2882, 2961 ... corr5_e): o repositório não tem pom.xml na raiz (só wicket/, wicket-parent/, ...), então
+# "mvn -pl wicket" falha com "Could not find the selected project in the reactor: wicket @". Cria na cópia de trabalho um pom agregador
+# mínimo na raiz listando o módulo pedido; não toca código nem poms do bug.
+if [ ! -f pom.xml ] && [ "${MODS:-.}" != "." ] && [ -f "$MODS/pom.xml" ]; then
+  _mods=""; for _m in ${MODS//,/ }; do _mods="$_mods<module>$_m</module>"; done
+  printf '<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion><groupId>aj.agregador</groupId><artifactId>agregador</artifactId><version>1</version><packaging>pom</packaging><modules>%s</modules></project>\n' "$_mods" > pom.xml
+  echo "pom.xml agregador criado na raiz (repositório sem pom raiz; módulos: ${MODS})" >> "$OUT/alteracoes.txt"
+  unset _mods _m
+fi
