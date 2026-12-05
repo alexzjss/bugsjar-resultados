@@ -181,3 +181,16 @@ if s2 != s:
 PYEOF
     echo "wicket: pom.xml fixa maven-compiler-plugin 3.1 (sem versão = 2.0.2, que ignora o fork do javac 7; código intacto)" >> "$OUT/alteracoes.txt";;
 esac
+
+# wicket 1.2/1.3 sem pom na raiz (WICKET-16, -208; corr5_b): só há wicket-parent/ e wicket/ lado a lado, cada um com seu pom (pai por relativePath).
+# Cria um pom agregador na raiz (só módulos wicket-parent e o módulo-alvo) para que "-pl <mod> -am" funcione como nos demais bugs.
+# O agregador é arquivo novo de build; nenhum código do bug nem de teste é tocado.
+if [ ! -f pom.xml ] && [ "${MODS:-.}" != "." ] && [ -f "${MODS%%,*}/pom.xml" ]; then
+  {
+    echo '<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion>'
+    echo '<groupId>agregador.corr5</groupId><artifactId>agregador</artifactId><version>1</version><packaging>pom</packaging><modules>'
+    [ -f wicket-parent/pom.xml ] && echo '<module>wicket-parent</module>'
+    echo "<module>${MODS%%,*}</module></modules></project>"
+  } > pom.xml
+  echo "sem pom na raiz: criado pom.xml agregador (módulos wicket-parent e ${MODS%%,*}); código intacto" >> "$OUT/alteracoes.txt"
+fi

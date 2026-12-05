@@ -112,6 +112,7 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   # ---- 2. Maven com Jaguar 2 ----
   rodar_mvn() {  # rodar_mvn <mvn> [args extras...]
     local m="$1"; shift
+    [ "${#EXTRA[@]}" -gt 0 ] && export LC_ALL=C.UTF-8   # javac 7 forkado: nomes de arquivo não-ASCII (wicket)
     for d in "${MODLIST[@]}"; do rm -f "$d"/target/coverageMatrix*.txt; done   # o fork acrescenta (append) ao arquivo: nunca reaproveitar
     timeout "$TIMEOUT_S" "${RUNAS[@]}" "$m" "${FLAGS[@]}" "$@" "${ESC[@]}" \
       test dependency:build-classpath -Dmdep.outputFile=target/jaguar-cp.txt > "$OUT/maven.log" 2>&1
@@ -131,10 +132,10 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     echo "2 mvn3.8 javac8 (plexus-utils ausente no Maven 3.9)" >> "$OUT/tentativas.txt"
     rodar_mvn $MVN
   fi
-  if falhou && [ -x "$J7/bin/javac" ] && grep -q "COMPILATION ERROR" "$OUT/maven.log"; then
-    guarda_log maven_javac8.log.gz; EXTRA=(-Dmaven.compiler.fork=true -Dmaven.compiler.executable="$J7/bin/javac")
+  if falhou && [ -x "$J7/bin/javac" ] && grep -qE "COMPILATION ERROR|Compilation failure" "$OUT/maven.log"; then
+    guarda_log maven_javac8.log.gz; EXTRA=(-Dmaven.compiler.fork=true -Dmaven.compiler.executable="$J7/bin/javac" -Dmaven.compiler.source=1.5 -Dmaven.compiler.target=1.5)
     echo "3 $MVN + javac7 (erro de compilação no javac 8)" >> "$OUT/tentativas.txt"
-    rodar_mvn $MVN "${EXTRA[@]}"
+    LC_ALL=C.UTF-8 rodar_mvn $MVN "${EXTRA[@]}"
   fi
   # testes rodaram mas o listener não gravou nada, ou o Surefire do projeto quebrou ao carregar o listener/agente
   # (ex.: 2.17 instancia o listener no processo do Maven): repete com o Surefire 2.22.2
