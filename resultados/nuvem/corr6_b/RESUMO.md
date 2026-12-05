@@ -1,27 +1,27 @@
-# Lote corr6_b - resumo (Jaguar 2 + Jaguar 1)
+# corr6_b: ACCUMULO-3077 (Jaguar 2)
 
-```
-inicio=2026-12-05T16:10:10+00:00
-workers=1
-nproc=4
-Mem:              15           0          12           0           2          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46437 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46437 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-12-05T16:12:33+00:00
-```
+Saída completa em [`../jaguar_corr6_b/accumulo/bugs-dot-jar_ACCUMULO-3077_17654199/`](../jaguar_corr6_b/accumulo/bugs-dot-jar_ACCUMULO-3077_17654199/) (logs, Surefire, `jaguar2/*.csv|xml`, Jaguar 1).
 
-Tempo de relógio: 0.04 h; 1 bugs; 25.2 bugs/hora
+| bug | Maven | Jaguar 2 | Jaguar 1 | fork (matriz) |
+|---|---|---|---|---|
+| ACCUMULO-3077_17654199 | ok (297 testes, 1 falha + 1 erro, como a referência) | **válido** (`jaguar2_test.csv`, 27 linhas; antes `csv_vazio`) | válido (inalterado, `jaguar_r11`) | válido (inalterado, `j2fork_c05`) |
 
-| projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| accumulo | 1 | 1 | 1 | 1 | 1 | 0 | 2.4 | 0.04 |
-| **total** | **1** | **1** | **1** | **1** | **1** | **0** | **2.4** | **0.04** |
+Validação (`validar_formatos.py`): `jaguar2_valido=sim`, `jaguar2_itens=28`, `jaguar2_dir=jaguar_corr6_b/...`; Jaguar 1 e fork continuam `sim`.
 
-## Status por ferramenta
+## Causas (duas, em cascata)
+1. **Dependência fora do reactor**: o módulo `test` depende de `accumulo-native:tar.gz:1.7.0-SNAPSHOT`, que só existe no reactor depois da fase `package`
+   (não há SNAPSHOT publicado). Com `mvn test` o build falhava em `accumulo-test` ("Could not resolve dependencies"), então o teste que falha
+   (`StatusCombinerMacTest`) nem rodava e as 3 tentativas do Jaguar 2 saíam sem CSV.
+2. **Patch em outro módulo**: com o build passando, o CSV continuou vazio, porque o agente do módulo `test` só analisava `test/target/classes`,
+   e o patch está em `server/base` (`Initialize`, `ReplicationTableUtil`). O `-Djaguar2.classesDirs` aceita vários diretórios (separador `:`).
 
-- status: ok 1
-- jaguar2: ok 1
-- jaguar1: ok 1
+## Correções (`ferramentas/nuvem/`)
+- `ajustes_bug.sh`, bloco `ACCUMULO-3077_*`: `MVN_FASE=package`; `J2_EXTRA_MOD=test`, `J2_CLASSES_EXTRA=server/base/target/classes:server/tserver/target/classes`.
+- `rodar_bug_jaguar.sh` / `rodar_bug_j2fork.sh`: a fase do Maven vem de `${MVN_FASE:-test}` (padrão inalterado). `rodar_bug_jaguar.sh`: monta `classesDirs` com os diretórios extras só para o módulo `J2_EXTRA_MOD`.
+  Sem as variáveis, nada muda para os demais bugs.
 
-## Bugs em que algum Jaguar não deu ok
+## Código de teste
+Nenhuma correção alterou código de teste ou do bug (só fase do Maven e diretórios de classes analisados). Registrado em `alteracoes.txt` do bug.
 
+## Observação
+Uma primeira execução foi interrompida por mim (apaguei `/tmp/w` com o lote ainda rodando); os resultados acima são da execução limpa final.
