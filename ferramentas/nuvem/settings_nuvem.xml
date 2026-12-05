@@ -11,5 +11,12 @@
       <mirrorOf>apache.snapshots,apache-snapshots,apache.snapshots.https,apache-snapshot,snapshots-apache,apache.org</mirrorOf>
       <url>https://repository.apache.org/snapshots</url>
     </mirror>
+    <!-- corr5_a (OAK-4036): o pom do oak-solr-core declara o repositório maven-restlet como http://maven.restlet.org (bloqueado e
+         redireciona); o mesmo conteúdo está em https://maven.restlet.talend.com (org.restlet.jee:org.restlet:2.1.1 só existe lá) -->
+    <mirror>
+      <id>restlet-https</id>
+      <mirrorOf>maven-restlet,restlet,restlet.org</mirrorOf>
+      <url>https://maven.restlet.talend.com</url>
+    </mirror>
   </mirrors>
 </settings>

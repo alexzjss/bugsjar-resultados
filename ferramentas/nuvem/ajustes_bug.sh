@@ -117,3 +117,15 @@ PY
   fi
   unset _sb
 fi
+
+# corr5_a, jackrabbit-oak OAK-1186: o checkout "bugado" traz oak-core/.../mongomk/ResetDiff.java, mas o developer-patch.diff CRIA esse arquivo
+# ("new file mode"): é sobra do estado corrigido. Ele chama NodeDocument.removeDeleted (também só do patch), então o oak-core não compila do zero
+# ("cannot find symbol NodeDocument.removeDeleted"). A referência só compilou "2 source files" incrementalmente sobre classes velhas.
+# Remove o arquivo que o patch cria, voltando ao estado bugado real (nada o referencia no código bugado). Não toca código de teste.
+_rd=oak-core/src/main/java/org/apache/jackrabbit/oak/plugins/mongomk/ResetDiff.java
+if [ -f "$_rd" ] && [ -f .bugs-dot-jar/developer-patch.diff ] && ! grep -rq "removeDeleted" oak-core/src/main/java/org/apache/jackrabbit/oak/plugins/mongomk/NodeDocument.java \
+   && grep -A1 "^diff --git a/$_rd" .bugs-dot-jar/developer-patch.diff | grep -q "new file mode"; then
+  rm -f "$_rd"
+  echo "OAK-1186: ResetDiff.java removido (arquivo criado pelo developer-patch mas presente no checkout bugado; usa NodeDocument.removeDeleted inexistente e quebra a compilação; código de teste intacto)" >> "$OUT/alteracoes.txt"
+fi
+unset _rd
