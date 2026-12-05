@@ -1,0 +1,65 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-225_e33328e0",
+ "modulos": "oak-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 97,
+ "segundos_maven_jaguar2": 57,
+ "segundos_jaguar1": 27,
+ "testes": 213,
+ "passaram": 211,
+ "falhas": 1,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  213,
+  1,
+  1,
+  0
+ ],
+ "ref_tests_run_final": [
+  212,
+  0,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.mk.index.PrefixIndexTest.test",
+  "org.apache.jackrabbit.oak.query.QueryTest.xpath"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.jackrabbit.oak.query.QueryTest.xpath"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.jackrabbit.mk.index.PrefixIndexTest.test"
+ ],
+ "jaguar2_linhas_csv": 564,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.9",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xmx256m -XX:MaxPermSize=32m",
+    "execution:default-test.argLine_original": "-Xmx256m -XX:MaxPermSize=32m"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-225_e33328e0/oak-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-225_e33328e0/oak-core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.2",
+   "helper": false
+  }
+ ],
+ "jaguar1_requirements": 6678,
+ "jaguar1_primeiro_erro": "",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

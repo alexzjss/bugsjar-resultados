@@ -1,0 +1,70 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-1705_5308ac83",
+ "modulos": "flink-runtime",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 875,
+ "segundos_maven_jaguar2": 675,
+ "segundos_jaguar1": 196,
+ "testes": 563,
+ "passaram": 559,
+ "falhas": 3,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  563,
+  3,
+  1,
+  0
+ ],
+ "ref_tests_run_final": [
+  562,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.instance.InstanceConnectionInfoTest.testGetHostname2",
+  "org.apache.flink.runtime.taskmanager.TaskManagerTest.org.apache.flink.runtime.taskmanager.TaskManagerTest",
+  "org.apache.flink.runtime.taskmanager.TaskManagerTest.testJobSubmissionAndCanceling",
+  "org.apache.flink.runtime.taskmanager.TaskManagerTest.testSetupTaskManager"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.17",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "plugin.forkCount": "1.5C",
+    "plugin.reuseForks": "true",
+    "execution:default-test.argLine_original": "-Xms256m -Xmx800m -Dlog4j.configuration=log4j-test.properties -Dmvn.forkNumber=${surefire.forkNumber} -XX:-UseGCOverheadLimit",
+    "execution:default-test.forkCount": "1.5C",
+    "execution:default-test.reuseForks": "true"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_FLINK-1705_5308ac83/flink-runtime/target/classes -Djaguar2.noDump=true -Xmx6g",
+   "jaguar2_versao": "0.0.2",
+   "helper": false
+  }
+ ],
+ "jaguar1_requirements": 10936,
+ "jaguar1_primeiro_erro": "java.io.IOException: Cannot find required BLOB at /tmp/blobStore-79eae645-66b2-45be-a518-685cb3ea8069/cache/blob_0000000000000000000000000000000000000000",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)",
+  "6 mvn + -Xmx6g na JVM de teste (OutOfMemoryError com o agente de cobertura)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 6, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.018 s <<< FAILURE! - in org.apache.flink.runtime.instance.InstanceConnectionInfoTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

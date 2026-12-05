@@ -1,0 +1,147 @@
+--- wicket-experimental/wicket-bean-validation/pom.xml.orig	2026-12-04 23:33:18.251194911 +0000
++++ wicket-experimental/wicket-bean-validation/pom.xml	2026-12-04 23:33:18.286863217 +0000
+@@ -1,29 +1,115 @@
+-<?xml version="1.0"?>
++<?xml version='1.0' encoding='UTF-8'?>
+ <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+-	<modelVersion>4.0.0</modelVersion>
+-	<parent>
+-		<groupId>org.apache.wicket</groupId>
+-		<artifactId>wicket-experimental</artifactId>
+-		<version>6.7.0-SNAPSHOT</version>
+-	</parent>
+-	<groupId>org.apache.wicket</groupId>
+-	<artifactId>wicket-bean-validation</artifactId>
+-	<version>0.8-SNAPSHOT</version>
+-	<name>Wicket Bean Validation</name>
+-
+-	<dependencies>
+-		<dependency>
+-			<groupId>junit</groupId>
+-			<artifactId>junit</artifactId>
+-		</dependency>
+-		<dependency>
+-			<groupId>javax.validation</groupId>
+-			<artifactId>validation-api</artifactId>
+-			<version>1.0.0.GA</version>
+-		</dependency>
+-		<dependency>
+-			<groupId>org.apache.wicket</groupId>
+-			<artifactId>wicket-core</artifactId>
+-		</dependency>
+-	</dependencies>
+-</project>
++  <modelVersion>4.0.0</modelVersion>
++  <parent>
++    <groupId>org.apache.wicket</groupId>
++    <artifactId>wicket-experimental</artifactId>
++    <version>6.7.0-SNAPSHOT</version>
++  </parent>
++  <groupId>org.apache.wicket</groupId>
++  <artifactId>wicket-bean-validation</artifactId>
++  <version>0.8-SNAPSHOT</version>
++  <name>Wicket Bean Validation</name>
++  <dependencies>
++    <dependency>
++      <groupId>junit</groupId>
++      <artifactId>junit</artifactId>
++    </dependency>
++    <dependency>
++      <groupId>javax.validation</groupId>
++      <artifactId>validation-api</artifactId>
++      <version>1.0.0.GA</version>
++    </dependency>
++    <dependency>
++      <groupId>org.apache.wicket</groupId>
++      <artifactId>wicket-core</artifactId>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-core</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-csv-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-jacoco-provider</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-junit4</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++    <dependency>
++      <groupId>br.usp.each.saeg</groupId>
++      <artifactId>jaguar2-xml-exporter</artifactId>
++      <version>0.0.2</version>
++      <scope>test</scope>
++    </dependency>
++  </dependencies>
++  <build>
++    <plugins>
++      <plugin>
++        <artifactId>maven-surefire-plugin</artifactId>
++        <version>2.12.2</version>
++        <configuration combine.self="override">
++          <includes>
++            <include>**/*Test.java</include>
++          </includes>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-5102_d110e307/wicket-experimental/wicket-bean-validation/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-5102_d110e307/wicket-experimental/wicket-bean-validation/target/classes -Djaguar2.noDump=true</argLine>
++          <properties>
++            <property>
++              <name>listener</name>
++              <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++            </property>
++          </properties>
++          <forkMode>once</forkMode>
++          <testFailureIgnore>true</testFailureIgnore>
++          <skipTests>false</skipTests>
++          <skip>false</skip>
++        </configuration>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <phase>test</phase>
++            <configuration combine.self="override">
++              <includes>
++                <include>**/*Test.java</include>
++              </includes>
++              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-5102_d110e307/wicket-experimental/wicket-bean-validation/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-5102_d110e307/wicket-experimental/wicket-bean-validation/target/classes -Djaguar2.noDump=true</argLine>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++                </property>
++              </properties>
++              <forkMode>once</forkMode>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
++        <dependencies>
++          <dependency>
++            <groupId>org.apache.maven.surefire</groupId>
++            <artifactId>surefire-junit47</artifactId>
++            <version>2.12.2</version>
++            <scope>compile</scope>
++          </dependency>
++        </dependencies>
++      </plugin>
++    </plugins>
++  </build>
++</project>
+\ No newline at end of file

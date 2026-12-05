@@ -1,0 +1,43 @@
+{
+ "projeto": "flink",
+ "bug": "bugs-dot-jar_FLINK-2658_ce68cbd9",
+ "modulos": "flink-contrib/flink-storm-compatibility/flink-storm-compatibility-core",
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 342,
+ "segundos_maven": 339,
+ "testes": 3761,
+ "passaram": 3757,
+ "falhas": 1,
+ "erros": 2,
+ "pulados": 1,
+ "tests_run_final": [
+  125,
+  0,
+  2,
+  0
+ ],
+ "ref_tests_run_final": [
+  125,
+  0,
+  2,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.flink.runtime.io.network.netty.PartitionRequestClientFactoryTest.testResourceReleaseAfterInterruptedConnect",
+  "org.apache.flink.stormcompatibility.api.FlinkTopologyBuilderTest.testFieldsGroupingOnMultipleBoltOutputStreams",
+  "org.apache.flink.stormcompatibility.api.FlinkTopologyBuilderTest.testFieldsGroupingOnMultipleSpoutOutputStreams"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.flink.stormcompatibility.api.FlinkTopologyBuilderTest.testFieldsGroupingOnMultipleSpoutOutputStreams"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.flink.runtime.io.network.netty.PartitionRequestClientFactoryTest.testResourceReleaseAfterInterruptedConnect",
+  "org.apache.flink.stormcompatibility.api.FlinkTopologyBuilderTest.testFieldsGroupingOnMultipleBoltOutputStreams"
+ ],
+ "primeiro_erro": "[ERROR] [12/04/2026 23:13:26.573] [TestingActorSystem-akka.actor.default-dispatcher-4] [akka://TestingActorSystem/user/$a] Kill (akka.actor.ActorKilledException)",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

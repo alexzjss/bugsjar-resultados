@@ -1,0 +1,61 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-2857_9fcca2ed",
+ "modulos": "core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 156,
+ "segundos_maven_jaguar2": 96,
+ "segundos_jaguar1": 55,
+ "testes": 413,
+ "passaram": 411,
+ "falhas": 2,
+ "erros": 0,
+ "pulados": 0,
+ "tests_run_final": [
+  413,
+  2,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  413,
+  1,
+  0,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.core.client.mock.MockTableOperationsTest.testTableIdMap",
+  "org.apache.accumulo.core.util.shell.ShellTest.authsTest"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 601,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.12.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-2857_9fcca2ed/core/target/classes -Djaguar2.noDump=true -Xbootclasspath/a:/tmp/jaguar_tools/asm91/asm-9.1.jar:/tmp/jaguar_tools/asm91/asm-analysis-9.1.jar:/tmp/jaguar_tools/asm91/asm-commons-9.1.jar:/tmp/jaguar_tools/asm91/asm-tree-9.1.jar:/tmp/jaguar_tools/asm91/asm-util-9.1.jar",
+   "jaguar2_versao": "0.0.2",
+   "helper": false
+  }
+ ],
+ "jaguar1_requirements": 9998,
+ "jaguar1_primeiro_erro": "23:15:48.665 [main] DEBUG JaguarLogger - Added org/apache/accumulo/core/file/NoSuchMetaStoreException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)",
+  "5 mvn + ASM 9.1 no bootclasspath da JVM de teste (conflito de ASM do projeto com o JaCoCo)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.055 s <<< FAILURE! - in org.apache.accumulo.core.util.shell.ShellTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

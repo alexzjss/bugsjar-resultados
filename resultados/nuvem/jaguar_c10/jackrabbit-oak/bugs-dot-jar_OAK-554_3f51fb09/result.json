@@ -1,0 +1,67 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-554_3f51fb09",
+ "modulos": "oak-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 115,
+ "segundos_maven_jaguar2": 47,
+ "segundos_jaguar1": 65,
+ "testes": 512,
+ "passaram": 504,
+ "falhas": 3,
+ "erros": 0,
+ "pulados": 5,
+ "tests_run_final": [
+  512,
+  3,
+  0,
+  5
+ ],
+ "ref_tests_run_final": [
+  511,
+  2,
+  0,
+  5
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.index.old.PrefixIndexTest.test",
+  "org.apache.jackrabbit.oak.plugins.memory.PropertyStatesTest.namePropertyFromNameValue",
+  "org.apache.jackrabbit.oak.plugins.memory.PropertyStatesTest.pathPropertyFromPathValue"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.jackrabbit.oak.plugins.memory.PropertyStatesTest.pathPropertyFromPathValue"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.jackrabbit.oak.plugins.index.old.PrefixIndexTest.test",
+  "org.apache.jackrabbit.oak.plugins.memory.PropertyStatesTest.namePropertyFromNameValue"
+ ],
+ "jaguar2_linhas_csv": 377,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.10",
+   "surefire_versao_efetiva": "2.9",
+   "alterado_no_surefire": {
+    "plugin.argLine_original": "-Xmx512m -XX:MaxPermSize=32m",
+    "execution:default-test.argLine_original": "-Xmx512m -XX:MaxPermSize=32m"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-554_3f51fb09/oak-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-554_3f51fb09/oak-core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.2",
+   "helper": false
+  }
+ ],
+ "jaguar1_requirements": 11348,
+ "jaguar1_primeiro_erro": "",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

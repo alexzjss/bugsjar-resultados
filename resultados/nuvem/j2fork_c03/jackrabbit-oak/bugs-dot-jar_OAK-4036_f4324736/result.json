@@ -1,0 +1,114 @@
+{
+ "projeto": "jackrabbit-oak",
+ "bug": "bugs-dot-jar_OAK-4036_f4324736",
+ "modulos": "oak-jcr,oak-lucene,oak-solr-core",
+ "status": "falha_build",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "1",
+ "segundos_total": 414,
+ "segundos_maven_jaguar2": 401,
+ "testes": 2168,
+ "passaram": 2124,
+ "falhas": 1,
+ "erros": 9,
+ "pulados": 34,
+ "tests_run_final": [
+  343,
+  1,
+  0,
+  5
+ ],
+ "ref_tests_run_final": [
+  328,
+  1,
+  9,
+  5
+ ],
+ "testes_falhando": [
+  "org.apache.jackrabbit.core.observation.ReorderTest.testNodeReorderComplex",
+  "org.apache.jackrabbit.core.observation.ShareableNodesTest.testAddShare",
+  "org.apache.jackrabbit.core.observation.ShareableNodesTest.testRemoveShare",
+  "org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest.testMoveDestParent2",
+  "org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest.testMoveDestParent4",
+  "org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest.testMoveSubTreeBack4",
+  "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexProviderServiceTest.preExtractedProviderBindBeforeActivate"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.jackrabbit.oak.jcr.query.MultiSessionQueryTest.testConcurrent",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testFulltext",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testFulltextRelativeProperty",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testScore",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testScoreWithOr",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testSurrogateFulltext",
+  "org.apache.jackrabbit.oak.jcr.query.TextExtractionQueryTest.testFileContains",
+  "org.apache.jackrabbit.oak.jcr.query.TextExtractionQueryTest.testNtFile",
+  "org.apache.jackrabbit.oak.jcr.query.TextExtractionQueryTest.testScoreWithoutFulltext"
+ ],
+ "ref_reproduzida": false,
+ "ref_ausentes": [
+  "org.apache.jackrabbit.oak.jcr.query.MultiSessionQueryTest.testConcurrent",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testFulltext",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testFulltextRelativeProperty",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testScore",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testScoreWithOr",
+  "org.apache.jackrabbit.oak.jcr.query.QueryFulltextTest.testSurrogateFulltext",
+  "org.apache.jackrabbit.oak.jcr.query.TextExtractionQueryTest.testFileContains",
+  "org.apache.jackrabbit.oak.jcr.query.TextExtractionQueryTest.testNtFile",
+  "org.apache.jackrabbit.oak.jcr.query.TextExtractionQueryTest.testScoreWithoutFulltext"
+ ],
+ "falhas_extras": [
+  "org.apache.jackrabbit.core.observation.ReorderTest.testNodeReorderComplex",
+  "org.apache.jackrabbit.core.observation.ShareableNodesTest.testAddShare",
+  "org.apache.jackrabbit.core.observation.ShareableNodesTest.testRemoveShare",
+  "org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest.testMoveDestParent2",
+  "org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest.testMoveDestParent4",
+  "org.apache.jackrabbit.oak.jcr.security.authorization.MultipleMoveTest.testMoveSubTreeBack4",
+  "org.apache.jackrabbit.oak.plugins.index.lucene.LuceneIndexProviderServiceTest.preExtractedProviderBindBeforeActivate"
+ ],
+ "jaguar2_linhas_csv": 1605,
+ "jaguar2_injecao": [
+  {
+   "efetivo_erro": "projeto oak-jcr não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-4036_f4324736/oak-jcr/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-4036_f4324736/oak-jcr/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  },
+  {
+   "efetivo_erro": "projeto oak-lucene não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-4036_f4324736/oak-lucene/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-4036_f4324736/oak-lucene/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  },
+  {
+   "efetivo_erro": "projeto oak-solr-core não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_OAK-4036_f4324736/oak-solr-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_OAK-4036_f4324736/oak-solr-core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 0,
+ "matriz_colunas": 0,
+ "matriz_testes_passaram": 0,
+ "matriz_testes_falharam": 0,
+ "matriz_consistente_com_nomes_e_colunas": null,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

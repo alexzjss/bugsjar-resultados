@@ -1,0 +1,63 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-2713_6138a80f",
+ "modulos": "core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "matriz": "ok",
+ "rc": "0",
+ "segundos_total": 385,
+ "segundos_maven_jaguar2": 379,
+ "testes": 635,
+ "passaram": 632,
+ "falhas": 2,
+ "erros": 0,
+ "pulados": 1,
+ "tests_run_final": [
+  635,
+  2,
+  0,
+  1
+ ],
+ "ref_tests_run_final": [
+  635,
+  1,
+  0,
+  1
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.core.file.rfile.RFileTest.testCryptoDoesntLeakInstanceSecret",
+  "org.apache.accumulo.core.util.format.ShardedTableDistributionFormatterTest.testAggregate"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 748,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.16",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/j2fork_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-2713_6138a80f/core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-2713_6138a80f/core/target/classes -Djaguar2.noDump=true -Xbootclasspath/a:/tmp/j2fork_tools/asm91/asm-9.1.jar:/tmp/j2fork_tools/asm91/asm-analysis-9.1.jar:/tmp/j2fork_tools/asm91/asm-commons-9.1.jar:/tmp/j2fork_tools/asm91/asm-tree-9.1.jar:/tmp/j2fork_tools/asm91/asm-util-9.1.jar",
+   "jaguar2_versao": "0.0.3-c3nt4ur1",
+   "helper": true
+  }
+ ],
+ "matriz_linhas_testes": 634,
+ "matriz_colunas": 85952,
+ "matriz_testes_passaram": 632,
+ "matriz_testes_falharam": 2,
+ "matriz_consistente_com_nomes_e_colunas": true,
+ "tentativas": [
+  "0 Maven como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)",
+  "5 mvn + ASM 9.1 no bootclasspath da JVM de teste (conflito de ASM do projeto com o JaCoCo)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 42, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 19.417 s <<< FAILURE! - in org.apache.accumulo.core.file.rfile.RFileTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
