@@ -1,0 +1,67 @@
+{
+ "projeto": "camel",
+ "bug": "bugs-dot-jar_CAMEL-3709_4c37e773",
+ "modulos": "camel-core",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 2868,
+ "segundos_maven_jaguar2": 1315,
+ "segundos_jaguar1": 1548,
+ "testes": 3226,
+ "passaram": 3224,
+ "falhas": 1,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  3226,
+  1,
+  1,
+  0
+ ],
+ "ref_tests_run_final": [
+  3226,
+  0,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent",
+  "org.apache.camel.processor.intercept.InterceptFromEndpointNotUriTest.testInterceptLog"
+ ],
+ "ref_testes_falhando": [
+  "org.apache.camel.processor.intercept.InterceptFromEndpointNotUriTest.testInterceptLog"
+ ],
+ "ref_reproduzida": true,
+ "ref_ausentes": [],
+ "falhas_extras": [
+  "org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent"
+ ],
+ "jaguar2_linhas_csv": 4096,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "3.8.2",
+   "junit_trocado": "4.12",
+   "surefire_versao_efetiva": "2.7.1",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.forkMode": "once",
+    "execution:default-test.forkMode": "once"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_CAMEL-3709_4c37e773/camel-core/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_CAMEL-3709_4c37e773/camel-core/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.2",
+   "helper": false
+  }
+ ],
+ "jaguar1_requirements": 23204,
+ "jaguar1_primeiro_erro": "06:08:36.902 [main] DEBUG JaguarLogger - Added org/apache/camel/RuntimeCamelException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! - in org.apache.camel.processor.intercept.InterceptFromEndpointNotUriTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
