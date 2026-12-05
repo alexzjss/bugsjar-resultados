@@ -1,5 +1,6 @@
 runOrder=reversealphabetical no Surefire da rodada Jaguar/fork (SerializeTest primeiro, antes do cache de loggers); código de teste intacto
-OptionalTest excluída do Surefire na rodada Jaguar/fork (a execução test-optional sobrescrevia o jaguar2.csv da default-test); código de teste intacto
+OptionalTest e LoggerTest excluídas do Surefire na rodada Jaguar/fork (LoggerTest quebra com NPE em @Before depois do SerializeTest numa JVM só; OptionalTest: a execução test-optional sobrescrevia o jaguar2.csv da default-test); código de teste intacto
 SMTPAppenderTest: porta 8199 -> 18199 (BindException no dumbster; só na cópia de trabalho)
 /tmp/w/bugs-dot-jar_LOG4J2-410_8f0c4871/log4j-slf4j-impl/target/test-classes/org/apache/logging/slf4j/OptionalTest.class
+/tmp/w/bugs-dot-jar_LOG4J2-410_8f0c4871/log4j-slf4j-impl/target/test-classes/org/apache/logging/slf4j/LoggerTest.class
 (.class removidos de test-classes antes do Jaguar 1: lista acima)

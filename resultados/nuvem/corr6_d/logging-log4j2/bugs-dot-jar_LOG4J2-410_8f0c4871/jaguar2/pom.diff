@@ -1,5 +1,5 @@
---- log4j-slf4j-impl/pom.xml.orig	2026-12-05 16:06:50.841153603 +0000
-+++ log4j-slf4j-impl/pom.xml	2026-12-05 16:06:58.012151949 +0000
+--- log4j-slf4j-impl/pom.xml.orig	2026-12-05 16:07:40.389363172 +0000
++++ log4j-slf4j-impl/pom.xml	2026-12-05 16:07:48.585130652 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -59,7 +59,7 @@
        <groupId>org.apache.logging.log4j</groupId>
        <artifactId>log4j-core</artifactId>
        <scope>test</scope>
-@@ -65,41 +79,120 @@
+@@ -65,41 +79,124 @@
    </dependencies>
    <build>
      <plugins>
@@ -86,6 +86,7 @@
            <excludes>
              <exclude>**/*Test.java</exclude>
 +            <exclude>**/OptionalTest.java</exclude>
++            <exclude>**/LoggerTest.java</exclude>
            </excludes>
 +          <systemPropertyVariables>
 +            <java.awt.headless>true</java.awt.headless>
@@ -116,6 +117,7 @@
 +              <excludes>
 +                <exclude>**/*Test.java</exclude>
 +                <exclude>**/OptionalTest.java</exclude>
++                <exclude>**/LoggerTest.java</exclude>
 +              </excludes>
 +              <systemPropertyVariables>
 +                <java.awt.headless>true</java.awt.headless>
@@ -149,6 +151,7 @@
                <excludes>
                  <exclude>**/OptionalTest.java</exclude>
 +                <exclude>**/OptionalTest.java</exclude>
++                <exclude>**/LoggerTest.java</exclude>
                </excludes>
 +              <systemPropertyVariables>
 +                <java.awt.headless>true</java.awt.headless>
@@ -182,10 +185,11 @@
                  <exclude>**/MarkerTest.java</exclude>
                  <exclude>**/SerializeTest.java</exclude>
 +                <exclude>**/OptionalTest.java</exclude>
++                <exclude>**/LoggerTest.java</exclude>
                </excludes>
                <includes>
                  <include>**/OptionalTest.java</include>
-@@ -107,20 +200,21 @@
+@@ -107,20 +204,21 @@
                <classpathDependencyExcludes>
                  <classpathDependencyExcludes>org.slf4j:slf4j-ext</classpathDependencyExcludes>
                </classpathDependencyExcludes>
@@ -221,7 +225,7 @@
                <skip>false</skip>
              </configuration>
            </execution>
-@@ -163,9 +257,9 @@
+@@ -163,9 +261,9 @@
          <artifactId>maven-javadoc-plugin</artifactId>
          <version>${javadoc.plugin.version}</version>
          <configuration>
@@ -233,7 +237,7 @@
            <!-- module link generation is completely broken in the javadoc plugin for a multi-module non-aggregating
                 project -->
            <detectOfflineLinks>false</detectOfflineLinks>
-@@ -249,5 +343,4 @@
+@@ -249,5 +347,4 @@
        </plugin>
      </plugins>
    </reporting>
