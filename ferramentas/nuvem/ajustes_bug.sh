@@ -117,3 +117,14 @@ PY
   fi
   unset _sb
 fi
+
+# logging-log4j2 LOG4J2-147/378/470 (corr5_e): o SocketReconnectTest muda a configuração do log4j (-Dlog4j.configurationFile no @BeforeClass),
+# mas com UMA JVM para todas as classes (exigência do Jaguar 2/1) o LogManager já foi inicializado por testes anteriores: o appender
+# de socket nunca conecta, o servidor do teste fica em accept() e futureIn.get() espera para sempre (jstack: SocketReconnectTest:70).
+# Isso travava o Jaguar 2 e o Jaguar 1 (timeout) nesses 3 bugs. Exclui só essa classe do Surefire (código de teste intacto; no Maven
+# puro, com uma JVM por classe, ela roda normalmente). Só vale para as rodadas Jaguar/fork (a variável é lida por injetar_jaguar2.py).
+case "${B:-${BUG:-}}" in
+  *LOG4J2-147_*|*LOG4J2-378_*|*LOG4J2-470_*)
+    export JAGUAR_EXCLUI="**/SocketReconnectTest.java"
+    echo "SocketReconnectTest excluída do Surefire na rodada Jaguar/fork (trava com uma JVM só); código de teste intacto" >> "$OUT/alteracoes.txt";;
+esac

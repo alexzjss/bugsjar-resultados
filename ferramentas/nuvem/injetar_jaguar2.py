@@ -35,6 +35,7 @@ ap.add_argument('--jaguar2-versao', default='0.0.2')   # fork c3nt4ur1: 0.0.3-c3
 ap.add_argument('--argline-extra')  # args extras da JVM de teste (ex.: -Xmx6g quando o agente de cobertura estoura o heap)
 ap.add_argument('--asm-bootcp')    # jars do ASM 9 (separados por :) que vão no -Xbootclasspath/a da JVM de teste (vencem o ASM 3.x do classpath)
 ap.add_argument('--agent-opts')   # opções extras do agente JaCoCo (ex.: inclnolocationclasses=true para PowerMock)
+ap.add_argument('--exclui', default=__import__('os').environ.get('JAGUAR_EXCLUI',''))   # padrões (vírgula) de testes excluídos do Surefire, ex.: **/SocketReconnectTest.java
 ap.add_argument('--helper', action='store_true')       # fork: + jaguar2-bugsjar-helper e o MatrizListener (nomes e colunas da matriz)
 a = ap.parse_args()
 
@@ -258,6 +259,12 @@ def ajusta(cfg, onde):
     else:
         filho(cfg, 'forkMode').text = 'once'
     filho(cfg, 'testFailureIgnore').text = 'true'
+    if a.exclui:
+        exs = filho(cfg, 'excludes')
+        for pad in a.exclui.split(','):
+            if pad.strip():
+                ET.SubElement(exs, q('exclude')).text = pad.strip()
+        alteracoes[f'{onde}.excludes_adicionados'] = a.exclui
     if a.skiptests_false:
         filho(cfg, 'skipTests').text = 'false'; filho(cfg, 'skip').text = 'false'
 
