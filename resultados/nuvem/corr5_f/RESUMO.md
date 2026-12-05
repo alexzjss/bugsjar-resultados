@@ -1,4 +1,4 @@
-# Lote corr5_f - resumo (fork do Jaguar 2, matriz de cobertura)
+# Lote corr5_f - resumo
 
 ```
 inicio=2026-12-05T13:32:23+00:00
@@ -10,5 +10,13 @@ Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cace
 fim=2026-12-05T13:32:23+00:00
 ```
 
-| projeto | bugs | maven ok | jaguar2 ok | matriz ok | matriz consistente | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| projeto | bugs | ok | falha_build | timeout | sem_testes | outros | ref reproduzida | média s | horas somadas |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| camel | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1503 | 0.42 |
+| flink | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 121 | 0.03 |
+
+## Bugs que não deram ok
+
+
+## Bugs ok com falhas diferentes da referência
+
