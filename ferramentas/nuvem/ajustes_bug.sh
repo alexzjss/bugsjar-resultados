@@ -313,4 +313,17 @@ case "${B:-}" in
     # sem isso o agente do módulo test só olha test/target/classes e o jaguar2.csv sai vazio. O Jaguar 2 aceita vários diretórios (separador ":").
     export J2_EXTRA_MOD=test J2_CLASSES_EXTRA="server/base/target/classes:server/tserver/target/classes"
     echo "ACCUMULO-3077: mvn package no lugar de test (accumulo-native:tar.gz só existe no reactor após package); código intacto" >> "$OUT/alteracoes.txt";;
+
+# logging-log4j2 LOG4J2-104 (corr6_c): os 21 testes falham no CONSTRUTOR da classe de teste (campo `TestLogger logger = (TestLogger)
+# LogManager.getLogger(..)` -> ClassCastException, o provider de teste não é achado antes do patch). O JUnit 4 roda o construtor ANTES de
+# fireTestStarted, e o listener do Jaguar 2 zera a cobertura no testStarted: as linhas do LogManager ficam fora de todo teste que falha e o
+# CSV sai vazio (csv_vazio). Usa um listener que só zera depois de gravar o teste (ferramentas/jaguar2/extra_log4j2_104). Código de teste e
+# do bug intactos. Só vale para Jaguar 2 (Jaguar 1 e Maven não usam o listener).
+esac
+
+case "${B:-${BUG:-}}" in
+  *LOG4J2-104_*)
+    mkdir -p /tmp/jaguar_tools && cp "$REPO/ferramentas/jaguar2/extra_log4j2_104/jaguar2-semreset.jar" /tmp/jaguar_tools/ && chmod a+rX /tmp/jaguar_tools /tmp/jaguar_tools/jaguar2-semreset.jar
+    export JAGUAR_LISTENER="saeg.JaguarSemResetListener" JAGUAR_LISTENER_CP="/tmp/jaguar_tools/jaguar2-semreset.jar"
+    echo "Jaguar 2: listener saeg.JaguarSemResetListener (não zera cobertura no testStarted; falha ocorre no construtor do teste); código de teste intacto" >> "$OUT/alteracoes.txt";;
 esac

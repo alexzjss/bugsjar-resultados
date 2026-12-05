@@ -38,6 +38,8 @@ ap.add_argument('--agent-opts')   # opções extras do agente JaCoCo (ex.: incln
 ap.add_argument('--exclui', default=__import__('os').environ.get('JAGUAR_EXCLUI',''))   # padrões (vírgula) de testes excluídos do Surefire, ex.: **/SocketReconnectTest.java
 
 ap.add_argument('--exec-so')   # ids (separados por vírgula) das execuções do Surefire que rodam; as demais ficam com skip=true (o csv da última execução sobrescreveria o das outras)
+
+ap.add_argument('--listener-cp', default=__import__('os').environ.get('JAGUAR_LISTENER_CP',''))   # jar extra no classpath de teste (listener alternativo; env JAGUAR_LISTENER = classe)
 ap.add_argument('--helper', action='store_true')       # fork: + jaguar2-bugsjar-helper e o MatrizListener (nomes e colunas da matriz)
 a = ap.parse_args()
 
@@ -186,6 +188,8 @@ LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 CLASSFAIL_JAR = '' if a.helper else __import__('os').environ.get('JAGUAR2_CLASSFAIL_JAR', '')
 if CLASSFAIL_JAR:
     LISTENER = 'br.usp.each.saeg.jaguar2.bugsjar.ClassFailJaguarListener'
+
+LISTENER = __import__('os').environ.get('JAGUAR_LISTENER') or 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 if a.helper:
     LISTENER += ',br.usp.each.saeg.jaguar2.bugsjar.MatrizListener'
 
@@ -306,6 +310,12 @@ def ajusta(cfg, onde):
     else:
         filho(cfg, 'forkMode').text = 'once'
     filho(cfg, 'testFailureIgnore').text = 'true'
+    if a.listener_cp:
+        ac = filho(cfg, 'additionalClasspathElements')
+        for x in list(ac):
+            ac.remove(x)
+        ET.SubElement(ac, q('additionalClasspathElement')).text = a.listener_cp
+        alteracoes[f'{onde}.additionalClasspathElement'] = a.listener_cp
     if a.exclui:
         exs = filho(cfg, 'excludes')
         for pad in a.exclui.split(','):
