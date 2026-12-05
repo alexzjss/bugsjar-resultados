@@ -127,3 +127,30 @@ Branches pedidas e inexistentes no remoto: `corr-jaguar_c92`, `corr-jaguar_c93`,
 
 `jaguar_c94`: mesclado o que existe (`corr2-jaguar_c94`, 3 de 6). Marcado como **PARCIAL**.
 
+
+---
+
+## 3. Fechamento (2026-12-05): inclui `jaguar_c94`, oak-jcr e sem_saida
+
+Gerado a partir de `dados/validacao_formatos.csv` regenerado na branch de trabalho depois de mesclar `corr-consolidado`, `corr3-oakjcr`, `corr3-semsaida` e `corr2-jaguar_c94`. Números medidos por `validar_formatos.py`, não estimados.
+
+| ferramenta | antes da rodada | depois | variação |
+|---|---:|---:|---:|
+| Maven | 1071 / 1158 | 1136 / 1158 | +65 |
+| Jaguar 2 | 987 / 1158 | 1115 / 1158 | +128 |
+| Jaguar 1 | 1028 / 1158 | 1120 / 1158 | +92 |
+| fork (matriz) | 962 / 1158 | 1126 / 1158 | +164 |
+
+Bugs válidos nas quatro ferramentas ao mesmo tempo (Maven ok + Jaguar 2 + Jaguar 1 + fork): ver `dados/validacao_formatos.csv`; Jaguar 2, Jaguar 1 e fork juntos: 1091 de 1158.
+
+### Correções de script que entraram nesta etapa
+- `ajustes_bug.sh`: Camel (exclusão do `spring-beans` e `relativePath` do pai) e oak-jcr (`jackrabbit-jcr-tests` SNAPSHOT inexistente): 24 + 4 bugs destravados.
+- `rodar_lote_jaguar.sh`: `J1_TIMEOUT_S` padrão 10800 (antes sobrescrevia para 3600).
+- `rodar_bug_jaguar.sh` / `rodar_bug_j2fork.sh` / `injetar_jaguar2.py`: passos 7 (ASM + heap), 8 (PowerMock, `inclnolocationclasses=true`) e 9 (fixture do oak-upgrade refeita a cada teste).
+
+### Ressalvas
+- **Passo 9 altera código de teste** (só na cópia de trabalho, registrado em `alteracoes.txt`): OAK-1789 e OAK-2047 (2 variantes). A cobertura por teste desses 3 bugs não é a do benchmark original; trate-os como "válidos com alteração de teste".
+- **Jaguar 1 no accumulo**: os 6 bugs do `jaguar_c94` deram timeout mesmo com 3 h; aumentar o limite não resolve. Causa não investigada.
+- **Oak sem heap** (OAK-1081, 1093, 1096, 1216, 1225, 1227, 3872, 3897): continua sem solução com `-Xmx6g`.
+- Os resultados de oak-jcr e sem_saida foram copiados para `lote1_c95`, `jaguar_c95`, `j2fork_c95` e `jaguar_c96` (nomes que os loaders reconhecem); as pastas originais `corr3_*` continuam.
+- ACCUMULO-1544 continua com `jaguar2.csv` vazio.
