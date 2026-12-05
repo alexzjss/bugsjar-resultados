@@ -203,3 +203,29 @@ Válidos nas três ferramentas ao mesmo tempo (J2 + J1 + fork): 1103.
 - O passo 9 (fixture do oak-upgrade) altera o código de teste apenas na cópia de trabalho. OAK-1789 e OAK-2047 (x2) são válidos "com alteração de teste", só no Jaguar 2.
 - O passo 7 (ASM após OOM) foi testado só por inspeção e `bash -n`.
 - A consolidação feita pelo haiku (170/246 válidos) foi superada pelos números da tabela acima.
+
+## 6. Fechamento da rodada final (2026-12-05, `corr5` e `corr6`)
+
+Medição por conteúdo (`dados/validacao_formatos.csv`, planilha `resultados/resultados_ferramentas.xlsx`): **1158 de 1158 bugs válidos em Maven,
+Jaguar 1, Jaguar 2 e fork**. Evolução: Maven 1071 → 1140 → 1158; Jaguar 1 1028 → 1132 → 1158; Jaguar 2 987 → 1115 → 1158; fork 962 → 1126 → 1158.
+
+Rodada `corr5` (6 lotes, 56 bugs pendentes) e `corr6` (15 lotes, 25 bugs que sobraram em Jaguar 2 e fork). Todas as branches foram mescladas
+(conflitos só em `ajustes_bug.sh`, `rodar_bug_jaguar.sh` e `injetar_jaguar2.py`, resolvidos mantendo os dois lados).
+
+### Causas corrigidas nesta etapa
+- Maven (18 bugs): pom do wicket 1.3 (`relativePath`), pom agregador ausente na raiz, `maven-compiler-plugin` 2.0.2 que ignora o javac 7, classes que só existem
+  por causa do patch (WICKET-2334, 5701, OAK-1186 `ResetDiff.java`), locale com nome de arquivo de teste não ASCII (WICKET-16).
+- Heap do Oak (8 bugs): `-Xmx` maior no injetor de `argLine` (corr5_d).
+- Jaguar 1 sem XML: `SocketReconnectTest` do log4j2 trava com uma JVM só (excluído só na rodada Jaguar/fork), JUnit do projeto na frente no classpath (WICKET-5102).
+- Jaguar 2 com CSV vazio: listener que não zera a cobertura no `testStarted` (LOG4J2-104), listener de falha de `@BeforeClass` (ACCUMULO-1544),
+  fase `package` e classes extras (ACCUMULO-3077), várias execuções do Surefire (LOG4J2-1058/1061/410/793), repetição só dos métodos que falham (LOG4J2-56).
+- Fork: pom agregador e compiler-plugin nos bugs do wicket 1.3 a 1.5 (matrizes geradas).
+- Defeito de contagem: o CSV do Jaguar 2 não tem cabeçalho, mas `tem_j2` e os resumos descontavam uma linha (afetava CSV de uma só linha).
+
+### Ressalvas (resultado válido, mas não é a execução "pura")
+- Alteram código **na cópia de trabalho** (registrado em `alteracoes.txt` do bug): OAK-1789 e OAK-2047 (x2) (passo 9, fixture de teste, só Jaguar 2),
+  LOG4J2-410 (`SerializeTest`, atribuições dos campos movidas para dentro do teste), LOG4J2-793 (código de **produção**: `try/catch` em volta do `return`
+  de `getMarker`, para o JaCoCo marcar as linhas).
+- Quatro bugs do LOG4J2 (143, 310, 398, 492) têm matriz do fork parcial (timeout).
+- Em vários bugs o Jaguar roda com exclusões de teste ou execuções parciais do Surefire; o `RESUMO.md` de cada lote em `resultados/nuvem/corr5_*` e `corr6_*` diz quais.
+- Os scripts `estado_bugs.py` e `validar_formatos.py` agora leem as pastas `corr5_?`, `corr5_?_fork`, `corr5_?_maven`, `corr6_*`, `jaguar_corr*` e `j2fork_corr*`.

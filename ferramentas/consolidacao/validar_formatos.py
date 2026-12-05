@@ -132,10 +132,10 @@ def main():
         for r in csv.DictReader(f, delimiter=';'):
             est[r['bug']] = r
     tarefas = []
-    for p in glob.glob(NUV + '/jaguar_*/*/*/result.json') + glob.glob(NUV + '/corr5_?/*/*/result.json'):   # corr5_X: Jaguar 1 + Jaguar 2
+    for p in glob.glob(NUV + '/jaguar_*/*/*/result.json') + glob.glob(NUV + '/corr[56]_?/*/*/result.json'):   # corr5_X: Jaguar 1 + Jaguar 2
         if '/teste' in p: continue
         tarefas += [('j2', os.path.dirname(p)), ('j1', os.path.dirname(p))]
-    for p in glob.glob(NUV + '/j2fork_*/*/*/result.json') + glob.glob(NUV + '/corr5_?_fork/*/*/result.json'):   # corr5_X_fork: matriz do fork
+    for p in glob.glob(NUV + '/j2fork_*/*/*/result.json') + glob.glob(NUV + '/corr[56]_?_fork/*/*/result.json'):   # corr5_X_fork: matriz do fork
         tarefas.append(('fk', os.path.dirname(p)))
     with Pool(os.cpu_count()) as pool:
         res = pool.map(trabalha, tarefas, chunksize=8)

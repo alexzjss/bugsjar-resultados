@@ -11,40 +11,38 @@ lotes/prompts para continuar as execuções numa sessão de nuvem do Claude.
 - Para disparar um lote pelo celular: crie uma sessão de nuvem neste repositório e cole um prompt de [prompts/](prompts/).
 - Outros agentes (Codex etc.): [AGENTS.md](AGENTS.md).
 
-## Estado final (2026-12-05, medição mais recente)
+## Estado final (2026-12-05)
 
-Bugs com saída **válida de verdade** (conferida pelo conteúdo, ver [dados/validacao_formatos.csv](dados/validacao_formatos.csv)), em 1158 bugs:
+Os 1158 bugs têm saída **válida de verdade** (conferida pelo conteúdo, ver [dados/validacao_formatos.csv](dados/validacao_formatos.csv)) nas quatro ferramentas:
 
 | Ferramenta | Antes da rodada de correção | Final |
 |---|--:|--:|
-| Maven | 1071 | 1140 |
-| Jaguar 2 | 987 | 1115 |
-| Jaguar 1 | 1028 | 1132 |
-| Fork c3nt4ur1 (matriz) | 962 | 1126 |
+| Maven | 1071 | 1158 |
+| Jaguar 1 | 1028 | 1158 |
+| Jaguar 2 | 987 | 1158 |
+| Fork c3nt4ur1 (matriz) | 962 | 1158 |
 
-Por projeto (válidos de verdade; "4 ferramentas" = válido em Maven, Jaguar 1, Jaguar 2 e fork ao mesmo tempo):
+Por projeto (todas as ferramentas válidas):
 
 | projeto | bugs | Maven | Jaguar 1 | Jaguar 2 | fork | 4 ferramentas |
 |---|--:|--:|--:|--:|--:|--:|
-| accumulo | 98 | 95 | 94 | 93 | 97 | 92 |
-| camel | 147 | 147 | 147 | 147 | 146 | 146 |
+| accumulo | 98 | 98 | 98 | 98 | 98 | 98 |
+| camel | 147 | 147 | 147 | 147 | 147 | 147 |
 | commons-math | 147 | 147 | 147 | 147 | 147 | 147 |
-| flink | 70 | 70 | 69 | 67 | 68 | 66 |
-| jackrabbit-oak | 278 | 273 | 274 | 268 | 268 | 265 |
-| logging-log4j2 | 81 | 81 | 78 | 72 | 81 | 71 |
+| flink | 70 | 70 | 70 | 70 | 70 | 70 |
+| jackrabbit-oak | 278 | 278 | 278 | 278 | 278 | 278 |
+| logging-log4j2 | 81 | 81 | 81 | 81 | 81 | 81 |
 | maven | 48 | 48 | 48 | 48 | 48 | 48 |
-| wicket | 289 | 279 | 275 | 273 | 271 | 267 |
-| **total** | **1158** | **1140** | **1132** | **1115** | **1126** | **1102** |
+| wicket | 289 | 289 | 289 | 289 | 289 | 289 |
+| **total** | **1158** | **1158** | **1158** | **1158** | **1158** | **1158** |
 
 Estado por bug: [dados/estado_bugs.csv](dados/estado_bugs.csv). Planilha: [resultados/resultados_ferramentas.xlsx](resultados/resultados_ferramentas.xlsx).
 
-**Pendências**
-- Lotes incompletos: `j2fork_c02` (16 de 25) e `jaguar_c07` (12 de 15).
-- Sem solução: heap do Oak (8 bugs), ACCUMULO-3383 e 1544, 12 bugs inválidos no Jaguar 1, 18 com falha de build no Maven.
-- OAK-1789 e OAK-2047 (x2) só são válidos no Jaguar 2 com alteração do código de teste na cópia de trabalho.
-
-Detalhes e causas: [resultados/nuvem/correcao_CONSOLIDADO.md](resultados/nuvem/correcao_CONSOLIDADO.md) e
-[resultados/ANALISE_FORMATOS_E_FALHAS.md](resultados/ANALISE_FORMATOS_E_FALHAS.md).
+**Ressalvas** (detalhes em [resultados/nuvem/correcao_CONSOLIDADO.md](resultados/nuvem/correcao_CONSOLIDADO.md), seção 6)
+- Alguns bugs só ficaram válidos com alteração de código **na cópia de trabalho** da execução, registrada em `alteracoes.txt` de cada bug:
+  OAK-1789 e OAK-2047 (x2) (fixture dos testes), LOG4J2-410 (código de teste) e LOG4J2-793 (código de produção). Outros usam só ajustes de build/ambiente.
+- Quatro bugs do LOG4J2 (143, 310, 398, 492) têm matriz do fork parcial (timeout).
+- "Válido" é de formato e conteúdo; não significa que todos os testes passam (há testes que falham de propósito, por ser o bug).
 
 ## Organização
 
