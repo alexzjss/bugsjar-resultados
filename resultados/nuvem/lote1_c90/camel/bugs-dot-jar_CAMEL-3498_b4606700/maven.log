@@ -1,0 +1,140 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=35035 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/maven
+Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.18.44-fc-v1252", arch: "amd64", family: "unix"
+[INFO] Scanning for projects...
+[WARNING] The project org.apache.camel:camel:pom:2.6-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Camel                                                              [pom]
+[INFO] Camel :: Parent                                                    [pom]
+[INFO] Camel :: Core                                                   [bundle]
+[INFO] 
+[INFO] -----------------------< org.apache.camel:camel >-----------------------
+[INFO] Building Camel 2.6-SNAPSHOT                                        [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ camel ---
+[INFO] Setting property: classpath.resource.loader.class => 'org.codehaus.plexus.velocity.ContextClassLoaderResourceLoader'.
+[INFO] Setting property: velocimacro.messages.on => 'false'.
+[INFO] Setting property: resource.loader => 'classpath'.
+[INFO] Setting property: resource.manager.logwhenfound => 'false'.
+[INFO] 
+[INFO] -------------------< org.apache.camel:camel-parent >--------------------
+[INFO] Building Camel :: Parent 2.6-SNAPSHOT                              [2/3]
+[INFO]   from parent/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- antrun:1.2:run (create-prop) @ camel-parent ---
+[INFO] Executing tasks
+     [echo] Maven version: 2.6-SNAPSHOT
+     [echo] OSGi version: 2.6.0.SNAPSHOT
+    [mkdir] Created dir: /tmp/w/bugs-dot-jar_CAMEL-3498_b4606700/parent/target
+[INFO] Executed tasks
+[INFO] 
+[INFO] --- properties:1.0-alpha-2:read-project-properties (default) @ camel-parent ---
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ camel-parent ---
+[INFO] 
+[INFO] --------------------< org.apache.camel:camel-core >---------------------
+[INFO] Building Camel :: Core 2.6-SNAPSHOT                                [3/3]
+[INFO]   from camel-core/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- antrun:1.2:run (create-prop) @ camel-core ---
+[INFO] Executing tasks
+     [echo] Maven version: 2.6-SNAPSHOT
+     [echo] OSGi version: 2.6.0.SNAPSHOT
+    [mkdir] Created dir: /tmp/w/bugs-dot-jar_CAMEL-3498_b4606700/camel-core/target
+[INFO] Executed tasks
+[INFO] 
+[INFO] --- properties:1.0-alpha-2:read-project-properties (default) @ camel-core ---
+[INFO] 
+[INFO] --- remote-resources:1.1:process (default) @ camel-core ---
+[INFO] 
+[INFO] --- resources:2.4.3:resources (default-resources) @ camel-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 31 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ camel-core ---
+[INFO] Compiling 817 source files to /tmp/w/bugs-dot-jar_CAMEL-3498_b4606700/camel-core/target/classes
+[INFO] 
+[INFO] --- resources:2.4.3:testResources (default-testResources) @ camel-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 60 resources
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ camel-core ---
+[INFO] Compiling 1349 source files to /tmp/w/bugs-dot-jar_CAMEL-3498_b4606700/camel-core/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.5:test (default-test) @ camel-core ---
+[INFO] Surefire report directory: /tmp/w/bugs-dot-jar_CAMEL-3498_b4606700/camel-core/target/surefire-reports
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=35035 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes= -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.apache.camel.processor.MulticastWithOnExceptionLastTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.661 sec
+Running org.apache.camel.impl.ShutdownGracefuTimeoutTriggerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.023 sec
+Running org.apache.camel.processor.onexception.OnExceptionHandledAndContinueTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 sec
+Running org.apache.camel.impl.DefaultClassResolverTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec
+Running org.apache.camel.component.bean.ClassComponentTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 sec
+Running org.apache.camel.component.bean.BodyAnnotationToDisambiguateMethodsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec
+Running org.apache.camel.util.PredicateAssertHelperTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 sec
+Running org.apache.camel.processor.onexception.OnExceptionComplexWithNestedErrorHandlerRouteWithDefaultErrorHandlerTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.222 sec
+Running org.apache.camel.processor.SetBodyProcessorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec
+Running org.apache.camel.processor.ShutdownNotDeferTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.032 sec
+Running org.apache.camel.processor.aggregator.CustomAggregationStrategyTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.039 sec
+Running org.apache.camel.util.IntrospectionSupportTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.084 sec
+Running org.apache.camel.processor.onexception.OnExceptionRetryUntilWithDefaultErrorHandlerTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 sec
+Running org.apache.camel.component.seda.FileSedaShutdownCompleteAllTasksTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.036 sec
+Running org.apache.camel.builder.xml.XPathMockTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.146 sec
+Running org.apache.camel.processor.async.AsyncEndpointMulticastTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.055 sec
+Running org.apache.camel.processor.routingslip.RoutingSlipWithExceptionTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.155 sec
+Running org.apache.camel.BodyAndHeaderConvertTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec
+Running org.apache.camel.management.ManagedSendProcessorTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.223 sec
+Running org.apache.camel.processor.ValidationWithFinallyBlockPipelineTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 sec
+Running org.apache.camel.impl.DefaultProducerCacheTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec
+Running org.apache.camel.impl.TypeConverterRegistryTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 sec
+Running org.apache.camel.processor.RemoveHeadersTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec
+Running org.apache.camel.impl.DefaultComponentReferencePropertiesTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 sec
+Running org.apache.camel.impl.SimpleUuidGeneratorTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 sec
+Running org.apache.camel.processor.RouteMEPOptionalOutTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 sec
+Running org.apache.camel.processor.SimpleTryCatchFinallyTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec
+Running org.apache.camel.issues.CBRCustomPredicateAsFilterTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec
+Running org.apache.camel.processor.aggregator.AggregateFromWireTapTest
