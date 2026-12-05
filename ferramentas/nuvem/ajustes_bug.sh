@@ -125,6 +125,6 @@ fi
 # puro, com uma JVM por classe, ela roda normalmente). Só vale para as rodadas Jaguar/fork (a variável é lida por injetar_jaguar2.py).
 case "${B:-${BUG:-}}" in
   *LOG4J2-147_*|*LOG4J2-378_*|*LOG4J2-470_*)
-    export JAGUAR_EXCLUI="**/SocketReconnectTest.java"
-    echo "SocketReconnectTest excluída do Surefire na rodada Jaguar/fork (trava com uma JVM só); código de teste intacto" >> "$OUT/alteracoes.txt";;
+    export JAGUAR_EXCLUI="**/SocketReconnectTest.java,**/SocketMessageLossTest.java"
+    echo "SocketReconnectTest e SocketMessageLossTest excluídas do Surefire na rodada Jaguar/fork (trava com uma JVM só); código de teste intacto" >> "$OUT/alteracoes.txt";;
 esac
