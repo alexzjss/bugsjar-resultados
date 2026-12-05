@@ -161,6 +161,18 @@ não serve de prova: só tem a cobertura depois do último `reset()`). Causas ac
 - Sem correção: falha só em `@BeforeClass`/nível de classe (ACCUMULO-1544): não há teste que falha para o Jaguar 2.
 Diagnóstico: espião `RunListener` que chama `getExecutionData(false)` a cada teste (listener antes do Jaguar) e `Analyzer` do JaCoCo sobre o `.exec`.
 
+## Jaguar 1 travado no accumulo: `ACCUMULO_HOME` do Surefire (branch `corr4-j1accumulo`, lote `jaguar_c97`)
+
+12 bugs do accumulo (`lotes/investigar_j1accumulo.txt`) davam `timeout` no Jaguar 1 mesmo com `J1_TIMEOUT_S=10800`. **Causa raiz**: o `pom.xml` do accumulo
+define `ACCUMULO_HOME=../..` em `<environmentVariables>` do Surefire; o Maven passa isso ao JVM dos testes, mas o Jaguar 1 roda o `JaguarRunner` direto, sem a variável.
+Sem ela o `AccumuloClassLoader` (módulo `start`) monitora o diretório `/lib/ext`, que não existe; o `AccumuloFilesystemAlterationMonitor` (commons-jci) morre com
+`NullPointerException` em `listFiles` antes do 1º `onStop`, e o primeiro teste que carrega classe pelo `AccumuloClassLoader` (jstack: `main` em
+`Listener.waitForFirstCall`, ex.: `IterUtilTest.test1`) espera para sempre. Confirmado isolando: mesma linha de comando, sem a variável trava aos 65 testes (timeout 120 s), com
+`ACCUMULO_HOME=../..` termina em 26 s com 248 testes e gera o XML.
+**Correção real** (não é contorno, ninguém é excluído): `ferramentas/nuvem/env_surefire.py` lê o `<environmentVariables>` do módulo no pom efetivo e o passo do Jaguar 1 em
+`rodar_bug_jaguar.sh` roda `env NOME=VALOR java ...` (registrado em `jaguar1/ambienteN.txt` e `comandoN.txt`). Vale para qualquer projeto cujo Surefire defina variáveis.
+Resultado: os 12 bugs com Jaguar 1 `ok` em 30-34 s cada, sem NPE e sem teste excluído (`resultados/nuvem/jaguar_c97/`). Não foi preciso o watchdog.
+
 ## Mapa do repositório
 
 | pasta | o que é |
