@@ -362,4 +362,23 @@ esac
 
 case "${B:-${BUG:-}}" in
   *LOG4J2-56_*) export J2_SO_FALHANDO=1;;
+
+# logging-log4j2 LOG4J2-793 (corr6_f): o teste que falha (LoggerTest.supportsCustomSLF4JMarkers) lança ClassCastException em
+# Log4jLogger.getMarker (o cast que o patch corrige). O JaCoCo só marca o probe de um bloco quando ele termina normalmente, então uma exceção
+# implícita (checkcast) que atravessa o método deixa TODAS as linhas sem cobertura: o jaguar2.csv saía vazio. Dentro de um try/catch o JaCoCo
+# marca o probe das linhas do bloco. Na cópia de trabalho a linha do getMarker é envolvida, NA MESMA LINHA (numeração preservada), por
+# try { ... } catch (RuntimeException e) { throw e; }: semântica idêntica. Só código de produção da cópia de trabalho; o código de teste não é tocado.
+esac
+
+case "${B:-}" in
+  *LOG4J2-793_*)
+    python3 - <<'PYEOF'
+f = 'log4j-slf4j-impl/src/main/java/org/apache/logging/slf4j/Log4jLogger.java'
+s = open(f, encoding='utf-8').read()
+old = "        return marker != null ? ((org.apache.logging.slf4j.Log4jMarker) marker).getLog4jMarker() : null;\n"
+new = "        try { return marker != null ? ((org.apache.logging.slf4j.Log4jMarker) marker).getLog4jMarker() : null; } catch (final RuntimeException e) { throw e; }\n"
+if old in s:
+    open(f, 'w', encoding='utf-8').write(s.replace(old, new))
+PYEOF
+    echo "Log4jLogger.getMarker (código de produção, só na cópia de trabalho): return ... envolvido em try { } catch (RuntimeException e) { throw e; } na mesma linha, para o JaCoCo registrar a cobertura de um método que termina em ClassCastException; semântica igual; código de teste intacto" >> "$OUT/alteracoes.txt";;
 esac

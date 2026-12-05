@@ -44,12 +44,12 @@ ausentes = sorted(ref_fal - set(falhando)) if ref_fal else []
 extras = sorted(set(falhando) - ref_fal) if ref_fal else []
 primeiro_erro = next((l.strip() for l in log.splitlines() if l.startswith('[ERROR]')), '')[:300]
 
-# Jaguar 2: linhas do CSV (cabeçalho + 1 linha por linha de código com espectro)
+# Jaguar 2: linhas do CSV (sem cabeçalho; 1 linha por linha de código com espectro)
 j2_linhas = 0
 for p in glob.glob(os.path.join(out, 'jaguar2', 'jaguar2*.csv*')):
     op = gzip.open if p.endswith('.gz') else open
     with op(p, 'rt', encoding='utf-8', errors='replace') as f:
-        j2_linhas += max(0, sum(1 for _ in f) - 1)
+        j2_linhas += sum(1 for l in f if l.strip())
 injecao = []
 ip = os.path.join(out, 'jaguar2', 'injecao.jsonl')
 if os.path.exists(ip):
