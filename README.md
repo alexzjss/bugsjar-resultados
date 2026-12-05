@@ -19,7 +19,15 @@ Jaguar 1 1028, Jaguar 2 987, fork (matriz) 962 (+26 parciais por timeout); as qu
 corrigidas nos scripts (ASM, SMTP do log4j2, escopo do junit no wicket, `jackrabbit.version` do oak, heap, `javac 7`) e provadas em pilotos
 (`resultados/nuvem/teste_asm*`). O que falta rodar, em 14 frentes paralelas: [prompts/correcao_plano.md](prompts/correcao_plano.md).
 
-## Estado (2026-11-15; histórico, veja a rodada de correção acima)
+## Estado (2026-12-05: rodada de correção consolidada; o resto é histórico)
+
+Rodada de correção, consolidada na branch `corr-consolidado` (1158 bugs, bugs válidos antes → depois):
+Maven 1071 → 1125; Jaguar 2 987 → 1105; Jaguar 1 1028 → 1116; fork (matriz) 962 → 1122.
+Detalhe por ferramenta, causa de cada bug que segue inválido e lotes incompletos:
+[resultados/nuvem/correcao_CONSOLIDADO.md](resultados/nuvem/correcao_CONSOLIDADO.md).
+Lotes com resultado parcial ou faltando: `jaguar_c94` (3 de 6, PARCIAL), `jaguar_c07` (12 de 15), `j2fork_c02` (16 de 25).
+
+Histórico (2026-11-15):
 
 Estado por bug e por ferramenta: [dados/estado_bugs.csv](dados/estado_bugs.csv)
 (gerado por `ferramentas/consolidacao/estado_bugs.py`).
