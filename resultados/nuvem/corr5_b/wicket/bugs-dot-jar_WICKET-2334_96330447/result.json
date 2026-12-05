@@ -2,19 +2,19 @@
  "projeto": "wicket",
  "bug": "bugs-dot-jar_WICKET-2334_96330447",
  "modulos": "wicket-devutils",
- "status": "falha_build",
- "rc": "1",
- "segundos_total": 33,
- "segundos_maven": 30,
- "testes": 795,
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 22,
+ "segundos_maven": 21,
+ "testes": 798,
  "passaram": 795,
- "falhas": 0,
- "erros": 0,
+ "falhas": 1,
+ "erros": 2,
  "pulados": 0,
  "tests_run_final": [
-  795,
-  0,
-  0,
+  3,
+  1,
+  2,
   0
  ],
  "ref_tests_run_final": [
@@ -23,7 +23,11 @@
   2,
   0
  ],
- "testes_falhando": [],
+ "testes_falhando": [
+  ".testLicenseHeaders",
+  ".testNonBookmarkablePage",
+  ".testPositive"
+ ],
  "ref_testes_falhando": [
   "org.apache.wicket.devutils.stateless.StatelessCheckerTest.testNonBookmarkablePage",
   "org.apache.wicket.devutils.stateless.StatelessCheckerTest.testPositive"
@@ -33,8 +37,12 @@
   "org.apache.wicket.devutils.stateless.StatelessCheckerTest.testNonBookmarkablePage",
   "org.apache.wicket.devutils.stateless.StatelessCheckerTest.testPositive"
  ],
- "falhas_extras": [],
- "primeiro_erro": "[ERROR] COMPILATION ERROR :",
+ "falhas_extras": [
+  ".testLicenseHeaders",
+  ".testNonBookmarkablePage",
+  ".testPositive"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
  "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }
