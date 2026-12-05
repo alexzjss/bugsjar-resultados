@@ -275,3 +275,13 @@ esac
 # wicket-bean-validation (WICKET-5102, corr5_e): o teste usa @Rule static (válido no JUnit 4.10 do projeto, rejeitado pelo 4.11 embutido no
 # jar do Jaguar 1). rodar_bug_jaguar.sh põe o junit do projeto à frente no classpath do Jaguar 1 quando J1_JUNIT_PROJETO está definida.
 case "${B:-}" in *WICKET-5102_*) export J1_JUNIT_PROJETO=1;; esac
+
+# ACCUMULO-1544 (corr6_a, Jaguar 2): o teste que falha (MiniAccumuloClusterTest) falha no @BeforeClass (MiniAccumuloCluster.start sobe o Initialize,
+# que é onde está o patch: "--username root"). Falha de classe não passa por testStarted/testFinished, o JaguarJUnitRunListener original não
+# salva cobertura e o jaguar2.csv sai vazio. O injetar_jaguar2.py usa um listener que estende o original (ferramentas/jaguar2/classfail) e
+# registra a falha de classe como teste que falhou. Só o bug em questão; não toca em código de teste nem de produção.
+case "${B:-}" in
+  *ACCUMULO-1544_*)
+    export JAGUAR2_CLASSFAIL_JAR="$REPO/ferramentas/jaguar2/classfail/jaguar2-classfail-listener.jar"
+    echo "Jaguar 2: listener ClassFailJaguarListener (falha de @BeforeClass vira teste que falhou, com a cobertura dela); código do bug e dos testes intactos" >> "$OUT/alteracoes.txt";;
+esac

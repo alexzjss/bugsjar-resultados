@@ -180,6 +180,10 @@ if a.asm_bootcp:
 if a.argline_extra:
     agente += ' ' + a.argline_extra
 LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
+# corr6_a: listener que estende o original e conta falha de @BeforeClass como teste que falhou (ajustes_bug.sh, ACCUMULO-1544)
+CLASSFAIL_JAR = '' if a.helper else __import__('os').environ.get('JAGUAR2_CLASSFAIL_JAR', '')
+if CLASSFAIL_JAR:
+    LISTENER = 'br.usp.each.saeg.jaguar2.bugsjar.ClassFailJaguarListener'
 if a.helper:
     LISTENER += ',br.usp.each.saeg.jaguar2.bugsjar.MatrizListener'
 
@@ -271,6 +275,12 @@ def ajusta(cfg, onde):
     orig = al.text if al is not None else arg_padrao
     alteracoes[f'{onde}.argLine_original'] = orig
     filho(cfg, 'argLine').text = (agente + ' ' + limpa_argline(orig)).strip()
+    if CLASSFAIL_JAR:
+        ac = filho(cfg, 'additionalClasspathElements')
+        for x in list(ac):
+            ac.remove(x)
+        ET.SubElement(ac, q('additionalClasspathElement')).text = CLASSFAIL_JAR
+        alteracoes[f'{onde}.additionalClasspathElements'] = CLASSFAIL_JAR
     props = filho(cfg, 'properties')
     lp = None
     for pr in props.findall(q('property')):
