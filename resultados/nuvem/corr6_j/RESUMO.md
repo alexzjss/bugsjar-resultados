@@ -1,27 +1,21 @@
-# Lote corr6_j - resumo (fork do Jaguar 2, matriz de cobertura)
+# corr6_j: fork (matriz) de WICKET-294 e WICKET-428_4a6a573b
 
-```
-inicio=2026-12-05T16:07:35+00:00
-workers=1
-nproc=4
-Mem:              15           0           9           0           5          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=41345 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=41345 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-12-05T16:10:23+00:00
-```
+Dados completos em `resultados/nuvem/j2fork_corr6_j/` (saída de `rodar_lote_j2fork.sh corr6_j 1`, renomeada de `corr6_j` para `j2fork_corr6_j` para o
+`validar_formatos.py` enxergá-la, como em `j2fork_corr5_*`).
 
-Tempo de relógio: 0.05 h; 2 bugs; 42.9 bugs/hora
+| bug | Maven | fork (matriz) | Jaguar 2 | Jaguar 1 |
+|---|---|---|---|---|
+| WICKET-294_5c592d85 | ok 498 testes / 55 falhas | **válida** 498 × 26575, consistente | ok (corr5_b: 7121 linhas) | ok (corr5_b: 13058) |
+| WICKET-428_4a6a573b | ok 497 testes / 55 falhas | **válida** 497 × 26062, consistente | ok (corr5_b: 7187 linhas) | ok (corr5_b: 13212) |
 
-| projeto | bugs | maven ok | jaguar2 ok | matriz ok | matriz consistente | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| wicket | 2 | 2 | 2 | 2 | 2 | 1 | 1.4 | 0.05 |
-| **total** | **2** | **2** | **2** | **2** | **2** | **1** | **1.4** | **0.05** |
+## Causa
+A correção já existia em `ajustes_bug.sh` (corr5_b: `relativePath` do pai `wicket-jdk15` em `testing/wicket-threadtest/pom.xml`) e a matriz já tinha sido
+gerada em `corr5_b_fork/`, mas essa pasta não é varrida por `validar_formatos.py` (só `jaguar_*`, `j2fork_*`), então o CSV de validação seguia
+com `sem_matriz`/`falha_build`. Nenhuma correção nova foi necessária: reexecutei o lote e a matriz saiu válida de novo (`validar_formatos.py`: fork `sim`).
 
-## Status por ferramenta
+## Observação
+No `validacao_formatos.csv` regenerado, as colunas Maven/Jaguar 2/Jaguar 1 desses dois bugs ainda aparecem como falha/`nao_rodou` porque os resultados
+vêm de `corr5_b`, `corr5_b_maven` e `corr5_b_fork` (não varridos pelo validador); os RESUMO.md de `corr5_b*` mostram todos `ok`. Não commitei o CSV.
 
-- status: ok 2
-- jaguar2: ok 2
-- matriz: ok 2
-
-## Bugs sem matriz ou com Jaguar 2 não ok
-
+## Alterou código de teste?
+**Não.** Só o `relativePath` de um pom de build (registrado em `alteracoes.txt`).
