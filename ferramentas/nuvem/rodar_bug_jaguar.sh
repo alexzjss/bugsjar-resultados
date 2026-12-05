@@ -242,6 +242,14 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   for m in "${MODLIST[@]}"; do
     i=$((i+1)); MD="$WT/$m"; MD="${MD%/.}"
     if [ ! -d "$MD/target/classes" ] || [ ! -d "$MD/target/test-classes" ]; then j1s+=(sem_classes); continue; fi
+    # JAGUAR_EXCLUI (ajustes_bug.sh): classes de teste que travam com uma JVM só; o JaguarRunner as achava em test-classes mesmo fora da
+    # lista (SocketReconnectTest no LOG4J2-147/378/470). Remove os .class só da cópia de trabalho (código-fonte do teste intacto).
+    if [ -n "${JAGUAR_EXCLUI:-}" ]; then
+      for pad in ${JAGUAR_EXCLUI//,/ }; do
+        n=$(basename "$pad" .java); find "$MD/target/test-classes" -name "$n*.class" -print -delete >> "$OUT/alteracoes.txt" 2>/dev/null
+      done
+      echo "(.class removidos de test-classes antes do Jaguar 1: lista acima)" >> "$OUT/alteracoes.txt"
+    fi
     # testes: as classes que o Surefire executou neste módulo; sem relatório, *Test.class
     lst="$MD/target/jaguar1-tests.txt"
     if ls "$MD"/target/surefire-reports/TEST-*.xml >/dev/null 2>&1; then
