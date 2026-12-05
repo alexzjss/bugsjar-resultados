@@ -22,9 +22,9 @@ WORK="${WORK:-/tmp/w}"
 M2="${M2:-/tmp/m2}"
 TIMEOUT_S="${TIMEOUT_S:-3600}"        # mvn com Jaguar 2 (cada tentativa)
 J1_TIMEOUT_S="${J1_TIMEOUT_S:-10800}"  # Jaguar 1 (cada módulo; 1 h não bastava em 6 bugs do accumulo)
-FINAL="$REPO/resultados/nuvem/$LOTE/$P/$B"
+FINAL="$REPO/resultados/nuvem/${SAIDA:-$LOTE}/$P/$B"
 OUT="$WORK/saida_$B"
-CSV="$REPO/resultados/nuvem/$LOTE/resultados.csv"
+CSV="$REPO/resultados/nuvem/${SAIDA:-$LOTE}/resultados.csv"
 WT="$WORK/$B"
 if [ -d /usr/lib/jvm/java-8-openjdk-amd64 ]; then export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64; export PATH="$JAVA_HOME/bin:$PATH"; fi
 

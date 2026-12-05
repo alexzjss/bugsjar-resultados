@@ -9,7 +9,8 @@ set -u
 LOTE="$1"
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
 LISTA="$REPO/lotes/$LOTE.txt"
-DIR="$REPO/resultados/nuvem/$LOTE"
+SAIDA="${SAIDA:-$LOTE}"   # pasta de saída (padrão = lote; rodadas Jaguar/fork usam outra para não colidir com o Maven)
+DIR="$REPO/resultados/nuvem/$SAIDA"
 SALVAR_S="${SALVAR_S:-600}"
 BUG_SCRIPT="${BUG_SCRIPT:-rodar_bug.sh}"
 RESUMO_SCRIPT="${RESUMO_SCRIPT:-resumo_lote.py}"
@@ -30,7 +31,7 @@ fi
 salvar() {
   ( flock 9
     cd "$REPO"
-    git add -A "resultados/nuvem/$LOTE" >/dev/null 2>&1
+    git add -A "resultados/nuvem/$SAIDA" >/dev/null 2>&1
     git commit -q -m "nuvem/$LOTE: $(ls "$DIR"/*/*/result.json 2>/dev/null | wc -l) bugs concluídos" >/dev/null 2>&1 || true
     git push -q origin HEAD >/dev/null 2>&1 || echo "$(date -Is) push falhou" >> "$DIR/push_falhas.log"
   ) 9>"/tmp/salvar_$LOTE.lock"

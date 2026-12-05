@@ -22,9 +22,9 @@ REPO="${REPO:-$(cd "$(dirname "$0")/../.." && pwd)}"
 WORK="${WORK:-/tmp/w}"
 M2="${M2:-/tmp/m2}"
 TIMEOUT_S="${TIMEOUT_S:-18000}"        # mvn com o fork do Jaguar 2 (cada tentativa; a matriz reanalisa as classes a cada teste)
-FINAL="$REPO/resultados/nuvem/$LOTE/$P/$B"
+FINAL="$REPO/resultados/nuvem/${SAIDA:-$LOTE}/$P/$B"
 OUT="$WORK/saida_$B"
-CSV="$REPO/resultados/nuvem/$LOTE/resultados.csv"
+CSV="$REPO/resultados/nuvem/${SAIDA:-$LOTE}/resultados.csv"
 WT="$WORK/$B"
 if [ -d /usr/lib/jvm/java-8-openjdk-amd64 ]; then export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64; export PATH="$JAVA_HOME/bin:$PATH"; fi
 
