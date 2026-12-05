@@ -291,3 +291,13 @@ if n:
     open(log, 'a').write(f"accumulo test/pom.xml: dependência accumulo-native:tar.gz removida ({n}x; o tar.gz só existe na fase package e o SNAPSHOT não existe nos repositórios); código do bug e dos testes intactos\n")
 PYEOF
 fi
+
+# ACCUMULO-1544 (corr6_a, Jaguar 2): o teste que falha (MiniAccumuloClusterTest) falha no @BeforeClass (MiniAccumuloCluster.start sobe o Initialize,
+# que é onde está o patch: "--username root"). Falha de classe não passa por testStarted/testFinished, o JaguarJUnitRunListener original não
+# salva cobertura e o jaguar2.csv sai vazio. O injetar_jaguar2.py usa um listener que estende o original (ferramentas/jaguar2/classfail) e
+# registra a falha de classe como teste que falhou. Só o bug em questão; não toca em código de teste nem de produção.
+case "${B:-}" in
+  *ACCUMULO-1544_*)
+    export JAGUAR2_CLASSFAIL_JAR="$REPO/ferramentas/jaguar2/classfail/jaguar2-classfail-listener.jar"
+    echo "Jaguar 2: listener ClassFailJaguarListener (falha de @BeforeClass vira teste que falhou, com a cobertura dela); código do bug e dos testes intactos" >> "$OUT/alteracoes.txt";;
+esac

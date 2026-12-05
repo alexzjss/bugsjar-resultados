@@ -1,0 +1,63 @@
+{
+ "projeto": "accumulo",
+ "bug": "bugs-dot-jar_ACCUMULO-1544_0cf2ff72",
+ "modulos": "minicluster",
+ "status": "ok",
+ "jaguar2": "ok",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 54,
+ "segundos_maven_jaguar2": 43,
+ "segundos_jaguar1": 8,
+ "testes": 4,
+ "passaram": 3,
+ "falhas": 0,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  4,
+  0,
+  1,
+  0
+ ],
+ "ref_tests_run_final": [
+  4,
+  0,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.accumulo.minicluster.MiniAccumuloClusterTest.org.apache.accumulo.minicluster.MiniAccumuloClusterTest"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 227,
+ "jaguar2_injecao": [
+  {
+   "pom_efetivo": true,
+   "junit_efetivo": "4.11",
+   "surefire_versao_efetiva": "2.12.4",
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {
+    "plugin.additionalClasspathElements": "/home/user/bugsjar-resultados/ferramentas/jaguar2/classfail/jaguar2-classfail-listener.jar",
+    "execution:default-test.additionalClasspathElements": "/home/user/bugsjar-resultados/ferramentas/jaguar2/classfail/jaguar2-classfail-listener.jar"
+   },
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-1544_0cf2ff72/minicluster/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-1544_0cf2ff72/minicluster/target/classes -Djaguar2.noDump=true -Xbootclasspath/a:/tmp/jaguar_tools/asm91/asm-9.1.jar:/tmp/jaguar_tools/asm91/asm-analysis-9.1.jar:/tmp/jaguar_tools/asm91/asm-commons-9.1.jar:/tmp/jaguar_tools/asm91/asm-tree-9.1.jar:/tmp/jaguar_tools/asm91/asm-util-9.1.jar",
+   "jaguar2_versao": "0.0.2",
+   "helper": false
+  }
+ ],
+ "jaguar1_requirements": 243,
+ "jaguar1_primeiro_erro": "16:07:07.605 [main] DEBUG JaguarLogger - Added org/apache/accumulo/minicluster/ProcessNotFoundException to classFilesCache",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)",
+  "5 mvn + ASM 9.1 no bootclasspath da JVM de teste (conflito de ASM do projeto com o JaCoCo)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 7.384 s <<< FAILURE! - in org.apache.accumulo.minicluster.MiniAccumuloClusterTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
