@@ -270,6 +270,12 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     # (corr5_e) inclui target/test-classes dos módulos irmãos: o dependency:build-classpath não traz o test-jar de um módulo do mesmo reactor
     # (WICKET-5102 usa WicketTesterScope, de wicket-core/test-classes; sem ele o JUnit dá initializationError e o XML sai sem requirements)
     CP="$MD/target/classes:$MD/target/test-classes:$JAG1:$AG1:$dep:$sib"
+    # (corr5_e) J1_JUNIT_PROJETO=1 (ajustes_bug.sh): o JUnit 4.11 embutido no jar do Jaguar 1 vence o do projeto e rejeita @Rule static
+    # (WICKET-5102 compila e roda com 4.10: "The @Rule 'scope' must not be static" -> initializationError). Põe o junit do projeto à frente.
+    if [ -n "${J1_JUNIT_PROJETO:-}" ]; then
+      _jj=$(echo "$dep" | tr ':' '\n' | grep -E '/junit/junit/[^/]+/junit-[^/]*\.jar$' | head -1)
+      [ -n "$_jj" ] && CP="$_jj:$CP" && echo "junit do projeto à frente no classpath do Jaguar 1: $_jj" >> "$OUT/alteracoes.txt"
+    fi
     # variáveis de ambiente do Surefire (<environmentVariables> do pom efetivo): o Maven as passa ao JVM dos testes e o Jaguar 1
     # roda o JUnit direto. ACCUMULO-*: sem ACCUMULO_HOME=../.. o AccumuloClassLoader monitora /lib/ext (não existe), o
     # AccumuloFilesystemAlterationMonitor morre com NPE e o 1º teste que carrega classe espera para sempre (corr4-j1accumulo).

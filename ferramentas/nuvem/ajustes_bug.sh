@@ -165,3 +165,7 @@ case "${B:-}" in
     export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:-} -Dsun.jnu.encoding=UTF-8 -Dfile.encoding=UTF-8"
     echo "locale C.UTF-8 + sun.jnu.encoding=UTF-8 (nome de arquivo de teste não ASCII); código intacto" >> "$OUT/alteracoes.txt";;
 esac
+
+# wicket-bean-validation (WICKET-5102, corr5_e): o teste usa @Rule static (válido no JUnit 4.10 do projeto, rejeitado pelo 4.11 embutido no
+# jar do Jaguar 1). rodar_bug_jaguar.sh põe o junit do projeto à frente no classpath do Jaguar 1 quando J1_JUNIT_PROJETO está definida.
+case "${B:-}" in *WICKET-5102_*) export J1_JUNIT_PROJETO=1;; esac
