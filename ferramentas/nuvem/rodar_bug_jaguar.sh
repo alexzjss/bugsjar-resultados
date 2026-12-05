@@ -223,6 +223,13 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
   }
   for m in "${MODLIST[@]}"; do
     suf=""; [ ${#MODLIST[@]} -gt 1 ] && suf="_$(echo "$m" | tr '/' '_')"
+    # (corr5_e) wicket-datetime: um teste troca o Locale padrão da JVM única (decimal com vírgula) e o Jaguar 2 grava o score como
+    # "0,353553" (8 campos). Normaliza para ponto (só o último campo); o arquivo original fica em jaguar2.original_locale_virgula.txt
+    if [ -s "$m/target/jaguar2.csv" ] && awk -F, 'NF==8{f=1} END{exit !f}' "$m/target/jaguar2.csv"; then
+      cp "$m/target/jaguar2.csv" "$OUT/jaguar2/jaguar2.original_locale_virgula$suf.txt"
+      awk -F, 'BEGIN{OFS=","} NF==8{ $7=$7"."$8; NF=7 } {print}' "$OUT/jaguar2/jaguar2.original_locale_virgula$suf.txt" > "$m/target/jaguar2.csv"
+      echo "jaguar2.csv: score com vírgula decimal (Locale trocado por teste) normalizado para ponto; original em jaguar2.original_locale_virgula$suf.txt" >> "$OUT/alteracoes.txt"
+    fi
     guarda "$m/target/jaguar2.csv" "$OUT/jaguar2/jaguar2$suf.csv"
     guarda "$m/target/jaguar2.xml" "$OUT/jaguar2/jaguar2$suf.xml"
     guarda "$m/target/jacoco.exec" "$OUT/jaguar2/jacoco$suf.exec"
@@ -259,7 +266,9 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     fi
     cp "$lst" "$OUT/jaguar1/testes$i.txt"
     dep=""; [ -f "$MD/target/jaguar-cp.txt" ] && dep=$(tr ':' '\n' < "$MD/target/jaguar-cp.txt" | grep -v -E '/br/usp/each/saeg/jaguar2|/org/jacoco/' | paste -sd:)
-    sib=$(find "$WT" -path '*/target/classes' -type d ! -path "$MD/target/classes" 2>/dev/null | paste -sd:)
+    sib=$(find "$WT" \( -path '*/target/classes' -o -path '*/target/test-classes' \) -type d ! -path "$MD/target/classes" ! -path "$MD/target/test-classes" 2>/dev/null | paste -sd:)
+    # (corr5_e) inclui target/test-classes dos módulos irmãos: o dependency:build-classpath não traz o test-jar de um módulo do mesmo reactor
+    # (WICKET-5102 usa WicketTesterScope, de wicket-core/test-classes; sem ele o JUnit dá initializationError e o XML sai sem requirements)
     CP="$MD/target/classes:$MD/target/test-classes:$JAG1:$AG1:$dep:$sib"
     # variáveis de ambiente do Surefire (<environmentVariables> do pom efetivo): o Maven as passa ao JVM dos testes e o Jaguar 1
     # roda o JUnit direto. ACCUMULO-*: sem ACCUMULO_HOME=../.. o AccumuloClassLoader monitora /lib/ext (não existe), o
