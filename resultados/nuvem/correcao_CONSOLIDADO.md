@@ -174,3 +174,32 @@ Situação medida depois (`validar_formatos.py`, 1158 bugs):
 | fork (matriz) | 962 | 1126 |
 
 Jaguar 2, Jaguar 1 e fork juntos: 1103 bugs. Jaguar 1 ainda inválido (12): ACCUMULO-795, OAK-1186, 4397, 4420, 4431, LOG4J2-147, 378, 470, WICKET-16, 2882, 2961, 5102 (sem_xml, exceto WICKET-5102 `xml_sem_requirements`); causas não investigadas além do que consta nos RESUMO.md dos lotes.
+
+## 5. Relatório final (2026-12-05)
+
+Planilha: `resultados/resultados_ferramentas.xlsx` (1158 bugs). Medição por conteúdo (`dados/validacao_formatos.csv`):
+
+| Ferramenta | Antes da rodada | Final | Inválidos | Não rodou |
+|---|---|---|---|---|
+| Maven | 1071 | 1140 ok | 18 falha_build | 0 |
+| Jaguar 2 | 987 | 1115 | 29 | 14 |
+| Jaguar 1 | 1028 | 1132 | 12 | 14 |
+| Fork c3nt4ur1 | 962 | 1126 | 30 | 2 |
+
+Válidos nas três ferramentas ao mesmo tempo (J2 + J1 + fork): 1103.
+
+### Lotes incompletos (a rodar de novo)
+- `j2fork_c02`: 16 de 25 resultados. Faltam FLINK-2412, LOG4J2-143/310/398/492, WICKET-1619/2033/2202/2961. Os LOG4J2 já estão válidos de rodadas anteriores. FLINK-2412 e WICKET-1619/2033/2202 seguem com fork inválido.
+- `jaguar_c07`: 12 de 15. Faltam LOG4J2-147/378/470 (Jaguar 1 inválido nos três; Jaguar 2 inválido em 378 e 470).
+
+### Não resolvido
+- ACCUMULO-3383: CSV com formato válido, mas sem nenhuma linha do patch (divergência de IDs PowerMock/Javassist).
+- ACCUMULO-1544: sem saída, a falha está em `@BeforeClass`.
+- Heap do Oak (OAK-1081, 1093, 1096, 1216, 1225, 1227, 3872, 3897): sem solução com `-Xmx6g`.
+- 12 bugs com Jaguar 1 inválido (sem_xml): ACCUMULO-795, OAK-1186, 4397, 4420, 4431, LOG4J2-147, 378, 470, WICKET-16, 2882, 2961, 5102. Causa não investigada.
+- 18 bugs com falha de build no Maven.
+
+### Ressalvas
+- O passo 9 (fixture do oak-upgrade) altera o código de teste apenas na cópia de trabalho. OAK-1789 e OAK-2047 (x2) são válidos "com alteração de teste", só no Jaguar 2.
+- O passo 7 (ASM após OOM) foi testado só por inspeção e `bash -n`.
+- A consolidação feita pelo haiku (170/246 válidos) foi superada pelos números da tabela acima.
