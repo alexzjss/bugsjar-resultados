@@ -165,7 +165,11 @@ if a.efetivo:
 
 def limpa_argline(s):
     # tira referências não resolvidas (ex.: ${argLine} de um jacoco do próprio projeto, que pulamos)
-    return ' '.join(re.sub(r'[@$]\{[^}]*\}', '', s or '').split())
+    s = re.sub(r'[@$]\{[^}]*\}', '', s or '')
+    # corr5_d: o último -Xmx vence na JVM; se --argline-extra define -Xmx, tira o do argLine do projeto (ex.: -Xmx512m do oak-jcr)
+    if a.argline_extra and re.search(r'-Xmx\S+', a.argline_extra):
+        s = re.sub(r'-Xmx\S+', '', s)
+    return ' '.join(s.split())
 
 
 dest = a.destfile or a.classes.rsplit('/classes', 1)[0] + '/jacoco.exec'
