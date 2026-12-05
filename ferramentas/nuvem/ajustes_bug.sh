@@ -165,3 +165,19 @@ case "${B:-}" in
   bugs-dot-jar_WICKET-2334_*) _excl_fonte wicket-devutils/pom.xml '**/debugbar/DebugBarInitializer.java';;
   bugs-dot-jar_WICKET-5701_*) _excl_fonte wicket-native-websocket/wicket-native-websocket-core/pom.xml '**/ws/api/WebSocketMessageBroadcastHandler.java';;
 esac
+
+# wicket 1.5 (WICKET-2993, -3065; corr5_b): o pom raiz declara o maven-compiler-plugin sem <version>, então o Maven usa o 2.0.2 do super-pom.
+# O 2.0.2 não aceita fork/executable (a fallback do javac 7 do rodar_bug.sh é ignorada) e o javac 8 rejeita a inferência de genéricos em
+# wicket-util ValueMap.java:790 ("inference variable T has incompatible upper bounds"). Fixa a versão 3.1 do plugin; o código fica intacto.
+case "${B:-}" in
+  bugs-dot-jar_WICKET-2993_*|bugs-dot-jar_WICKET-3065_*)
+    python3 - pom.xml <<'PYEOF'
+import re, sys
+p = sys.argv[1]
+s = open(p, encoding='utf-8', errors='surrogateescape').read()
+s2 = re.sub(r'(<artifactId>maven-compiler-plugin</artifactId>)(\s*)(<configuration>)', r'\1\2<version>3.1</version>\2\3', s, count=1)
+if s2 != s:
+    open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s2)
+PYEOF
+    echo "wicket: pom.xml fixa maven-compiler-plugin 3.1 (sem versão = 2.0.2, que ignora o fork do javac 7; código intacto)" >> "$OUT/alteracoes.txt";;
+esac

@@ -2,23 +2,38 @@
  "projeto": "wicket",
  "bug": "bugs-dot-jar_WICKET-2993_0b4f78cc",
  "modulos": "wicket",
- "status": "falha_build",
- "rc": "1",
- "segundos_total": 11,
- "segundos_maven": 9,
- "testes": 0,
- "passaram": 0,
- "falhas": 0,
- "erros": 0,
- "pulados": 0,
- "tests_run_final": null,
+ "status": "ok",
+ "rc": "0",
+ "segundos_total": 53,
+ "segundos_maven": 51,
+ "testes": 906,
+ "passaram": 896,
+ "falhas": 8,
+ "erros": 1,
+ "pulados": 1,
+ "tests_run_final": [
+  902,
+  8,
+  1,
+  1
+ ],
  "ref_tests_run_final": [
   902,
   8,
   1,
   1
  ],
- "testes_falhando": [],
+ "testes_falhando": [
+  ".testDecode1",
+  ".testDecode2",
+  ".testDecode3",
+  ".testDecode4",
+  ".testDecode5",
+  ".testDecode6",
+  ".testDecode7",
+  ".testDecode8",
+  ".testDecode9"
+ ],
  "ref_testes_falhando": [
   "org.apache.wicket.request.mapper.BookmarkableMapperTest.testDecode1",
   "org.apache.wicket.request.mapper.BookmarkableMapperTest.testDecode2",
@@ -42,8 +57,18 @@
   "org.apache.wicket.request.mapper.BookmarkableMapperTest.testDecode8",
   "org.apache.wicket.request.mapper.BookmarkableMapperTest.testDecode9"
  ],
- "falhas_extras": [],
- "primeiro_erro": "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:2.0.2:compile (default-compile) on project wicket-util: Compilation failure",
+ "falhas_extras": [
+  ".testDecode1",
+  ".testDecode2",
+  ".testDecode3",
+  ".testDecode4",
+  ".testDecode5",
+  ".testDecode6",
+  ".testDecode7",
+  ".testDecode8",
+  ".testDecode9"
+ ],
+ "primeiro_erro": "[ERROR] There are test failures.",
  "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }
