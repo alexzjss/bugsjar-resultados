@@ -157,3 +157,20 @@ Bugs válidos nas quatro ferramentas ao mesmo tempo (Maven ok + Jaguar 2 + Jagua
 - **ACCUMULO-3383**: o CSV sai (64 linhas), mas sem nenhuma linha da classe do patch (`AccumuloVFSClassLoader` é a de `@PrepareForTest`, reescrita pelo PowerMock; o `Analyzer` não casa o ID). Conta como formato válido, mas o ranking não localiza o patch.
 - **ACCUMULO-1544**: continua `sem_saida` por natureza: o único erro é `@BeforeClass` do `MiniAccumuloClusterTest` (o MiniAccumulo não sobe no contêiner), e o Jaguar 2 só enxerga falha por método. O fork gera a matriz (3 linhas, sem linha de falha).
 - **No fork**, os bugs do OAK-1789/2047 saíram na 1ª tentativa, sem alterar teste: a alteração do passo 9 vale só para os CSVs do Jaguar 2.
+
+---
+
+## 4. Jaguar 1 no accumulo (corr4, 2026-12-05)
+
+**Causa**: o Jaguar 1 roda o JUnit direto, sem as `<environmentVariables>` que o Surefire passa à JVM de teste. Nos bugs do accumulo faltava `ACCUMULO_HOME`; sem ele o `AccumuloClassLoader` monitora `/lib/ext` (inexistente), a thread `AccumuloFilesystemAlterationMonitor` morre com NPE e o primeiro teste que carrega classe espera para sempre. **Correção**: `ferramentas/nuvem/env_surefire.py` lê as variáveis do pom efetivo e `rodar_bug_jaguar.sh` as passa ao JaguarRunner (`ambienteN.txt` registra). Os 12 bugs do accumulo com Jaguar 1 em timeout (lote `jaguar_c97`) passaram em 30-34 s cada, sem excluir testes. O aumento do timeout para 10800 s não era a solução.
+
+Situação medida depois (`validar_formatos.py`, 1158 bugs):
+
+| ferramenta | antes da rodada | depois |
+|---|---:|---:|
+| Maven | 1071 | 1140 |
+| Jaguar 2 | 987 | 1115 |
+| Jaguar 1 | 1028 | 1132 |
+| fork (matriz) | 962 | 1126 |
+
+Jaguar 2, Jaguar 1 e fork juntos: 1103 bugs. Jaguar 1 ainda inválido (12): ACCUMULO-795, OAK-1186, 4397, 4420, 4431, LOG4J2-147, 378, 470, WICKET-16, 2882, 2961, 5102 (sem_xml, exceto WICKET-5102 `xml_sem_requirements`); causas não investigadas além do que consta nos RESUMO.md dos lotes.
