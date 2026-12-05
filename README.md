@@ -11,60 +11,26 @@ lotes/prompts para continuar as execuções numa sessão de nuvem do Claude.
 - Para disparar um lote pelo celular: crie uma sessão de nuvem neste repositório e cole um prompt de [prompts/](prompts/).
 - Outros agentes (Codex etc.): [AGENTS.md](AGENTS.md).
 
-## Rodada de correção (2026-12-04): leia primeiro
+## Estado final (2026-12-05)
 
-Os formatos foram conferidos arquivo a arquivo ([resultados/ANALISE_FORMATOS_E_FALHAS.md](resultados/ANALISE_FORMATOS_E_FALHAS.md),
-[dados/validacao_formatos.csv](dados/validacao_formatos.csv)): o campo `status` superestima. Válidos de verdade, em 1158 bugs: Maven 1071,
-Jaguar 1 1028, Jaguar 2 987, fork (matriz) 962 (+26 parciais por timeout); as quatro ferramentas juntas, 908. As causas das falhas foram
-corrigidas nos scripts (ASM, SMTP do log4j2, escopo do junit no wicket, `jackrabbit.version` do oak, heap, `javac 7`) e provadas em pilotos
-(`resultados/nuvem/teste_asm*`). O que falta rodar, em 14 frentes paralelas: [prompts/correcao_plano.md](prompts/correcao_plano.md).
+Bugs com saída **válida de verdade** (conferida pelo conteúdo, ver [dados/validacao_formatos.csv](dados/validacao_formatos.csv)), em 1158 bugs:
 
-## Estado (2026-12-05: rodada de correção consolidada; o resto é histórico)
-
-Rodada de correção, consolidada na branch `corr-consolidado` (1158 bugs, bugs válidos antes → depois):
-Maven 1071 → 1125; Jaguar 2 987 → 1105; Jaguar 1 1028 → 1116; fork (matriz) 962 → 1122.
-Detalhe por ferramenta, causa de cada bug que segue inválido e lotes incompletos:
-[resultados/nuvem/correcao_CONSOLIDADO.md](resultados/nuvem/correcao_CONSOLIDADO.md).
-Lotes com resultado parcial ou faltando: `jaguar_c94` (3 de 6, PARCIAL), `jaguar_c07` (12 de 15), `j2fork_c02` (16 de 25).
-
-Histórico (2026-11-15):
-
-Estado por bug e por ferramenta: [dados/estado_bugs.csv](dados/estado_bugs.csv)
-(gerado por `ferramentas/consolidacao/estado_bugs.py`).
-
-Maven, rodada `maven_lotes` (a mais recente, ver [resultados/maven_lotes/RESUMO.md](resultados/maven_lotes/RESUMO.md)):
-
-| projeto | bugs | testados antes | rodados | ok | falha_build | timeout | pendentes |
-|---|--:|--:|--:|--:|--:|--:|--:|
-| accumulo | 98 | 36 | 1 | 1 | 0 | 0 | 61 |
-| camel | 147 | 0 | 77 | 51 | 26 | 0 | 70 |
-| commons-math | 147 | 58 | 1 | 1 | 0 | 0 | 88 |
-| flink | 70 | 5 | 1 | 1 | 0 | 0 | 64 |
-| jackrabbit-oak | 278 | 3 | 125 | 76 | 47 | 2 | 150 |
-| logging-log4j2 | 81 | 5 | 16 | 14 | 0 | 2 | 60 |
-| maven | 48 | 6 | 3 | 3 | 0 | 0 | 39 |
-| wicket | 289 | 2 | 69 | 5 | 61 | 0 | 218 |
-| **total** | **1158** | **115** | **293** | **152** | **134** | **4** | **750** |
-
-Jaguar 1 e Jaguar 2 (catálogo de 2026-11-11, ver [resultados/matrizes_consolidadas/CATALOGO.md](resultados/matrizes_consolidadas/CATALOGO.md)):
-
-| projeto | jaguar1 ok | jaguar2 ok |
+| Ferramenta | Antes da rodada de correção | Final |
 |---|--:|--:|
-| accumulo | 3 | 7 |
-| camel | 1 | 3 |
-| commons-math | 58 | 12 |
-| flink | 4 | 6 |
-| jackrabbit-oak | 2 | 9 |
-| logging-log4j2 | 2 | 0 |
-| maven | 4 | 12 |
-| wicket | 3 | 4 |
+| Maven | 1071 | 1140 |
+| Jaguar 2 | 987 | 1115 |
+| Jaguar 1 | 1028 | 1132 |
+| Fork c3nt4ur1 (matriz) | 962 | 1126 |
 
-Nuvem: [piloto de 6 bugs](resultados/nuvem/piloto/RESULTADO.md) (1,5 a 5 vezes mais rápido que o PC em 5 dos 6).
-Maven puro na nuvem concluído (lote1 e repetições, ver [resultados/nuvem/lote1_CONSOLIDADO.md](resultados/nuvem/lote1_CONSOLIDADO.md)).
-Próximo: rodada **Jaguar 2 + Jaguar 1** nos 1071 bugs com Maven ok, em 20 frentes `lotes/jaguar_j01.txt` … `j20.txt`,
-prompt em [prompts/jaguar_frentes.md](prompts/jaguar_frentes.md) (uma sessão por frente, branch `jaguar-jNN`),
-depois [prompts/jaguar_consolidar.md](prompts/jaguar_consolidar.md). Validação em `resultados/nuvem/teste_jaguar/`.
-Outras IAs: [AGENTS.md](AGENTS.md).
+Válidos nas três ferramentas Jaguar ao mesmo tempo: 1103. Estado por bug: [dados/estado_bugs.csv](dados/estado_bugs.csv).
+
+**Pendências**
+- Lotes incompletos: `j2fork_c02` (16 de 25) e `jaguar_c07` (12 de 15).
+- Sem solução: heap do Oak (8 bugs), ACCUMULO-3383 e 1544, 12 bugs inválidos no Jaguar 1, 18 com falha de build no Maven.
+- OAK-1789 e OAK-2047 (x2) só são válidos no Jaguar 2 com alteração do código de teste na cópia de trabalho.
+
+Detalhes e causas: [resultados/nuvem/correcao_CONSOLIDADO.md](resultados/nuvem/correcao_CONSOLIDADO.md) e
+[resultados/ANALISE_FORMATOS_E_FALHAS.md](resultados/ANALISE_FORMATOS_E_FALHAS.md).
 
 ## Organização
 
