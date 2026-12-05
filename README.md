@@ -11,7 +11,7 @@ lotes/prompts para continuar as execuções numa sessão de nuvem do Claude.
 - Para disparar um lote pelo celular: crie uma sessão de nuvem neste repositório e cole um prompt de [prompts/](prompts/).
 - Outros agentes (Codex etc.): [AGENTS.md](AGENTS.md).
 
-## Estado final (2026-12-05)
+## Estado final (2026-12-05, medição mais recente)
 
 Bugs com saída **válida de verdade** (conferida pelo conteúdo, ver [dados/validacao_formatos.csv](dados/validacao_formatos.csv)), em 1158 bugs:
 
@@ -22,7 +22,21 @@ Bugs com saída **válida de verdade** (conferida pelo conteúdo, ver [dados/val
 | Jaguar 1 | 1028 | 1132 |
 | Fork c3nt4ur1 (matriz) | 962 | 1126 |
 
-Válidos nas três ferramentas Jaguar ao mesmo tempo: 1103. Estado por bug: [dados/estado_bugs.csv](dados/estado_bugs.csv).
+Por projeto (válidos de verdade; "4 ferramentas" = válido em Maven, Jaguar 1, Jaguar 2 e fork ao mesmo tempo):
+
+| projeto | bugs | Maven | Jaguar 1 | Jaguar 2 | fork | 4 ferramentas |
+|---|--:|--:|--:|--:|--:|--:|
+| accumulo | 98 | 95 | 94 | 93 | 97 | 92 |
+| camel | 147 | 147 | 147 | 147 | 146 | 146 |
+| commons-math | 147 | 147 | 147 | 147 | 147 | 147 |
+| flink | 70 | 70 | 69 | 67 | 68 | 66 |
+| jackrabbit-oak | 278 | 273 | 274 | 268 | 268 | 265 |
+| logging-log4j2 | 81 | 81 | 78 | 72 | 81 | 71 |
+| maven | 48 | 48 | 48 | 48 | 48 | 48 |
+| wicket | 289 | 279 | 275 | 273 | 271 | 267 |
+| **total** | **1158** | **1140** | **1132** | **1115** | **1126** | **1102** |
+
+Estado por bug: [dados/estado_bugs.csv](dados/estado_bugs.csv). Planilha: [resultados/resultados_ferramentas.xlsx](resultados/resultados_ferramentas.xlsx).
 
 **Pendências**
 - Lotes incompletos: `j2fork_c02` (16 de 25) e `jaguar_c07` (12 de 15).
