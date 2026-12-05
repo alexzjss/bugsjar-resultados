@@ -1,5 +1,5 @@
---- log4j-slf4j-impl/pom.xml.orig	2026-12-05 16:07:45.892273553 +0000
-+++ log4j-slf4j-impl/pom.xml	2026-12-05 16:07:54.784571226 +0000
+--- log4j-slf4j-impl/pom.xml.orig	2026-12-05 16:12:23.471242517 +0000
++++ log4j-slf4j-impl/pom.xml	2026-12-05 16:12:23.507373655 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -112,14 +112,13 @@
        <!-- Include the standard NOTICE and LICENSE -->
        <plugin>
          <groupId>org.apache.maven.plugins</groupId>
-@@ -138,6 +106,25 @@
+@@ -138,6 +106,24 @@
            </instructions>
          </configuration>
        </plugin>
 +      <plugin>
 +        <groupId>org.apache.maven.plugins</groupId>
 +        <artifactId>maven-surefire-plugin</artifactId>
-+        <version>2.22.2</version>
 +        <configuration combine.self="override">
 +          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-slf4j-impl/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-slf4j-impl/target/classes -Djaguar2.noDump=true</argLine>
 +          <properties>
@@ -138,7 +137,7 @@
      </plugins>
    </build>
    <reporting>
-@@ -175,9 +162,9 @@
+@@ -175,9 +161,9 @@
          <artifactId>maven-javadoc-plugin</artifactId>
          <version>${javadoc.plugin.version}</version>
          <configuration>
@@ -150,7 +149,7 @@
            <!-- module link generation is completely broken in the javadoc plugin for a multi-module non-aggregating
                 project -->
            <detectOfflineLinks>false</detectOfflineLinks>
-@@ -261,5 +248,4 @@
+@@ -261,5 +247,4 @@
        </plugin>
      </plugins>
    </reporting>
@@ -158,8 +157,8 @@
 -
 +</project>
 \ No newline at end of file
---- log4j-to-slf4j/pom.xml.orig	2026-12-05 16:07:45.943418405 +0000
-+++ log4j-to-slf4j/pom.xml	2026-12-05 16:07:54.827061985 +0000
+--- log4j-to-slf4j/pom.xml.orig	2026-12-05 16:12:23.523802540 +0000
++++ log4j-to-slf4j/pom.xml	2026-12-05 16:12:23.556814691 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -219,14 +218,13 @@
        <groupId>ch.qos.logback</groupId>
        <artifactId>logback-core</artifactId>
        <scope>test</scope>
-@@ -90,6 +104,25 @@
+@@ -90,6 +104,24 @@
            </instructions>
          </configuration>
        </plugin>
 +      <plugin>
 +        <groupId>org.apache.maven.plugins</groupId>
 +        <artifactId>maven-surefire-plugin</artifactId>
-+        <version>2.22.2</version>
 +        <configuration combine.self="override">
 +          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-to-slf4j/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-to-slf4j/target/classes -Djaguar2.noDump=true</argLine>
 +          <properties>
@@ -245,7 +243,7 @@
      </plugins>
    </build>
    <reporting>
-@@ -127,9 +160,9 @@
+@@ -127,9 +159,9 @@
          <artifactId>maven-javadoc-plugin</artifactId>
          <version>${javadoc.plugin.version}</version>
          <configuration>
@@ -257,7 +255,7 @@
            <!-- module link generation is completely broken in the javadoc plugin for a multi-module non-aggregating
                 project -->
            <detectOfflineLinks>false</detectOfflineLinks>
-@@ -213,5 +246,4 @@
+@@ -213,5 +245,4 @@
        </plugin>
      </plugins>
    </reporting>

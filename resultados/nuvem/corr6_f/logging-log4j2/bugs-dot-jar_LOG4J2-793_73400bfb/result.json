@@ -3,11 +3,11 @@
  "bug": "bugs-dot-jar_LOG4J2-793_73400bfb",
  "modulos": "log4j-slf4j-impl,log4j-to-slf4j",
  "status": "ok",
- "jaguar2": "sem_saida",
+ "jaguar2": "ok",
  "jaguar1": "ok",
  "rc": "0",
- "segundos_total": 23,
- "segundos_maven_jaguar2": 18,
+ "segundos_total": 16,
+ "segundos_maven_jaguar2": 10,
  "segundos_jaguar1": 3,
  "testes": 26,
  "passaram": 25,
@@ -33,14 +33,13 @@
  "ref_reproduzida": null,
  "ref_ausentes": [],
  "falhas_extras": [],
- "jaguar2_linhas_csv": 0,
+ "jaguar2_linhas_csv": 1,
  "jaguar2_injecao": [
   {
    "efetivo_erro": "projeto log4j-slf4j-impl não encontrado no pom efetivo",
    "pom_efetivo": false,
    "junit_efetivo": null,
    "surefire_versao_efetiva": null,
-   "surefire_versao_forcada": "2.22.2",
    "alterado_no_surefire": {},
    "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-slf4j-impl/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-slf4j-impl/target/classes -Djaguar2.noDump=true",
    "jaguar2_versao": "0.0.2",
@@ -51,7 +50,6 @@
    "pom_efetivo": false,
    "junit_efetivo": null,
    "surefire_versao_efetiva": null,
-   "surefire_versao_forcada": "2.22.2",
    "alterado_no_surefire": {},
    "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-to-slf4j/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-to-slf4j/target/classes -Djaguar2.noDump=true",
    "jaguar2_versao": "0.0.2",
@@ -62,10 +60,9 @@
  "jaguar1_primeiro_erro": "Exception in thread \"main\" java.lang.StackOverflowError",
  "tentativas": [
   "0 Maven e Jaguar 1 como o usuário builder (não root)",
-  "1 mvn3.9 javac8 + Jaguar 2",
-  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+  "1 mvn3.9 javac8 + Jaguar 2"
  ],
- "primeiro_erro": "[ERROR] Tests run: 12, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.381 s <<< FAILURE! - in org.apache.logging.slf4j.LoggerTest",
+ "primeiro_erro": "[ERROR] There are test failures.",
  "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }
