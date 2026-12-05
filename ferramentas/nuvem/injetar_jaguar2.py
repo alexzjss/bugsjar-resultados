@@ -106,7 +106,7 @@ def ga(el, g, art, qq=q):
 
 
 # ---------- pom efetivo ----------
-ef_plugin = None; ef_props = None; ef_junit = None; ef_junit_scope = None; ef_env = {}
+ef_plugin = None; ef_props = None; ef_junit = None; ef_junit_scope = None
 if a.efetivo:
     try:
         er = ET.parse(a.efetivo).getroot()
@@ -120,15 +120,6 @@ if a.efetivo:
             for p in proj.findall(f"{eq('build')}/{eq('plugins')}/{eq('plugin')}"):
                 if ga(p, 'org.apache.maven.plugins', 'maven-surefire-plugin', eq):
                     ef_plugin = p
-            # corr5_a (ACCUMULO-366/412): <environmentVariables> do Surefire declaradas em <pluginManagement> não aparecem no <plugin>
-            # de build/plugins do pom efetivo; o combine.self="override" abaixo as perdia (ACCUMULO_HOME=../.. sumia, o monitor de
-            # classes do Accumulo morria com NPE e o teste esperava para sempre). Guarda-as para recolocar na configuração.
-            for p in proj.findall(f"{eq('build')}/{eq('pluginManagement')}/{eq('plugins')}/{eq('plugin')}"):
-                if ga(p, 'org.apache.maven.plugins', 'maven-surefire-plugin', eq):
-                    for ev in p.iter(eq('environmentVariables')):
-                        for v in ev:
-                            if isinstance(v.tag, str) and v.text is not None:
-                                ef_env[v.tag.split('}')[-1]] = v.text
             pr = proj.find(eq('properties'))
             ef_props = {(x.tag.split('}')[-1]): (x.text or '') for x in pr} if pr is not None else {}
             for dp in proj.findall(f"{eq('dependencies')}/{eq('dependency')}"):
@@ -144,6 +135,32 @@ if a.efetivo:
     except Exception as e:
         info['efetivo_erro'] = str(e)[:200]
 info['pom_efetivo'] = ef_plugin is not None
+
+# corr5_a (ACCUMULO-366/412): <environmentVariables> do Surefire declaradas em <pluginManagement> do pai (ACCUMULO_HOME=../..).
+# O combine.self="override" de ajusta() as perdia: o AccumuloClassLoader passava a monitorar /lib/ext, o monitor morria com NPE e o
+# teste esperava para sempre (Jaguar 2 travava até o timeout). Leitura independente de namespace, porque o efetivo de vários módulos
+# (<projects>) tem raiz sem namespace e o bloco acima não encontra o projeto. As variáveis são recolocadas em ajusta().
+ef_env = {}
+if a.efetivo:
+    try:
+        _loc = lambda t: t.rsplit('}', 1)[-1] if isinstance(t, str) else ''
+        _art = (root.findtext(q('artifactId')) or '').strip()
+        for _p in ET.parse(a.efetivo).getroot().iter():
+            if _loc(_p.tag) != 'project':
+                continue
+            if next((((c.text or '').strip()) for c in _p if _loc(c.tag) == 'artifactId'), None) != _art:
+                continue
+            for _pl in _p.iter():
+                if _loc(_pl.tag) != 'plugin' or next((c.text for c in _pl if _loc(c.tag) == 'artifactId'), '').strip() != 'maven-surefire-plugin':
+                    continue
+                for _ev in _pl.iter():
+                    if _loc(_ev.tag) == 'environmentVariables':
+                        for _v in _ev:
+                            if isinstance(_v.tag, str) and _v.text is not None:
+                                ef_env[_loc(_v.tag)] = _v.text
+            break
+    except Exception as e:
+        info['efetivo_env_erro'] = str(e)[:200]
 
 
 def limpa_argline(s):
