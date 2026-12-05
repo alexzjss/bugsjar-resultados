@@ -135,6 +135,14 @@ Plano: [prompts/correcao_plano.md](prompts/correcao_plano.md); prompt: [prompts/
 `core`, escopo efetivo do junit no injetor. **Não edite `rodar_bug_*.sh` com lote rodando** (o bash lê o script aos poucos). Validação de conteúdo:
 `python3 ferramentas/consolidacao/validar_formatos.py` (não confie no campo `status`).
 
+## Ajuste do camel-core (Maven): `ferramentas/nuvem/ajustes_bug.sh`
+
+Camel 2.6-2.8 (`camel-core`, lista `lotes/investigar_camel_maven_b.txt`) não compilava com `cannot access InitializingBean`:
+o `spring-aop` que traz o `spring-beans` está em escopo `test`, então o javac não o vê. O ajuste declara `spring-beans`
+(`${spring-version}`, escopo compile) no `camel-core/pom.xml` antes do `spring-context`. Só age quando o padrão aparece.
+Trocar a versão do Spring por `-D` não resolve. Detalhes e testes: `resultados/nuvem/investigar_camel/NOTAS.md`.
+Os 56 erros extras de alguns bugs (JAXB do JDK 8, "two properties of the same name") não são deste ajuste.
+
 ## Mapa do repositório
 
 | pasta | o que é |

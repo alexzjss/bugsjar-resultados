@@ -37,3 +37,23 @@ Lista: `lotes/investigar_camel_maven_b.txt` (12 bugs, camel-core, POMs 2.6/2.7/2
   - Causa dos 56: `IllegalAnnotationsException` do JAXB interno do JDK 8: "Class has two properties of the same name
     'outputs'" em `ResequenceDefinition` (campo `outputs` + `getOutputs()`). Diagnóstico só; não corrigido nesta rodada.
     Próximo passo possível: testar a mesma classe com o JAXB do JDK 7 (`/opt/jdk7`) ou ajustar o acesso JAXB do camel-core.
+
+## Tabela final (lote1_c91, 12 bugs, todos com `status=ok`)
+
+| bug | testes | falhas | erros | ref (testes/falhas/erros) | extras |
+|---|---|---|---|---|---|
+| 3545 | 3146 | 1 | 56 | 3091/1/0 | 56 (JAXB) |
+| 3617 | 3176 | 0 | 56 | 3122/0/1 | 55 (JAXB) |
+| 3690 | 3221 | 1 | 55 | 3167/1/0 | 55 (JAXB) |
+| 3709 | 3226 | 0 | 2 | 3226/0/1 | 1 |
+| 3727 | 3235 | 1 | 1 | 3235/1/0 | 1 |
+| 3757 | 3243 | 0 | 2 | 3243/0/1 | 1 |
+| 3760 | 3243 | 0 | 6 | 3243/0/5 | 1 |
+| 3789 | 3269 | 1 | 1 | 3269/1/0 | 1 |
+| 3791 | 3245 | 2 | 2 | 3245/1/1 | 2 |
+| 3847 | 3286 | 1 | 1 | 3253/1/0 | 1 |
+| 3878 | 3316 | 0 | 3 | 3316/0/2 | 1 |
+| 4011 | 3418 | 11 | 0 | 3396/5/0 | 6 |
+
+"Passou" aqui = compila e roda os testes (`status=ok`). Os extras não investigados (além do JAXB) estão em
+`result.json`, campo `falhas_extras`. Os 55-56 erros do JAXB ocorrem nos 3 bugs da primeira linha do bloco.
