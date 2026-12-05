@@ -6,18 +6,18 @@
  "jaguar2": "sem_saida",
  "jaguar1": "ok",
  "rc": "0",
- "segundos_total": 19,
- "segundos_maven_jaguar2": 15,
+ "segundos_total": 18,
+ "segundos_maven_jaguar2": 14,
  "segundos_jaguar1": 2,
  "testes": 13,
- "passaram": 12,
+ "passaram": 1,
  "falhas": 0,
- "erros": 1,
+ "erros": 12,
  "pulados": 0,
  "tests_run_final": [
   13,
   0,
-  1,
+  12,
   0
  ],
  "ref_tests_run_final": [
@@ -27,6 +27,17 @@
   0
  ],
  "testes_falhando": [
+  "org.apache.logging.slf4j.LoggerTest.basicFlow",
+  "org.apache.logging.slf4j.LoggerTest.catching",
+  "org.apache.logging.slf4j.LoggerTest.debug",
+  "org.apache.logging.slf4j.LoggerTest.debugNoParms",
+  "org.apache.logging.slf4j.LoggerTest.debugWithParms",
+  "org.apache.logging.slf4j.LoggerTest.doubleSubst",
+  "org.apache.logging.slf4j.LoggerTest.mdc",
+  "org.apache.logging.slf4j.LoggerTest.simpleFlow",
+  "org.apache.logging.slf4j.LoggerTest.testEventLogger",
+  "org.apache.logging.slf4j.LoggerTest.testRootLogger",
+  "org.apache.logging.slf4j.LoggerTest.throwing",
   "org.apache.logging.slf4j.SerializeTest.testLogger"
  ],
  "ref_testes_falhando": [],
@@ -43,12 +54,16 @@
    "alterado_no_surefire": {
     "plugin.forkMode": "always",
     "plugin.excludes_adicionados": "**/OptionalTest.java",
+    "plugin.runOrder_adicionado": "reversealphabetical",
     "execution:default-test.forkMode": "always",
     "execution:default-test.excludes_adicionados": "**/OptionalTest.java",
+    "execution:default-test.runOrder_adicionado": "reversealphabetical",
     "execution:default-tests.forkMode": "always",
     "execution:default-tests.excludes_adicionados": "**/OptionalTest.java",
+    "execution:default-tests.runOrder_adicionado": "reversealphabetical",
     "execution:test-optional.forkMode": "always",
-    "execution:test-optional.excludes_adicionados": "**/OptionalTest.java"
+    "execution:test-optional.excludes_adicionados": "**/OptionalTest.java",
+    "execution:test-optional.runOrder_adicionado": "reversealphabetical"
    },
    "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-410_8f0c4871/log4j-slf4j-impl/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-410_8f0c4871/log4j-slf4j-impl/target/classes -Djaguar2.noDump=true",
    "jaguar2_versao": "0.0.2",
@@ -62,7 +77,7 @@
   "1 mvn3.9 javac8 + Jaguar 2",
   "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
  ],
- "primeiro_erro": "[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0 s <<< FAILURE! - in org.apache.logging.slf4j.SerializeTest",
+ "primeiro_erro": "[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.395 s <<< FAILURE! - in org.apache.logging.slf4j.SerializeTest",
  "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }
