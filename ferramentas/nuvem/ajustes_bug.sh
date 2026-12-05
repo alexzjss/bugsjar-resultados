@@ -129,3 +129,97 @@ if [ -f "$_rd" ] && [ -f .bugs-dot-jar/developer-patch.diff ] && ! grep -rq "rem
   echo "OAK-1186: ResetDiff.java removido (arquivo criado pelo developer-patch mas presente no checkout bugado; usa NodeDocument.removeDeleted inexistente e quebra a compilação; código de teste intacto)" >> "$OUT/alteracoes.txt"
 fi
 unset _rd
+
+# wicket 1.3.0-incubating (WICKET-294, -428, -442; corr5_b): o root pom lista testing/wicket-threadtest, cujo pai é wicket-jdk15
+# com <relativePath>../../pom.xml</relativePath> (aponta para o wicket-parent, não para o jdk-1.5/pom.xml). O Maven então
+# recusa o reactor inteiro ("Non-resolvable parent POM ... wicket-jdk15:pom:1.3.0-incubating-SNAPSHOT (absent)"), mesmo com -pl.
+# Corrige só o relativePath para ../../jdk-1.5/pom.xml; o código do bug não é tocado.
+if [ -f testing/wicket-threadtest/pom.xml ] && [ -f jdk-1.5/pom.xml ] && grep -q '<artifactId>wicket-jdk15</artifactId>' testing/wicket-threadtest/pom.xml; then
+  sed -i 's#<relativePath>\.\./\.\./pom\.xml</relativePath>#<relativePath>../../jdk-1.5/pom.xml</relativePath>#' testing/wicket-threadtest/pom.xml
+  echo "wicket: testing/wicket-threadtest/pom.xml relativePath ../../pom.xml -> ../../jdk-1.5/pom.xml (pai wicket-jdk15 não resolvia; código intacto)" >> "$OUT/alteracoes.txt"
+fi
+
+# wicket, arquivos "novos" do patch do desenvolvedor que ficaram no checkout do bug (corr5_b; WICKET-2334 e WICKET-5701).
+# Nesses dois bugs a árvore do bug já traz uma classe que só existe por causa do patch de correção e não compila contra o código com defeito:
+#  - WICKET-2334 (tratado com ecj tolerante, abaixo): wicket-devutils/.../DebugBarInitializer.java chama DebugBar.registerContributor(contrib, Application), método que só o patch cria;
+#  - WICKET-5701: websocket-core/.../WebSocketMessageBroadcastHandler.java usa AbstractWebSocketProcessor.NO_PAGE_ID, que só o patch torna não-privado.
+# Nenhuma outra classe referencia esses arquivos (só o wicket.properties do devutils, em tempo de execução). A referência do dataset
+# rodou os testes do módulo mesmo assim; aqui o arquivo é excluído da COMPILAÇÃO (<excludes> do maven-compiler-plugin no pom do módulo).
+# O arquivo e o código de teste permanecem intactos.
+_excl_fonte() {  # _excl_fonte <pom do módulo> <padrão a excluir>
+  python3 - "$1" "$2" <<'PYEOF'
+import re, sys
+p, pat = sys.argv[1], sys.argv[2]
+s = open(p, encoding='utf-8', errors='surrogateescape').read()
+plug = ('<plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId>'
+        '<configuration><excludes><exclude>%s</exclude></excludes></configuration></plugin>' % pat)
+sem_pm = re.sub(r'<pluginManagement>.*?</pluginManagement>', '', s, flags=re.S)
+if '<build>' in sem_pm and re.search(r'<build>.*?<plugins>', sem_pm, re.S):
+    # já há <plugins> fora do pluginManagement: insere depois do último </pluginManagement> (ou do <build>)
+    i = s.find('</pluginManagement>')
+    if i >= 0:
+        j = s.find('<plugins>', i); j = j + len('<plugins>')
+    else:
+        j = s.find('<plugins>') + len('<plugins>')
+    s = s[:j] + plug + s[j:]
+elif '<build>' in s:
+    i = s.find('</pluginManagement>')
+    j = (i + len('</pluginManagement>')) if i >= 0 else s.find('<build>') + len('<build>')
+    s = s[:j] + '<plugins>' + plug + '</plugins>' + s[j:]
+else:
+    j = s.rfind('</project>')
+    s = s[:j] + '<build><plugins>' + plug + '</plugins></build>\n' + s[j:]
+open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s)
+PYEOF
+  echo "wicket: $1 exclui $2 da compilação (classe só do patch, não compila contra o código com defeito; arquivo e testes intactos)" >> "$OUT/alteracoes.txt"
+}
+case "${B:-}" in
+  bugs-dot-jar_WICKET-2334_*)
+    # Em vez de excluir o DebugBarInitializer (os testes falhos então não cobrem código nenhum e o CSV do Jaguar 2 sai vazio), compila o
+    # wicket-devutils com o compilador do Eclipse em modo tolerante (proceedOnError + failOnError=false): o método com erro vira
+    # "Unresolved compilation problem" em tempo de execução, o DebugBarInitializer.class existe e os 2 testes de StatelessCheckerTest erram
+    # em tempo de execução como na referência do dataset (Errors: 2). Só o pom do módulo muda; fonte e testes intactos.
+    python3 - wicket-devutils/pom.xml <<'PYEOF'
+import sys
+p = sys.argv[1]
+s = open(p, encoding='utf-8', errors='surrogateescape').read()
+plug = ('<plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.8.1</version>'
+        '<configuration><compilerId>eclipse</compilerId><failOnError>false</failOnError><source>1.5</source><target>1.5</target>'
+        '<compilerArguments><proceedOnError/></compilerArguments></configuration><dependencies>'
+        '<dependency><groupId>org.codehaus.plexus</groupId><artifactId>plexus-compiler-eclipse</artifactId><version>2.8.8</version></dependency>'
+        '<dependency><groupId>org.eclipse.jdt</groupId><artifactId>ecj</artifactId><version>3.16.0</version></dependency></dependencies></plugin>')
+j = s.rfind('</project>')
+open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s[:j] + '<build><plugins>' + plug + '</plugins></build>\n' + s[j:])
+PYEOF
+    echo "wicket: wicket-devutils/pom.xml compila com ecj 3.16 (proceedOnError, failOnError=false): DebugBarInitializer só compila com o método que o patch cria; fonte e testes intactos" >> "$OUT/alteracoes.txt";;
+  bugs-dot-jar_WICKET-5701_*) _excl_fonte wicket-native-websocket/wicket-native-websocket-core/pom.xml '**/ws/api/WebSocketMessageBroadcastHandler.java';;
+esac
+
+# wicket 1.5 (WICKET-2993, -3065; corr5_b): o pom raiz declara o maven-compiler-plugin sem <version>, então o Maven usa o 2.0.2 do super-pom.
+# O 2.0.2 não aceita fork/executable (a fallback do javac 7 do rodar_bug.sh é ignorada) e o javac 8 rejeita a inferência de genéricos em
+# wicket-util ValueMap.java:790 ("inference variable T has incompatible upper bounds"). Fixa a versão 3.1 do plugin; o código fica intacto.
+case "${B:-}" in
+  bugs-dot-jar_WICKET-2993_*|bugs-dot-jar_WICKET-3065_*)
+    python3 - pom.xml <<'PYEOF'
+import re, sys
+p = sys.argv[1]
+s = open(p, encoding='utf-8', errors='surrogateescape').read()
+s2 = re.sub(r'(<artifactId>maven-compiler-plugin</artifactId>)(\s*)(<configuration>)', r'\1\2<version>3.1</version>\2\3', s, count=1)
+if s2 != s:
+    open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s2)
+PYEOF
+    echo "wicket: pom.xml fixa maven-compiler-plugin 3.1 (sem versão = 2.0.2, que ignora o fork do javac 7; código intacto)" >> "$OUT/alteracoes.txt";;
+esac
+
+# wicket 1.2/1.3 sem pom na raiz (WICKET-16, -208; corr5_b): só há wicket-parent/ e wicket/ lado a lado, cada um com seu pom (pai por relativePath).
+# Cria um pom agregador na raiz (só módulos wicket-parent e o módulo-alvo) para que "-pl <mod> -am" funcione como nos demais bugs.
+# O agregador é arquivo novo de build; nenhum código do bug nem de teste é tocado.
+if [ ! -f pom.xml ] && [ "${MODS:-.}" != "." ] && [ -f "${MODS%%,*}/pom.xml" ]; then
+  {
+    echo '<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion>'
+    echo '<groupId>agregador.corr5</groupId><artifactId>agregador</artifactId><version>1</version><packaging>pom</packaging><modules>'
+    [ -f wicket-parent/pom.xml ] && echo '<module>wicket-parent</module>'
+    echo "<module>${MODS%%,*}</module></modules></project>"
+  } > pom.xml
+  echo "sem pom na raiz: criado pom.xml agregador (módulos wicket-parent e ${MODS%%,*}); código intacto" >> "$OUT/alteracoes.txt"
+fi
