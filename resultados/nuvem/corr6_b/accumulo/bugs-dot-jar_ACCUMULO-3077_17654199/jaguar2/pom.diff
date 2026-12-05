@@ -1,5 +1,5 @@
---- server/base/pom.xml.orig	2026-12-05 16:04:38.997699710 +0000
-+++ server/base/pom.xml	2026-12-05 16:07:21.126883334 +0000
+--- server/base/pom.xml.orig	2026-12-05 16:10:13.846021280 +0000
++++ server/base/pom.xml	2026-12-05 16:10:35.633254898 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -69,7 +69,7 @@
 +        <artifactId>maven-surefire-plugin</artifactId>
 +        <version>2.22.2</version>
 +        <configuration combine.self="override">
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=inclnolocationclasses=true,destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/base/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/base/target/classes -Djaguar2.noDump=true -Xbootclasspath/a:/tmp/jaguar_tools/asm91/asm-9.1.jar:/tmp/jaguar_tools/asm91/asm-analysis-9.1.jar:/tmp/jaguar_tools/asm91/asm-commons-9.1.jar:/tmp/jaguar_tools/asm91/asm-tree-9.1.jar:/tmp/jaguar_tools/asm91/asm-util-9.1.jar</argLine>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/base/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/base/target/classes -Djaguar2.noDump=true</argLine>
 +          <properties>
 +            <property>
 +              <name>listener</name>
@@ -88,8 +88,8 @@
 -</project>
 +</project>
 \ No newline at end of file
---- server/tserver/pom.xml.orig	2026-12-05 16:04:39.051352024 +0000
-+++ server/tserver/pom.xml	2026-12-05 16:07:21.179367250 +0000
+--- server/tserver/pom.xml.orig	2026-12-05 16:10:13.890284710 +0000
++++ server/tserver/pom.xml	2026-12-05 16:10:35.682162698 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -159,7 +159,7 @@
 +        <artifactId>maven-surefire-plugin</artifactId>
 +        <version>2.22.2</version>
 +        <configuration combine.self="override">
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=inclnolocationclasses=true,destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/tserver/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/tserver/target/classes -Djaguar2.noDump=true -Xbootclasspath/a:/tmp/jaguar_tools/asm91/asm-9.1.jar:/tmp/jaguar_tools/asm91/asm-analysis-9.1.jar:/tmp/jaguar_tools/asm91/asm-commons-9.1.jar:/tmp/jaguar_tools/asm91/asm-tree-9.1.jar:/tmp/jaguar_tools/asm91/asm-util-9.1.jar</argLine>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/tserver/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/tserver/target/classes -Djaguar2.noDump=true</argLine>
 +          <properties>
 +            <property>
 +              <name>listener</name>
@@ -178,8 +178,8 @@
 -</project>
 +</project>
 \ No newline at end of file
---- test/pom.xml.orig	2026-12-05 16:04:39.098117868 +0000
-+++ test/pom.xml	2026-12-05 16:07:21.225998655 +0000
+--- test/pom.xml.orig	2026-12-05 16:10:13.938549615 +0000
++++ test/pom.xml	2026-12-05 16:10:35.736410273 +0000
 @@ -1,20 +1,4 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<!--
@@ -261,7 +261,7 @@
 +        <artifactId>maven-surefire-plugin</artifactId>
 +        <version>2.22.2</version>
 +        <configuration combine.self="override">
-+          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=inclnolocationclasses=true,destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/test/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/test/target/classes -Djaguar2.noDump=true -Xbootclasspath/a:/tmp/jaguar_tools/asm91/asm-9.1.jar:/tmp/jaguar_tools/asm91/asm-analysis-9.1.jar:/tmp/jaguar_tools/asm91/asm-commons-9.1.jar:/tmp/jaguar_tools/asm91/asm-tree-9.1.jar:/tmp/jaguar_tools/asm91/asm-util-9.1.jar</argLine>
++          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/test/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/test/target/classes:/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/base/target/classes:/tmp/w/bugs-dot-jar_ACCUMULO-3077_17654199/server/tserver/target/classes -Djaguar2.noDump=true</argLine>
 +          <properties>
 +            <property>
 +              <name>listener</name>
