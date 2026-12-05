@@ -1,0 +1,71 @@
+{
+ "projeto": "logging-log4j2",
+ "bug": "bugs-dot-jar_LOG4J2-793_73400bfb",
+ "modulos": "log4j-slf4j-impl,log4j-to-slf4j",
+ "status": "ok",
+ "jaguar2": "sem_saida",
+ "jaguar1": "ok",
+ "rc": "0",
+ "segundos_total": 106,
+ "segundos_maven_jaguar2": 79,
+ "segundos_jaguar1": 2,
+ "testes": 26,
+ "passaram": 25,
+ "falhas": 0,
+ "erros": 1,
+ "pulados": 0,
+ "tests_run_final": [
+  11,
+  0,
+  0,
+  0
+ ],
+ "ref_tests_run_final": [
+  14,
+  0,
+  1,
+  0
+ ],
+ "testes_falhando": [
+  "org.apache.logging.slf4j.LoggerTest.supportsCustomSLF4JMarkers"
+ ],
+ "ref_testes_falhando": [],
+ "ref_reproduzida": null,
+ "ref_ausentes": [],
+ "falhas_extras": [],
+ "jaguar2_linhas_csv": 0,
+ "jaguar2_injecao": [
+  {
+   "efetivo_erro": "projeto log4j-slf4j-impl não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-slf4j-impl/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-slf4j-impl/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.2",
+   "helper": false
+  },
+  {
+   "efetivo_erro": "projeto log4j-to-slf4j não encontrado no pom efetivo",
+   "pom_efetivo": false,
+   "junit_efetivo": null,
+   "surefire_versao_efetiva": null,
+   "surefire_versao_forcada": "2.22.2",
+   "alterado_no_surefire": {},
+   "argline_jaguar": "-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-to-slf4j/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_LOG4J2-793_73400bfb/log4j-to-slf4j/target/classes -Djaguar2.noDump=true",
+   "jaguar2_versao": "0.0.2",
+   "helper": false
+  }
+ ],
+ "jaguar1_requirements": 60,
+ "jaguar1_primeiro_erro": "Exception in thread \"main\" java.lang.StackOverflowError",
+ "tentativas": [
+  "0 Maven e Jaguar 1 como o usuário builder (não root)",
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "4 mvn + Surefire 2.22.2 forçado (o do projeto não gerou saída do Jaguar 2 ou quebrou com ele)"
+ ],
+ "primeiro_erro": "[ERROR] Tests run: 12, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.388 s <<< FAILURE! - in org.apache.logging.slf4j.LoggerTest",
+ "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}
