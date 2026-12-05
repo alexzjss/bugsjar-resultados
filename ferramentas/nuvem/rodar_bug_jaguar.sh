@@ -253,9 +253,15 @@ if git clone -q --depth 1 --branch "$B" "https://github.com/bugs-dot-jar/$P.git"
     dep=""; [ -f "$MD/target/jaguar-cp.txt" ] && dep=$(tr ':' '\n' < "$MD/target/jaguar-cp.txt" | grep -v -E '/br/usp/each/saeg/jaguar2|/org/jacoco/' | paste -sd:)
     sib=$(find "$WT" -path '*/target/classes' -type d ! -path "$MD/target/classes" 2>/dev/null | paste -sd:)
     CP="$MD/target/classes:$MD/target/test-classes:$JAG1:$AG1:$dep:$sib"
+    # variáveis de ambiente do Surefire (<environmentVariables> do pom efetivo): o Maven as passa ao JVM dos testes e o Jaguar 1
+    # roda o JUnit direto. ACCUMULO-*: sem ACCUMULO_HOME=../.. o AccumuloClassLoader monitora /lib/ext (não existe), o
+    # AccumuloFilesystemAlterationMonitor morre com NPE e o 1º teste que carrega classe espera para sempre (corr4-j1accumulo).
+    ENVJ=(); [ -f "$WT/.jaguar-effective-pom.xml" ] && while IFS= read -r kv; do [ -n "$kv" ] && ENVJ+=("$kv"); done \
+      < <(python3 "$REPO/ferramentas/nuvem/env_surefire.py" "$WT/.jaguar-effective-pom.xml" "$MD" 2>/dev/null)
+    printf '%s\n' "${ENVJ[@]}" > "$OUT/jaguar1/ambiente$i.txt"
     echo "$CP" | tr ':' '\n' > "$OUT/jaguar1/classpath$i.txt"
-    echo "java -Djaguar.port=$PORTA -javaagent:$AG1=output=tcpserver,port=$PORTA -cp <classpath$i.txt> br.usp.each.saeg.jaguar.core.cli.JaguarRunner --outputType F --output control-flow-$i --logLevel INFO --projectDir $MD --classesDir $MD/target/classes --testsDir $MD/target/test-classes --testsListFile $lst" > "$OUT/jaguar1/comando$i.txt"
-    ( cd "$MD" && timeout "$J1_TIMEOUT_S" "${RUNAS[@]}" java -Djaguar.port="$PORTA" -javaagent:"$AG1"=output=tcpserver,port="$PORTA" \
+    echo "env ${ENVJ[*]:-} java -Djaguar.port$PORTA -javaagent:$AG1=output=tcpserver,port=$PORTA -cp <classpath$i.txt> br.usp.each.saeg.jaguar.core.cli.JaguarRunner --outputType F --output control-flow-$i --logLevel INFO --projectDir $MD --classesDir $MD/target/classes --testsDir $MD/target/test-classes --testsListFile $lst" > "$OUT/jaguar1/comando$i.txt"
+    ( cd "$MD" && timeout "$J1_TIMEOUT_S" "${RUNAS[@]}" env "${ENVJ[@]}" java -Djaguar.port="$PORTA" -javaagent:"$AG1"=output=tcpserver,port="$PORTA" \
         -cp "$CP" br.usp.each.saeg.jaguar.core.cli.JaguarRunner --outputType F --output "control-flow-$i" --logLevel INFO \
         --projectDir "$MD" --classesDir "$MD/target/classes" --testsDir "$MD/target/test-classes" --testsListFile "$lst" ) \
         > "$OUT/jaguar1/jaguar1_$i.log" 2>&1
