@@ -35,6 +35,7 @@ ap.add_argument('--jaguar2-versao', default='0.0.2')   # fork c3nt4ur1: 0.0.3-c3
 ap.add_argument('--argline-extra')  # args extras da JVM de teste (ex.: -Xmx6g quando o agente de cobertura estoura o heap)
 ap.add_argument('--asm-bootcp')    # jars do ASM 9 (separados por :) que vão no -Xbootclasspath/a da JVM de teste (vencem o ASM 3.x do classpath)
 ap.add_argument('--agent-opts')   # opções extras do agente JaCoCo (ex.: inclnolocationclasses=true para PowerMock)
+ap.add_argument('--exec-so')   # ids (separados por vírgula) das execuções do Surefire que rodam; as demais ficam com skip=true (o csv da última execução sobrescreveria o das outras)
 ap.add_argument('--helper', action='store_true')       # fork: + jaguar2-bugsjar-helper e o MatrizListener (nomes e colunas da matriz)
 a = ap.parse_args()
 
@@ -270,6 +271,10 @@ for ex in sp.findall(f"{q('executions')}/{q('execution')}"):
     c = ex.find(q('configuration'))
     if c is not None:
         ajusta(c, 'execution:' + (ex.findtext(q('id')) or '').strip())
+    if a.exec_so is not None and (ex.findtext(q('id')) or '').strip() not in a.exec_so.split(','):
+        if c is None:
+            c = ET.SubElement(ex, q('configuration'))
+        filho(c, 'skip').text = 'true'; filho(c, 'skipTests').text = 'true'
     ordena_filhos(ex, ORDEM_EXECUTION)
 info['alterado_no_surefire'] = {k: v for k, v in alteracoes.items() if v is not None}
 
