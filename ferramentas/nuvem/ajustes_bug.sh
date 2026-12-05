@@ -275,3 +275,9 @@ esac
 # wicket-bean-validation (WICKET-5102, corr5_e): o teste usa @Rule static (válido no JUnit 4.10 do projeto, rejeitado pelo 4.11 embutido no
 # jar do Jaguar 1). rodar_bug_jaguar.sh põe o junit do projeto à frente no classpath do Jaguar 1 quando J1_JUNIT_PROJETO está definida.
 case "${B:-}" in *WICKET-5102_*) export J1_JUNIT_PROJETO=1;; esac
+
+# logging-log4j2 LOG4J2-56 (corr6_e): o teste que falha (LevelTest.testDefault) sai por exceção e não cobre linha na suíte completa
+# (JaCoCo não marca probe em saída por exceção; Level já inicializado) -> jaguar2.csv vazio. Ver passo 10 de rodar_bug_jaguar.sh.
+case "${B:-${BUG:-}}" in
+  *LOG4J2-56_*) export J2_SO_FALHANDO=1;;
+esac

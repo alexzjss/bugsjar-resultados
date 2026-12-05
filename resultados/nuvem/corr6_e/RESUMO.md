@@ -1,27 +1,28 @@
-# Lote corr6_e - resumo (Jaguar 2 + Jaguar 1)
+# corr6_e: LOG4J2-56 (Jaguar 2)
 
-```
-inicio=2026-12-05T16:06:07+00:00
-workers=1
-nproc=4
-Mem:              15           0          12           0           2          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46411 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=46411 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-12-05T16:06:20+00:00
-```
+Saída: `resultados/nuvem/jaguar_corr6_e/`.
 
-Tempo de relógio: 0.00 h; 1 bugs; 276.9 bugs/hora
+| bug | Maven | Jaguar 2 | Jaguar 1 | fork |
+|---|---|---|---|---|
+| logging-log4j2 `bugs-dot-jar_LOG4J2-56_3eb44094` | ok (18 testes, 1 erro = referência) | **válido** (12 linhas; antes csv_vazio) | válido (405) | válido (18 x 1422), inalterado |
 
-| projeto | bugs | maven ok | jaguar2 ok | jaguar1 ok | os dois ok | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| logging-log4j2 | 1 | 1 | 1 | 1 | 1 | 1 | 0.2 | 0.00 |
-| **total** | **1** | **1** | **1** | **1** | **1** | **1** | **0.2** | **0.00** |
+## Causa
+O teste que falha, `LevelTest.testDefault`, termina por exceção (`Level.valueOf` lança `IllegalArgumentException`).
+O JaCoCo só grava probe na saída normal do método (return/athrow); uma exceção vinda de método chamado não marca nada.
+Na suíte completa o enum `Level` já foi inicializado por testes anteriores (JVM única), e o Jaguar 2 zera a cobertura a cada teste.
+Resultado: o teste que falha não cobre nenhuma linha e o `jaguar2.csv` sai vazio. A matriz do fork confirma: a linha do teste que falha tem 0 colunas cobertas.
+Reproduzido isoladamente com JaCoCo 0.8.7 e 0.8.13 (mesmo resultado; só o `<clinit>` do enum, linhas 35–73, é cobrível).
 
-## Status por ferramenta
+## Correção (`ferramentas/nuvem/`)
+- `ajustes_bug.sh`: bloco isolado `*LOG4J2-56_*` que exporta `J2_SO_FALHANDO=1`.
+- `rodar_bug_jaguar.sh`, passo 10 (só age com `J2_SO_FALHANDO` e Jaguar 2 vazio): repete o Maven+Jaguar 2 só com os métodos que falham
+  (`-Dtest=LevelTest#testDefault`, JVM nova), de modo que o teste que falha inicializa o enum. Com a classe inteira a ordem dos métodos varia
+  (testGoodLevels pode inicializar antes e o CSV volta vazio), por isso o filtro é por método. Três execuções seguidas deram 12 linhas.
+- `jaguar2.csv/xml/jacoco.exec` vêm da repetição; `maven.log.gz`, `tests.tsv` e `surefire-reports.tar.gz` são da suíte completa (Maven inalterado);
+  a repetição fica em `maven_so_falhando.log.gz`; `tentativas.txt` registra o passo 10.
 
-- status: ok 1
-- jaguar2: ok 1
-- jaguar1: ok 1
+## Limitação
+O CSV lista só as linhas do `<clinit>` do enum `Level` (35–73), não `Level.toLevel` (linhas do patch, 96–101): o JaCoCo não consegue cobri-las
+num teste que sai por exceção. O ranking tem 1 teste (o que falha) e nenhum que passa, então todo score é 1.0.
 
-## Bugs em que algum Jaguar não deu ok
-
+Nenhum código de teste foi alterado. O código do bug também não.
