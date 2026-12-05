@@ -275,3 +275,21 @@ esac
 # wicket-bean-validation (WICKET-5102, corr5_e): o teste usa @Rule static (válido no JUnit 4.10 do projeto, rejeitado pelo 4.11 embutido no
 # jar do Jaguar 1). rodar_bug_jaguar.sh põe o junit do projeto à frente no classpath do Jaguar 1 quando J1_JUNIT_PROJETO está definida.
 case "${B:-}" in *WICKET-5102_*) export J1_JUNIT_PROJETO=1;; esac
+
+# logging-log4j2 LOG4J2-793 (corr6_f): o teste que falha (LoggerTest.supportsCustomSLF4JMarkers) lança ClassCastException em
+# Log4jLogger.getMarker (o cast que o patch corrige). O JaCoCo só marca o probe de um bloco quando ele termina normalmente, então uma exceção
+# implícita (checkcast) que atravessa o método deixa TODAS as linhas sem cobertura: o jaguar2.csv saía vazio. Dentro de um try/catch o JaCoCo
+# marca o probe das linhas do bloco. Na cópia de trabalho a linha do getMarker é envolvida, NA MESMA LINHA (numeração preservada), por
+# try { ... } catch (RuntimeException e) { throw e; }: semântica idêntica. Só código de produção da cópia de trabalho; o código de teste não é tocado.
+case "${B:-}" in
+  *LOG4J2-793_*)
+    python3 - <<'PYEOF'
+f = 'log4j-slf4j-impl/src/main/java/org/apache/logging/slf4j/Log4jLogger.java'
+s = open(f, encoding='utf-8').read()
+old = "        return marker != null ? ((org.apache.logging.slf4j.Log4jMarker) marker).getLog4jMarker() : null;\n"
+new = "        try { return marker != null ? ((org.apache.logging.slf4j.Log4jMarker) marker).getLog4jMarker() : null; } catch (final RuntimeException e) { throw e; }\n"
+if old in s:
+    open(f, 'w', encoding='utf-8').write(s.replace(old, new))
+PYEOF
+    echo "Log4jLogger.getMarker (código de produção, só na cópia de trabalho): return ... envolvido em try { } catch (RuntimeException e) { throw e; } na mesma linha, para o JaCoCo registrar a cobertura de um método que termina em ClassCastException; semântica igual; código de teste intacto" >> "$OUT/alteracoes.txt";;
+esac
