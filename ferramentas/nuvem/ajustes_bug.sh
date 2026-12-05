@@ -235,6 +235,35 @@ case "${B:-${BUG:-}}" in
     echo "SocketReconnectTest e SocketMessageLossTest excluídas do Surefire na rodada Jaguar/fork (trava com uma JVM só); código de teste intacto" >> "$OUT/alteracoes.txt";;
 esac
 
+# logging-log4j2 LOG4J2-410 (corr6_d): CSV do Jaguar 2 vazio por DUAS causas.
+# (1) o log4j-slf4j-impl tem duas execuções do Surefire (default-test e test-optional, esta só com OptionalTest). Cada execução é uma JVM e o
+# listener do Jaguar 2 grava target/jaguar2.csv no fim da JVM: a 2ª (OptionalTest, passa) sobrescrevia o CSV da 1ª (o que tem o teste que falha).
+# Exclui OptionalTest na rodada Jaguar/fork (variável lida por injetar_jaguar2.py); o Maven puro continua rodando as duas execuções.
+# (2) o teste que falha, SerializeTest.testLogger (NotSerializableException em oos.writeObject(logger)), cria o logger num INICIALIZADOR DE CAMPO
+# (`Logger logger = LoggerFactory.getLogger(...)`). No JUnit 4 a instância do teste é criada ANTES de testStarted (BlockJUnit4ClassRunner.runChild:
+# runLeaf(methodBlock(method), ...)), então o listener do Jaguar 2 zera a cobertura depois do único código do módulo que o teste executaria, e o
+# teste cobre 0 linhas. ALTERA CÓDIGO DE TESTE (só na cópia de trabalho): move as duas atribuições de campo para dentro do testLogger(), sem mudar
+# o que o teste verifica nem o resultado (mesma exceção, mesma linha de falha lógica). Vale para Maven/Jaguar/fork deste bug.
+case "${B:-${BUG:-}}" in
+  *LOG4J2-410_*)
+    export JAGUAR_EXCLUI="**/OptionalTest.java"
+    echo "OptionalTest excluída do Surefire na rodada Jaguar/fork (a execução test-optional sobrescrevia o jaguar2.csv da default-test); código de teste intacto nesta parte" >> "$OUT/alteracoes.txt"
+    _st=log4j-slf4j-impl/src/test/java/org/apache/logging/slf4j/SerializeTest.java
+    if [ -f "$_st" ] && grep -q 'Logger logger = LoggerFactory.getLogger("LoggerTest");' "$_st"; then
+      python3 - "$_st" <<'PYEOF'
+import sys
+p = sys.argv[1]
+s = open(p, encoding='utf-8').read()
+s = s.replace('    Logger logger = LoggerFactory.getLogger("LoggerTest");\n', '    Logger logger;\n', 1)
+s = s.replace('    XLogger xlogger = XLoggerFactory.getXLogger("LoggerTest");\n', '    XLogger xlogger;\n', 1)
+s = s.replace('    public void testLogger() throws Exception {\n', '    public void testLogger() throws Exception {\n        logger = LoggerFactory.getLogger("LoggerTest");\n        xlogger = XLoggerFactory.getXLogger("LoggerTest");\n', 1)
+open(p, 'w', encoding='utf-8').write(s)
+PYEOF
+      echo "CÓDIGO DE TESTE ALTERADO (cópia de trabalho): $_st: inicializadores de campo logger/xlogger movidos para o início de testLogger() (o JUnit 4 cria a instância antes de testStarted, e o Jaguar 2 não via cobertura nenhuma)" >> "$OUT/alteracoes.txt"
+    fi
+    unset _st;;
+esac
+
 # wicket 1.3.x (WICKET-128, 16, 172, 2882, 2961 ... corr5_e): o repositório não tem pom.xml na raiz (só wicket/, wicket-parent/, ...), então
 # "mvn -pl wicket" falha com "Could not find the selected project in the reactor: wicket @". Cria na cópia de trabalho um pom agregador
 # mínimo na raiz listando o módulo pedido; não toca código nem poms do bug.
