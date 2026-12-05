@@ -1,27 +1,11 @@
-# Lote corr6_m - resumo (fork do Jaguar 2, matriz de cobertura)
+# corr6_m: fork (matriz de cobertura), wicket
 
-```
-inicio=2026-12-05T16:07:37+00:00
-workers=1
-nproc=4
-Mem:              15           0           9           0           5          15
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=38349 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=38349 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
-fim=2026-12-05T16:10:38+00:00
-```
+Saída dos bugs em `resultados/nuvem/j2fork_corr6_m/` (comando: `rodar_lote_j2fork.sh corr6_m 1`, sem alterar scripts; a pasta foi renomeada de `corr6_m` para `j2fork_corr6_m` para o validador a enxergar).
 
-Tempo de relógio: 0.05 h; 2 bugs; 39.8 bugs/hora
+| bug | fork (matriz) | linhas x colunas | Jaguar 2 | Maven/Jaguar 1 |
+|---|---|---|---|---|
+| WICKET-2202_24ac1a35 | válido | 794 x 32286 | continua válido (6376 itens, jaguar_c98) | continuam válidos |
+| WICKET-2334_96330447 | válido | 3 x 385 | válido neste lote (2 linhas no csv); a validação ainda lê Maven/Jaguar 1/Jaguar 2 como "nao_rodou" porque os resultados dessas ferramentas estão em `corr5_b*` (fora de `jaguar_*`/`j2fork_*`) | não tratado neste lote |
 
-| projeto | bugs | maven ok | jaguar2 ok | matriz ok | matriz consistente | ref reproduzida | média min | horas somadas |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| wicket | 2 | 2 | 2 | 2 | 2 | 2 | 1.5 | 0.05 |
-| **total** | **2** | **2** | **2** | **2** | **2** | **2** | **1.5** | **0.05** |
-
-## Status por ferramenta
-
-- status: ok 2
-- jaguar2: ok 2
-- matriz: ok 2
-
-## Bugs sem matriz ou com Jaguar 2 não ok
-
+Causa do estado anterior: os arquivos já corrigidos em `ajustes_bug.sh` (pom agregador, compiler-plugin, ecj tolerante no wicket-devutils) já bastavam; os resultados da `corr5_*_fork` existiam, mas em pastas que o validador não lê. Rodar de novo em `j2fork_*` resolveu.
+Código de teste alterado: não. Alteração na cópia de trabalho do WICKET-2334 (já existente): wicket-devutils/pom.xml compila com ecj tolerante (ver `alteracoes.txt`).
