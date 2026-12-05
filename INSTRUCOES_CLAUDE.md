@@ -149,6 +149,18 @@ o `spring-aop` que traz o `spring-beans` está em escopo `test`, então o javac 
 Trocar a versão do Spring por `-D` não resolve. Detalhes e testes: `resultados/nuvem/investigar_camel/NOTAS.md`.
 Os 56 erros extras de alguns bugs (JAXB do JDK 8, "two properties of the same name") não são deste ajuste.
 
+## Jaguar 2 `sem_saida` (jaguar2.csv vazio): causas e passos 7-9 (2026-12-05)
+
+Detalhe por bug em [resultados/nuvem/corr3_semsaida/CAUSAS.md](resultados/nuvem/corr3_semsaida/CAUSAS.md) (lotes `corr3_semsaida` e `corr3_semsaida_fork`, branch `corr3-semsaida`).
+Regra: o Jaguar 2 só grava linhas cobertas por teste **que falha**; CSV vazio = nenhum teste que falha cobriu `target/classes` do módulo (o `jacoco.exec` do fim da JVM
+não serve de prova: só tem a cobertura depois do último `reset()`). Causas achadas e passos novos em `rodar_bug_jaguar.sh` e `rodar_bug_j2fork.sh` (só rodam quando o CSV sai vazio):
+- **7**: conflito de ASM que só aparece depois do passo 6 (`-Xmx`): repete com ASM 9.1 + mesmo `-Xmx` (FLINK-1705).
+- **8**: PowerMock (`MockClassLoader` define classes sem CodeSource; o agente não as instrumenta): agente com `inclnolocationclasses=true` (`injetar_jaguar2.py --agent-opts`).
+  Classes de `@PrepareForTest` ficam sem cobertura casada (o PowerMock reescreve os bytes, ID do JaCoCo não bate): ACCUMULO-3383 sai com CSV sem a classe do patch.
+- **9**: fixture estática montada no `@Before` do 1º teste da classe (oak-upgrade, `AbstractRepositoryUpgradeTest`): a cópia de trabalho refaz a fixture a cada teste (`alteracoes.txt`).
+- Sem correção: falha só em `@BeforeClass`/nível de classe (ACCUMULO-1544): não há teste que falha para o Jaguar 2.
+Diagnóstico: espião `RunListener` que chama `getExecutionData(false)` a cada teste (listener antes do Jaguar) e `Analyzer` do JaCoCo sobre o `.exec`.
+
 ## Mapa do repositório
 
 | pasta | o que é |
