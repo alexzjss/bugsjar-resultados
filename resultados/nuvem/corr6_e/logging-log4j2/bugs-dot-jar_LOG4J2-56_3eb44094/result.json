@@ -3,11 +3,11 @@
  "bug": "bugs-dot-jar_LOG4J2-56_3eb44094",
  "modulos": "log4j2-api",
  "status": "ok",
- "jaguar2": "sem_saida",
+ "jaguar2": "ok",
  "jaguar1": "ok",
  "rc": "0",
- "segundos_total": 26,
- "segundos_maven_jaguar2": 20,
+ "segundos_total": 13,
+ "segundos_maven_jaguar2": 9,
  "segundos_jaguar1": 2,
  "testes": 18,
  "passaram": 17,
@@ -35,7 +35,7 @@
  "ref_reproduzida": true,
  "ref_ausentes": [],
  "falhas_extras": [],
- "jaguar2_linhas_csv": 0,
+ "jaguar2_linhas_csv": 11,
  "jaguar2_injecao": [
   {
    "pom_efetivo": true,
@@ -49,12 +49,13 @@
   }
  ],
  "jaguar1_requirements": 405,
- "jaguar1_primeiro_erro": "16:04:14.464 [main] DEBUG JaguarLogger - Added org/apache/logging/log4j/LoggingException to classFilesCache",
+ "jaguar1_primeiro_erro": "16:06:18.683 [main] DEBUG JaguarLogger - Added org/apache/logging/log4j/LoggingException to classFilesCache",
  "tentativas": [
   "0 Maven e Jaguar 1 como o usuário builder (não root)",
-  "1 mvn3.9 javac8 + Jaguar 2"
+  "1 mvn3.9 javac8 + Jaguar 2",
+  "10 mvn + só as classes de teste que falham (-Dtest=LevelTest): o teste que falha sai por exceção e, na suíte completa, não cobre linha (JaCoCo não marca probe em saída por exceção; enum já inicializado)"
  ],
- "primeiro_erro": "[ERROR] Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.007 s <<< FAILURE! - in org.apache.logging.log4j.LevelTest",
+ "primeiro_erro": "[ERROR] Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.005 s <<< FAILURE! - in org.apache.logging.log4j.LevelTest",
  "java": "Java version: 1.8.0_514, vendor: Ubuntu, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre",
  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
 }
