@@ -36,6 +36,7 @@ ap.add_argument('--argline-extra')  # args extras da JVM de teste (ex.: -Xmx6g q
 ap.add_argument('--asm-bootcp')    # jars do ASM 9 (separados por :) que vão no -Xbootclasspath/a da JVM de teste (vencem o ASM 3.x do classpath)
 ap.add_argument('--agent-opts')   # opções extras do agente JaCoCo (ex.: inclnolocationclasses=true para PowerMock)
 ap.add_argument('--exclui', default=__import__('os').environ.get('JAGUAR_EXCLUI',''))   # padrões (vírgula) de testes excluídos do Surefire, ex.: **/SocketReconnectTest.java
+ap.add_argument('--listener-cp', default=__import__('os').environ.get('JAGUAR_LISTENER_CP',''))   # jar extra no classpath de teste (listener alternativo; env JAGUAR_LISTENER = classe)
 ap.add_argument('--helper', action='store_true')       # fork: + jaguar2-bugsjar-helper e o MatrizListener (nomes e colunas da matriz)
 a = ap.parse_args()
 
@@ -179,7 +180,7 @@ if a.asm_bootcp:
     agente += f' -Xbootclasspath/a:{a.asm_bootcp}'
 if a.argline_extra:
     agente += ' ' + a.argline_extra
-LISTENER = 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
+LISTENER = __import__('os').environ.get('JAGUAR_LISTENER') or 'br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener'
 if a.helper:
     LISTENER += ',br.usp.each.saeg.jaguar2.bugsjar.MatrizListener'
 
@@ -294,6 +295,12 @@ def ajusta(cfg, onde):
     else:
         filho(cfg, 'forkMode').text = 'once'
     filho(cfg, 'testFailureIgnore').text = 'true'
+    if a.listener_cp:
+        ac = filho(cfg, 'additionalClasspathElements')
+        for x in list(ac):
+            ac.remove(x)
+        ET.SubElement(ac, q('additionalClasspathElement')).text = a.listener_cp
+        alteracoes[f'{onde}.additionalClasspathElement'] = a.listener_cp
     if a.exclui:
         exs = filho(cfg, 'excludes')
         for pad in a.exclui.split(','):
