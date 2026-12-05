@@ -1,6 +1,6 @@
---- wicket/pom.xml.orig	2026-12-05 14:19:19.951682410 +0000
-+++ wicket/pom.xml	2026-12-05 14:19:19.975946869 +0000
-@@ -1,554 +1,579 @@
+--- wicket/pom.xml.orig	2026-12-05 14:29:25.341165222 +0000
++++ wicket/pom.xml	2026-12-05 14:29:25.373761278 +0000
+@@ -1,554 +1,608 @@
 -<project xmlns="http://maven.apache.org/POM/4.0.0"
 -	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 -	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
@@ -904,7 +904,7 @@
 +    <dependency>
 +      <groupId>junit</groupId>
 +      <artifactId>junit</artifactId>
-+      <version>3.8.1</version>
++      <version>4.12</version>
 +      <type>jar</type>
 +      <scope>compile</scope>
 +    </dependency>
@@ -1071,9 +1071,12 @@
 +        <artifactId>surefire-report-maven-plugin</artifactId>
 +      </plugin>
 +      <plugin>
-+        <groupId>org.apache.maven.plugins</groupId>
 +        <artifactId>maven-surefire-plugin</artifactId>
++        <version>3.2.5</version>
 +        <configuration combine.self="override">
++          <includes>
++            <include>**/*Test.java</include>
++          </includes>
 +          <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-16_3431e60d/wicket/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-16_3431e60d/wicket/target/classes -Djaguar2.noDump=true</argLine>
 +          <properties>
 +            <property>
@@ -1087,6 +1090,32 @@
 +          <skipTests>false</skipTests>
 +          <skip>false</skip>
 +        </configuration>
++        <executions>
++          <execution>
++            <id>default-test</id>
++            <goals>
++              <goal>test</goal>
++            </goals>
++            <phase>test</phase>
++            <configuration combine.self="override">
++              <includes>
++                <include>**/*Test.java</include>
++              </includes>
++              <argLine>-javaagent:/tmp/jaguar_tools/org.jacoco.agent-0.8.7-runtime.jar=destfile=/tmp/w/bugs-dot-jar_WICKET-16_3431e60d/wicket/target/jacoco.exec -Djaguar2.classesDirs=/tmp/w/bugs-dot-jar_WICKET-16_3431e60d/wicket/target/classes -Djaguar2.noDump=true</argLine>
++              <properties>
++                <property>
++                  <name>listener</name>
++                  <value>br.usp.each.saeg.jaguar2.junit.JaguarJUnitRunListener</value>
++                </property>
++              </properties>
++              <forkCount>1</forkCount>
++              <reuseForks>true</reuseForks>
++              <testFailureIgnore>true</testFailureIgnore>
++              <skipTests>false</skipTests>
++              <skip>false</skip>
++            </configuration>
++          </execution>
++        </executions>
 +      </plugin>
 +    </plugins>
 +  </build>
