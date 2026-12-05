@@ -3266,3 +3266,88 @@ Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 sec - in o
 Running org.apache.camel.language.XPathResourceTest
 Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.camel.language.XPathResourceTest
 Running org.apache.camel.language.XPathRouteConcurrentBigTest
+Tests run: 3, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 90.062 sec <<< FAILURE! - in org.apache.camel.language.XPathRouteConcurrentBigTest
+testConcurrent(org.apache.camel.language.XPathRouteConcurrentBigTest)  Time elapsed: 30.021 sec  <<< FAILURE!
+java.lang.AssertionError: mock://result Received message count. Expected: <222> but was: <0>
+	at org.apache.camel.language.XPathRouteConcurrentBigTest.doSendMessages(XPathRouteConcurrentBigTest.java:84)
+	at org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent(XPathRouteConcurrentBigTest.java:48)
+
+testConcurrent(org.apache.camel.language.XPathRouteConcurrentBigTest)  Time elapsed: 30.022 sec  <<< FAILURE!
+java.lang.AssertionError: mock://result Received message count. Expected: <222> but was: <0>
+	at org.apache.camel.language.XPathRouteConcurrentBigTest.doSendMessages(XPathRouteConcurrentBigTest.java:84)
+	at org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent(XPathRouteConcurrentBigTest.java:48)
+
+testConcurrent(org.apache.camel.language.XPathRouteConcurrentBigTest)  Time elapsed: 30.019 sec  <<< FAILURE!
+java.lang.AssertionError: mock://result Received message count. Expected: <222> but was: <0>
+	at org.apache.camel.language.XPathRouteConcurrentBigTest.doSendMessages(XPathRouteConcurrentBigTest.java:84)
+	at org.apache.camel.language.XPathRouteConcurrentBigTest.testConcurrent(XPathRouteConcurrentBigTest.java:48)
+
+Running org.apache.camel.language.XPathRouteConcurrentTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.226 sec - in org.apache.camel.language.XPathRouteConcurrentTest
+Running org.apache.camel.language.XPathSplitChoicePerformanceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 sec - in org.apache.camel.language.XPathSplitChoicePerformanceTest
+Running org.apache.camel.language.XPathTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec - in org.apache.camel.language.XPathTest
+Running org.apache.camel.language.simple.SimpleBackwardsCompatibleTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.camel.language.simple.SimpleBackwardsCompatibleTest
+Running org.apache.camel.language.simple.SimpleChangeFunctionTokensTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.camel.language.simple.SimpleChangeFunctionTokensTest
+Running org.apache.camel.language.simple.SimpleDecHeaderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.camel.language.simple.SimpleDecHeaderTest
+Running org.apache.camel.language.simple.SimpleIncHeaderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.camel.language.simple.SimpleIncHeaderTest
+Running org.apache.camel.language.simple.SimpleLanguageConfigurationAndDocumentationTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec - in org.apache.camel.language.simple.SimpleLanguageConfigurationAndDocumentationTest
+Running org.apache.camel.language.simple.SimpleMessageHistoryNotDetailedTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.camel.language.simple.SimpleMessageHistoryNotDetailedTest
+Running org.apache.camel.language.simple.SimpleMessageHistoryTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.camel.language.simple.SimpleMessageHistoryTest
+Running org.apache.camel.language.simple.SimpleOperatorTest
+Tests run: 37, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 sec - in org.apache.camel.language.simple.SimpleOperatorTest
+Running org.apache.camel.language.simple.SimpleOverrideMethodTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.camel.language.simple.SimpleOverrideMethodTest
+Running org.apache.camel.language.simple.SimpleParserExpressionInvalidTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.camel.language.simple.SimpleParserExpressionInvalidTest
+Running org.apache.camel.language.simple.SimpleParserExpressionTest
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 sec - in org.apache.camel.language.simple.SimpleParserExpressionTest
+Running org.apache.camel.language.simple.SimpleParserPredicateInvalidTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 sec - in org.apache.camel.language.simple.SimpleParserPredicateInvalidTest
+Running org.apache.camel.language.simple.SimpleParserPredicateTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 sec - in org.apache.camel.language.simple.SimpleParserPredicateTest
+Running org.apache.camel.language.simple.SimpleParserRegexpPredicateTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.camel.language.simple.SimpleParserRegexpPredicateTest
+Running org.apache.camel.language.simple.SimplePropertiesNestedTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.camel.language.simple.SimplePropertiesNestedTest
+Running org.apache.camel.language.simple.SimpleResourceTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 sec - in org.apache.camel.language.simple.SimpleResourceTest
+Running org.apache.camel.language.simple.SimpleRouteExpressionAsPredicateTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 sec - in org.apache.camel.language.simple.SimpleRouteExpressionAsPredicateTest
+Running org.apache.camel.language.simple.SimpleSetHeaderPredicateTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.camel.language.simple.SimpleSetHeaderPredicateTest
+Running org.apache.camel.language.simple.SimpleTest
+Tests run: 116, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.292 sec - in org.apache.camel.language.simple.SimpleTest
+Running org.apache.camel.language.simple.SimpleWhiteSpaceTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 sec - in org.apache.camel.language.simple.SimpleWhiteSpaceTest
+Running org.apache.camel.language.simple.SimpleWithPropertiesTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec - in org.apache.camel.language.simple.SimpleWithPropertiesTest
+Running org.apache.camel.language.tokenizer.TokenizeLanguageTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.camel.language.tokenizer.TokenizeLanguageTest
+Running org.apache.camel.language.tokenizer.TokenizeWrapLanguageTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 sec - in org.apache.camel.language.tokenizer.TokenizeWrapLanguageTest
+Running org.apache.camel.language.tokenizer.XMLTokenizeLanguageGroupingTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 sec - in org.apache.camel.language.tokenizer.XMLTokenizeLanguageGroupingTest
+Running org.apache.camel.language.tokenizer.XMLTokenizeLanguageStreamingFileTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.006 sec - in org.apache.camel.language.tokenizer.XMLTokenizeLanguageStreamingFileTest
+Running org.apache.camel.language.tokenizer.XMLTokenizeLanguageStreamingTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 sec - in org.apache.camel.language.tokenizer.XMLTokenizeLanguageStreamingTest
+Running org.apache.camel.language.tokenizer.XMLTokenizeLanguageTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.camel.language.tokenizer.XMLTokenizeLanguageTest
+Running org.apache.camel.language.tokenizer.XMLTokenizeWrapLanguageGroupingTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.camel.language.tokenizer.XMLTokenizeWrapLanguageGroupingTest
+Running org.apache.camel.language.tokenizer.XMLTokenizeWrapLanguageTest
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 sec - in org.apache.camel.language.tokenizer.XMLTokenizeWrapLanguageTest
+Running org.apache.camel.main.MainTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 sec - in org.apache.camel.main.MainTest
+Running org.apache.camel.management.AddEventNotifierTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 sec - in org.apache.camel.management.AddEventNotifierTest
+Running org.apache.camel.management.BacklogDebuggerTest
